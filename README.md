@@ -91,7 +91,8 @@ README.md
 
 1. 그림을 1280×853(3:2) JPEG 로 만들어 `themes/<새 테마 id>/p1.jpg`, `p2.jpg` … 에 넣습니다.
 2. `catalog.json` 의 `themes` 배열 **끝에** 새 테마 객체를 추가하고 `updatedAt` 을 고칩니다.
-3. `git add -A && git commit -m "테마 추가: <제목>" && git push`.
-4. `https://raw.githubusercontent.com/1bandit-coder/story-hidden-catalog/main/catalog.json` 이 200 인지 확인합니다.
+3. `python3 validate_catalog.py` — 형식·좌표·그림 파일을 앱과 같은 규칙으로 검사합니다(통과해야 올립니다).
+4. `git add -A && git commit -m "테마 추가: <제목>" && git push`.
+5. `https://raw.githubusercontent.com/1bandit-coder/story-hidden-catalog/main/catalog.json` 이 200 인지 확인합니다.
 
 앱은 업데이트 없이 다음 실행에서 새 이야기를 받아 갑니다.

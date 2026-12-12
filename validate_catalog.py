@@ -1,0 +1,124 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""catalog.json 이 앱(스토리 숨은그림 v1.0.1)이 읽을 수 있는 형식인지 검사한다.
+
+    python3 validate_catalog.py            # catalog.json + 그림 파일까지 확인
+    python3 validate_catalog.py 경로.json
+
+새 이야기를 올리기 전에 한 번 돌리면, 앱이 조용히 버릴 부분을 미리 잡아 준다.
+종료 코드 0 = 통과, 1 = 고칠 곳 있음.
+"""
+import json
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent
+ID = re.compile(r"^[a-z0-9][a-z0-9_]{1,31}$")
+IMAGE = re.compile(r"^[A-Za-z0-9_-][A-Za-z0-9_./-]{0,120}\.(jpg|jpeg|png|webp)$")
+ACCENT = re.compile(r"^#[0-9a-fA-F]{6}$")
+
+
+def check(path: pathlib.Path) -> int:
+    problems = []
+    notes = []
+    data = json.loads(path.read_text(encoding="utf-8"))
+
+    if data.get("schema", 1) != 1:
+        problems.append(f"schema 는 1 이어야 합니다 (지금 {data.get('schema')})")
+    themes = data.get("themes")
+    if not isinstance(themes, list) or not themes:
+        problems.append("themes 배열이 비어 있습니다")
+        themes = []
+    if len(themes) > 40:
+        problems.append(f"테마가 40편을 넘습니다 ({len(themes)})")
+
+    seen_themes = set()
+    total_items = 0
+    for ti, t in enumerate(themes):
+        where = f"themes[{ti}]"
+        tid = str(t.get("id", ""))
+        if not ID.match(tid):
+            problems.append(f"{where}: id 형식이 잘못되었습니다 ({tid!r})")
+            continue
+        if tid in seen_themes:
+            problems.append(f"{where}: id 가 중복입니다 ({tid})")
+        seen_themes.add(tid)
+        where = f"{tid}"
+        if not str(t.get("title", "")).strip():
+            problems.append(f"{where}: title 이 없습니다")
+        if t.get("subtitle") and len(str(t["subtitle"])) > 120:
+            problems.append(f"{where}: subtitle 이 120자를 넘습니다")
+        if t.get("accent") and not ACCENT.match(str(t["accent"])):
+            problems.append(f"{where}: accent 가 #rrggbb 형식이 아닙니다 ({t['accent']})")
+        intro = t.get("intro") or []
+        if len(intro) > 4:
+            problems.append(f"{where}: intro 는 4줄까지입니다")
+        if any(len(str(s)) > 200 for s in intro):
+            problems.append(f"{where}: intro 문장이 200자를 넘습니다")
+
+        pages = t.get("pages") or []
+        if not (1 <= len(pages) <= 8):
+            problems.append(f"{where}: pages 는 1~8쪽이어야 합니다 ({len(pages)})")
+        covers = [t.get("cover")] if t.get("cover") else []
+        for pi, p in enumerate(pages):
+            pw = f"{where} 쪽{pi + 1}"
+            img = str(p.get("image", ""))
+            if not IMAGE.match(img) or img.startswith("/") or ".." in img:
+                problems.append(f"{pw}: image 경로가 잘못되었습니다 ({img!r})")
+            elif not img.startswith(f"themes/{tid}/"):
+                notes.append(f"{pw}: 그림이 themes/{tid}/ 밖에 있습니다 ({img})")
+            covers.append(img)
+            aspect = p.get("aspect") or [1280, 853]
+            if not (isinstance(aspect, list) and len(aspect) == 2 and all(isinstance(v, (int, float)) and v > 0 for v in aspect)):
+                problems.append(f"{pw}: aspect 는 [가로, 세로] 여야 합니다 ({aspect})")
+            story = p.get("story") or []
+            if len(story) > 5 or any(len(str(s)) > 300 for s in story):
+                problems.append(f"{pw}: story 는 5줄·각 300자까지입니다")
+            items = p.get("items") or []
+            if not (1 <= len(items) <= 6):
+                problems.append(f"{pw}: items 는 1~6개여야 합니다 ({len(items)})")
+            keys = set()
+            for ii, it in enumerate(items):
+                iw = f"{pw} 소품{ii + 1}"
+                key = str(it.get("key", ""))
+                if not ID.match(key):
+                    problems.append(f"{iw}: key 형식이 잘못되었습니다 ({key!r})")
+                elif key in keys:
+                    problems.append(f"{iw}: key 가 쪽 안에서 중복입니다 ({key})")
+                keys.add(key)
+                if not str(it.get("name", "")).strip():
+                    problems.append(f"{iw}: name 이 없습니다")
+                elif len(str(it["name"])) > 24:
+                    problems.append(f"{iw}: name 이 24자를 넘습니다")
+                for c in ("x", "y"):
+                    v = it.get(c)
+                    if not isinstance(v, (int, float)) or not (0 <= v <= 100):
+                        problems.append(f"{iw}: {c} 는 0~100 이어야 합니다 ({v!r})")
+                r = it.get("r")
+                if not isinstance(r, (int, float)) or not (0.5 <= r <= 20):
+                    problems.append(f"{iw}: r 은 0.5~20 이어야 합니다 ({r!r})")
+                total_items += 1
+
+        for img in covers:
+            f = ROOT / img
+            if not f.is_file():
+                problems.append(f"{where}: 그림 파일이 없습니다 — {img}")
+            elif f.stat().st_size == 0:
+                problems.append(f"{where}: 그림 파일이 비어 있습니다 — {img}")
+
+    print(f"테마 {len(themes)}편 · 소품 {total_items}개 · {path}")
+    for n in notes:
+        print("  참고:", n)
+    if problems:
+        print(f"\n고칠 곳 {len(problems)}개:")
+        for p in problems:
+            print("  -", p)
+        return 1
+    print("형식 이상 없음 ✓")
+    return 0
+
+
+if __name__ == "__main__":
+    target = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "catalog.json"
+    sys.exit(check(target))
