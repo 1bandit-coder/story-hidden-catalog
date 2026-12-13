@@ -16,7 +16,30 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent
 ID = re.compile(r"^[a-z0-9][a-z0-9_]{1,31}$")
 IMAGE = re.compile(r"^[A-Za-z0-9_-][A-Za-z0-9_./-]{0,120}\.(jpg|jpeg|png|webp)$")
+AUDIO = re.compile(r"^[A-Za-z0-9_-][A-Za-z0-9_./-]{0,140}\.(mp3|m4a|ogg)$")
 ACCENT = re.compile(r"^#[0-9a-fA-F]{6}$")
+
+
+def check_audio(v, where, problems, notes):
+    """성우 음원 { f, m } — 경로 규칙과 파일 존재를 본다(없으면 앱은 TTS 로 넘어간다)."""
+    if v is None:
+        return
+    if not isinstance(v, dict):
+        problems.append(f"{where}: audio 는 {{ \"f\": …, \"m\": … }} 객체여야 합니다")
+        return
+    for voice, rel in v.items():
+        if voice not in ("f", "m"):
+            problems.append(f"{where}: audio 의 키는 f/m 만 됩니다 ({voice!r})")
+            continue
+        rel = str(rel)
+        if not AUDIO.match(rel) or rel.startswith("/") or ".." in rel:
+            problems.append(f"{where}: {voice} 음원 경로가 잘못되었습니다 ({rel!r})")
+            continue
+        f = ROOT / rel
+        if not f.is_file():
+            notes.append(f"{where}: {voice} 음원 파일이 아직 없습니다 — {rel}")
+        elif f.stat().st_size < 1000:
+            problems.append(f"{where}: {voice} 음원이 너무 작습니다 — {rel}")
 
 
 def check(path: pathlib.Path) -> int:
@@ -56,6 +79,12 @@ def check(path: pathlib.Path) -> int:
             problems.append(f"{where}: intro 는 4줄까지입니다")
         if any(len(str(s)) > 200 for s in intro):
             problems.append(f"{where}: intro 문장이 200자를 넘습니다")
+        if t.get("shelf") is not None and len(str(t["shelf"])) > 20:
+            problems.append(f"{where}: shelf(책꽂이 이름)는 20자까지입니다")
+        if t.get("disabled") not in (None, True, False):
+            problems.append(f"{where}: disabled 는 true/false 여야 합니다 ({t.get('disabled')!r})")
+        if t.get("disabled") and len(str(t.get("disabledReason", ""))) > 200:
+            problems.append(f"{where}: disabledReason 은 200자까지입니다")
 
         pages = t.get("pages") or []
         if not (1 <= len(pages) <= 8):
@@ -75,6 +104,7 @@ def check(path: pathlib.Path) -> int:
             story = p.get("story") or []
             if len(story) > 5 or any(len(str(s)) > 300 for s in story):
                 problems.append(f"{pw}: story 는 5줄·각 300자까지입니다")
+            check_audio(p.get("audio"), pw, problems, notes)
             items = p.get("items") or []
             if not (1 <= len(items) <= 6):
                 problems.append(f"{pw}: items 는 1~6개여야 합니다 ({len(items)})")
@@ -98,6 +128,7 @@ def check(path: pathlib.Path) -> int:
                 r = it.get("r")
                 if not isinstance(r, (int, float)) or not (0.5 <= r <= 20):
                     problems.append(f"{iw}: r 은 0.5~20 이어야 합니다 ({r!r})")
+                check_audio(it.get("audio"), iw, problems, notes)
                 total_items += 1
 
         for img in covers:

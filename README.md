@@ -9,9 +9,14 @@
 ## 폴더 구조
 
 ```
-catalog.json                     ← 앱이 읽는 유일한 목록 파일
-themes/<테마 id>/p1.jpg          ← 쪽 그림 (테마 폴더 안에 1장 이상)
+catalog.json                          ← 앱이 읽는 유일한 목록 파일
+themes/<테마 id>/p1.jpg               ← 쪽 그림 (테마 폴더 안에 1장 이상)
 themes/<테마 id>/p2.jpg
+themes/<테마 id>/audio/f/p1.mp3       ← 여성 성우 쪽 내레이션
+themes/<테마 id>/audio/m/p1.mp3       ← 남성 성우 쪽 내레이션
+themes/<테마 id>/audio/f/p1_watch.mp3 ← 여성 성우 소품 대사 (p<쪽>_<key>.mp3)
+make_audio.py                         ← 위 mp3 를 edge-tts 로 만드는 스크립트
+validate_catalog.py
 README.md
 ```
 
@@ -27,6 +32,9 @@ README.md
       "title": "이상한 나라의 앨리스",
       "subtitle": "토끼굴로 떨어진 오후의 모험",
       "accent": "#6b3f8f",
+      "shelf": "환상 모험",
+      "disabled": false,
+      "disabledReason": "",
       "coverFocus": [50, 55],
       "intro": ["첫 줄", "둘째 줄"],
       "ending": "완독 화면에 나오는 마지막 문장",
@@ -39,10 +47,12 @@ README.md
           "hero": { "name": "앨리스", "cx": 27, "cy": 20 },
           "story": ["쪽을 열 때 읽어 주는 첫 문장", "둘째 문장"],
           "congrats": "소품을 다 찾았을 때 하는 말",
+          "audio": { "f": "themes/alice/audio/f/p1.mp3", "m": "themes/alice/audio/m/p1.mp3" },
           "items": [
-            { "key": "watch", "name": "회중시계", "x": 16.8, "y": 27.2, "r": 4.0,
+            { "key": "watch", "name": "회중시계", "x": 20.8, "y": 28.5, "r": 4.0,
               "hint": "힌트 버튼을 눌렀을 때 나오는 안내",
-              "line": "소품을 찾았을 때 읽어 주는 대사" }
+              "line": "소품을 찾았을 때 읽어 주는 대사",
+              "audio": { "f": "themes/alice/audio/f/p1_watch.mp3", "m": "themes/alice/audio/m/p1_watch.mp3" } }
           ]
         }
       ]
@@ -65,6 +75,9 @@ README.md
 | `themes[].coverFocus` | 아니오 | `[x, y]` 0~100 (표지 자르기 중심). 기본 `[50, 60]`. |
 | `themes[].intro` | 아니오 | 문자열 배열, 최대 4줄·각 200자. 책 소개 화면에서 읽어 줍니다. |
 | `themes[].ending` | 아니오 | 완독 화면 문장, 400자 이하. |
+| `themes[].shelf` | 아니오 | 책꽂이(분류) 이름 20자 이하. 같은 이름끼리 책장에서 한 줄로 묶입니다. 없으면 `내 책장`. |
+| `themes[].disabled` | 아니오 | `true` 면 책장에 `🔒 준비 중` 으로 남고 열리지 않습니다(캐시된 경우에도 반영). |
+| `themes[].disabledReason` | 아니오 | 잠긴 이유 200자 이하. 눌렀을 때 화면에 띄우고 읽어 줍니다. |
 | `themes[].pages` | 예 | 1~8쪽. |
 | `pages[].image` | 예 | `themes/<테마 id>/<파일>.jpg` 처럼 **catalog.json 기준 상대 경로**. 확장자 `jpg`·`jpeg`·`png`·`webp`. `..`·`/`로 시작 금지. |
 | `pages[].aspect` | 아니오 | `[가로, 세로]` 픽셀. 기본 `[1280, 853]`. 그림 실제 비율과 같게 두세요. |
@@ -72,6 +85,7 @@ README.md
 | `pages[].hero` | 아니오 | `{ "name": "...", "cx": 0~100, "cy": 0~100 }` — 도입 카드의 주인공 이름·위치. |
 | `pages[].story` | 아니오 | 최대 5줄·각 300자. 쪽을 열 때 낭독합니다. |
 | `pages[].congrats` | 아니오 | 소품을 모두 찾았을 때 하는 말. |
+| `pages[].audio` | 아니오 | `{ "f": …, "m": … }` — 여성·남성 성우의 쪽 내레이션 mp3 경로(`story` 를 이어 붙인 문장). 없으면 앱 TTS 로 읽습니다. |
 | `pages[].items` | 예 | 1~6개. 소품이 하나도 유효하지 않으면 그 쪽은 버려집니다. |
 | `items[].key` | 예 | `^[a-z0-9][a-z0-9_]{1,31}$`, 쪽 안에서 유일. 진행도 키입니다. |
 | `items[].name` | 예 | 24자 이하. 찾기 칩에 표시. |
@@ -79,6 +93,7 @@ README.md
 | `items[].r` | 예 | 판정 반지름. **그림 가로 길이에 대한 백분율** 0.5~20. |
 | `items[].hint` | 아니오 | 힌트 문구 200자 이하. |
 | `items[].line` | 아니오 | 찾았을 때 낭독할 대사 200자 이하. |
+| `items[].audio` | 아니오 | `{ "f": …, "m": … }` — 소품 대사 mp3. 파일 이름은 `p<쪽번호>_<key>.mp3`. |
 
 ### 앱이 하는 일
 
@@ -87,12 +102,30 @@ README.md
 3. 새로 생긴 테마에는 책장에 `NEW` 배지가 붙고, 한 번 열어 보면 사라집니다.
 4. 인터넷이 없거나 이 파일이 깨져 있어도 저장해 둔 목록과 내장 스토리로 그대로 동작합니다.
 
+## 성우 음원 만들기 (mp3)
+
+`edge-tts` 의 한국어 성우 두 명을 씁니다(여성 `ko-KR-SunHiNeural`, 남성 `ko-KR-InJoonNeural`, 속도 -4%).
+
+```bash
+pip install edge-tts
+python3 make_audio.py                 # catalog.json 의 모든 테마·쪽·소품 대사
+python3 make_audio.py --theme alice   # 한 편만
+python3 make_audio.py --write-catalog # catalog.json 의 audio 필드를 규칙대로 채움
+```
+
+- 쪽 내레이션 = `story` 문장을 공백으로 이어 붙인 것 → `audio/{f,m}/p<쪽번호>.mp3`
+- 소품 대사 = `line` → `audio/{f,m}/p<쪽번호>_<key>.mp3`
+- 이미 있는 파일은 건너뜁니다(`--force` 로 다시 만듦).
+- 앱은 음원이 없거나 재생이 안 되면 그 문장을 TTS 로 읽으므로, 음원이 일부만 있어도 괜찮습니다.
+
 ## 새 이야기 올리기 (하루 1편)
 
 1. 그림을 1280×853(3:2) JPEG 로 만들어 `themes/<새 테마 id>/p1.jpg`, `p2.jpg` … 에 넣습니다.
 2. `catalog.json` 의 `themes` 배열 **끝에** 새 테마 객체를 추가하고 `updatedAt` 을 고칩니다.
-3. `python3 validate_catalog.py` — 형식·좌표·그림 파일을 앱과 같은 규칙으로 검사합니다(통과해야 올립니다).
-4. `git add -A && git commit -m "테마 추가: <제목>" && git push`.
-5. `https://raw.githubusercontent.com/1bandit-coder/story-hidden-catalog/main/catalog.json` 이 200 인지 확인합니다.
+   (`shelf` 로 책꽂이를 정해 주면 책장이 분류됩니다.)
+3. `python3 make_audio.py --theme <새 id> --write-catalog` — 성우 mp3 와 `audio` 필드를 만듭니다.
+4. `python3 validate_catalog.py` — 형식·좌표·그림·음원을 앱과 같은 규칙으로 검사합니다(통과해야 올립니다).
+5. `git add -A && git commit -m "테마 추가: <제목>" && git push`.
+6. `https://raw.githubusercontent.com/1bandit-coder/story-hidden-catalog/main/catalog.json` 이 200 인지 확인합니다.
 
 앱은 업데이트 없이 다음 실행에서 새 이야기를 받아 갑니다.

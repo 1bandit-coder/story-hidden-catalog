@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-13T10:06:00+09:00",
+  "updatedAt": "2026-12-13T19:20:00+09:00",
   "themes": [
     {
       "id": "alice",
@@ -43,7 +43,11 @@
               "y": 28.5,
               "r": 4.0,
               "hint": "회중시계는 왼쪽 나뭇가지에 사슬로 매달려 있어요.",
-              "line": "회중시계! 벌써 늦었어요, 서둘러야 해요."
+              "line": "회중시계! 벌써 늦었어요, 서둘러야 해요.",
+              "audio": {
+                "f": "themes/alice/audio/f/p1_watch.mp3",
+                "m": "themes/alice/audio/m/p1_watch.mp3"
+              }
             },
             {
               "key": "key",
@@ -52,7 +56,11 @@
               "y": 79.0,
               "r": 5.5,
               "hint": "황금 열쇠는 왼쪽 아래, 이끼 낀 돌 위에 놓여 있어요.",
-              "line": "황금 열쇠가 돌 위에 반짝이고 있어요."
+              "line": "황금 열쇠가 돌 위에 반짝이고 있어요.",
+              "audio": {
+                "f": "themes/alice/audio/f/p1_key.mp3",
+                "m": "themes/alice/audio/m/p1_key.mp3"
+              }
             },
             {
               "key": "bottle",
@@ -61,7 +69,11 @@
               "y": 76.3,
               "r": 3.6,
               "hint": "초록 유리병은 오른쪽 아래, 빨간 버섯 위에 서 있어요.",
-              "line": "작아지는 물약이 든 유리병일까요?"
+              "line": "작아지는 물약이 든 유리병일까요?",
+              "audio": {
+                "f": "themes/alice/audio/f/p1_bottle.mp3",
+                "m": "themes/alice/audio/m/p1_bottle.mp3"
+              }
             },
             {
               "key": "rabbit",
@@ -70,9 +82,17 @@
               "y": 70.5,
               "r": 5.5,
               "hint": "빨간 조끼를 입은 흰 토끼가 토끼굴로 달려가고 있어요.",
-              "line": "토끼를 놓치면 안 돼요. 얼른 따라가야겠어요!"
+              "line": "토끼를 놓치면 안 돼요. 얼른 따라가야겠어요!",
+              "audio": {
+                "f": "themes/alice/audio/f/p1_rabbit.mp3",
+                "m": "themes/alice/audio/m/p1_rabbit.mp3"
+              }
             }
-          ]
+          ],
+          "audio": {
+            "f": "themes/alice/audio/f/p1.mp3",
+            "m": "themes/alice/audio/m/p1.mp3"
+          }
         },
         {
           "id": "alice_p2",
@@ -100,7 +120,11 @@
               "y": 86.8,
               "r": 6.5,
               "hint": "분홍 하트 쿠키는 왼쪽 아래 접시 위에 있어요.",
-              "line": "하트 쿠키! 딸기 맛이 날 것 같아요."
+              "line": "하트 쿠키! 딸기 맛이 날 것 같아요.",
+              "audio": {
+                "f": "themes/alice/audio/f/p2_cookie.mp3",
+                "m": "themes/alice/audio/m/p2_cookie.mp3"
+              }
             },
             {
               "key": "cup",
@@ -109,7 +133,11 @@
               "y": 85.0,
               "r": 6.0,
               "hint": "하트가 그려진 찻잔은 탁자 아래쪽 가운데에 있어요.",
-              "line": "이가 빠진 찻잔이지만 하트가 예뻐요."
+              "line": "이가 빠진 찻잔이지만 하트가 예뻐요.",
+              "audio": {
+                "f": "themes/alice/audio/f/p2_cup.mp3",
+                "m": "themes/alice/audio/m/p2_cup.mp3"
+              }
             },
             {
               "key": "hat",
@@ -118,7 +146,11 @@
               "y": 80.9,
               "r": 8.0,
               "hint": "보라색 큰 모자는 오른쪽 아래 탁자에 놓여 있어요.",
-              "line": "모자 장수의 보라색 모자! 여기 있었네요."
+              "line": "모자 장수의 보라색 모자! 여기 있었네요.",
+              "audio": {
+                "f": "themes/alice/audio/f/p2_hat.mp3",
+                "m": "themes/alice/audio/m/p2_hat.mp3"
+              }
             },
             {
               "key": "dormouse",
@@ -127,11 +159,20 @@
               "y": 56.3,
               "r": 5.0,
               "hint": "겨울잠쥐는 오른쪽 찻주전자 안에서 새근새근 자고 있어요.",
-              "line": "쉿, 겨울잠쥐가 자고 있어요."
+              "line": "쉿, 겨울잠쥐가 자고 있어요.",
+              "audio": {
+                "f": "themes/alice/audio/f/p2_dormouse.mp3",
+                "m": "themes/alice/audio/m/p2_dormouse.mp3"
+              }
             }
-          ]
+          ],
+          "audio": {
+            "f": "themes/alice/audio/f/p2.mp3",
+            "m": "themes/alice/audio/m/p2.mp3"
+          }
         }
-      ]
+      ],
+      "shelf": "환상 모험"
     },
     {
       "id": "littleprince",
@@ -174,7 +215,11 @@
               "y": 79.7,
               "r": 7.0,
               "hint": "여우는 왼쪽 아래 모래 위에 앉아 있어요.",
-              "line": "여우야, 나를 길들여 줄래?"
+              "line": "여우야, 나를 길들여 줄래?",
+              "audio": {
+                "f": "themes/littleprince/audio/f/p1_fox.mp3",
+                "m": "themes/littleprince/audio/m/p1_fox.mp3"
+              }
             },
             {
               "key": "rose",
@@ -183,7 +228,11 @@
               "y": 67.4,
               "r": 4.2,
               "hint": "유리 뚜껑 속 장미는 오른쪽 아래 바위 위에 있어요.",
-              "line": "내 장미는 하나뿐이야. 유리로 덮어 두었지."
+              "line": "내 장미는 하나뿐이야. 유리로 덮어 두었지.",
+              "audio": {
+                "f": "themes/littleprince/audio/f/p1_rose.mp3",
+                "m": "themes/littleprince/audio/m/p1_rose.mp3"
+              }
             },
             {
               "key": "plane",
@@ -192,7 +241,11 @@
               "y": 51.0,
               "r": 8.0,
               "hint": "고장 난 비행기는 오른쪽 멀리 사막에 누워 있어요.",
-              "line": "비행기가 여기 떨어졌구나. 고쳐야겠어요."
+              "line": "비행기가 여기 떨어졌구나. 고쳐야겠어요.",
+              "audio": {
+                "f": "themes/littleprince/audio/f/p1_plane.mp3",
+                "m": "themes/littleprince/audio/m/p1_plane.mp3"
+              }
             },
             {
               "key": "bucket",
@@ -201,9 +254,17 @@
               "y": 87.3,
               "r": 5.2,
               "hint": "물통은 오른쪽 아래 바위 옆에 있어요.",
-              "line": "물이 한 통 있어요. 목이 마르던 참이에요."
+              "line": "물이 한 통 있어요. 목이 마르던 참이에요.",
+              "audio": {
+                "f": "themes/littleprince/audio/f/p1_bucket.mp3",
+                "m": "themes/littleprince/audio/m/p1_bucket.mp3"
+              }
             }
-          ]
+          ],
+          "audio": {
+            "f": "themes/littleprince/audio/f/p1.mp3",
+            "m": "themes/littleprince/audio/m/p1.mp3"
+          }
         },
         {
           "id": "littleprince_p2",
@@ -231,7 +292,11 @@
               "y": 41.0,
               "r": 7.5,
               "hint": "연기를 내뿜는 작은 화산은 왼쪽 멀리 있어요.",
-              "line": "이 화산은 꺼졌다가 다시 피어오르네요."
+              "line": "이 화산은 꺼졌다가 다시 피어오르네요.",
+              "audio": {
+                "f": "themes/littleprince/audio/f/p2_volcano.mp3",
+                "m": "themes/littleprince/audio/m/p2_volcano.mp3"
+              }
             },
             {
               "key": "lamp",
@@ -240,7 +305,11 @@
               "y": 12.9,
               "r": 6.0,
               "hint": "가로등은 오른쪽 위에서 환하게 빛나고 있어요.",
-              "line": "가로등이 켜졌어요. 이제 저녁이 되었네요."
+              "line": "가로등이 켜졌어요. 이제 저녁이 되었네요.",
+              "audio": {
+                "f": "themes/littleprince/audio/f/p2_lamp.mp3",
+                "m": "themes/littleprince/audio/m/p2_lamp.mp3"
+              }
             },
             {
               "key": "windmill",
@@ -249,7 +318,11 @@
               "y": 91.0,
               "r": 5.5,
               "hint": "종이 풍차는 아래 가운데 땅에 꽂혀 있어요.",
-              "line": "종이 풍차가 바람에 돌아가요."
+              "line": "종이 풍차가 바람에 돌아가요.",
+              "audio": {
+                "f": "themes/littleprince/audio/f/p2_windmill.mp3",
+                "m": "themes/littleprince/audio/m/p2_windmill.mp3"
+              }
             },
             {
               "key": "can",
@@ -258,11 +331,20 @@
               "y": 93.0,
               "r": 6.0,
               "hint": "물뿌리개는 오른쪽 아래 땅에 놓여 있어요.",
-              "line": "장미에게 물을 주어야겠어요."
+              "line": "장미에게 물을 주어야겠어요.",
+              "audio": {
+                "f": "themes/littleprince/audio/f/p2_can.mp3",
+                "m": "themes/littleprince/audio/m/p2_can.mp3"
+              }
             }
-          ]
+          ],
+          "audio": {
+            "f": "themes/littleprince/audio/f/p2.mp3",
+            "m": "themes/littleprince/audio/m/p2.mp3"
+          }
         }
-      ]
+      ],
+      "shelf": "마음 동화"
     },
     {
       "id": "sherlock",
@@ -305,7 +387,11 @@
               "y": 21.1,
               "r": 6.0,
               "hint": "사냥모자는 왼쪽 문가 옷걸이에 걸려 있어요.",
-              "line": "사냥모자! 오늘은 이걸 쓰고 나갈까요."
+              "line": "사냥모자! 오늘은 이걸 쓰고 나갈까요.",
+              "audio": {
+                "f": "themes/sherlock/audio/f/p1_hat.mp3",
+                "m": "themes/sherlock/audio/m/p1_hat.mp3"
+              }
             },
             {
               "key": "pipe",
@@ -314,7 +400,11 @@
               "y": 19.7,
               "r": 5.0,
               "hint": "파이프는 벽난로 위 선반에 놓여 있어요.",
-              "line": "파이프에 불을 붙이며 생각을 정리해야겠어요."
+              "line": "파이프에 불을 붙이며 생각을 정리해야겠어요.",
+              "audio": {
+                "f": "themes/sherlock/audio/f/p1_pipe.mp3",
+                "m": "themes/sherlock/audio/m/p1_pipe.mp3"
+              }
             },
             {
               "key": "violin",
@@ -323,7 +413,11 @@
               "y": 54.5,
               "r": 7.0,
               "hint": "바이올린은 오른쪽 의자에 기대어 있어요.",
-              "line": "바이올린 소리가 이 사건의 실마리일지도 몰라요."
+              "line": "바이올린 소리가 이 사건의 실마리일지도 몰라요.",
+              "audio": {
+                "f": "themes/sherlock/audio/f/p1_violin.mp3",
+                "m": "themes/sherlock/audio/m/p1_violin.mp3"
+              }
             },
             {
               "key": "glass",
@@ -332,9 +426,17 @@
               "y": 89.1,
               "r": 7.5,
               "hint": "돋보기는 책상 위 지도 옆에 놓여 있어요.",
-              "line": "돋보기로 작은 흔적까지 살펴봐야겠어요."
+              "line": "돋보기로 작은 흔적까지 살펴봐야겠어요.",
+              "audio": {
+                "f": "themes/sherlock/audio/f/p1_glass.mp3",
+                "m": "themes/sherlock/audio/m/p1_glass.mp3"
+              }
             }
-          ]
+          ],
+          "audio": {
+            "f": "themes/sherlock/audio/f/p1.mp3",
+            "m": "themes/sherlock/audio/m/p1.mp3"
+          }
         },
         {
           "id": "sherlock_p2",
@@ -362,7 +464,11 @@
               "y": 17.0,
               "r": 6.5,
               "hint": "가스등은 왼쪽 위에서 노랗게 빛나고 있어요.",
-              "line": "가스등 불빛 아래에서 누군가 기다렸겠군요."
+              "line": "가스등 불빛 아래에서 누군가 기다렸겠군요.",
+              "audio": {
+                "f": "themes/sherlock/audio/f/p2_gaslamp.mp3",
+                "m": "themes/sherlock/audio/m/p2_gaslamp.mp3"
+              }
             },
             {
               "key": "cab",
@@ -371,7 +477,11 @@
               "y": 52.8,
               "r": 9.0,
               "hint": "마차는 한가운데, 안개 속에 서 있어요.",
-              "line": "마차 바퀴 자국이 진흙에 남아 있어요."
+              "line": "마차 바퀴 자국이 진흙에 남아 있어요.",
+              "audio": {
+                "f": "themes/sherlock/audio/f/p2_cab.mp3",
+                "m": "themes/sherlock/audio/m/p2_cab.mp3"
+              }
             },
             {
               "key": "letter",
@@ -380,7 +490,11 @@
               "y": 88.5,
               "r": 6.5,
               "hint": "봉인된 편지는 아래쪽 젖은 돌바닥에 떨어져 있어요.",
-              "line": "붉은 봉인이 찍힌 편지! 이게 단서예요."
+              "line": "붉은 봉인이 찍힌 편지! 이게 단서예요.",
+              "audio": {
+                "f": "themes/sherlock/audio/f/p2_letter.mp3",
+                "m": "themes/sherlock/audio/m/p2_letter.mp3"
+              }
             },
             {
               "key": "cat",
@@ -389,11 +503,20 @@
               "y": 70.9,
               "r": 5.0,
               "hint": "검은 고양이는 오른쪽 집 앞 계단에 앉아 있어요.",
-              "line": "고양이가 문 앞에서 한참을 지켰나 봐요."
+              "line": "고양이가 문 앞에서 한참을 지켰나 봐요.",
+              "audio": {
+                "f": "themes/sherlock/audio/f/p2_cat.mp3",
+                "m": "themes/sherlock/audio/m/p2_cat.mp3"
+              }
             }
-          ]
+          ],
+          "audio": {
+            "f": "themes/sherlock/audio/f/p2.mp3",
+            "m": "themes/sherlock/audio/m/p2.mp3"
+          }
         }
-      ]
+      ],
+      "shelf": "추리·미스터리"
     },
     {
       "id": "peterpan",
@@ -436,7 +559,11 @@
               "y": 53.0,
               "r": 3.5,
               "hint": "은 골무는 열린 창문 아래 나무 창틀 위에 작게 놓여 있어요.",
-              "line": "웬디가 건네주었던 은 골무! 소중한 입맞춤이에요."
+              "line": "웬디가 건네주었던 은 골무! 소중한 입맞춤이에요.",
+              "audio": {
+                "f": "themes/peterpan/audio/f/p1_thimble.mp3",
+                "m": "themes/peterpan/audio/m/p1_thimble.mp3"
+              }
             },
             {
               "key": "sailboat",
@@ -445,7 +572,11 @@
               "y": 56.5,
               "r": 7.5,
               "hint": "빨간 선체의 장난감 범선은 왼쪽 협탁 위에 놓여 있어요.",
-              "line": "작은 범선이지만 벌써 바다 냄새가 나는 것 같아요."
+              "line": "작은 범선이지만 벌써 바다 냄새가 나는 것 같아요.",
+              "audio": {
+                "f": "themes/peterpan/audio/f/p1_sailboat.mp3",
+                "m": "themes/peterpan/audio/m/p1_sailboat.mp3"
+              }
             },
             {
               "key": "map",
@@ -454,7 +585,11 @@
               "y": 88.5,
               "r": 8.5,
               "hint": "둘둘 말린 양피지 보물 지도는 아래쪽 카펫 위에 펼쳐져 있어요.",
-              "line": "이 지도를 따라가면 네버랜드의 비밀이 나올 거예요."
+              "line": "이 지도를 따라가면 네버랜드의 비밀이 나올 거예요.",
+              "audio": {
+                "f": "themes/peterpan/audio/f/p1_map.mp3",
+                "m": "themes/peterpan/audio/m/p1_map.mp3"
+              }
             },
             {
               "key": "lantern",
@@ -463,9 +598,17 @@
               "y": 65.5,
               "r": 5.5,
               "hint": "노랗게 켜진 황동 랜턴은 오른쪽 침대 기둥에 걸려 있어요.",
-              "line": "따뜻한 랜턴 불빛이 밤길을 비춰 줄 거예요."
+              "line": "따뜻한 랜턴 불빛이 밤길을 비춰 줄 거예요.",
+              "audio": {
+                "f": "themes/peterpan/audio/f/p1_lantern.mp3",
+                "m": "themes/peterpan/audio/m/p1_lantern.mp3"
+              }
             }
-          ]
+          ],
+          "audio": {
+            "f": "themes/peterpan/audio/f/p1.mp3",
+            "m": "themes/peterpan/audio/m/p1.mp3"
+          }
         },
         {
           "id": "peterpan_p2",
@@ -493,7 +636,11 @@
               "y": 23.0,
               "r": 6.5,
               "hint": "붉은 해적 두건은 왼쪽 위 야자수 줄기에 묶여 있어요.",
-              "line": "야자수에 붉은 두건이 매달려 있네요. 해적들이 다녀간 걸까요?"
+              "line": "야자수에 붉은 두건이 매달려 있네요. 해적들이 다녀간 걸까요?",
+              "audio": {
+                "f": "themes/peterpan/audio/f/p2_bandana.mp3",
+                "m": "themes/peterpan/audio/m/p2_bandana.mp3"
+              }
             },
             {
               "key": "hook",
@@ -502,7 +649,11 @@
               "y": 63.0,
               "r": 6.5,
               "hint": "번쩍이는 은빛 갈고리는 왼쪽 아래 나무 통 위에 꽂혀 있어요.",
-              "line": "으악, 후크 선장의 갈고리예요! 근처에 숨어 있을지 몰라요."
+              "line": "으악, 후크 선장의 갈고리예요! 근처에 숨어 있을지 몰라요.",
+              "audio": {
+                "f": "themes/peterpan/audio/f/p2_hook.mp3",
+                "m": "themes/peterpan/audio/m/p2_hook.mp3"
+              }
             },
             {
               "key": "clock",
@@ -511,7 +662,11 @@
               "y": 74.5,
               "r": 5.5,
               "hint": "째깍거리는 황동 자명종 시계는 아래쪽 유목 위에 놓여 있어요.",
-              "line": "째깍째깍! 악어가 삼켰던 바로 그 자명종 시계예요."
+              "line": "째깍째깍! 악어가 삼켰던 바로 그 자명종 시계예요.",
+              "audio": {
+                "f": "themes/peterpan/audio/f/p2_clock.mp3",
+                "m": "themes/peterpan/audio/m/p2_clock.mp3"
+              }
             },
             {
               "key": "spyglass",
@@ -520,11 +675,20 @@
               "y": 83.0,
               "r": 7.5,
               "hint": "길쭉한 황동 망원경은 오른쪽 아래 바위 위에 놓여 있어요.",
-              "line": "망원경으로 저 멀리 해적선 갑판을 살펴볼까요?"
+              "line": "망원경으로 저 멀리 해적선 갑판을 살펴볼까요?",
+              "audio": {
+                "f": "themes/peterpan/audio/f/p2_spyglass.mp3",
+                "m": "themes/peterpan/audio/m/p2_spyglass.mp3"
+              }
             }
-          ]
+          ],
+          "audio": {
+            "f": "themes/peterpan/audio/f/p2.mp3",
+            "m": "themes/peterpan/audio/m/p2.mp3"
+          }
         }
-      ]
+      ],
+      "shelf": "환상 모험"
     }
   ]
 }
