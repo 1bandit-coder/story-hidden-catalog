@@ -92,6 +92,10 @@
           "audio": {
             "f": "themes/alice/audio/f/p1.mp3",
             "m": "themes/alice/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/alice/audio/f/p1_congrats.mp3",
+            "m": "themes/alice/audio/m/p1_congrats.mp3"
           }
         },
         {
@@ -169,6 +173,10 @@
           "audio": {
             "f": "themes/alice/audio/f/p2.mp3",
             "m": "themes/alice/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/alice/audio/f/p2_congrats.mp3",
+            "m": "themes/alice/audio/m/p2_congrats.mp3"
           }
         }
       ],
@@ -264,6 +272,10 @@
           "audio": {
             "f": "themes/littleprince/audio/f/p1.mp3",
             "m": "themes/littleprince/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/littleprince/audio/f/p1_congrats.mp3",
+            "m": "themes/littleprince/audio/m/p1_congrats.mp3"
           }
         },
         {
@@ -341,6 +353,10 @@
           "audio": {
             "f": "themes/littleprince/audio/f/p2.mp3",
             "m": "themes/littleprince/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/littleprince/audio/f/p2_congrats.mp3",
+            "m": "themes/littleprince/audio/m/p2_congrats.mp3"
           }
         }
       ],
@@ -436,6 +452,10 @@
           "audio": {
             "f": "themes/sherlock/audio/f/p1.mp3",
             "m": "themes/sherlock/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/sherlock/audio/f/p1_congrats.mp3",
+            "m": "themes/sherlock/audio/m/p1_congrats.mp3"
           }
         },
         {
@@ -513,6 +533,10 @@
           "audio": {
             "f": "themes/sherlock/audio/f/p2.mp3",
             "m": "themes/sherlock/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/sherlock/audio/f/p2_congrats.mp3",
+            "m": "themes/sherlock/audio/m/p2_congrats.mp3"
           }
         }
       ],
@@ -608,6 +632,10 @@
           "audio": {
             "f": "themes/peterpan/audio/f/p1.mp3",
             "m": "themes/peterpan/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/peterpan/audio/f/p1_congrats.mp3",
+            "m": "themes/peterpan/audio/m/p1_congrats.mp3"
           }
         },
         {
@@ -685,6 +713,10 @@
           "audio": {
             "f": "themes/peterpan/audio/f/p2.mp3",
             "m": "themes/peterpan/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/peterpan/audio/f/p2_congrats.mp3",
+            "m": "themes/peterpan/audio/m/p2_congrats.mp3"
           }
         }
       ],
@@ -783,6 +815,10 @@
           "audio": {
             "f": "themes/alice_special/audio/f/p1.mp3",
             "m": "themes/alice_special/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/alice_special/audio/f/p1_congrats.mp3",
+            "m": "themes/alice_special/audio/m/p1_congrats.mp3"
           }
         },
         {
@@ -860,6 +896,10 @@
           "audio": {
             "f": "themes/alice_special/audio/f/p2.mp3",
             "m": "themes/alice_special/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/alice_special/audio/f/p2_congrats.mp3",
+            "m": "themes/alice_special/audio/m/p2_congrats.mp3"
           }
         },
         {
@@ -937,6 +977,10 @@
           "audio": {
             "f": "themes/alice_special/audio/f/p3.mp3",
             "m": "themes/alice_special/audio/m/p3.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/alice_special/audio/f/p3_congrats.mp3",
+            "m": "themes/alice_special/audio/m/p3_congrats.mp3"
           }
         },
         {
@@ -1014,6 +1058,10 @@
           "audio": {
             "f": "themes/alice_special/audio/f/p4.mp3",
             "m": "themes/alice_special/audio/m/p4.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/alice_special/audio/f/p4_congrats.mp3",
+            "m": "themes/alice_special/audio/m/p4_congrats.mp3"
           }
         }
       ]
@@ -1111,6 +1159,10 @@
           "audio": {
             "f": "themes/oz_special/audio/f/p1.mp3",
             "m": "themes/oz_special/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/oz_special/audio/f/p1_congrats.mp3",
+            "m": "themes/oz_special/audio/m/p1_congrats.mp3"
           }
         },
         {
@@ -1188,6 +1240,10 @@
           "audio": {
             "f": "themes/oz_special/audio/f/p2.mp3",
             "m": "themes/oz_special/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/oz_special/audio/f/p2_congrats.mp3",
+            "m": "themes/oz_special/audio/m/p2_congrats.mp3"
           }
         },
         {
@@ -1265,6 +1321,10 @@
           "audio": {
             "f": "themes/oz_special/audio/f/p3.mp3",
             "m": "themes/oz_special/audio/m/p3.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/oz_special/audio/f/p3_congrats.mp3",
+            "m": "themes/oz_special/audio/m/p3_congrats.mp3"
           }
         },
         {
@@ -1302,8 +1362,8 @@
             {
               "key": "oil",
               "name": "기름통",
-              "x": 12.9,
-              "y": 90.9,
+              "x": 14.6,
+              "y": 89.3,
               "r": 4.5,
               "hint": "기름통은 왼쪽 아래, 풀숲에 놓여 있어요.",
               "line": "기름통! 양철 나무꾼의 관절에 기름을 칠해요.",
@@ -1342,6 +1402,10 @@
           "audio": {
             "f": "themes/oz_special/audio/f/p4.mp3",
             "m": "themes/oz_special/audio/m/p4.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/oz_special/audio/f/p4_congrats.mp3",
+            "m": "themes/oz_special/audio/m/p4_congrats.mp3"
           }
         },
         {
@@ -1419,6 +1483,10 @@
           "audio": {
             "f": "themes/oz_special/audio/f/p5.mp3",
             "m": "themes/oz_special/audio/m/p5.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/oz_special/audio/f/p5_congrats.mp3",
+            "m": "themes/oz_special/audio/m/p5_congrats.mp3"
           }
         },
         {
@@ -1456,8 +1524,8 @@
             {
               "key": "crystal",
               "name": "수정 구슬",
-              "x": 38.3,
-              "y": 79.5,
+              "x": 37.0,
+              "y": 72.3,
               "r": 4.5,
               "hint": "수정 구슬은 왼쪽 아래 탁자 위에서 빛나고 있어요.",
               "line": "수정 구슬 속이 몽환적으로 빛나요.",
@@ -1496,6 +1564,10 @@
           "audio": {
             "f": "themes/oz_special/audio/f/p6.mp3",
             "m": "themes/oz_special/audio/m/p6.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/oz_special/audio/f/p6_congrats.mp3",
+            "m": "themes/oz_special/audio/m/p6_congrats.mp3"
           }
         }
       ]

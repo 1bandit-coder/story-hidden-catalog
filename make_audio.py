@@ -50,6 +50,13 @@ def jobs(catalog, theme_filter=None, voice_filter=None):
                         continue
                     p = os.path.join(ROOT, "themes", tid, "audio", v, "p%d.mp3" % pi)
                     out.append((v, p, story))
+            congrats = (page.get("congrats") or "").strip()
+            if congrats:
+                for v in VOICES:
+                    if voice_filter and v != voice_filter:
+                        continue
+                    p = os.path.join(ROOT, "themes", tid, "audio", v, "p%d_congrats.mp3" % pi)
+                    out.append((v, p, congrats))
             for item in page.get("items") or []:
                 line = (item.get("line") or "").strip()
                 if not line:
@@ -116,6 +123,11 @@ def write_catalog(catalog):
             if story:
                 page["audio"] = {
                     v: "themes/%s/audio/%s/p%d.mp3" % (tid, v, pi) for v in VOICES
+                }
+            congrats = (page.get("congrats") or "").strip()
+            if congrats:
+                page["congratsAudio"] = {
+                    v: "themes/%s/audio/%s/p%d_congrats.mp3" % (tid, v, pi) for v in VOICES
                 }
             for item in page.get("items") or []:
                 if (item.get("line") or "").strip():

@@ -105,6 +105,7 @@ def check(path: pathlib.Path) -> int:
             if len(story) > 5 or any(len(str(s)) > 300 for s in story):
                 problems.append(f"{pw}: story 는 5줄·각 300자까지입니다")
             check_audio(p.get("audio"), pw, problems, notes)
+            check_audio(p.get("congratsAudio"), pw + " 축하 인사", problems, notes)
             items = p.get("items") or []
             if not (1 <= len(items) <= 6):
                 problems.append(f"{pw}: items 는 1~6개여야 합니다 ({len(items)})")
