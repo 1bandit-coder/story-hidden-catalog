@@ -42,6 +42,23 @@ def check_audio(v, where, problems, notes):
             problems.append(f"{where}: {voice} 음원이 너무 작습니다 — {rel}")
 
 
+def check_bgm(v, where, problems, notes):
+    """작품별 BGM mp3 — 없으면 BGM 없이 읽으므로 '참고'로만 알린다. 형식·파일 존재는 꼭 본다."""
+    if v is None or v == "":
+        return
+    rel = str(v)
+    if not AUDIO.match(rel) or rel.startswith("/") or ".." in rel:
+        problems.append(f"{where}: bgm 경로가 잘못되었습니다 ({rel!r})")
+        return
+    f = ROOT / rel
+    if not f.is_file():
+        notes.append(f"{where}: bgm 파일이 아직 없습니다 — {rel}")
+    elif f.stat().st_size < 1000:
+        problems.append(f"{where}: bgm 파일이 너무 작습니다 — {rel}")
+    elif f.stat().st_size > 4 * 1024 * 1024:
+        notes.append(f"{where}: bgm 이 4MB 를 넘습니다 — {rel} (모바일 스트리밍에 무겁습니다)")
+
+
 def check(path: pathlib.Path) -> int:
     problems = []
     notes = []
@@ -85,6 +102,9 @@ def check(path: pathlib.Path) -> int:
             problems.append(f"{where}: disabled 는 true/false 여야 합니다 ({t.get('disabled')!r})")
         if t.get("disabled") and len(str(t.get("disabledReason", ""))) > 200:
             problems.append(f"{where}: disabledReason 은 200자까지입니다")
+
+        # 작품별 배경음악(BGM) — 책을 펼치면 잔잔히 깔리고, 성우 낭독 중에는 앱이 볼륨을 낮춘다.
+        check_bgm(t.get("bgm"), where, problems, notes)
 
         # 책 소개(intro)·엔딩 성우 음원 — 없으면 앱이 TTS 로 읽으므로 '참고'로만 알린다.
         check_audio(t.get("introAudio"), where + " 소개", problems, notes)

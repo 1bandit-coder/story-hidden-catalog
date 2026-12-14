@@ -1,9 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14T13:00:00+09:00",
+  "updatedAt": "2026-12-14T14:40:00+09:00",
   "themes": [
     {
       "id": "cinderella",
+      "bgm": "bgm/bgm_cinderella.mp3",
       "title": "신데렐라와 유리 구두",
       "subtitle": "자정의 종소리와 잃어버린 구두 한 짝",
       "accent": "#7b2d4e",
@@ -516,6 +517,7 @@
     },
     {
       "id": "kpop",
+      "bgm": "bgm/bgm_kpop.mp3",
       "title": "K-POP 스타 탄생",
       "subtitle": "7번 번호표, 그리고 낡은 카세트테이프",
       "accent": "#26508f",
@@ -1028,6 +1030,7 @@
     },
     {
       "id": "alice",
+      "bgm": "bgm/bgm_fantasy.mp3",
       "title": "이상한 나라의 앨리스",
       "subtitle": "토끼굴로 떨어진 오후의 모험",
       "accent": "#6b3f8f",
@@ -1248,6 +1251,7 @@
     },
     {
       "id": "littleprince",
+      "bgm": "bgm/bgm_littleprince.mp3",
       "title": "어린 왕자",
       "subtitle": "사막에서 만난 별과 장미",
       "accent": "#2b4d7a",
@@ -1468,6 +1472,7 @@
     },
     {
       "id": "sherlock",
+      "bgm": "bgm/bgm_sherlock.mp3",
       "title": "셜록 홈즈 — 베이커가의 비밀 서재",
       "subtitle": "안개 낀 런던의 단서를 찾아라",
       "accent": "#26424f",
@@ -1688,6 +1693,7 @@
     },
     {
       "id": "peterpan",
+      "bgm": "bgm/bgm_fantasy.mp3",
       "title": "피터 팬 — 네버랜드로의 비행",
       "subtitle": "별빛 창가에서 해적선이 뜬 산호만까지",
       "accent": "#2e6b4f",
@@ -1908,6 +1914,7 @@
     },
     {
       "id": "alice_special",
+      "bgm": "bgm/bgm_fantasy.mp3",
       "title": "이상한 나라의 앨리스: 여왕의 정원까지",
       "subtitle": "장미 문을 지나 하트 여왕의 다과회로 — 4쪽 장편",
       "accent": "#8f1f3f",
@@ -2324,6 +2331,7 @@
     },
     {
       "id": "oz_special",
+      "bgm": "bgm/bgm_fantasy.mp3",
       "title": "오즈의 마법사: 에메랄드 성 대모험",
       "subtitle": "회오리바람을 타고 노란 벽돌길 끝까지 — 6쪽 장편",
       "accent": "#1f7a4d",
@@ -2934,6 +2942,7 @@
     },
     {
       "id": "rumi_childhood",
+      "bgm": "bgm/bgm_bora.mp3",
       "title": "보라의 어린 시절",
       "subtitle": "한옥 마당에서 시작된 첫 노래",
       "accent": "#7b3fa0",
