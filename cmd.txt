@@ -1,0 +1,1 @@
+xcodebuild -version && xcrun simctl list runtimes | grep -i iOS && (which xcodegen || brew install xcodegen) && cd ~/Desktop && (test -d auth-pad-ios && cd auth-pad-ios && git pull || git clone https://github.com/1bandit-coder/auth-pad-ios.git && cd auth-pad-ios) && xcodegen generate && open AuthPad.xcodeproj
