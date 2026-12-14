@@ -1614,7 +1614,11 @@
               "y": 41.0,
               "r": 7.0,
               "hint": "왼쪽 빨랫줄에 대롱대롱 매달린 오색 노리개를 찾아보세요.",
-              "line": "노리개! 할머니가 결혼할 때 달았던 거래요."
+              "line": "노리개! 할머니가 결혼할 때 달았던 거래요.",
+              "audio": {
+                "f": "themes/rumi_childhood/audio/f/p1_norigae.mp3",
+                "m": "themes/rumi_childhood/audio/m/p1_norigae.mp3"
+              }
             },
             {
               "key": "bujeok",
@@ -1623,7 +1627,11 @@
               "y": 7.5,
               "r": 3.8,
               "hint": "오른쪽 기와지붕 위, 노란 부적이 살짝 내려다보고 있어요.",
-              "line": "이건 도깨비를 쫓는 부적이래요. 하나도 무섭지 않아요!"
+              "line": "이건 도깨비를 쫓는 부적이래요. 하나도 무섭지 않아요!",
+              "audio": {
+                "f": "themes/rumi_childhood/audio/f/p1_bujeok.mp3",
+                "m": "themes/rumi_childhood/audio/m/p1_bujeok.mp3"
+              }
             },
             {
               "key": "mic",
@@ -1632,7 +1640,11 @@
               "y": 82.0,
               "r": 5.0,
               "hint": "왼쪽 아래 낮은 나무 평상 위에 놓인 은빛 마이크를 찾아보세요.",
-              "line": "진짜 마이크다! 빗자루 대신 이걸로 노래해 볼래요."
+              "line": "진짜 마이크다! 빗자루 대신 이걸로 노래해 볼래요.",
+              "audio": {
+                "f": "themes/rumi_childhood/audio/f/p1_mic.mp3",
+                "m": "themes/rumi_childhood/audio/m/p1_mic.mp3"
+              }
             },
             {
               "key": "kettle",
@@ -1641,9 +1653,21 @@
               "y": 76.5,
               "r": 5.5,
               "hint": "오른쪽 아래 돌상 위, 김이 모락모락 나는 놋 주전자를 찾아보세요.",
-              "line": "따뜻한 차 한 잔 마시고 목을 풀어야겠어요."
+              "line": "따뜻한 차 한 잔 마시고 목을 풀어야겠어요.",
+              "audio": {
+                "f": "themes/rumi_childhood/audio/f/p1_kettle.mp3",
+                "m": "themes/rumi_childhood/audio/m/p1_kettle.mp3"
+              }
             }
-          ]
+          ],
+          "audio": {
+            "f": "themes/rumi_childhood/audio/f/p1.mp3",
+            "m": "themes/rumi_childhood/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/rumi_childhood/audio/f/p1_congrats.mp3",
+            "m": "themes/rumi_childhood/audio/m/p1_congrats.mp3"
+          }
         },
         {
           "id": "rumi_childhood_p2",
@@ -1671,7 +1695,11 @@
               "y": 63.9,
               "r": 4.5,
               "hint": "오른쪽 난간에 기대 있는, 분홍빛으로 빛나는 응원봉을 찾아보세요.",
-              "line": "응원봉이 반짝여요. 누군가 나를 응원해 주는 것 같아요."
+              "line": "응원봉이 반짝여요. 누군가 나를 응원해 주는 것 같아요.",
+              "audio": {
+                "f": "themes/rumi_childhood/audio/f/p2_lightstick.mp3",
+                "m": "themes/rumi_childhood/audio/m/p2_lightstick.mp3"
+              }
             },
             {
               "key": "sheet",
@@ -1680,7 +1708,11 @@
               "y": 75.0,
               "r": 6.5,
               "hint": "왼쪽 아래 기와 위, 별 모양으로 빛나는 악보를 찾아보세요.",
-              "line": "별빛 악보! 오늘 부를 노래가 여기 다 적혀 있어요."
+              "line": "별빛 악보! 오늘 부를 노래가 여기 다 적혀 있어요.",
+              "audio": {
+                "f": "themes/rumi_childhood/audio/f/p2_sheet.mp3",
+                "m": "themes/rumi_childhood/audio/m/p2_sheet.mp3"
+              }
             },
             {
               "key": "daenggi",
@@ -1689,7 +1721,11 @@
               "y": 80.0,
               "r": 6.0,
               "hint": "할머니가 앉은 목의자 위, 붉고 금빛 나는 댕기를 찾아보세요.",
-              "line": "이 댕기, 머리에 묶으면 진짜 가수 같겠죠?"
+              "line": "이 댕기, 머리에 묶으면 진짜 가수 같겠죠?",
+              "audio": {
+                "f": "themes/rumi_childhood/audio/f/p2_daenggi.mp3",
+                "m": "themes/rumi_childhood/audio/m/p2_daenggi.mp3"
+              }
             },
             {
               "key": "moon",
@@ -1698,12 +1734,24 @@
               "y": 25.0,
               "r": 3.5,
               "hint": "왼쪽 초롱 뒤에 매달린 금빛 초승달 장신구를 찾아보세요.",
-              "line": "달 모양 장신구가 반짝! 달님이 내 노래를 듣고 있나 봐요."
+              "line": "달 모양 장신구가 반짝! 달님이 내 노래를 듣고 있나 봐요.",
+              "audio": {
+                "f": "themes/rumi_childhood/audio/f/p2_moon.mp3",
+                "m": "themes/rumi_childhood/audio/m/p2_moon.mp3"
+              }
             }
-          ]
+          ],
+          "audio": {
+            "f": "themes/rumi_childhood/audio/f/p2.mp3",
+            "m": "themes/rumi_childhood/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/rumi_childhood/audio/f/p2_congrats.mp3",
+            "m": "themes/rumi_childhood/audio/m/p2_congrats.mp3"
+          }
         }
       ],
-      "preview": true
+      "status": "active"
     }
   ]
 }
