@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14T14:40:00+09:00",
+  "updatedAt": "2026-12-14T16:08:37+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -3160,6 +3160,230 @@
       "endingAudio": {
         "f": "themes/rumi_childhood/audio/f/ending.mp3",
         "m": "themes/rumi_childhood/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "first_song",
+      "bgm": "bgm/bgm_first_song.mp3",
+      "title": "방구석을 나온 소녀의 첫 노래",
+      "subtitle": "작은 방을 나와 세상에 건넨 용기",
+      "accent": "#c2665c",
+      "shelf": "꿈과 도전",
+      "preview": true,
+      "coverFocus": [
+        50,
+        42
+      ],
+      "cover": "themes/first_song/p2.jpg",
+      "intro": [
+        "방구석 작은 방에서만 노래하던 소녀가, 어느 날 용기를 내어 방문을 열었어요.",
+        "햇살 드는 방과 노을 지는 작은 무대, 두 장의 그림 속에 숨은 여덟 가지 소품을 찾아 주세요."
+      ],
+      "ending": "소녀의 노래는 그날 밤 오래도록 공원에 남았어요. 방구석을 나온 작은 용기는 누군가의 지친 하루를 조용히 안아 주었답니다.",
+      "pages": [
+        {
+          "id": "first_song_p1",
+          "title": "커튼 반쯤 내린 방",
+          "image": "themes/first_song/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "소녀",
+            "cx": 61,
+            "cy": 40
+          },
+          "story": [
+            "해 질 무렵이면 작은 방의 커튼이 반쯤 내려와요. 창틈으로 들어온 햇살 한 줄기가 책상 위 낡은 마이크와 가사 노트를 따뜻하게 감싸 주었어요.",
+            "소녀는 이어폰을 끼고 무릎을 안은 채, 오늘만은 방문을 열어 볼까 하고 조용히 마음을 다져요. 방 안에는 오늘 쓸 네 가지 소품이 숨어 있어요."
+          ],
+          "congrats": "네 가지 소품을 모두 찾았어요! 이제 방문을 열고 나갈 준비가 되었어요.",
+          "items": [
+            {
+              "key": "mic",
+              "name": "빈티지 마이크",
+              "x": 8.7,
+              "y": 51.0,
+              "r": 7.0,
+              "hint": "창가 책상 왼쪽 끝, 은빛 그물망이 달린 옛날 마이크가 서 있어요.",
+              "line": "이 마이크로 연습한 지 벌써 세 해째예요.",
+              "audio": {
+                "f": "themes/first_song/audio/f/p1_mic.mp3",
+                "m": "themes/first_song/audio/m/p1_mic.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/first_song/audio/f/p1_mic_hint.mp3",
+                "m": "themes/first_song/audio/m/p1_mic_hint.mp3"
+              }
+            },
+            {
+              "key": "note",
+              "name": "가사 노트",
+              "x": 20.6,
+              "y": 60.0,
+              "r": 8.0,
+              "hint": "책상 가운데, 스프링이 달린 노트가 펼쳐져 있어요.",
+              "line": "가사 노트에는 지우고 다시 쓴 문장들이 가득해요.",
+              "audio": {
+                "f": "themes/first_song/audio/f/p1_note.mp3",
+                "m": "themes/first_song/audio/m/p1_note.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/first_song/audio/f/p1_note_hint.mp3",
+                "m": "themes/first_song/audio/m/p1_note_hint.mp3"
+              }
+            },
+            {
+              "key": "plant",
+              "name": "작은 화분",
+              "x": 33.8,
+              "y": 51.0,
+              "r": 6.5,
+              "hint": "책상 위, 초록 잎이 여러 갈래로 뻗은 작은 화분을 찾아보세요.",
+              "line": "이 화분은 내 노래를 가장 많이 들은 친구예요.",
+              "audio": {
+                "f": "themes/first_song/audio/f/p1_plant.mp3",
+                "m": "themes/first_song/audio/m/p1_plant.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/first_song/audio/f/p1_plant_hint.mp3",
+                "m": "themes/first_song/audio/m/p1_plant_hint.mp3"
+              }
+            },
+            {
+              "key": "guitar",
+              "name": "어쿠스틱 기타",
+              "x": 91.3,
+              "y": 63.0,
+              "r": 8.5,
+              "hint": "오른쪽 벽에 기대어 선 나무빛 기타를 찾아보세요.",
+              "line": "기타 줄을 한 번 튕기면 방 안 공기가 달라져요.",
+              "audio": {
+                "f": "themes/first_song/audio/f/p1_guitar.mp3",
+                "m": "themes/first_song/audio/m/p1_guitar.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/first_song/audio/f/p1_guitar_hint.mp3",
+                "m": "themes/first_song/audio/m/p1_guitar_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/first_song/audio/f/p1.mp3",
+            "m": "themes/first_song/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/first_song/audio/f/p1_congrats.mp3",
+            "m": "themes/first_song/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "first_song_p2",
+          "title": "노을 지는 작은 무대",
+          "image": "themes/first_song/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "소녀",
+            "cx": 28,
+            "cy": 30
+          },
+          "story": [
+            "드디어 방문을 열고 나왔어요. 노을이 번지는 공원의 작은 야외 무대에 따뜻한 등불이 하나둘 켜지고, 사람들이 잔디에 둘러앉았어요.",
+            "소녀는 스탠드 마이크 앞에 섰어요. 떨리는 숨을 한 번 고르고, 처음으로 자기 노래를 세상에 건넸어요. 무대 곳곳에 네 가지 소품이 숨어 있어요."
+          ],
+          "congrats": "네 가지 소품을 모두 찾았어요! 박수 소리가 밤하늘까지 퍼져 나갔어요.",
+          "items": [
+            {
+              "key": "mic",
+              "name": "스탠드 마이크",
+              "x": 33.8,
+              "y": 35.0,
+              "r": 4.5,
+              "hint": "무대 가운데, 소녀의 입 바로 앞에 선 스탠드 마이크를 찾아보세요.",
+              "line": "이 마이크 너머로 처음으로 사람들 얼굴이 보여요.",
+              "audio": {
+                "f": "themes/first_song/audio/f/p2_mic.mp3",
+                "m": "themes/first_song/audio/m/p2_mic.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/first_song/audio/f/p2_mic_hint.mp3",
+                "m": "themes/first_song/audio/m/p2_mic_hint.mp3"
+              }
+            },
+            {
+              "key": "lantern",
+              "name": "종이 초롱",
+              "x": 16.8,
+              "y": 26.5,
+              "r": 7.0,
+              "hint": "무대 지붕 왼쪽에 매달린, 동그랗게 빛나는 종이 초롱을 찾아보세요.",
+              "line": "초롱 불빛이 따뜻해서 무대가 조금 덜 무서워요.",
+              "audio": {
+                "f": "themes/first_song/audio/f/p2_lantern.mp3",
+                "m": "themes/first_song/audio/m/p2_lantern.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/first_song/audio/f/p2_lantern_hint.mp3",
+                "m": "themes/first_song/audio/m/p2_lantern_hint.mp3"
+              }
+            },
+            {
+              "key": "flowers",
+              "name": "들꽃 꽃병",
+              "x": 12.5,
+              "y": 52.0,
+              "r": 6.5,
+              "hint": "무대 왼쪽 작은 나무 탁자 위, 유리병에 꽂힌 들꽃을 찾아보세요.",
+              "line": "누군가 미리 놓고 간 꽃이에요. 첫 무대 축하라고요.",
+              "audio": {
+                "f": "themes/first_song/audio/f/p2_flowers.mp3",
+                "m": "themes/first_song/audio/m/p2_flowers.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/first_song/audio/f/p2_flowers_hint.mp3",
+                "m": "themes/first_song/audio/m/p2_flowers_hint.mp3"
+              }
+            },
+            {
+              "key": "dog",
+              "name": "작은 강아지",
+              "x": 56.5,
+              "y": 79.5,
+              "r": 6.5,
+              "hint": "앞줄 사람들 사이, 노을빛 털을 가진 작은 강아지가 앉아 있어요.",
+              "line": "강아지도 꼬리를 흔들며 내 노래를 듣고 있어요.",
+              "audio": {
+                "f": "themes/first_song/audio/f/p2_dog.mp3",
+                "m": "themes/first_song/audio/m/p2_dog.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/first_song/audio/f/p2_dog_hint.mp3",
+                "m": "themes/first_song/audio/m/p2_dog_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/first_song/audio/f/p2.mp3",
+            "m": "themes/first_song/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/first_song/audio/f/p2_congrats.mp3",
+            "m": "themes/first_song/audio/m/p2_congrats.mp3"
+          }
+        }
+      ],
+      "status": "active",
+      "introAudio": {
+        "f": "themes/first_song/audio/f/intro.mp3",
+        "m": "themes/first_song/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/first_song/audio/f/ending.mp3",
+        "m": "themes/first_song/audio/m/ending.mp3"
       }
     }
   ]
