@@ -1,7 +1,1031 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14T10:45:00+09:00",
+  "updatedAt": "2026-12-14T13:00:00+09:00",
   "themes": [
+    {
+      "id": "cinderella",
+      "title": "신데렐라와 유리 구두",
+      "subtitle": "자정의 종소리와 잃어버린 구두 한 짝",
+      "accent": "#7b2d4e",
+      "shelf": "고전 동화",
+      "coverFocus": [
+        55,
+        70
+      ],
+      "cover": "themes/cinderella/p2.jpg",
+      "intro": [
+        "무도회가 열리는 밤, 마법 할머니의 지팡이 끝에서 별가루가 흩날렸어요.",
+        "유리구두 한 짝이 계단에 남은 그날 밤의 이야기를, 다섯 장의 그림으로 만나 보아요."
+      ],
+      "ending": "신데렐라는 왕자와 손을 잡고 다시 무도회로 돌아갔어요. 유리구두는 그날의 행복을 오래오래 기억했답니다.",
+      "pages": [
+        {
+          "id": "cinderella_p1",
+          "title": "새벽 부엌",
+          "image": "themes/cinderella/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "신데렐라",
+            "cx": 28.5,
+            "cy": 15
+          },
+          "story": [
+            "무도회가 열리는 날, 신데렐라의 부엌은 새벽부터 분주해요.",
+            "오늘 쓸 물건 네 가지가 어디로 갔는지 함께 찾아 주세요."
+          ],
+          "congrats": "네 가지를 다 찾았어요! 이제 아침 준비를 시작할까요?",
+          "items": [
+            {
+              "key": "broom",
+              "name": "빗자루",
+              "x": 27.5,
+              "y": 86,
+              "r": 7,
+              "hint": "빗자루는 신데렐라 발치, 부엌 바닥 왼쪽에 기대어 있어요.",
+              "line": "빗자루! 이걸로 마당부터 쓸어야겠어요.",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p1_broom.mp3",
+                "m": "themes/cinderella/audio/m/p1_broom.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p1_broom_hint.mp3",
+                "m": "themes/cinderella/audio/m/p1_broom_hint.mp3"
+              }
+            },
+            {
+              "key": "kettle",
+              "name": "주전자",
+              "x": 52,
+              "y": 56,
+              "r": 8,
+              "hint": "놋주전자는 벽난로 불 위, 아궁이 바로 앞에 있어요.",
+              "line": "놋주전자네요. 불 위에 올려 두면 차가 끓겠어요.",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p1_kettle.mp3",
+                "m": "themes/cinderella/audio/m/p1_kettle.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p1_kettle_hint.mp3",
+                "m": "themes/cinderella/audio/m/p1_kettle_hint.mp3"
+              }
+            },
+            {
+              "key": "jar",
+              "name": "유리병",
+              "x": 82.5,
+              "y": 25,
+              "r": 5,
+              "hint": "초록빛 유리병은 오른쪽 선반 위, 항아리들 사이에 있어요.",
+              "line": "약초를 담아 둔 유리병! 창가에 두었는데 깜빡했어요.",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p1_jar.mp3",
+                "m": "themes/cinderella/audio/m/p1_jar.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p1_jar_hint.mp3",
+                "m": "themes/cinderella/audio/m/p1_jar_hint.mp3"
+              }
+            },
+            {
+              "key": "mouse",
+              "name": "쥐",
+              "x": 66.5,
+              "y": 86,
+              "r": 5,
+              "hint": "쥐는 오른쪽 아래 바닥, 벽난로 옆 구멍 근처에서 찍찍!",
+              "line": "어? 구석에 쥐가 한 마리! …찍찍이, 방해하지 마세요.",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p1_mouse.mp3",
+                "m": "themes/cinderella/audio/m/p1_mouse.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p1_mouse_hint.mp3",
+                "m": "themes/cinderella/audio/m/p1_mouse_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/cinderella/audio/f/p1.mp3",
+            "m": "themes/cinderella/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/cinderella/audio/f/p1_congrats.mp3",
+            "m": "themes/cinderella/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "cinderella_p2",
+          "title": "호박밭의 마법",
+          "image": "themes/cinderella/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "신데렐라",
+            "cx": 33,
+            "cy": 24
+          },
+          "story": [
+            "밤이 깊자 마법 할머니가 마당에 나타났어요.",
+            "할머니의 지팡이 끝에서 별가루가 흩날리고, 호박이 부풀어 올라요."
+          ],
+          "congrats": "마법이 완성됐어요! 이제 무도회에 갈 수 있겠어요.",
+          "items": [
+            {
+              "key": "pumpkin",
+              "name": "호박",
+              "x": 56,
+              "y": 81,
+              "r": 10.5,
+              "hint": "커다란 호박은 화면 아래 가운데, 덩굴 사이에 놓여 있어요.",
+              "line": "커다란 호박! 마차가 될 준비를 하고 있네요.",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p2_pumpkin.mp3",
+                "m": "themes/cinderella/audio/m/p2_pumpkin.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p2_pumpkin_hint.mp3",
+                "m": "themes/cinderella/audio/m/p2_pumpkin_hint.mp3"
+              }
+            },
+            {
+              "key": "wand",
+              "name": "요술봉",
+              "x": 64,
+              "y": 18,
+              "r": 4.5,
+              "hint": "요술봉은 마법 할머니의 손끝, 하늘을 가리키고 있어요.",
+              "line": "별이 달린 요술봉이에요. 반짝반짝!",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p2_wand.mp3",
+                "m": "themes/cinderella/audio/m/p2_wand.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p2_wand_hint.mp3",
+                "m": "themes/cinderella/audio/m/p2_wand_hint.mp3"
+              }
+            },
+            {
+              "key": "butterfly",
+              "name": "나비",
+              "x": 7.3,
+              "y": 20.5,
+              "r": 3.8,
+              "hint": "파란 나비는 왼쪽 위, 장미 덩굴에 앉아 있어요.",
+              "line": "파란 나비가 장미 덩굴에 앉아 있어요.",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p2_butterfly.mp3",
+                "m": "themes/cinderella/audio/m/p2_butterfly.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p2_butterfly_hint.mp3",
+                "m": "themes/cinderella/audio/m/p2_butterfly_hint.mp3"
+              }
+            },
+            {
+              "key": "key",
+              "name": "황금 열쇠",
+              "x": 8,
+              "y": 60,
+              "r": 5.5,
+              "hint": "황금 열쇠는 왼쪽 아래, 돌담 위에 놓여 있어요.",
+              "line": "황금 열쇠가 담벼락에 놓여 있네요. 성문을 열 열쇠일까요?",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p2_key.mp3",
+                "m": "themes/cinderella/audio/m/p2_key.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p2_key_hint.mp3",
+                "m": "themes/cinderella/audio/m/p2_key_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/cinderella/audio/f/p2.mp3",
+            "m": "themes/cinderella/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/cinderella/audio/f/p2_congrats.mp3",
+            "m": "themes/cinderella/audio/m/p2_congrats.mp3"
+          }
+        },
+        {
+          "id": "cinderella_p3",
+          "title": "가면무도회",
+          "image": "themes/cinderella/p3.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "신데렐라",
+            "cx": 23,
+            "cy": 22
+          },
+          "story": [
+            "성의 홀에는 촛불이 흔들리고, 은은한 음악이 흘러요.",
+            "가면을 쓴 사람들 사이로 왕자가 다가와요."
+          ],
+          "congrats": "덕분에 멋진 무도회를 즐겼어요. 정말 고마워요!",
+          "items": [
+            {
+              "key": "crown",
+              "name": "왕관",
+              "x": 86,
+              "y": 53.5,
+              "r": 7.5,
+              "hint": "왕관은 오른쪽 아래, 붉은 쿠션 위에 반짝이고 있어요.",
+              "line": "왕관이 반짝여요. 왕자의 것이 틀림없어요.",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p3_crown.mp3",
+                "m": "themes/cinderella/audio/m/p3_crown.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p3_crown_hint.mp3",
+                "m": "themes/cinderella/audio/m/p3_crown_hint.mp3"
+              }
+            },
+            {
+              "key": "mask",
+              "name": "가면",
+              "x": 67,
+              "y": 55.5,
+              "r": 9.5,
+              "hint": "파란 깃털 가면은 오른쪽 아래 대리석 탁자 위에 있어요.",
+              "line": "깃털 가면이에요. 누구인지 알아볼 수 없겠어요.",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p3_mask.mp3",
+                "m": "themes/cinderella/audio/m/p3_mask.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p3_mask_hint.mp3",
+                "m": "themes/cinderella/audio/m/p3_mask_hint.mp3"
+              }
+            },
+            {
+              "key": "candle",
+              "name": "촛대",
+              "x": 8.5,
+              "y": 21,
+              "r": 7.5,
+              "hint": "은촛대는 왼쪽 끝, 기둥 옆에서 불을 밝히고 있어요.",
+              "line": "은촛대가 세 개의 불꽃을 들고 있어요.",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p3_candle.mp3",
+                "m": "themes/cinderella/audio/m/p3_candle.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p3_candle_hint.mp3",
+                "m": "themes/cinderella/audio/m/p3_candle_hint.mp3"
+              }
+            },
+            {
+              "key": "rose",
+              "name": "장미",
+              "x": 41,
+              "y": 91,
+              "r": 5.5,
+              "hint": "장미 한 송이는 아래 가운데, 대리석 바닥에 떨어져 있어요.",
+              "line": "장미 한 송이! 누가 떨어뜨린 걸까요?",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p3_rose.mp3",
+                "m": "themes/cinderella/audio/m/p3_rose.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p3_rose_hint.mp3",
+                "m": "themes/cinderella/audio/m/p3_rose_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/cinderella/audio/f/p3.mp3",
+            "m": "themes/cinderella/audio/m/p3.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/cinderella/audio/f/p3_congrats.mp3",
+            "m": "themes/cinderella/audio/m/p3_congrats.mp3"
+          }
+        },
+        {
+          "id": "cinderella_p4",
+          "title": "열두 시 종소리",
+          "image": "themes/cinderella/p4.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "신데렐라",
+            "cx": 72,
+            "cy": 20
+          },
+          "story": [
+            "열두 시가 되자 성의 시계가 종을 쳤어요.",
+            "신데렐라는 서둘러 계단을 내려가요. 구두 한 짝이 미끄러지는데…"
+          ],
+          "congrats": "서둘러야 해요! 그래도 덕분에 길이 보여요.",
+          "items": [
+            {
+              "key": "slipper",
+              "name": "유리구두 한 짝",
+              "x": 41.5,
+              "y": 77,
+              "r": 4.5,
+              "hint": "유리구두 한 짝은 계단 아래쪽, 돌계단 위에 반짝여요.",
+              "line": "유리구두 한 짝이 계단에 반짝이고 있어요!",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p4_slipper.mp3",
+                "m": "themes/cinderella/audio/m/p4_slipper.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p4_slipper_hint.mp3",
+                "m": "themes/cinderella/audio/m/p4_slipper_hint.mp3"
+              }
+            },
+            {
+              "key": "watch",
+              "name": "회중시계",
+              "x": 17.2,
+              "y": 64,
+              "r": 6,
+              "hint": "회중시계는 왼쪽 난간 기둥에 사슬로 매달려 있어요.",
+              "line": "회중시계가 매달려 있어요. 벌써 열두 시예요!",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p4_watch.mp3",
+                "m": "themes/cinderella/audio/m/p4_watch.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p4_watch_hint.mp3",
+                "m": "themes/cinderella/audio/m/p4_watch_hint.mp3"
+              }
+            },
+            {
+              "key": "ribbon",
+              "name": "리본",
+              "x": 38,
+              "y": 27,
+              "r": 9,
+              "hint": "파란 리본은 가운데 위쪽, 계단 난간에 흩날리고 있어요.",
+              "line": "파란 리본이 바람에 흩날려요.",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p4_ribbon.mp3",
+                "m": "themes/cinderella/audio/m/p4_ribbon.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p4_ribbon_hint.mp3",
+                "m": "themes/cinderella/audio/m/p4_ribbon_hint.mp3"
+              }
+            },
+            {
+              "key": "lantern",
+              "name": "랜턴",
+              "x": 90.5,
+              "y": 24,
+              "r": 6.5,
+              "hint": "랜턴은 오른쪽 위, 벽에 걸린 등불이에요.",
+              "line": "랜턴 불빛이 계단을 비춰 줘요.",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p4_lantern.mp3",
+                "m": "themes/cinderella/audio/m/p4_lantern.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p4_lantern_hint.mp3",
+                "m": "themes/cinderella/audio/m/p4_lantern_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/cinderella/audio/f/p4.mp3",
+            "m": "themes/cinderella/audio/m/p4.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/cinderella/audio/f/p4_congrats.mp3",
+            "m": "themes/cinderella/audio/m/p4_congrats.mp3"
+          }
+        },
+        {
+          "id": "cinderella_p5",
+          "title": "유리구두의 주인",
+          "image": "themes/cinderella/p5.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "신데렐라",
+            "cx": 24,
+            "cy": 22
+          },
+          "story": [
+            "왕자가 유리구두를 들고 집집마다 찾아왔어요.",
+            "쿠션 위의 구두가 신데렐라의 발에 꼭 맞았어요."
+          ],
+          "congrats": "내 구두의 짝을 찾았어요. 이제 다시 함께 춤출 수 있어요!",
+          "items": [
+            {
+              "key": "slipper2",
+              "name": "유리구두 짝",
+              "x": 52.3,
+              "y": 39.5,
+              "r": 3.6,
+              "hint": "구두 한 짝은 왕자가 든 붉은 쿠션 위에 놓여 있어요.",
+              "line": "구두가 쿠션 위에 놓여 있어요. 짝을 찾았네요!",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p5_slipper2.mp3",
+                "m": "themes/cinderella/audio/m/p5_slipper2.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p5_slipper2_hint.mp3",
+                "m": "themes/cinderella/audio/m/p5_slipper2_hint.mp3"
+              }
+            },
+            {
+              "key": "cushion",
+              "name": "벨벳 쿠션",
+              "x": 54.5,
+              "y": 52.5,
+              "r": 6,
+              "hint": "벨벳 쿠션은 왕자의 두 손 안에 받쳐져 있어요.",
+              "line": "붉은 벨벳 쿠션! 여기에 구두를 받쳐 들었군요.",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p5_cushion.mp3",
+                "m": "themes/cinderella/audio/m/p5_cushion.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p5_cushion_hint.mp3",
+                "m": "themes/cinderella/audio/m/p5_cushion_hint.mp3"
+              }
+            },
+            {
+              "key": "scroll",
+              "name": "편지 두루마리",
+              "x": 9,
+              "y": 50,
+              "r": 5,
+              "hint": "두루마리 편지는 왼쪽 탁자 위, 꽃병 옆에 있어요.",
+              "line": "두루마리 편지에는 왕자의 초대장이 적혀 있어요.",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p5_scroll.mp3",
+                "m": "themes/cinderella/audio/m/p5_scroll.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p5_scroll_hint.mp3",
+                "m": "themes/cinderella/audio/m/p5_scroll_hint.mp3"
+              }
+            },
+            {
+              "key": "bird",
+              "name": "파랑새",
+              "x": 92.5,
+              "y": 37.5,
+              "r": 4,
+              "hint": "파랑새는 오른쪽 창틀에 앉아 있어요.",
+              "line": "창가의 파랑새가 노래로 축하해요.",
+              "audio": {
+                "f": "themes/cinderella/audio/f/p5_bird.mp3",
+                "m": "themes/cinderella/audio/m/p5_bird.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/cinderella/audio/f/p5_bird_hint.mp3",
+                "m": "themes/cinderella/audio/m/p5_bird_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/cinderella/audio/f/p5.mp3",
+            "m": "themes/cinderella/audio/m/p5.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/cinderella/audio/f/p5_congrats.mp3",
+            "m": "themes/cinderella/audio/m/p5_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/cinderella/audio/f/intro.mp3",
+        "m": "themes/cinderella/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/cinderella/audio/f/ending.mp3",
+        "m": "themes/cinderella/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "kpop",
+      "title": "K-POP 스타 탄생",
+      "subtitle": "7번 번호표, 그리고 낡은 카세트테이프",
+      "accent": "#26508f",
+      "shelf": "꿈과 도전",
+      "coverFocus": [
+        55,
+        50
+      ],
+      "cover": "themes/kpop/p5.jpg",
+      "intro": [
+        "시골 마을 소년이 할아버지의 낡은 트럭을 타고 오디션을 보러 갔어요.",
+        "빗자루 마이크로 연습하던 그 방에서, 별이 되기까지의 다섯 장."
+      ],
+      "ending": "소년은 그날의 무대를 잊지 않기로 했어요. 낡은 카세트테이프는 여전히 그의 가방 속에 있답니다.",
+      "pages": [
+        {
+          "id": "kpop_p1",
+          "title": "첫 오디션 가는 길",
+          "image": "themes/kpop/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "준",
+            "cx": 52,
+            "cy": 45
+          },
+          "story": [
+            "할아버지의 파란 트럭을 타고 오디션 장소로 가는 길이에요.",
+            "트럭에는 새벽에 딴 귤이 가득 실려 있어요."
+          ],
+          "congrats": "도착했다! 이제 진짜 시작이야.",
+          "items": [
+            {
+              "key": "truck",
+              "name": "파란 트럭",
+              "x": 9,
+              "y": 22,
+              "r": 8,
+              "hint": "파란 트럭은 화면 왼쪽, 앞유리가 환하게 빛나요.",
+              "line": "파란 트럭이 덜컹덜컹. 오늘도 힘내자!",
+              "audio": {
+                "f": "themes/kpop/audio/f/p1_truck.mp3",
+                "m": "themes/kpop/audio/m/p1_truck.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p1_truck_hint.mp3",
+                "m": "themes/kpop/audio/m/p1_truck_hint.mp3"
+              }
+            },
+            {
+              "key": "tangerine",
+              "name": "귤 상자",
+              "x": 57,
+              "y": 69,
+              "r": 7,
+              "hint": "귤 상자는 소년이 두 손으로 안고 있어요.",
+              "line": "귤 상자에서 달콤한 냄새가 나요.",
+              "audio": {
+                "f": "themes/kpop/audio/f/p1_tangerine.mp3",
+                "m": "themes/kpop/audio/m/p1_tangerine.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p1_tangerine_hint.mp3",
+                "m": "themes/kpop/audio/m/p1_tangerine_hint.mp3"
+              }
+            },
+            {
+              "key": "megaphone",
+              "name": "확성기",
+              "x": 16,
+              "y": 71,
+              "r": 6,
+              "hint": "확성기는 트럭 앞, 소년 옆에서 벌리고 있어요.",
+              "line": "확성기로 노래 연습? 목청이 커지겠는데!",
+              "audio": {
+                "f": "themes/kpop/audio/f/p1_megaphone.mp3",
+                "m": "themes/kpop/audio/m/p1_megaphone.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p1_megaphone_hint.mp3",
+                "m": "themes/kpop/audio/m/p1_megaphone_hint.mp3"
+              }
+            },
+            {
+              "key": "cassette",
+              "name": "카세트테이프",
+              "x": 6,
+              "y": 46.5,
+              "r": 3,
+              "hint": "카세트테이프는 트럭 안 대시보드 위에 놓여 있어요.",
+              "line": "대시보드 위에 카세트테이프! 할아버지가 늘 듣던 노래예요.",
+              "audio": {
+                "f": "themes/kpop/audio/f/p1_cassette.mp3",
+                "m": "themes/kpop/audio/m/p1_cassette.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p1_cassette_hint.mp3",
+                "m": "themes/kpop/audio/m/p1_cassette_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/kpop/audio/f/p1.mp3",
+            "m": "themes/kpop/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/kpop/audio/f/p1_congrats.mp3",
+            "m": "themes/kpop/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "kpop_p2",
+          "title": "좁은 방의 연습",
+          "image": "themes/kpop/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "준",
+            "cx": 62,
+            "cy": 17
+          },
+          "story": [
+            "밤늦게까지 좁은 방에서 연습해요.",
+            "빗자루를 마이크 삼아, 오늘도 노래를 불러요."
+          ],
+          "congrats": "오늘 연습 끝! 내일은 더 잘할 수 있을 거야.",
+          "items": [
+            {
+              "key": "earphone",
+              "name": "이어폰",
+              "x": 64.3,
+              "y": 26.5,
+              "r": 3.6,
+              "hint": "이어폰은 소년의 오른쪽 귀에 꽂혀 있어요.",
+              "line": "이어폰을 끼면 세상이 조용해져요.",
+              "audio": {
+                "f": "themes/kpop/audio/f/p2_earphone.mp3",
+                "m": "themes/kpop/audio/m/p2_earphone.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p2_earphone_hint.mp3",
+                "m": "themes/kpop/audio/m/p2_earphone_hint.mp3"
+              }
+            },
+            {
+              "key": "lyrics",
+              "name": "낡은 가사 노트",
+              "x": 22,
+              "y": 87,
+              "r": 9,
+              "hint": "가사 노트는 아래 왼쪽, 펼쳐진 채 바닥에 있어요.",
+              "line": "낡은 가사 노트에 빼곡한 글씨.",
+              "audio": {
+                "f": "themes/kpop/audio/f/p2_lyrics.mp3",
+                "m": "themes/kpop/audio/m/p2_lyrics.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p2_lyrics_hint.mp3",
+                "m": "themes/kpop/audio/m/p2_lyrics_hint.mp3"
+              }
+            },
+            {
+              "key": "broom2",
+              "name": "빗자루",
+              "x": 45,
+              "y": 75,
+              "r": 8,
+              "hint": "빗자루는 가운데, 소년이 마이크처럼 쥐고 있어요.",
+              "line": "빗자루 마이크! 오늘도 여기서 연습이야.",
+              "audio": {
+                "f": "themes/kpop/audio/f/p2_broom2.mp3",
+                "m": "themes/kpop/audio/m/p2_broom2.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p2_broom2_hint.mp3",
+                "m": "themes/kpop/audio/m/p2_broom2_hint.mp3"
+              }
+            },
+            {
+              "key": "radio",
+              "name": "미니 라디오",
+              "x": 81,
+              "y": 33.5,
+              "r": 5,
+              "hint": "미니 라디오는 오른쪽 책장 위에 있어요.",
+              "line": "빨간 미니 라디오에서 노래가 흘러요.",
+              "audio": {
+                "f": "themes/kpop/audio/f/p2_radio.mp3",
+                "m": "themes/kpop/audio/m/p2_radio.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p2_radio_hint.mp3",
+                "m": "themes/kpop/audio/m/p2_radio_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/kpop/audio/f/p2.mp3",
+            "m": "themes/kpop/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/kpop/audio/f/p2_congrats.mp3",
+            "m": "themes/kpop/audio/m/p2_congrats.mp3"
+          }
+        },
+        {
+          "id": "kpop_p3",
+          "title": "무대 위의 첫 소절",
+          "image": "themes/kpop/p3.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "준",
+            "cx": 23.5,
+            "cy": 33
+          },
+          "story": [
+            "드디어 무대 위, 스포트라이트가 소년을 비춰요.",
+            "떨리는 손으로 마이크를 잡아요."
+          ],
+          "congrats": "첫 소절을 무사히 불렀어. 심장이 아직도 두근거려!",
+          "items": [
+            {
+              "key": "mic1",
+              "name": "스탠드 마이크",
+              "x": 28.8,
+              "y": 36.5,
+              "r": 4.5,
+              "hint": "스탠드 마이크는 소년 앞, 무대 가운데에 서 있어요.",
+              "line": "스탠드 마이크가 딱 기다리고 있었어.",
+              "audio": {
+                "f": "themes/kpop/audio/f/p3_mic1.mp3",
+                "m": "themes/kpop/audio/m/p3_mic1.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p3_mic1_hint.mp3",
+                "m": "themes/kpop/audio/m/p3_mic1_hint.mp3"
+              }
+            },
+            {
+              "key": "spot",
+              "name": "스포트라이트",
+              "x": 21.5,
+              "y": 5.5,
+              "r": 4.5,
+              "hint": "스포트라이트는 화면 맨 위 왼쪽, 무대를 비추고 있어요.",
+              "line": "눈부신 스포트라이트! 무대가 뜨거워.",
+              "audio": {
+                "f": "themes/kpop/audio/f/p3_spot.mp3",
+                "m": "themes/kpop/audio/m/p3_spot.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p3_spot_hint.mp3",
+                "m": "themes/kpop/audio/m/p3_spot_hint.mp3"
+              }
+            },
+            {
+              "key": "ribbon2",
+              "name": "리본",
+              "x": 65.5,
+              "y": 42,
+              "r": 8,
+              "hint": "빨간 리본은 오른쪽 커튼 가운데를 묶고 있어요.",
+              "line": "커튼에 맨 빨간 리본이 응원해 주는 것 같아.",
+              "audio": {
+                "f": "themes/kpop/audio/f/p3_ribbon2.mp3",
+                "m": "themes/kpop/audio/m/p3_ribbon2.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p3_ribbon2_hint.mp3",
+                "m": "themes/kpop/audio/m/p3_ribbon2_hint.mp3"
+              }
+            },
+            {
+              "key": "paddle",
+              "name": "응원 손피켓",
+              "x": 63.5,
+              "y": 65,
+              "r": 9,
+              "hint": "하트 손피켓은 오른쪽 아래, 관객이 치켜들고 있어요.",
+              "line": "하트 손피켓을 든 친구들! 나를 보고 있어.",
+              "audio": {
+                "f": "themes/kpop/audio/f/p3_paddle.mp3",
+                "m": "themes/kpop/audio/m/p3_paddle.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p3_paddle_hint.mp3",
+                "m": "themes/kpop/audio/m/p3_paddle_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/kpop/audio/f/p3.mp3",
+            "m": "themes/kpop/audio/m/p3.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/kpop/audio/f/p3_congrats.mp3",
+            "m": "themes/kpop/audio/m/p3_congrats.mp3"
+          }
+        },
+        {
+          "id": "kpop_p4",
+          "title": "대기실의 떨림",
+          "image": "themes/kpop/p4.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "준",
+            "cx": 20.5,
+            "cy": 20
+          },
+          "story": [
+            "대기실에서 결과를 기다리는 시간이에요.",
+            "거울 속의 소년이 조용히 자기 자신을 보고 있어요."
+          ],
+          "congrats": "이제 부를 차례야. 준비됐어!",
+          "items": [
+            {
+              "key": "number",
+              "name": "참가 번호표",
+              "x": 28,
+              "y": 69.5,
+              "r": 4,
+              "hint": "7번 번호표는 소년의 가슴에 붙어 있어요.",
+              "line": "7번! 내 번호표가 가슴에 붙어 있어.",
+              "audio": {
+                "f": "themes/kpop/audio/f/p4_number.mp3",
+                "m": "themes/kpop/audio/m/p4_number.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p4_number_hint.mp3",
+                "m": "themes/kpop/audio/m/p4_number_hint.mp3"
+              }
+            },
+            {
+              "key": "water",
+              "name": "생수병",
+              "x": 56,
+              "y": 78,
+              "r": 4.5,
+              "hint": "생수병은 소년 옆 바닥, 오른쪽 아래에 있어요.",
+              "line": "생수를 한 모금. 목을 풀어야지.",
+              "audio": {
+                "f": "themes/kpop/audio/f/p4_water.mp3",
+                "m": "themes/kpop/audio/m/p4_water.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p4_water_hint.mp3",
+                "m": "themes/kpop/audio/m/p4_water_hint.mp3"
+              }
+            },
+            {
+              "key": "score",
+              "name": "낡은 악보",
+              "x": 66.5,
+              "y": 87,
+              "r": 6.5,
+              "hint": "낡은 악보는 오른쪽 아래 바닥에 펼쳐져 있어요.",
+              "line": "낡은 악보를 다시 펼쳐 봐요.",
+              "audio": {
+                "f": "themes/kpop/audio/f/p4_score.mp3",
+                "m": "themes/kpop/audio/m/p4_score.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p4_score_hint.mp3",
+                "m": "themes/kpop/audio/m/p4_score_hint.mp3"
+              }
+            },
+            {
+              "key": "mirror",
+              "name": "대기실 거울",
+              "x": 84,
+              "y": 26,
+              "r": 9,
+              "hint": "대기실 거울은 오른쪽, 소년의 모습이 비쳐요.",
+              "line": "거울 속의 나, 오늘은 웃고 있네.",
+              "audio": {
+                "f": "themes/kpop/audio/f/p4_mirror.mp3",
+                "m": "themes/kpop/audio/m/p4_mirror.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p4_mirror_hint.mp3",
+                "m": "themes/kpop/audio/m/p4_mirror_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/kpop/audio/f/p4.mp3",
+            "m": "themes/kpop/audio/m/p4.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/kpop/audio/f/p4_congrats.mp3",
+            "m": "themes/kpop/audio/m/p4_congrats.mp3"
+          }
+        },
+        {
+          "id": "kpop_p5",
+          "title": "우승, 그 뒤",
+          "image": "themes/kpop/p5.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "준",
+            "cx": 62,
+            "cy": 25
+          },
+          "story": [
+            "우승 트로피가 손안에 들어왔어요.",
+            "무대 아래로 응원봉의 불빛이 물결처럼 흔들려요."
+          ],
+          "congrats": "고마워, 함께해 줘서. 이 노래는 너에게 바칠게!",
+          "items": [
+            {
+              "key": "mic2",
+              "name": "무대 마이크",
+              "x": 63.5,
+              "y": 52,
+              "r": 4,
+              "hint": "마이크는 소년의 오른손에 쥐어져 있어요.",
+              "line": "손에 쥔 마이크, 아직 떨려.",
+              "audio": {
+                "f": "themes/kpop/audio/f/p5_mic2.mp3",
+                "m": "themes/kpop/audio/m/p5_mic2.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p5_mic2_hint.mp3",
+                "m": "themes/kpop/audio/m/p5_mic2_hint.mp3"
+              }
+            },
+            {
+              "key": "stick",
+              "name": "응원봉",
+              "x": 14,
+              "y": 58,
+              "r": 6.5,
+              "hint": "응원봉은 왼쪽 아래, 관객 손에서 빛나고 있어요.",
+              "line": "관객석의 응원봉이 별처럼 반짝여요.",
+              "audio": {
+                "f": "themes/kpop/audio/f/p5_stick.mp3",
+                "m": "themes/kpop/audio/m/p5_stick.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p5_stick_hint.mp3",
+                "m": "themes/kpop/audio/m/p5_stick_hint.mp3"
+              }
+            },
+            {
+              "key": "trophy",
+              "name": "우승 트로피",
+              "x": 92.5,
+              "y": 64,
+              "r": 7,
+              "hint": "우승 트로피는 오른쪽, 별 모양 트로피예요.",
+              "line": "우승 트로피! 꿈이 아니지?",
+              "audio": {
+                "f": "themes/kpop/audio/f/p5_trophy.mp3",
+                "m": "themes/kpop/audio/m/p5_trophy.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p5_trophy_hint.mp3",
+                "m": "themes/kpop/audio/m/p5_trophy_hint.mp3"
+              }
+            },
+            {
+              "key": "cassette2",
+              "name": "낡은 카세트테이프",
+              "x": 37,
+              "y": 88,
+              "r": 5,
+              "hint": "낡은 카세트테이프는 스피커 위에 놓여 있어요.",
+              "line": "첫 오디션 때 듣던 그 카세트테이프. 여기까지 왔구나.",
+              "audio": {
+                "f": "themes/kpop/audio/f/p5_cassette2.mp3",
+                "m": "themes/kpop/audio/m/p5_cassette2.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/kpop/audio/f/p5_cassette2_hint.mp3",
+                "m": "themes/kpop/audio/m/p5_cassette2_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/kpop/audio/f/p5.mp3",
+            "m": "themes/kpop/audio/m/p5.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/kpop/audio/f/p5_congrats.mp3",
+            "m": "themes/kpop/audio/m/p5_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/kpop/audio/f/intro.mp3",
+        "m": "themes/kpop/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/kpop/audio/f/ending.mp3",
+        "m": "themes/kpop/audio/m/ending.mp3"
+      }
+    },
     {
       "id": "alice",
       "title": "이상한 나라의 앨리스",
@@ -47,6 +1071,10 @@
               "audio": {
                 "f": "themes/alice/audio/f/p1_watch.mp3",
                 "m": "themes/alice/audio/m/p1_watch.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice/audio/f/p1_watch_hint.mp3",
+                "m": "themes/alice/audio/m/p1_watch_hint.mp3"
               }
             },
             {
@@ -60,6 +1088,10 @@
               "audio": {
                 "f": "themes/alice/audio/f/p1_key.mp3",
                 "m": "themes/alice/audio/m/p1_key.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice/audio/f/p1_key_hint.mp3",
+                "m": "themes/alice/audio/m/p1_key_hint.mp3"
               }
             },
             {
@@ -73,6 +1105,10 @@
               "audio": {
                 "f": "themes/alice/audio/f/p1_bottle.mp3",
                 "m": "themes/alice/audio/m/p1_bottle.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice/audio/f/p1_bottle_hint.mp3",
+                "m": "themes/alice/audio/m/p1_bottle_hint.mp3"
               }
             },
             {
@@ -86,6 +1122,10 @@
               "audio": {
                 "f": "themes/alice/audio/f/p1_rabbit.mp3",
                 "m": "themes/alice/audio/m/p1_rabbit.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice/audio/f/p1_rabbit_hint.mp3",
+                "m": "themes/alice/audio/m/p1_rabbit_hint.mp3"
               }
             }
           ],
@@ -128,6 +1168,10 @@
               "audio": {
                 "f": "themes/alice/audio/f/p2_cookie.mp3",
                 "m": "themes/alice/audio/m/p2_cookie.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice/audio/f/p2_cookie_hint.mp3",
+                "m": "themes/alice/audio/m/p2_cookie_hint.mp3"
               }
             },
             {
@@ -141,6 +1185,10 @@
               "audio": {
                 "f": "themes/alice/audio/f/p2_cup.mp3",
                 "m": "themes/alice/audio/m/p2_cup.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice/audio/f/p2_cup_hint.mp3",
+                "m": "themes/alice/audio/m/p2_cup_hint.mp3"
               }
             },
             {
@@ -154,6 +1202,10 @@
               "audio": {
                 "f": "themes/alice/audio/f/p2_hat.mp3",
                 "m": "themes/alice/audio/m/p2_hat.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice/audio/f/p2_hat_hint.mp3",
+                "m": "themes/alice/audio/m/p2_hat_hint.mp3"
               }
             },
             {
@@ -167,6 +1219,10 @@
               "audio": {
                 "f": "themes/alice/audio/f/p2_dormouse.mp3",
                 "m": "themes/alice/audio/m/p2_dormouse.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice/audio/f/p2_dormouse_hint.mp3",
+                "m": "themes/alice/audio/m/p2_dormouse_hint.mp3"
               }
             }
           ],
@@ -180,7 +1236,15 @@
           }
         }
       ],
-      "shelf": "환상 모험"
+      "shelf": "환상 모험",
+      "introAudio": {
+        "f": "themes/alice/audio/f/intro.mp3",
+        "m": "themes/alice/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/alice/audio/f/ending.mp3",
+        "m": "themes/alice/audio/m/ending.mp3"
+      }
     },
     {
       "id": "littleprince",
@@ -227,6 +1291,10 @@
               "audio": {
                 "f": "themes/littleprince/audio/f/p1_fox.mp3",
                 "m": "themes/littleprince/audio/m/p1_fox.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/littleprince/audio/f/p1_fox_hint.mp3",
+                "m": "themes/littleprince/audio/m/p1_fox_hint.mp3"
               }
             },
             {
@@ -240,6 +1308,10 @@
               "audio": {
                 "f": "themes/littleprince/audio/f/p1_rose.mp3",
                 "m": "themes/littleprince/audio/m/p1_rose.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/littleprince/audio/f/p1_rose_hint.mp3",
+                "m": "themes/littleprince/audio/m/p1_rose_hint.mp3"
               }
             },
             {
@@ -253,6 +1325,10 @@
               "audio": {
                 "f": "themes/littleprince/audio/f/p1_plane.mp3",
                 "m": "themes/littleprince/audio/m/p1_plane.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/littleprince/audio/f/p1_plane_hint.mp3",
+                "m": "themes/littleprince/audio/m/p1_plane_hint.mp3"
               }
             },
             {
@@ -266,6 +1342,10 @@
               "audio": {
                 "f": "themes/littleprince/audio/f/p1_bucket.mp3",
                 "m": "themes/littleprince/audio/m/p1_bucket.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/littleprince/audio/f/p1_bucket_hint.mp3",
+                "m": "themes/littleprince/audio/m/p1_bucket_hint.mp3"
               }
             }
           ],
@@ -308,6 +1388,10 @@
               "audio": {
                 "f": "themes/littleprince/audio/f/p2_volcano.mp3",
                 "m": "themes/littleprince/audio/m/p2_volcano.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/littleprince/audio/f/p2_volcano_hint.mp3",
+                "m": "themes/littleprince/audio/m/p2_volcano_hint.mp3"
               }
             },
             {
@@ -321,6 +1405,10 @@
               "audio": {
                 "f": "themes/littleprince/audio/f/p2_lamp.mp3",
                 "m": "themes/littleprince/audio/m/p2_lamp.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/littleprince/audio/f/p2_lamp_hint.mp3",
+                "m": "themes/littleprince/audio/m/p2_lamp_hint.mp3"
               }
             },
             {
@@ -334,6 +1422,10 @@
               "audio": {
                 "f": "themes/littleprince/audio/f/p2_windmill.mp3",
                 "m": "themes/littleprince/audio/m/p2_windmill.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/littleprince/audio/f/p2_windmill_hint.mp3",
+                "m": "themes/littleprince/audio/m/p2_windmill_hint.mp3"
               }
             },
             {
@@ -347,6 +1439,10 @@
               "audio": {
                 "f": "themes/littleprince/audio/f/p2_can.mp3",
                 "m": "themes/littleprince/audio/m/p2_can.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/littleprince/audio/f/p2_can_hint.mp3",
+                "m": "themes/littleprince/audio/m/p2_can_hint.mp3"
               }
             }
           ],
@@ -360,7 +1456,15 @@
           }
         }
       ],
-      "shelf": "마음 동화"
+      "shelf": "마음 동화",
+      "introAudio": {
+        "f": "themes/littleprince/audio/f/intro.mp3",
+        "m": "themes/littleprince/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/littleprince/audio/f/ending.mp3",
+        "m": "themes/littleprince/audio/m/ending.mp3"
+      }
     },
     {
       "id": "sherlock",
@@ -407,6 +1511,10 @@
               "audio": {
                 "f": "themes/sherlock/audio/f/p1_hat.mp3",
                 "m": "themes/sherlock/audio/m/p1_hat.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/sherlock/audio/f/p1_hat_hint.mp3",
+                "m": "themes/sherlock/audio/m/p1_hat_hint.mp3"
               }
             },
             {
@@ -420,6 +1528,10 @@
               "audio": {
                 "f": "themes/sherlock/audio/f/p1_pipe.mp3",
                 "m": "themes/sherlock/audio/m/p1_pipe.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/sherlock/audio/f/p1_pipe_hint.mp3",
+                "m": "themes/sherlock/audio/m/p1_pipe_hint.mp3"
               }
             },
             {
@@ -433,6 +1545,10 @@
               "audio": {
                 "f": "themes/sherlock/audio/f/p1_violin.mp3",
                 "m": "themes/sherlock/audio/m/p1_violin.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/sherlock/audio/f/p1_violin_hint.mp3",
+                "m": "themes/sherlock/audio/m/p1_violin_hint.mp3"
               }
             },
             {
@@ -446,6 +1562,10 @@
               "audio": {
                 "f": "themes/sherlock/audio/f/p1_glass.mp3",
                 "m": "themes/sherlock/audio/m/p1_glass.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/sherlock/audio/f/p1_glass_hint.mp3",
+                "m": "themes/sherlock/audio/m/p1_glass_hint.mp3"
               }
             }
           ],
@@ -488,6 +1608,10 @@
               "audio": {
                 "f": "themes/sherlock/audio/f/p2_gaslamp.mp3",
                 "m": "themes/sherlock/audio/m/p2_gaslamp.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/sherlock/audio/f/p2_gaslamp_hint.mp3",
+                "m": "themes/sherlock/audio/m/p2_gaslamp_hint.mp3"
               }
             },
             {
@@ -501,6 +1625,10 @@
               "audio": {
                 "f": "themes/sherlock/audio/f/p2_cab.mp3",
                 "m": "themes/sherlock/audio/m/p2_cab.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/sherlock/audio/f/p2_cab_hint.mp3",
+                "m": "themes/sherlock/audio/m/p2_cab_hint.mp3"
               }
             },
             {
@@ -514,6 +1642,10 @@
               "audio": {
                 "f": "themes/sherlock/audio/f/p2_letter.mp3",
                 "m": "themes/sherlock/audio/m/p2_letter.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/sherlock/audio/f/p2_letter_hint.mp3",
+                "m": "themes/sherlock/audio/m/p2_letter_hint.mp3"
               }
             },
             {
@@ -527,6 +1659,10 @@
               "audio": {
                 "f": "themes/sherlock/audio/f/p2_cat.mp3",
                 "m": "themes/sherlock/audio/m/p2_cat.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/sherlock/audio/f/p2_cat_hint.mp3",
+                "m": "themes/sherlock/audio/m/p2_cat_hint.mp3"
               }
             }
           ],
@@ -540,7 +1676,15 @@
           }
         }
       ],
-      "shelf": "추리·미스터리"
+      "shelf": "추리·미스터리",
+      "introAudio": {
+        "f": "themes/sherlock/audio/f/intro.mp3",
+        "m": "themes/sherlock/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/sherlock/audio/f/ending.mp3",
+        "m": "themes/sherlock/audio/m/ending.mp3"
+      }
     },
     {
       "id": "peterpan",
@@ -587,6 +1731,10 @@
               "audio": {
                 "f": "themes/peterpan/audio/f/p1_thimble.mp3",
                 "m": "themes/peterpan/audio/m/p1_thimble.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/peterpan/audio/f/p1_thimble_hint.mp3",
+                "m": "themes/peterpan/audio/m/p1_thimble_hint.mp3"
               }
             },
             {
@@ -600,6 +1748,10 @@
               "audio": {
                 "f": "themes/peterpan/audio/f/p1_sailboat.mp3",
                 "m": "themes/peterpan/audio/m/p1_sailboat.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/peterpan/audio/f/p1_sailboat_hint.mp3",
+                "m": "themes/peterpan/audio/m/p1_sailboat_hint.mp3"
               }
             },
             {
@@ -613,6 +1765,10 @@
               "audio": {
                 "f": "themes/peterpan/audio/f/p1_map.mp3",
                 "m": "themes/peterpan/audio/m/p1_map.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/peterpan/audio/f/p1_map_hint.mp3",
+                "m": "themes/peterpan/audio/m/p1_map_hint.mp3"
               }
             },
             {
@@ -626,6 +1782,10 @@
               "audio": {
                 "f": "themes/peterpan/audio/f/p1_lantern.mp3",
                 "m": "themes/peterpan/audio/m/p1_lantern.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/peterpan/audio/f/p1_lantern_hint.mp3",
+                "m": "themes/peterpan/audio/m/p1_lantern_hint.mp3"
               }
             }
           ],
@@ -668,6 +1828,10 @@
               "audio": {
                 "f": "themes/peterpan/audio/f/p2_bandana.mp3",
                 "m": "themes/peterpan/audio/m/p2_bandana.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/peterpan/audio/f/p2_bandana_hint.mp3",
+                "m": "themes/peterpan/audio/m/p2_bandana_hint.mp3"
               }
             },
             {
@@ -681,6 +1845,10 @@
               "audio": {
                 "f": "themes/peterpan/audio/f/p2_hook.mp3",
                 "m": "themes/peterpan/audio/m/p2_hook.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/peterpan/audio/f/p2_hook_hint.mp3",
+                "m": "themes/peterpan/audio/m/p2_hook_hint.mp3"
               }
             },
             {
@@ -694,6 +1862,10 @@
               "audio": {
                 "f": "themes/peterpan/audio/f/p2_clock.mp3",
                 "m": "themes/peterpan/audio/m/p2_clock.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/peterpan/audio/f/p2_clock_hint.mp3",
+                "m": "themes/peterpan/audio/m/p2_clock_hint.mp3"
               }
             },
             {
@@ -707,6 +1879,10 @@
               "audio": {
                 "f": "themes/peterpan/audio/f/p2_spyglass.mp3",
                 "m": "themes/peterpan/audio/m/p2_spyglass.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/peterpan/audio/f/p2_spyglass_hint.mp3",
+                "m": "themes/peterpan/audio/m/p2_spyglass_hint.mp3"
               }
             }
           ],
@@ -720,7 +1896,15 @@
           }
         }
       ],
-      "shelf": "환상 모험"
+      "shelf": "환상 모험",
+      "introAudio": {
+        "f": "themes/peterpan/audio/f/intro.mp3",
+        "m": "themes/peterpan/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/peterpan/audio/f/ending.mp3",
+        "m": "themes/peterpan/audio/m/ending.mp3"
+      }
     },
     {
       "id": "alice_special",
@@ -770,6 +1954,10 @@
               "audio": {
                 "f": "themes/alice_special/audio/f/p1_key.mp3",
                 "m": "themes/alice_special/audio/m/p1_key.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p1_key_hint.mp3",
+                "m": "themes/alice_special/audio/m/p1_key_hint.mp3"
               }
             },
             {
@@ -783,6 +1971,10 @@
               "audio": {
                 "f": "themes/alice_special/audio/f/p1_watch.mp3",
                 "m": "themes/alice_special/audio/m/p1_watch.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p1_watch_hint.mp3",
+                "m": "themes/alice_special/audio/m/p1_watch_hint.mp3"
               }
             },
             {
@@ -796,6 +1988,10 @@
               "audio": {
                 "f": "themes/alice_special/audio/f/p1_can.mp3",
                 "m": "themes/alice_special/audio/m/p1_can.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p1_can_hint.mp3",
+                "m": "themes/alice_special/audio/m/p1_can_hint.mp3"
               }
             },
             {
@@ -809,6 +2005,10 @@
               "audio": {
                 "f": "themes/alice_special/audio/f/p1_rabbit.mp3",
                 "m": "themes/alice_special/audio/m/p1_rabbit.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p1_rabbit_hint.mp3",
+                "m": "themes/alice_special/audio/m/p1_rabbit_hint.mp3"
               }
             }
           ],
@@ -851,6 +2051,10 @@
               "audio": {
                 "f": "themes/alice_special/audio/f/p2_paint.mp3",
                 "m": "themes/alice_special/audio/m/p2_paint.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p2_paint_hint.mp3",
+                "m": "themes/alice_special/audio/m/p2_paint_hint.mp3"
               }
             },
             {
@@ -864,6 +2068,10 @@
               "audio": {
                 "f": "themes/alice_special/audio/f/p2_brush.mp3",
                 "m": "themes/alice_special/audio/m/p2_brush.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p2_brush_hint.mp3",
+                "m": "themes/alice_special/audio/m/p2_brush_hint.mp3"
               }
             },
             {
@@ -877,6 +2085,10 @@
               "audio": {
                 "f": "themes/alice_special/audio/f/p2_fan.mp3",
                 "m": "themes/alice_special/audio/m/p2_fan.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p2_fan_hint.mp3",
+                "m": "themes/alice_special/audio/m/p2_fan_hint.mp3"
               }
             },
             {
@@ -890,6 +2102,10 @@
               "audio": {
                 "f": "themes/alice_special/audio/f/p2_flamingo.mp3",
                 "m": "themes/alice_special/audio/m/p2_flamingo.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p2_flamingo_hint.mp3",
+                "m": "themes/alice_special/audio/m/p2_flamingo_hint.mp3"
               }
             }
           ],
@@ -932,6 +2148,10 @@
               "audio": {
                 "f": "themes/alice_special/audio/f/p3_hedgehog.mp3",
                 "m": "themes/alice_special/audio/m/p3_hedgehog.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p3_hedgehog_hint.mp3",
+                "m": "themes/alice_special/audio/m/p3_hedgehog_hint.mp3"
               }
             },
             {
@@ -945,6 +2165,10 @@
               "audio": {
                 "f": "themes/alice_special/audio/f/p3_flamingo2.mp3",
                 "m": "themes/alice_special/audio/m/p3_flamingo2.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p3_flamingo2_hint.mp3",
+                "m": "themes/alice_special/audio/m/p3_flamingo2_hint.mp3"
               }
             },
             {
@@ -958,6 +2182,10 @@
               "audio": {
                 "f": "themes/alice_special/audio/f/p3_crown.mp3",
                 "m": "themes/alice_special/audio/m/p3_crown.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p3_crown_hint.mp3",
+                "m": "themes/alice_special/audio/m/p3_crown_hint.mp3"
               }
             },
             {
@@ -971,6 +2199,10 @@
               "audio": {
                 "f": "themes/alice_special/audio/f/p3_hoop.mp3",
                 "m": "themes/alice_special/audio/m/p3_hoop.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p3_hoop_hint.mp3",
+                "m": "themes/alice_special/audio/m/p3_hoop_hint.mp3"
               }
             }
           ],
@@ -1013,6 +2245,10 @@
               "audio": {
                 "f": "themes/alice_special/audio/f/p4_teapot.mp3",
                 "m": "themes/alice_special/audio/m/p4_teapot.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p4_teapot_hint.mp3",
+                "m": "themes/alice_special/audio/m/p4_teapot_hint.mp3"
               }
             },
             {
@@ -1026,6 +2262,10 @@
               "audio": {
                 "f": "themes/alice_special/audio/f/p4_macaron.mp3",
                 "m": "themes/alice_special/audio/m/p4_macaron.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p4_macaron_hint.mp3",
+                "m": "themes/alice_special/audio/m/p4_macaron_hint.mp3"
               }
             },
             {
@@ -1039,6 +2279,10 @@
               "audio": {
                 "f": "themes/alice_special/audio/f/p4_garland.mp3",
                 "m": "themes/alice_special/audio/m/p4_garland.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p4_garland_hint.mp3",
+                "m": "themes/alice_special/audio/m/p4_garland_hint.mp3"
               }
             },
             {
@@ -1052,6 +2296,10 @@
               "audio": {
                 "f": "themes/alice_special/audio/f/p4_hourglass.mp3",
                 "m": "themes/alice_special/audio/m/p4_hourglass.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p4_hourglass_hint.mp3",
+                "m": "themes/alice_special/audio/m/p4_hourglass_hint.mp3"
               }
             }
           ],
@@ -1064,7 +2312,15 @@
             "m": "themes/alice_special/audio/m/p4_congrats.mp3"
           }
         }
-      ]
+      ],
+      "introAudio": {
+        "f": "themes/alice_special/audio/f/intro.mp3",
+        "m": "themes/alice_special/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/alice_special/audio/f/ending.mp3",
+        "m": "themes/alice_special/audio/m/ending.mp3"
+      }
     },
     {
       "id": "oz_special",
@@ -1114,6 +2370,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p1_bucket.mp3",
                 "m": "themes/oz_special/audio/m/p1_bucket.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p1_bucket_hint.mp3",
+                "m": "themes/oz_special/audio/m/p1_bucket_hint.mp3"
               }
             },
             {
@@ -1127,6 +2387,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p1_toto.mp3",
                 "m": "themes/oz_special/audio/m/p1_toto.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p1_toto_hint.mp3",
+                "m": "themes/oz_special/audio/m/p1_toto_hint.mp3"
               }
             },
             {
@@ -1140,6 +2404,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p1_scarecrow.mp3",
                 "m": "themes/oz_special/audio/m/p1_scarecrow.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p1_scarecrow_hint.mp3",
+                "m": "themes/oz_special/audio/m/p1_scarecrow_hint.mp3"
               }
             },
             {
@@ -1153,6 +2421,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p1_bicycle.mp3",
                 "m": "themes/oz_special/audio/m/p1_bicycle.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p1_bicycle_hint.mp3",
+                "m": "themes/oz_special/audio/m/p1_bicycle_hint.mp3"
               }
             }
           ],
@@ -1195,6 +2467,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p2_brick.mp3",
                 "m": "themes/oz_special/audio/m/p2_brick.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p2_brick_hint.mp3",
+                "m": "themes/oz_special/audio/m/p2_brick_hint.mp3"
               }
             },
             {
@@ -1208,6 +2484,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p2_shoes.mp3",
                 "m": "themes/oz_special/audio/m/p2_shoes.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p2_shoes_hint.mp3",
+                "m": "themes/oz_special/audio/m/p2_shoes_hint.mp3"
               }
             },
             {
@@ -1221,6 +2501,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p2_balloon.mp3",
                 "m": "themes/oz_special/audio/m/p2_balloon.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p2_balloon_hint.mp3",
+                "m": "themes/oz_special/audio/m/p2_balloon_hint.mp3"
               }
             },
             {
@@ -1234,6 +2518,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p2_signpost.mp3",
                 "m": "themes/oz_special/audio/m/p2_signpost.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p2_signpost_hint.mp3",
+                "m": "themes/oz_special/audio/m/p2_signpost_hint.mp3"
               }
             }
           ],
@@ -1276,6 +2564,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p3_hat.mp3",
                 "m": "themes/oz_special/audio/m/p3_hat.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p3_hat_hint.mp3",
+                "m": "themes/oz_special/audio/m/p3_hat_hint.mp3"
               }
             },
             {
@@ -1289,6 +2581,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p3_crow.mp3",
                 "m": "themes/oz_special/audio/m/p3_crow.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p3_crow_hint.mp3",
+                "m": "themes/oz_special/audio/m/p3_crow_hint.mp3"
               }
             },
             {
@@ -1302,6 +2598,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p3_rope.mp3",
                 "m": "themes/oz_special/audio/m/p3_rope.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p3_rope_hint.mp3",
+                "m": "themes/oz_special/audio/m/p3_rope_hint.mp3"
               }
             },
             {
@@ -1315,6 +2615,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p3_lantern.mp3",
                 "m": "themes/oz_special/audio/m/p3_lantern.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p3_lantern_hint.mp3",
+                "m": "themes/oz_special/audio/m/p3_lantern_hint.mp3"
               }
             }
           ],
@@ -1357,6 +2661,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p4_poppy.mp3",
                 "m": "themes/oz_special/audio/m/p4_poppy.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p4_poppy_hint.mp3",
+                "m": "themes/oz_special/audio/m/p4_poppy_hint.mp3"
               }
             },
             {
@@ -1370,6 +2678,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p4_oil.mp3",
                 "m": "themes/oz_special/audio/m/p4_oil.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p4_oil_hint.mp3",
+                "m": "themes/oz_special/audio/m/p4_oil_hint.mp3"
               }
             },
             {
@@ -1383,6 +2695,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p4_axe.mp3",
                 "m": "themes/oz_special/audio/m/p4_axe.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p4_axe_hint.mp3",
+                "m": "themes/oz_special/audio/m/p4_axe_hint.mp3"
               }
             },
             {
@@ -1396,6 +2712,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p4_butterfly.mp3",
                 "m": "themes/oz_special/audio/m/p4_butterfly.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p4_butterfly_hint.mp3",
+                "m": "themes/oz_special/audio/m/p4_butterfly_hint.mp3"
               }
             }
           ],
@@ -1438,6 +2758,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p5_ekey.mp3",
                 "m": "themes/oz_special/audio/m/p5_ekey.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p5_ekey_hint.mp3",
+                "m": "themes/oz_special/audio/m/p5_ekey_hint.mp3"
               }
             },
             {
@@ -1451,6 +2775,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p5_glasses.mp3",
                 "m": "themes/oz_special/audio/m/p5_glasses.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p5_glasses_hint.mp3",
+                "m": "themes/oz_special/audio/m/p5_glasses_hint.mp3"
               }
             },
             {
@@ -1464,6 +2792,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p5_bell.mp3",
                 "m": "themes/oz_special/audio/m/p5_bell.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p5_bell_hint.mp3",
+                "m": "themes/oz_special/audio/m/p5_bell_hint.mp3"
               }
             },
             {
@@ -1477,6 +2809,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p5_flag.mp3",
                 "m": "themes/oz_special/audio/m/p5_flag.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p5_flag_hint.mp3",
+                "m": "themes/oz_special/audio/m/p5_flag_hint.mp3"
               }
             }
           ],
@@ -1519,6 +2855,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p6_broom.mp3",
                 "m": "themes/oz_special/audio/m/p6_broom.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p6_broom_hint.mp3",
+                "m": "themes/oz_special/audio/m/p6_broom_hint.mp3"
               }
             },
             {
@@ -1532,6 +2872,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p6_crystal.mp3",
                 "m": "themes/oz_special/audio/m/p6_crystal.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p6_crystal_hint.mp3",
+                "m": "themes/oz_special/audio/m/p6_crystal_hint.mp3"
               }
             },
             {
@@ -1545,6 +2889,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p6_bucket.mp3",
                 "m": "themes/oz_special/audio/m/p6_bucket.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p6_bucket_hint.mp3",
+                "m": "themes/oz_special/audio/m/p6_bucket_hint.mp3"
               }
             },
             {
@@ -1558,6 +2906,10 @@
               "audio": {
                 "f": "themes/oz_special/audio/f/p6_hat.mp3",
                 "m": "themes/oz_special/audio/m/p6_hat.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/oz_special/audio/f/p6_hat_hint.mp3",
+                "m": "themes/oz_special/audio/m/p6_hat_hint.mp3"
               }
             }
           ],
@@ -1570,11 +2922,19 @@
             "m": "themes/oz_special/audio/m/p6_congrats.mp3"
           }
         }
-      ]
+      ],
+      "introAudio": {
+        "f": "themes/oz_special/audio/f/intro.mp3",
+        "m": "themes/oz_special/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/oz_special/audio/f/ending.mp3",
+        "m": "themes/oz_special/audio/m/ending.mp3"
+      }
     },
     {
       "id": "rumi_childhood",
-      "title": "루미의 어린 시절",
+      "title": "보라의 어린 시절",
       "subtitle": "한옥 마당에서 시작된 첫 노래",
       "accent": "#7b3fa0",
       "shelf": "케이팝 스토리",
@@ -1584,26 +2944,26 @@
       ],
       "intro": [
         "해 질 무렵 한옥 마당에서, 그리고 별이 쏟아지는 서울 옥상에서.",
-        "보랏빛 땋은 머리의 꼬마 루미가 할머니와 함께 노래를 연습해요. 두 장의 그림 속에 숨은 여덟 가지 보물을 찾아 주세요."
+        "보랏빛 땋은 머리의 꼬마 보라가 할머니와 함께 노래를 연습해요. 두 장의 그림 속에 숨은 여덟 가지 보물을 찾아 주세요."
       ],
-      "ending": "루미는 오늘도 노래를 불렀어요. 마당의 빗자루 마이크부터 달빛 옥상의 첫 무대까지, 그 작은 목소리가 훗날 큰 빛이 될 줄은 아직 아무도 몰랐답니다.",
+      "ending": "보라는 오늘도 노래를 불렀어요. 마당의 빗자루 마이크부터 달빛 옥상의 첫 무대까지, 그 작은 목소리가 훗날 큰 빛이 될 줄은 아직 아무도 몰랐답니다.",
       "pages": [
         {
           "id": "rumi_childhood_p1",
           "title": "마당의 첫 노래",
-          "image": "themes/rumi-childhood/p1.jpg",
+          "image": "themes/rumi_childhood/p1.jpg",
           "aspect": [
             1280,
             853
           ],
           "hero": {
-            "name": "루미",
+            "name": "보라",
             "cx": 44,
             "cy": 50
           },
           "story": [
-            "해 질 무렵, 보랏빛 땋은 머리의 루미는 할머니의 한옥 마당에서 빗자루를 마이크 삼아 노래를 불러요.",
-            "마루에 앉은 할머니가 환하게 웃으며 박수를 쳐 주셨어요. \"루미야, 오늘 마당에 숨은 보물 네 가지를 찾아볼까?\""
+            "해 질 무렵, 보랏빛 땋은 머리의 보라는 할머니의 한옥 마당에서 빗자루를 마이크 삼아 노래를 불러요.",
+            "마루에 앉은 할머니가 환하게 웃으며 박수를 쳐 주셨어요. \"보라야, 오늘 마당에 숨은 보물 네 가지를 찾아볼까?\""
           ],
           "congrats": "네 가지 보물을 모두 찾았어요! 이제 밤하늘 아래 옥상으로 올라가 볼까요?",
           "items": [
@@ -1618,6 +2978,10 @@
               "audio": {
                 "f": "themes/rumi_childhood/audio/f/p1_norigae.mp3",
                 "m": "themes/rumi_childhood/audio/m/p1_norigae.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/rumi_childhood/audio/f/p1_norigae_hint.mp3",
+                "m": "themes/rumi_childhood/audio/m/p1_norigae_hint.mp3"
               }
             },
             {
@@ -1631,6 +2995,10 @@
               "audio": {
                 "f": "themes/rumi_childhood/audio/f/p1_bujeok.mp3",
                 "m": "themes/rumi_childhood/audio/m/p1_bujeok.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/rumi_childhood/audio/f/p1_bujeok_hint.mp3",
+                "m": "themes/rumi_childhood/audio/m/p1_bujeok_hint.mp3"
               }
             },
             {
@@ -1644,6 +3012,10 @@
               "audio": {
                 "f": "themes/rumi_childhood/audio/f/p1_mic.mp3",
                 "m": "themes/rumi_childhood/audio/m/p1_mic.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/rumi_childhood/audio/f/p1_mic_hint.mp3",
+                "m": "themes/rumi_childhood/audio/m/p1_mic_hint.mp3"
               }
             },
             {
@@ -1657,6 +3029,10 @@
               "audio": {
                 "f": "themes/rumi_childhood/audio/f/p1_kettle.mp3",
                 "m": "themes/rumi_childhood/audio/m/p1_kettle.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/rumi_childhood/audio/f/p1_kettle_hint.mp3",
+                "m": "themes/rumi_childhood/audio/m/p1_kettle_hint.mp3"
               }
             }
           ],
@@ -1672,21 +3048,21 @@
         {
           "id": "rumi_childhood_p2",
           "title": "달빛 옥상",
-          "image": "themes/rumi-childhood/p2.jpg",
+          "image": "themes/rumi_childhood/p2.jpg",
           "aspect": [
             1280,
             853
           ],
           "hero": {
-            "name": "루미",
+            "name": "보라",
             "cx": 50,
             "cy": 48
           },
           "story": [
             "밤이 되자 서울 야경이 내려다보이는 옥상에 올랐어요. 할머니가 손가락으로 하늘의 달을 가리키셨어요.",
-            "루미는 두려움 대신 노래를 골랐어요. 맑은 목소리가 도시의 불빛 위로 퍼져 나갔어요."
+            "보라는 두려움 대신 노래를 골랐어요. 맑은 목소리가 도시의 불빛 위로 퍼져 나갔어요."
           ],
-          "congrats": "루미의 노래가 밤하늘 가득 울렸어요. 어린 시절의 첫 무대가 시작됐어요!",
+          "congrats": "보라의 노래가 밤하늘 가득 울렸어요. 어린 시절의 첫 무대가 시작됐어요!",
           "items": [
             {
               "key": "lightstick",
@@ -1699,6 +3075,10 @@
               "audio": {
                 "f": "themes/rumi_childhood/audio/f/p2_lightstick.mp3",
                 "m": "themes/rumi_childhood/audio/m/p2_lightstick.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/rumi_childhood/audio/f/p2_lightstick_hint.mp3",
+                "m": "themes/rumi_childhood/audio/m/p2_lightstick_hint.mp3"
               }
             },
             {
@@ -1712,6 +3092,10 @@
               "audio": {
                 "f": "themes/rumi_childhood/audio/f/p2_sheet.mp3",
                 "m": "themes/rumi_childhood/audio/m/p2_sheet.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/rumi_childhood/audio/f/p2_sheet_hint.mp3",
+                "m": "themes/rumi_childhood/audio/m/p2_sheet_hint.mp3"
               }
             },
             {
@@ -1725,6 +3109,10 @@
               "audio": {
                 "f": "themes/rumi_childhood/audio/f/p2_daenggi.mp3",
                 "m": "themes/rumi_childhood/audio/m/p2_daenggi.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/rumi_childhood/audio/f/p2_daenggi_hint.mp3",
+                "m": "themes/rumi_childhood/audio/m/p2_daenggi_hint.mp3"
               }
             },
             {
@@ -1738,6 +3126,10 @@
               "audio": {
                 "f": "themes/rumi_childhood/audio/f/p2_moon.mp3",
                 "m": "themes/rumi_childhood/audio/m/p2_moon.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/rumi_childhood/audio/f/p2_moon_hint.mp3",
+                "m": "themes/rumi_childhood/audio/m/p2_moon_hint.mp3"
               }
             }
           ],
@@ -1751,7 +3143,15 @@
           }
         }
       ],
-      "status": "active"
+      "status": "active",
+      "introAudio": {
+        "f": "themes/rumi_childhood/audio/f/intro.mp3",
+        "m": "themes/rumi_childhood/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/rumi_childhood/audio/f/ending.mp3",
+        "m": "themes/rumi_childhood/audio/m/ending.mp3"
+      }
     }
   ]
 }

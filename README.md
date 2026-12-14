@@ -15,6 +15,9 @@ themes/<테마 id>/p2.jpg
 themes/<테마 id>/audio/f/p1.mp3       ← 여성 성우 쪽 내레이션
 themes/<테마 id>/audio/m/p1.mp3       ← 남성 성우 쪽 내레이션
 themes/<테마 id>/audio/f/p1_watch.mp3 ← 여성 성우 소품 대사 (p<쪽>_<key>.mp3)
+themes/<테마 id>/audio/f/intro.mp3     ← 여성 성우 책 소개 (intro 전체)
+themes/<테마 id>/audio/m/ending.mp3    ← 남성 성우 엔딩 (완독 화면)
+themes/<테마 id>/audio/f/p1_watch_hint.mp3 ← 여성 성우 힌트 (p<쪽>_<key>_hint.mp3)
 make_audio.py                         ← 위 mp3 를 edge-tts 로 만드는 스크립트
 validate_catalog.py
 README.md
@@ -37,7 +40,9 @@ README.md
       "disabledReason": "",
       "coverFocus": [50, 55],
       "intro": ["첫 줄", "둘째 줄"],
+      "introAudio": { "f": "themes/alice/audio/f/intro.mp3", "m": "themes/alice/audio/m/intro.mp3" },
       "ending": "완독 화면에 나오는 마지막 문장",
+      "endingAudio": { "f": "themes/alice/audio/f/ending.mp3", "m": "themes/alice/audio/m/ending.mp3" },
       "pages": [
         {
           "id": "alice_p1",
@@ -52,7 +57,8 @@ README.md
             { "key": "watch", "name": "회중시계", "x": 20.8, "y": 28.5, "r": 4.0,
               "hint": "힌트 버튼을 눌렀을 때 나오는 안내",
               "line": "소품을 찾았을 때 읽어 주는 대사",
-              "audio": { "f": "themes/alice/audio/f/p1_watch.mp3", "m": "themes/alice/audio/m/p1_watch.mp3" } }
+              "audio": { "f": "themes/alice/audio/f/p1_watch.mp3", "m": "themes/alice/audio/m/p1_watch.mp3" },
+              "hintAudio": { "f": "themes/alice/audio/f/p1_watch_hint.mp3", "m": "themes/alice/audio/m/p1_watch_hint.mp3" } }
           ]
         }
       ]
@@ -96,6 +102,9 @@ README.md
 | `items[].hint` | 아니오 | 힌트 문구 200자 이하. |
 | `items[].line` | 아니오 | 찾았을 때 낭독할 대사 200자 이하. |
 | `items[].audio` | 아니오 | `{ "f": …, "m": … }` — 소품 대사 mp3. 파일 이름은 `p<쪽번호>_<key>.mp3`. |
+| `themes[].introAudio` | 아니오 | `{ "f": …, "m": … }` — 책 소개(`intro` 전체) mp3. 없으면 앱 TTS(여성 모드만). |
+| `themes[].endingAudio` | 아니오 | `{ "f": …, "m": … }` — 엔딩(`ending`) mp3. |
+| `items[].hintAudio` | 아니오 | `{ "f": …, "m": … }` — 힌트 멘트 mp3. 파일 이름은 `p<쪽번호>_<key>_hint.mp3`. |
 
 ### 앱이 하는 일
 
@@ -124,10 +133,14 @@ python3 make_audio.py --theme alice   # 한 편만
 python3 make_audio.py --write-catalog # catalog.json 의 audio 필드를 규칙대로 채움
 ```
 
+- 책 소개 = `intro` 문장을 공백으로 이어 붙인 것 → `audio/{f,m}/intro.mp3`
+- 엔딩 = `ending` → `audio/{f,m}/ending.mp3`
 - 쪽 내레이션 = `story` 문장을 공백으로 이어 붙인 것 → `audio/{f,m}/p<쪽번호>.mp3`
+- 축하 인사 = `congrats` → `audio/{f,m}/p<쪽번호>_congrats.mp3`
 - 소품 대사 = `line` → `audio/{f,m}/p<쪽번호>_<key>.mp3`
-- 이미 있는 파일은 건너뜁니다(`--force` 로 다시 만듦).
-- 앱은 음원이 없거나 재생이 안 되면 그 문장을 TTS 로 읽으므로, 음원이 일부만 있어도 괜찮습니다.
+- 힌트 = `hint` → `audio/{f,m}/p<쪽번호>_<key>_hint.mp3`
+- 이미 있는 파일은 건너뜁니다(`--force` 로 다시 만듦). `--concurrency 6` 으로 여러 개를 동시에 만듭니다.
+- **v1.0.7부터 남성 성우를 고르면 시스템 TTS(여성 음성)로 넘어가지 않습니다.** 음원이 없는 멘트는 그냥 조용히 지나가므로, 안내 멘트까지 모두 mp3 로 채워 두세요(공통 안내는 앱 `assets/voice/` 에 내장).
 
 ## 새 이야기 올리기 (하루 1편)
 

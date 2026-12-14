@@ -86,6 +86,10 @@ def check(path: pathlib.Path) -> int:
         if t.get("disabled") and len(str(t.get("disabledReason", ""))) > 200:
             problems.append(f"{where}: disabledReason 은 200자까지입니다")
 
+        # 책 소개(intro)·엔딩 성우 음원 — 없으면 앱이 TTS 로 읽으므로 '참고'로만 알린다.
+        check_audio(t.get("introAudio"), where + " 소개", problems, notes)
+        check_audio(t.get("endingAudio"), where + " 엔딩", problems, notes)
+
         pages = t.get("pages") or []
         if not (1 <= len(pages) <= 8):
             problems.append(f"{where}: pages 는 1~8쪽이어야 합니다 ({len(pages)})")
@@ -130,6 +134,7 @@ def check(path: pathlib.Path) -> int:
                 if not isinstance(r, (int, float)) or not (0.5 <= r <= 20):
                     problems.append(f"{iw}: r 은 0.5~20 이어야 합니다 ({r!r})")
                 check_audio(it.get("audio"), iw, problems, notes)
+                check_audio(it.get("hintAudio"), iw + " 힌트", problems, notes)
                 total_items += 1
 
         for img in covers:
