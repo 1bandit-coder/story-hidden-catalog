@@ -1,1 +1,5 @@
+1단계 (Xcode 연결 - 맥미니 비밀번호 입력):
+sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
+
+2단계 (시뮬레이터 프로젝트 열기):
 xcodebuild -version && xcrun simctl list runtimes | grep -i iOS && (which xcodegen || brew install xcodegen) && cd ~/Desktop && (test -d auth-pad-ios && cd auth-pad-ios && git pull || git clone https://github.com/1bandit-coder/auth-pad-ios.git && cd auth-pad-ios) && xcodegen generate && open AuthPad.xcodeproj
