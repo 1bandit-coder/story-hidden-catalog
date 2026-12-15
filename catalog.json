@@ -3394,8 +3394,8 @@
       "shelf": "🔍 CSI 추리",
       "category": "🔍 CSI 추리",
       "mode": "csi",
-      "bgm": "bgm/bgm_sherlock.mp3",
-      "cover": "themes/museum_crown/cover.png",
+      "bgm": "bgm/bgm_conan_mystery.mp3",
+      "cover": "themes/museum_crown/cover.jpg",
       "coverFocus": [
         50,
         50
@@ -3454,7 +3454,7 @@
         {
           "id": "museum_crown_p1",
           "title": "첫 번째 현장 · 제1전시실",
-          "image": "themes/museum_crown/p1.png",
+          "image": "themes/museum_crown/p1.jpg",
           "aspect": [
             1280,
             853
@@ -3475,9 +3475,9 @@
               "key": "case_lock",
               "name": "열린 진열장 자물쇠",
               "icon": "🔓",
-              "x": 50.0,
-              "y": 54.2,
-              "r": 4.2,
+              "x": 38.6,
+              "y": 57.4,
+              "r": 3.6,
               "hint": "유리함 아래쪽, 달려 있는 자물쇠를 보세요.",
               "line": "부서진 흔적 없이 열쇠로 열렸어요. 진열장 열쇠는 전시 책임자만 가지고 있어요.",
               "audio": {
@@ -3493,10 +3493,10 @@
               "key": "shoe_print",
               "name": "젖은 구두 자국",
               "icon": "👟",
-              "x": 70.5,
-              "y": 81.1,
-              "r": 6.2,
-              "hint": "출입구에서 진열대 쪽으로 이어진 바닥을 보세요.",
+              "x": 72.3,
+              "y": 82.3,
+              "r": 4.0,
+              "hint": "오른쪽 창가에서 진열장 쪽으로 이어진 젖은 바닥을 보세요.",
               "line": "앞굽과 뒷굽이 나뉜 구두 자국이에요. 운동화도, 덧신도 아니죠.",
               "audio": {
                 "f": "themes/museum_crown/audio/f/p1_shoe_print.mp3",
@@ -3511,10 +3511,10 @@
               "key": "gem",
               "name": "떨어진 사파이어",
               "icon": "💎",
-              "x": 42.2,
-              "y": 78.3,
-              "r": 3.4,
-              "hint": "진열대 앞 바닥을 살펴보세요.",
+              "x": 31.5,
+              "y": 85.0,
+              "r": 2.6,
+              "hint": "진열대 왼쪽 바닥을 살펴보세요.",
               "line": "왕관에서 떨어진 사파이어 한 알이에요. 누가 급히 옮기다 흘렸겠죠.",
               "audio": {
                 "f": "themes/museum_crown/audio/f/p1_gem.mp3",
@@ -3538,7 +3538,7 @@
         {
           "id": "museum_crown_p2",
           "title": "두 번째 현장 · 복원실",
-          "image": "themes/museum_crown/p2.png",
+          "image": "themes/museum_crown/p2.jpg",
           "aspect": [
             1280,
             853
@@ -3559,9 +3559,9 @@
               "key": "work_log",
               "name": "복원 일지",
               "icon": "📖",
-              "x": 35.3,
-              "y": 57.9,
-              "r": 5.4,
+              "x": 34.4,
+              "y": 72.6,
+              "r": 7.0,
               "hint": "작업대 위에 펼쳐진 수첩을 보세요.",
               "line": "22시 5분부터 22시 30분까지 받침을 닦았다고 적혀 있어요.",
               "audio": {
@@ -3577,9 +3577,9 @@
               "key": "slippers",
               "name": "복원실 덧신",
               "icon": "🥿",
-              "x": 81.7,
-              "y": 70.3,
-              "r": 4.6,
+              "x": 85.0,
+              "y": 74.8,
+              "r": 5.9,
               "hint": "오른쪽 낮은 의자 위를 보세요.",
               "line": "복원가는 전시장에 갈 때 꼭 이 덧신을 신어요. 구두 자국과는 달라요.",
               "audio": {
@@ -3595,9 +3595,9 @@
               "key": "door_log",
               "name": "복원실 출입 기록",
               "icon": "🗝️",
-              "x": 88.1,
-              "y": 41.0,
-              "r": 3.6,
+              "x": 96.5,
+              "y": 42.4,
+              "r": 3.0,
               "hint": "복원실 문 옆 단말기를 보세요.",
               "line": "22시 4분에 잠기고 22시 31분에 열렸어요. 그동안 문은 잠겨 있었어요.",
               "audio": {
@@ -3622,7 +3622,7 @@
         {
           "id": "museum_crown_p3",
           "title": "마지막 현장 · 경비실",
-          "image": "themes/museum_crown/p3.png",
+          "image": "themes/museum_crown/p3.jpg",
           "aspect": [
             1280,
             853
@@ -3643,9 +3643,9 @@
               "key": "cctv",
               "name": "경비실 CCTV 화면",
               "icon": "📺",
-              "x": 16.2,
-              "y": 37.9,
-              "r": 5.0,
+              "x": 12.6,
+              "y": 46.2,
+              "r": 6.4,
               "hint": "왼쪽 아래 모니터를 보세요.",
               "line": "22시 14분, 경비원이 경비실에 앉아 있는 모습이 찍혀 있어요.",
               "audio": {
@@ -3661,9 +3661,9 @@
               "key": "call_log",
               "name": "통화 기록지",
               "icon": "☎️",
-              "x": 84.2,
-              "y": 55.1,
-              "r": 3.6,
+              "x": 82.6,
+              "y": 62.3,
+              "r": 3.4,
               "hint": "관장실 책상, 전화 옆 종이를 보세요.",
               "line": "관장실 전화는 21시 58분에 끊겼고, 그 뒤로 통화가 없어요.",
               "audio": {
@@ -3679,10 +3679,10 @@
               "key": "entry_log",
               "name": "전시장 A 출입 기록",
               "icon": "🗂️",
-              "x": 37.0,
-              "y": 57.7,
-              "r": 4.8,
-              "hint": "경비실 책상 위 출력물을 보세요.",
+              "x": 11.6,
+              "y": 75.4,
+              "r": 6.0,
+              "hint": "경비실 책상 위, 펜이 놓인 출력물을 보세요.",
               "line": "22시 7분, 박도현 씨의 카드로 전시장 A 문이 열렸어요.",
               "audio": {
                 "f": "themes/museum_crown/audio/f/p3_entry_log.mp3",
