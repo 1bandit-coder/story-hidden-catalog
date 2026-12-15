@@ -71,6 +71,39 @@ def check_drag_target(v, where, problems):
         problems.append(f"{where}: dragTarget 에 모르는 항목이 있습니다 ({', '.join(extra)})")
 
 
+def check_drag_order(v, where, problems):
+    """드래그 차례(v2.0.1) — 선택 항목. 같은 쪽에서 1부터 차례대로 시작한다.
+
+    앞 차례(dragOrder 가 더 작은 소품)를 끝내기 전에는 이 소품을 찾을 수 없다(앱이 흔들며 안내).
+    없으면 차례 없이 지금처럼 찾는다.
+    """
+    if v is None:
+        return
+    if isinstance(v, bool) or not isinstance(v, int) or not (1 <= v <= 99):
+        problems.append(f"{where}: dragOrder 는 1~99 사이 정수여야 합니다 ({v!r})")
+
+
+def check_timer(p, where, problems):
+    """요리 타이머(v2.0.1) — 쪽의 `timerSeconds`(1~3600초) · `timerLabel`(30자까지).
+
+    둘은 함께 쓴다(초만 있으면 버튼이 `⏱️ 0:30` 으로 뜨고 이름은 비어 있게 된다).
+    없으면 그 쪽에는 타이머 버튼이 없다.
+    """
+    sec = p.get("timerSeconds")
+    label = p.get("timerLabel")
+    if sec is None and label is None:
+        return
+    if sec is None:
+        problems.append(f"{where}: timerLabel 만 있고 timerSeconds 가 없습니다")
+    elif isinstance(sec, bool) or not isinstance(sec, int) or not (1 <= sec <= 3600):
+        problems.append(f"{where}: timerSeconds 는 1~3600 사이 정수(초)여야 합니다 ({sec!r})")
+    if label is not None:
+        if not isinstance(label, str) or not label.strip():
+            problems.append(f"{where}: timerLabel 은 비어 있지 않은 글이어야 합니다")
+        elif len(label) > 30:
+            problems.append(f"{where}: timerLabel 은 30자까지입니다 ({len(label)})")
+
+
 def check_bgm(v, where, problems, notes):
     """작품별 BGM mp3 — 없으면 BGM 없이 읽으므로 '참고'로만 알린다. 형식·파일 존재는 꼭 본다."""
     if v is None or v == "":
@@ -167,10 +200,12 @@ def check(path: pathlib.Path) -> int:
                 problems.append(f"{pw}: story 는 5줄·각 300자까지입니다")
             check_audio(p.get("audio"), pw, problems, notes)
             check_audio(p.get("congratsAudio"), pw + " 축하 인사", problems, notes)
+            check_timer(p, pw, problems)
             items = p.get("items") or []
             if not (1 <= len(items) <= 6):
                 problems.append(f"{pw}: items 는 1~6개여야 합니다 ({len(items)})")
             keys = set()
+            orders = {}
             for ii, it in enumerate(items):
                 iw = f"{pw} 소품{ii + 1}"
                 key = str(it.get("key", ""))
@@ -193,7 +228,15 @@ def check(path: pathlib.Path) -> int:
                 check_audio(it.get("audio"), iw, problems, notes)
                 check_audio(it.get("hintAudio"), iw + " 힌트", problems, notes)
                 check_drag_target(it.get("dragTarget"), iw, problems)
+                check_drag_order(it.get("dragOrder"), iw, problems)
+                if it.get("dragOrder") is not None:
+                    orders.setdefault(it.get("dragOrder"), []).append(key)
+                    if it.get("dragTarget") is None:
+                        notes.append(f"{iw}: dragOrder 는 있는데 dragTarget 이 없습니다 — 순서만 잠근다")
                 total_items += 1
+            for o, ks in sorted(orders.items(), key=lambda kv: (isinstance(kv[0], int), str(kv[0]))):
+                if isinstance(o, int) and len(ks) > 1:
+                    problems.append(f"{pw}: dragOrder {o} 가 둘 이상입니다 ({', '.join(ks)})")
 
         for img in covers:
             f = ROOT / img

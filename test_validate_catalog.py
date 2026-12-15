@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""validate_catalog.py 검사 — v2.0.1 에 더한 `dragOrder` · 쪽 타이머(`timerSeconds`·`timerLabel`).
+
+    cd /workspace/work/story-hidden-catalog && python3 test_validate_catalog.py
+
+① 실제 catalog.json(17편)이 그대로 통과한다.
+② 새 선택 항목이 빠진 옛 카탈로그도 그대로 통과한다(하위 호환 — 15편 영향 없음).
+③ 값이 틀리면 그 자리를 짚어 준다(1 이상의 정수 · 1~3600초 · 30자).
+④ 같은 쪽에 같은 dragOrder 가 둘이면 잡는다.
+"""
+import json
+import pathlib
+import tempfile
+
+import validate_catalog
+
+ROOT = pathlib.Path(__file__).resolve().parent
+OK, BAD = [], []
+
+
+def expect(name, cond, detail=""):
+    (OK if cond else BAD).append(name + ("" if cond else " — " + detail))
+    print(("OK   " if cond else "FAIL ") + name + ("" if cond else " — " + detail))
+
+
+def run(data) -> int:
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False)
+        path = pathlib.Path(f.name)
+    try:
+        return validate_catalog.check(path)
+    finally:
+        path.unlink()
+
+
+def problems_of(data):
+    """check() 의 출력을 모아 본다(문제 개수 대신 문구로 확인)."""
+    import io
+    import contextlib
+
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        code = run(data)
+    return code, buf.getvalue()
+
+
+def base_catalog() -> dict:
+    """실제 카탈로그를 그대로 쓰되, 그림·음원 파일 확인은 통과하도록 1편만 남긴다."""
+    data = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
+    return data
+
+
+def main() -> int:
+    real = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
+
+    # ① 정상 17편
+    expect("실제 catalog.json 17편이 통과한다", run(real) == 0)
+
+    # ② 옛 카탈로그(새 항목 없음)도 그대로 통과한다 — chili_shrimp 만 새 항목을 뺀다.
+    old = json.loads(json.dumps(real))
+    for t in old["themes"]:
+        for p in t["pages"]:
+            p.pop("timerSeconds", None)
+            p.pop("timerLabel", None)
+            for it in p["items"]:
+                it.pop("dragOrder", None)
+    expect("dragOrder·타이머가 없는 옛 카탈로그도 통과한다", run(old) == 0)
+
+    # ③ 값이 틀린 경우 — 그 자리를 짚는다
+    def broken(mutate):
+        d = json.loads(json.dumps(real))
+        t = next(x for x in d["themes"] if x["id"] == "chili_shrimp")
+        mutate(t["pages"][1])
+        return problems_of(d)
+
+    code, out = broken(lambda p: p["items"][2].__setitem__("dragOrder", 0))
+    expect("dragOrder 0 은 1 이상 정수가 아니라고 짚는다", code == 1 and "dragOrder" in out, out[-200:])
+
+    code, out = broken(lambda p: p["items"][2].__setitem__("dragOrder", "1"))
+    expect("dragOrder 문자열은 거부한다", code == 1 and "dragOrder" in out, out[-200:])
+
+    code, out = broken(lambda p: p["items"][2].__setitem__("dragOrder", 2))
+    expect("같은 쪽 dragOrder 중복을 잡는다", code == 1 and "dragOrder 2" in out, out[-200:])
+
+    code, out = broken(lambda p: p.__setitem__("timerSeconds", 0))
+    expect("timerSeconds 0 은 1~3600초가 아니라고 짚는다", code == 1 and "timerSeconds" in out, out[-200:])
+
+    code, out = broken(lambda p: p.__setitem__("timerSeconds", 4000))
+    expect("timerSeconds 4000 은 너무 길다고 짚는다", code == 1 and "timerSeconds" in out, out[-200:])
+
+    code, out = broken(lambda p: p.__setitem__("timerSeconds", 30.5))
+    expect("timerSeconds 소수는 정수가 아니라고 짚는다", code == 1 and "timerSeconds" in out, out[-200:])
+
+    code, out = broken(lambda p: p.__setitem__("timerLabel", ""))
+    expect("빈 timerLabel 을 거부한다", code == 1 and "timerLabel" in out, out[-200:])
+
+    code, out = broken(lambda p: p.__setitem__("timerLabel", "가" * 31))
+    expect("31자 timerLabel 은 30자까지라고 짚는다", code == 1 and "timerLabel" in out, out[-200:])
+
+    code, out = broken(lambda p: p.pop("timerSeconds"))
+    expect("timerLabel 만 있으면 timerSeconds 를 요구한다", code == 1 and "timerSeconds" in out, out[-200:])
+
+    # ④ 고친 뒤의 실제 값 — 2쪽 30초 · 고추기름 1 · 쪽파와 통깨 2
+    t = next(x for x in real["themes"] if x["id"] == "chili_shrimp")
+    p2 = t["pages"][1]
+    expect("《원팬 칠리새우》2쪽은 30초 타이머", p2.get("timerSeconds") == 30 and p2.get("timerLabel") == "소스 30초 볶기",
+           repr((p2.get("timerSeconds"), p2.get("timerLabel"))))
+    orders = {it["key"]: it.get("dragOrder") for it in p2["items"] if it.get("dragOrder")}
+    expect("2쪽 드래그 차례 — 고추기름 1 · 쪽파와 통깨 2", orders == {"chili_oil": 1, "garnish_plate": 2}, repr(orders))
+    expect("《원팬 칠리새우》는 아직 preview(관리자만) 이다", t.get("preview") is True)
+
+    print("\n통과 %d · 실패 %d" % (len(OK), len(BAD)))
+    return 0 if not BAD else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
