@@ -110,6 +110,14 @@ def check(path: pathlib.Path) -> int:
         check_audio(t.get("introAudio"), where + " 소개", problems, notes)
         check_audio(t.get("endingAudio"), where + " 엔딩", problems, notes)
 
+        # 🔍 CSI 해설(lead)·용의자 오답(wrong) 성우 음원 — v1.0.15.
+        case = t.get("case") or {}
+        if isinstance(case, dict) and case.get("suspects"):
+            check_audio(case.get("leadAudio"), where + " 사건 해설", problems, notes)
+            for s in case.get("suspects") or []:
+                if isinstance(s, dict):
+                    check_audio(s.get("wrongAudio"), where + " 용의자 %s 오답" % s.get("id", "?"), problems, notes)
+
         pages = t.get("pages") or []
         if not (1 <= len(pages) <= 8):
             problems.append(f"{where}: pages 는 1~8쪽이어야 합니다 ({len(pages)})")

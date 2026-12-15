@@ -63,6 +63,29 @@ def jobs(catalog, theme_filter=None, voice_filter=None):
                 out.append((v, os.path.join(ROOT, base, "intro.mp3"), intro))
             if ending:
                 out.append((v, os.path.join(ROOT, base, "ending.mp3"), ending))
+        # 🔍 CSI 해설(lead)·용의자별 오답(wrong) 음원 — v1.0.15.
+        #    없으면 앱이 시스템 TTS(기계음) 로 읽거나, 남성 성우 모드에서는 그냥 건너뛴다.
+        case = theme.get("case") or {}
+        suspects = [s for s in (case.get("suspects") or []) if isinstance(s, dict)]
+        if suspects:
+            culprit = next((s for s in suspects if s.get("id") == case.get("culprit")), None) \
+                or next((s for s in suspects if s.get("right")), None)
+            lead = (case.get("lead") or "").strip()
+            if lead and culprit:
+                text = "%s 님이 범인이에요. %s" % (culprit.get("name", ""), lead)
+                for v in VOICES:
+                    if voice_filter and v != voice_filter:
+                        continue
+                    out.append((v, os.path.join(ROOT, rel("themes", tid, "audio", v), "case_lead.mp3"), text))
+            for s in suspects:
+                wrong = (s.get("wrong") or "").strip()
+                sid = str(s.get("id") or "")
+                if not wrong or not sid:
+                    continue
+                for v in VOICES:
+                    if voice_filter and v != voice_filter:
+                        continue
+                    out.append((v, os.path.join(ROOT, rel("themes", tid, "audio", v), "case_wrong_%s.mp3" % sid), wrong))
         for pi, page in enumerate(theme["pages"], 1):
             story = " ".join(page.get("story") or []).strip()
             congrats = (page.get("congrats") or "").strip()
@@ -171,6 +194,19 @@ def write_catalog(catalog):
                     item["hintAudio"] = {
                         v: audio(tid, v, "p%d_%s_hint.mp3" % (pi, item["key"])) for v in VOICES
                     }
+        # 🔍 CSI 해설·용의자 오답 음원 (v1.0.15)
+        case = theme.get("case") or {}
+        suspects = [s for s in (case.get("suspects") or []) if isinstance(s, dict)]
+        if suspects:
+            culprit = next((s for s in suspects if s.get("id") == case.get("culprit")), None) \
+                or next((s for s in suspects if s.get("right")), None)
+            lead = (case.get("lead") or "").strip()
+            if lead and culprit:
+                case["leadAudio"] = {v: audio(tid, v, "case_lead.mp3") for v in VOICES}
+            for s in suspects:
+                sid = str(s.get("id") or "")
+                if sid and (s.get("wrong") or "").strip():
+                    s["wrongAudio"] = {v: audio(tid, v, "case_wrong_%s.mp3" % sid) for v in VOICES}
     with open(CATALOG, "w", encoding="utf-8") as f:
         json.dump(catalog, f, ensure_ascii=False, indent=2)
         f.write("\n")

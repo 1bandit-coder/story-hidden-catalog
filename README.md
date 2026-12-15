@@ -105,6 +105,8 @@ README.md
 | `themes[].introAudio` | 아니오 | `{ "f": …, "m": … }` — 책 소개(`intro` 전체) mp3. 없으면 앱 TTS(여성 모드만). |
 | `themes[].endingAudio` | 아니오 | `{ "f": …, "m": … }` — 엔딩(`ending`) mp3. |
 | `items[].hintAudio` | 아니오 | `{ "f": …, "m": … }` — 힌트 멘트 mp3. 파일 이름은 `p<쪽번호>_<key>_hint.mp3`. |
+| `case.leadAudio` | 아니오 | `{ "f": …, "m": … }` — 사건 해설(`culprit.name + " 님이 범인이에요. " + lead`) mp3. 없으면 앱 TTS(여성 모드만). 파일 이름은 `case_lead.mp3`. |
+| `case.suspects[].wrongAudio` | 아니오 | `{ "f": …, "m": … }` — 그 용의자를 골랐는데 틀렸을 때 읽는 `wrong` 멘트 mp3. 없으면 앱 기본 멘트(`csi_wrong.mp3`). 파일 이름은 `case_wrong_<용의자 id>.mp3`. |
 
 ### 앱이 하는 일
 
@@ -159,9 +161,12 @@ python3 make_audio.py --write-catalog # catalog.json 의 audio 필드를 규칙�
   "case": {                          // mode:"csi" 일 때만
     "suspects": [ { "id": "dohyun", "name": "박도현", "role": "전시 기획자 · 46",
                     "av": "data:image/svg+xml,…",   // 초상 그림(선택)
-                    "alibi": "용의자의 말", "wrong": "틀렸을 때 보여 줄 힌트", "right": true } ],
+                    "alibi": "용의자의 말", "wrong": "틀렸을 때 보여 줄 힌트",
+                    "wrongAudio": { "f": "themes/x/audio/f/case_wrong_a.mp3", "m": "themes/x/audio/m/case_wrong_a.mp3" },
+                    "right": true } ],
     "culprit": "dohyun", "proof": ["case_lock", "shoe_print"],
-    "lead": "한 줄 요약", "steps": ["단서를 잇는 해설 1", "…"], "last": "마지막 문장"
+    "lead": "한 줄 요약", "leadAudio": { "f": "themes/x/audio/f/case_lead.mp3", "m": "themes/x/audio/m/case_lead.mp3" },
+    "steps": ["단서를 잇는 해설 1", "…"], "last": "마지막 문장"
   },
   "pages": [{ "items": [{ "key": "case_lock", "name": "열린 진열장 자물쇠", "icon": "🔓",
                            "x": 50.0, "y": 54.2, "r": 4.2, "hint": "…", "line": "단서 한 줄" }] }]

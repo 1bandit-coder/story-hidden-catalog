@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-15T11:40:00+09:00",
+  "updatedAt": "2026-12-15T12:58:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -3414,7 +3414,11 @@
             "role": "야간 경비원 · 34",
             "av": "https://raw.githubusercontent.com/1bandit-coder/story-hidden-catalog/main/themes/museum_crown/suspect_jiwoo.jpg",
             "alibi": "22시부터 22시 20분까지 경비실에서 화면을 지켰어요. 22시 14분 화면에 제가 앉아 있는 것도 찍혀 있을걸요.",
-            "wrong": "한지우 씨는 22시 14분 화면에 그대로 앉아 있었어요. 그는 운동화를 신었고, 진열장 열쇠도 가지고 있지 않아요."
+            "wrong": "한지우 씨는 22시 14분 화면에 그대로 앉아 있었어요. 그는 운동화를 신었고, 진열장 열쇠도 가지고 있지 않아요.",
+            "wrongAudio": {
+              "f": "themes/museum_crown/audio/f/case_wrong_jiwoo.mp3",
+              "m": "themes/museum_crown/audio/m/case_wrong_jiwoo.mp3"
+            }
           },
           {
             "id": "sera",
@@ -3422,7 +3426,11 @@
             "role": "복원가 · 41",
             "av": "https://raw.githubusercontent.com/1bandit-coder/story-hidden-catalog/main/themes/museum_crown/suspect_sera.jpg",
             "alibi": "22시 4분에 복원실 문을 잠그고 22시 30분까지 왕관 받침을 닦았어요. 카드 기록에 남아 있을 거예요.",
-            "wrong": "복원실 카드 기록은 22시 4분 잠금, 22시 31분 해제예요. 그동안 윤세라 씨는 방 안에 있었고, 전시장에서는 덧신만 신어요."
+            "wrong": "복원실 카드 기록은 22시 4분 잠금, 22시 31분 해제예요. 그동안 윤세라 씨는 방 안에 있었고, 전시장에서는 덧신만 신어요.",
+            "wrongAudio": {
+              "f": "themes/museum_crown/audio/f/case_wrong_sera.mp3",
+              "m": "themes/museum_crown/audio/m/case_wrong_sera.mp3"
+            }
           },
           {
             "id": "dohyun",
@@ -3448,7 +3456,11 @@
           "박도현 씨는 22시부터 22시 20분까지 통화했다고 했지만, 관장실 전화는 21시 58분에 끊겼어요.",
           "경비원은 22시 14분 화면에 찍혀 있었고, 복원가는 22시 31분까지 잠긴 복원실에 있었어요. 남은 사람은 한 명뿐이죠."
         ],
-        "last": "열쇠도, 카드도, 끊긴 전화도 모두 박도현 씨를 가리켜요. 사건 해결!"
+        "last": "열쇠도, 카드도, 끊긴 전화도 모두 박도현 씨를 가리켜요. 사건 해결!",
+        "leadAudio": {
+          "f": "themes/museum_crown/audio/f/case_lead.mp3",
+          "m": "themes/museum_crown/audio/m/case_lead.mp3"
+        }
       },
       "pages": [
         {
