@@ -4002,7 +4002,15 @@
               "y": 80.9,
               "r": 8.0,
               "hint": "광장 왼쪽 분수대에 기대어 세워 둔 나무 기타를 찾아보세요.",
-              "line": "광장의 기타 소리에 먼저 마음이 갔네요. 사람과 소리 속에서 기운을 얻는 E, 외향 쪽이에요."
+              "line": "광장의 기타 소리에 먼저 마음이 갔네요. 사람과 소리 속에서 기운을 얻는 E, 외향 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_four/audio/f/p1_guitar.mp3",
+                "m": "themes/mbti_four/audio/m/p1_guitar.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_four/audio/f/p1_guitar_hint.mp3",
+                "m": "themes/mbti_four/audio/m/p1_guitar_hint.mp3"
+              }
             },
             {
               "key": "balloons",
@@ -4013,7 +4021,15 @@
               "y": 32.1,
               "r": 9.0,
               "hint": "오른쪽 가로등에 묶인 알록달록한 풍선을 찾아보세요.",
-              "line": "사람들을 부르는 풍선이 먼저 눈에 들어왔네요. 왁자한 자리가 즐거운 E, 외향 쪽이에요."
+              "line": "사람들을 부르는 풍선이 먼저 눈에 들어왔네요. 왁자한 자리가 즐거운 E, 외향 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_four/audio/f/p1_balloons.mp3",
+                "m": "themes/mbti_four/audio/m/p1_balloons.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_four/audio/f/p1_balloons_hint.mp3",
+                "m": "themes/mbti_four/audio/m/p1_balloons_hint.mp3"
+              }
             },
             {
               "key": "book",
@@ -4024,7 +4040,15 @@
               "y": 68.3,
               "r": 7.5,
               "hint": "유리창 안쪽 창가 자리에 놓인 두꺼운 책을 찾아보세요.",
-              "line": "창가에 펼쳐 둔 책이 먼저 손에 잡혔네요. 혼자만의 고요가 편한 I, 내향 쪽이에요."
+              "line": "창가에 펼쳐 둔 책이 먼저 손에 잡혔네요. 혼자만의 고요가 편한 I, 내향 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_four/audio/f/p1_book.mp3",
+                "m": "themes/mbti_four/audio/m/p1_book.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_four/audio/f/p1_book_hint.mp3",
+                "m": "themes/mbti_four/audio/m/p1_book_hint.mp3"
+              }
             },
             {
               "key": "headphones",
@@ -4035,11 +4059,27 @@
               "y": 76.7,
               "r": 5.5,
               "hint": "창가 자리 팔걸이에 걸쳐진 헤드폰을 찾아보세요.",
-              "line": "헤드폰이 먼저 눈에 들어왔네요. 바깥 소리를 잠시 접어 두는 I, 내향 쪽이에요."
+              "line": "헤드폰이 먼저 눈에 들어왔네요. 바깥 소리를 잠시 접어 두는 I, 내향 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_four/audio/f/p1_headphones.mp3",
+                "m": "themes/mbti_four/audio/m/p1_headphones.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_four/audio/f/p1_headphones_hint.mp3",
+                "m": "themes/mbti_four/audio/m/p1_headphones_hint.mp3"
+              }
             }
           ],
           "mode": "mbti",
-          "pick": true
+          "pick": true,
+          "audio": {
+            "f": "themes/mbti_four/audio/f/p1.mp3",
+            "m": "themes/mbti_four/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/mbti_four/audio/f/p1_congrats.mp3",
+            "m": "themes/mbti_four/audio/m/p1_congrats.mp3"
+          }
         },
         {
           "id": "mbti_four_p2",
@@ -4070,7 +4110,15 @@
               "y": 80.8,
               "r": 9.0,
               "hint": "바닥 왼쪽, 뚜껑이 열린 빨간 공구 상자를 찾아보세요.",
-              "line": "공구 상자에 먼저 손이 갔네요. 지금 손에 잡히는 것부터 보는 S, 감각 쪽이에요."
+              "line": "공구 상자에 먼저 손이 갔네요. 지금 손에 잡히는 것부터 보는 S, 감각 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_four/audio/f/p2_toolbox.mp3",
+                "m": "themes/mbti_four/audio/m/p2_toolbox.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_four/audio/f/p2_toolbox_hint.mp3",
+                "m": "themes/mbti_four/audio/m/p2_toolbox_hint.mp3"
+              }
             },
             {
               "key": "globe",
@@ -4081,7 +4129,15 @@
               "y": 51.9,
               "r": 8.0,
               "hint": "책상 옆에 놓인 커다란 지구의를 찾아보세요.",
-              "line": "지구의가 먼저 눈에 들어왔네요. 실제로 있는 것을 확인하는 S, 감각 쪽이에요."
+              "line": "지구의가 먼저 눈에 들어왔네요. 실제로 있는 것을 확인하는 S, 감각 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_four/audio/f/p2_globe.mp3",
+                "m": "themes/mbti_four/audio/m/p2_globe.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_four/audio/f/p2_globe_hint.mp3",
+                "m": "themes/mbti_four/audio/m/p2_globe_hint.mp3"
+              }
             },
             {
               "key": "telescope",
@@ -4092,7 +4148,15 @@
               "y": 41.4,
               "r": 9.0,
               "hint": "둥근 창가에 세워 둔 놋쇠 망원경을 찾아보세요.",
-              "line": "망원경에 먼저 눈이 갔네요. 저 너머를 상상하는 N, 직관 쪽이에요."
+              "line": "망원경에 먼저 눈이 갔네요. 저 너머를 상상하는 N, 직관 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_four/audio/f/p2_telescope.mp3",
+                "m": "themes/mbti_four/audio/m/p2_telescope.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_four/audio/f/p2_telescope_hint.mp3",
+                "m": "themes/mbti_four/audio/m/p2_telescope_hint.mp3"
+              }
             },
             {
               "key": "starchart",
@@ -4103,11 +4167,27 @@
               "y": 18.0,
               "r": 10.0,
               "hint": "책상 위쪽 벽에 걸린 커다란 별자리 그림을 찾아보세요.",
-              "line": "별자리 지도가 먼저 보였네요. 이야기와 의미를 먼저 보는 N, 직관 쪽이에요."
+              "line": "별자리 지도가 먼저 보였네요. 이야기와 의미를 먼저 보는 N, 직관 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_four/audio/f/p2_starchart.mp3",
+                "m": "themes/mbti_four/audio/m/p2_starchart.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_four/audio/f/p2_starchart_hint.mp3",
+                "m": "themes/mbti_four/audio/m/p2_starchart_hint.mp3"
+              }
             }
           ],
           "mode": "mbti",
-          "pick": true
+          "pick": true,
+          "audio": {
+            "f": "themes/mbti_four/audio/f/p2.mp3",
+            "m": "themes/mbti_four/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/mbti_four/audio/f/p2_congrats.mp3",
+            "m": "themes/mbti_four/audio/m/p2_congrats.mp3"
+          }
         },
         {
           "id": "mbti_four_p3",
@@ -4138,7 +4218,15 @@
               "y": 54.7,
               "r": 9.0,
               "hint": "책상 왼쪽에 놓인 체스판을 찾아보세요.",
-              "line": "체스판이 먼저 눈에 들어왔네요. 수를 따져 보는 T, 사고 쪽이에요."
+              "line": "체스판이 먼저 눈에 들어왔네요. 수를 따져 보는 T, 사고 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_four/audio/f/p3_chess.mp3",
+                "m": "themes/mbti_four/audio/m/p3_chess.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_four/audio/f/p3_chess_hint.mp3",
+                "m": "themes/mbti_four/audio/m/p3_chess_hint.mp3"
+              }
             },
             {
               "key": "scale",
@@ -4149,7 +4237,15 @@
               "y": 47.5,
               "r": 7.0,
               "hint": "체스판 옆, 두 접시가 달린 놋쇠 저울을 찾아보세요.",
-              "line": "저울이 먼저 보였네요. 저울질해 판단하는 T, 사고 쪽이에요."
+              "line": "저울이 먼저 보였네요. 저울질해 판단하는 T, 사고 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_four/audio/f/p3_scale.mp3",
+                "m": "themes/mbti_four/audio/m/p3_scale.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_four/audio/f/p3_scale_hint.mp3",
+                "m": "themes/mbti_four/audio/m/p3_scale_hint.mp3"
+              }
             },
             {
               "key": "cat",
@@ -4160,7 +4256,15 @@
               "y": 62.0,
               "r": 7.5,
               "hint": "오른쪽 가죽 소파 위, 웅크리고 잠든 고양이를 찾아보세요.",
-              "line": "잠든 고양이가 먼저 눈에 밟혔네요. 마음이 먼저 가는 F, 감정 쪽이에요."
+              "line": "잠든 고양이가 먼저 눈에 밟혔네요. 마음이 먼저 가는 F, 감정 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_four/audio/f/p3_cat.mp3",
+                "m": "themes/mbti_four/audio/m/p3_cat.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_four/audio/f/p3_cat_hint.mp3",
+                "m": "themes/mbti_four/audio/m/p3_cat_hint.mp3"
+              }
             },
             {
               "key": "tea",
@@ -4171,11 +4275,27 @@
               "y": 79.9,
               "r": 6.0,
               "hint": "오른쪽 작은 탁자 위, 김이 오르는 찻잔을 찾아보세요.",
-              "line": "따뜻한 찻잔이 먼저 손에 닿네요. 누군가를 챙기는 마음의 F, 감정 쪽이에요."
+              "line": "따뜻한 찻잔이 먼저 손에 닿네요. 누군가를 챙기는 마음의 F, 감정 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_four/audio/f/p3_tea.mp3",
+                "m": "themes/mbti_four/audio/m/p3_tea.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_four/audio/f/p3_tea_hint.mp3",
+                "m": "themes/mbti_four/audio/m/p3_tea_hint.mp3"
+              }
             }
           ],
           "mode": "mbti",
-          "pick": true
+          "pick": true,
+          "audio": {
+            "f": "themes/mbti_four/audio/f/p3.mp3",
+            "m": "themes/mbti_four/audio/m/p3.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/mbti_four/audio/f/p3_congrats.mp3",
+            "m": "themes/mbti_four/audio/m/p3_congrats.mp3"
+          }
         },
         {
           "id": "mbti_four_p4",
@@ -4206,7 +4326,15 @@
               "y": 76.7,
               "r": 14.5,
               "hint": "현관 왼쪽, 반듯하게 세워 둔 여행 가방을 찾아보세요.",
-              "line": "반듯하게 싼 여행 가방이 먼저 보였네요. 미리 준비하는 J, 판단 쪽이에요."
+              "line": "반듯하게 싼 여행 가방이 먼저 보였네요. 미리 준비하는 J, 판단 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_four/audio/f/p4_suitcase.mp3",
+                "m": "themes/mbti_four/audio/m/p4_suitcase.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_four/audio/f/p4_suitcase_hint.mp3",
+                "m": "themes/mbti_four/audio/m/p4_suitcase_hint.mp3"
+              }
             },
             {
               "key": "checklist",
@@ -4217,7 +4345,15 @@
               "y": 41.0,
               "r": 7.0,
               "hint": "가방 옆 장 위에 펼쳐 둔 수첩과 연필을 찾아보세요.",
-              "line": "체크 표시가 가득한 수첩이 먼저 눈에 들어왔네요. 하나씩 확인하는 J, 판단 쪽이에요."
+              "line": "체크 표시가 가득한 수첩이 먼저 눈에 들어왔네요. 하나씩 확인하는 J, 판단 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_four/audio/f/p4_checklist.mp3",
+                "m": "themes/mbti_four/audio/m/p4_checklist.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_four/audio/f/p4_checklist_hint.mp3",
+                "m": "themes/mbti_four/audio/m/p4_checklist_hint.mp3"
+              }
             },
             {
               "key": "map",
@@ -4228,7 +4364,15 @@
               "y": 51.0,
               "r": 8.0,
               "hint": "가운데 신발 벤치 위, 크게 펼친 종이 지도를 찾아보세요.",
-              "line": "펼친 지도가 먼저 눈에 들어왔네요. 가는 대로 길을 찾는 P, 인식 쪽이에요."
+              "line": "펼친 지도가 먼저 눈에 들어왔네요. 가는 대로 길을 찾는 P, 인식 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_four/audio/f/p4_map.mp3",
+                "m": "themes/mbti_four/audio/m/p4_map.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_four/audio/f/p4_map_hint.mp3",
+                "m": "themes/mbti_four/audio/m/p4_map_hint.mp3"
+              }
             },
             {
               "key": "backpack",
@@ -4239,14 +4383,38 @@
               "y": 81.5,
               "r": 12.5,
               "hint": "오른쪽 바닥에 옆으로 넘어진 배낭을 찾아보세요.",
-              "line": "활짝 열린 배낭이 먼저 보였네요. 일단 떠나고 보는 P, 인식 쪽이에요."
+              "line": "활짝 열린 배낭이 먼저 보였네요. 일단 떠나고 보는 P, 인식 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_four/audio/f/p4_backpack.mp3",
+                "m": "themes/mbti_four/audio/m/p4_backpack.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_four/audio/f/p4_backpack_hint.mp3",
+                "m": "themes/mbti_four/audio/m/p4_backpack_hint.mp3"
+              }
             }
           ],
           "mode": "mbti",
-          "pick": true
+          "pick": true,
+          "audio": {
+            "f": "themes/mbti_four/audio/f/p4.mp3",
+            "m": "themes/mbti_four/audio/m/p4.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/mbti_four/audio/f/p4_congrats.mp3",
+            "m": "themes/mbti_four/audio/m/p4_congrats.mp3"
+          }
         }
       ],
-      "status": "active"
+      "status": "active",
+      "introAudio": {
+        "f": "themes/mbti_four/audio/f/intro.mp3",
+        "m": "themes/mbti_four/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/mbti_four/audio/f/ending.mp3",
+        "m": "themes/mbti_four/audio/m/ending.mp3"
+      }
     }
   ],
   "shelves": [
