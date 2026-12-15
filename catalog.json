@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-15T10:20:00+09:00",
+  "updatedAt": "2026-12-15T10:43:01+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -3412,7 +3412,7 @@
             "id": "jiwoo",
             "name": "한지우",
             "role": "야간 경비원 · 34",
-            "av": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20200%20200%22%20width%3D%22200%22%20height%3D%22200%22%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20fill%3D%22%23243247%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22104%22%20r%3D%2258%22%20fill%3D%22%23ffffff%22%20opacity%3D%22.05%22%2F%3E%3Cpath%20d%3D%22M24%20200c0-44%2034-70%2076-70s76%2026%2076%2070z%22%20fill%3D%22%232f4460%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22104%22%20r%3D%2246%22%20fill%3D%22%23f0cba8%22%2F%3E%3Cpath%20d%3D%22M40%2084c0-30%2027-50%2060-50s60%2020%2060%2050c0%204-3%206-6%206H46c-3%200-6-2-6-6z%22%20fill%3D%22%23221a14%22%2F%3E%3Cpath%20d%3D%22M30%2088h144c6%200%206%209%200%209H36c-6%200-8-9-6-9z%22%20fill%3D%22%23221a14%22%2F%3E%3Cellipse%20cx%3D%22100%22%20cy%3D%2280%22%20rx%3D%2260%22%20ry%3D%2210%22%20fill%3D%22%23000%22%20opacity%3D%22.18%22%2F%3E%3Cpath%20d%3D%22M84%20118q16%2010%2032%200%22%20stroke%3D%22%23221a14%22%20stroke-opacity%3D%22.55%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2284%22%20cy%3D%22104%22%20r%3D%223.4%22%20fill%3D%22%232b2119%22%2F%3E%3Ccircle%20cx%3D%22116%22%20cy%3D%22104%22%20r%3D%223.4%22%20fill%3D%22%232b2119%22%2F%3E%3Crect%20x%3D%22125%22%20y%3D%22150%22%20width%3D%2226%22%20height%3D%2218%22%20rx%3D%223%22%20fill%3D%22%23e8c069%22%2F%3E%3Cpath%20d%3D%22M131%20159h14%22%20stroke%3D%22%238a6320%22%20stroke-width%3D%222%22%2F%3E%3C%2Fsvg%3E",
+            "av": "https://raw.githubusercontent.com/1bandit-coder/story-hidden-catalog/main/themes/museum_crown/suspect_jiwoo.jpg",
             "alibi": "22시부터 22시 20분까지 경비실에서 화면을 지켰어요. 22시 14분 화면에 제가 앉아 있는 것도 찍혀 있을걸요.",
             "wrong": "한지우 씨는 22시 14분 화면에 그대로 앉아 있었어요. 그는 운동화를 신었고, 진열장 열쇠도 가지고 있지 않아요."
           },
@@ -3420,7 +3420,7 @@
             "id": "sera",
             "name": "윤세라",
             "role": "복원가 · 41",
-            "av": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20200%20200%22%20width%3D%22200%22%20height%3D%22200%22%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20fill%3D%22%233b2f42%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22104%22%20r%3D%2258%22%20fill%3D%22%23ffffff%22%20opacity%3D%22.05%22%2F%3E%3Cpath%20d%3D%22M24%20200c0-44%2034-70%2076-70s76%2026%2076%2070z%22%20fill%3D%22%238e8a7c%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22104%22%20r%3D%2246%22%20fill%3D%22%23f2cfae%22%2F%3E%3Cpath%20d%3D%22M40%20106c0-40%2030-68%2060-68s60%2028%2060%2068c0%207-6%209-11%205-9-24-28-35-49-35s-40%2011-49%2035c-5%204-11%202-11-5z%22%20fill%3D%22%232b2118%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%2232%22%20r%3D%2220%22%20fill%3D%22%232b2118%22%2F%3E%3Cpath%20d%3D%22M84%20118q16%2010%2032%200%22%20stroke%3D%22%232b2118%22%20stroke-opacity%3D%22.55%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2284%22%20cy%3D%22104%22%20r%3D%223.4%22%20fill%3D%22%232b2119%22%2F%3E%3Ccircle%20cx%3D%22116%22%20cy%3D%22104%22%20r%3D%223.4%22%20fill%3D%22%232b2119%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23e6eef7%22%20stroke-width%3D%223%22%20opacity%3D%22.9%22%3E%3Ccircle%20cx%3D%2283%22%20cy%3D%22104%22%20r%3D%2214%22%2F%3E%3Ccircle%20cx%3D%22117%22%20cy%3D%22104%22%20r%3D%2214%22%2F%3E%3Cpath%20d%3D%22M97%20104h6%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
+            "av": "https://raw.githubusercontent.com/1bandit-coder/story-hidden-catalog/main/themes/museum_crown/suspect_sera.jpg",
             "alibi": "22시 4분에 복원실 문을 잠그고 22시 30분까지 왕관 받침을 닦았어요. 카드 기록에 남아 있을 거예요.",
             "wrong": "복원실 카드 기록은 22시 4분 잠금, 22시 31분 해제예요. 그동안 윤세라 씨는 방 안에 있었고, 전시장에서는 덧신만 신어요."
           },
@@ -3429,7 +3429,7 @@
             "name": "박도현",
             "role": "전시 기획자 · 46",
             "right": true,
-            "av": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20200%20200%22%20width%3D%22200%22%20height%3D%22200%22%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20fill%3D%22%232c3546%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22104%22%20r%3D%2258%22%20fill%3D%22%23ffffff%22%20opacity%3D%22.05%22%2F%3E%3Cpath%20d%3D%22M24%20200c0-44%2034-70%2076-70s76%2026%2076%2070z%22%20fill%3D%22%233a3b4a%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22104%22%20r%3D%2246%22%20fill%3D%22%23e8c3a0%22%2F%3E%3Cpath%20d%3D%22M44%20110c0-42%2026-68%2056-68s56%2026%2056%2068c0%209-6%209-10%202-8-25-26-36-46-36s-38%2011-46%2036c-4%207-10%207-10-2z%22%20fill%3D%22%231c1712%22%2F%3E%3Cpath%20d%3D%22M84%20118q16%2010%2032%200%22%20stroke%3D%22%231c1712%22%20stroke-opacity%3D%22.55%22%20stroke-width%3D%222.5%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2284%22%20cy%3D%22104%22%20r%3D%223.4%22%20fill%3D%22%232b2119%22%2F%3E%3Ccircle%20cx%3D%22116%22%20cy%3D%22104%22%20r%3D%223.4%22%20fill%3D%22%232b2119%22%2F%3E%3Cpath%20d%3D%22M100%20150l-7%2012%207%2026%207-26z%22%20fill%3D%22%23b23b4a%22%2F%3E%3Cpath%20d%3D%22M86%20148h28l-14%2012z%22%20fill%3D%22%23d8dde4%22%2F%3E%3C%2Fsvg%3E",
+            "av": "https://raw.githubusercontent.com/1bandit-coder/story-hidden-catalog/main/themes/museum_crown/suspect_dohyun.jpg",
             "alibi": "22시부터 22시 20분까지 관장실에서 통화했어요. 전화 기록을 확인해 보시죠."
           }
         ],
