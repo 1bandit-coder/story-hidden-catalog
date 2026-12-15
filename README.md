@@ -142,6 +142,33 @@ python3 make_audio.py --write-catalog # catalog.json 의 audio 필드를 규칙�
 - 이미 있는 파일은 건너뜁니다(`--force` 로 다시 만듦). `--concurrency 6` 으로 여러 개를 동시에 만듭니다.
 - **v1.0.7부터 남성 성우를 고르면 시스템 TTS(여성 음성)로 넘어가지 않습니다.** 음원이 없는 멘트는 그냥 조용히 지나가므로, 안내 멘트까지 모두 mp3 로 채워 두세요(공통 안내는 앱 `assets/voice/` 에 내장).
 
+## 🔍 매칭 에피소드 (추리 · 성향 · 짝 · 순서)
+
+`catalog.json` 에는 그림책 말고 **놀이형 에피소드**도 담을 수 있다(앱 v1.0.12부터).
+모드는 테마나 쪽에 `"mode"` 로 적고, 값은 `csi`(추리) · `psy`(성향) · `pair`(짝) · `order`(순서) 넷이다.
+
+```jsonc
+{
+  "id": "museum_crown",
+  "mode": "csi",
+  "category": "🔍 CSI 추리",       // 책장 위 장르 탭 이름(shelf 보다 우선)
+  "case": {                          // mode:"csi" 일 때만
+    "suspects": [ { "id": "dohyun", "name": "박도현", "role": "전시 기획자 · 46",
+                    "av": "data:image/svg+xml,…",   // 초상 그림(선택)
+                    "alibi": "용의자의 말", "wrong": "틀렸을 때 보여 줄 힌트", "right": true } ],
+    "culprit": "dohyun", "proof": ["case_lock", "shoe_print"],
+    "lead": "한 줄 요약", "steps": ["단서를 잇는 해설 1", "…"], "last": "마지막 문장"
+  },
+  "pages": [{ "items": [{ "key": "case_lock", "name": "열린 진열장 자물쇠", "icon": "🔓",
+                           "x": 50.0, "y": 54.2, "r": 4.2, "hint": "…", "line": "단서 한 줄" }] }]
+}
+```
+
+- `case.proof` 에 적은 `key` 는 그 책 안 소품 key 와 같아야 사건 해설에 「단서 이름」으로 인용된다.
+- `mode:"pair"` 는 소품에 `pairId`, `mode:"order"` 는 `orderIndex`(1,2,3…)를 준다. `psy` 는 `type`(A/E/P/L).
+- 그림은 **jpg·png·webp 파일**이어야 한다(앱이 기기에 받아 캐시한다). `data:image/svg+xml` 은 네이티브 검증에서 쪽이 버려지므로 쓰지 않는다.
+- ⚠️ **네이티브 쪽 확인 필요**: 앱 v1.0.12 의 `ThemeCatalog.kt` 는 `mode`·`category`·`case`·`icon`·`pairId`·`orderIndex` 를 아직 읽지 않아, 그 빌드에서는 서버에서 온 놀이형 에피소드가 **보통 그림책으로 보인다**(HTML 엔진만 지원). 이 필드들을 WebView 로 넘겨 주는 앱 업데이트가 있어야 카탈로그만으로 놀이형이 동작한다.
+
 ## 새 이야기 올리기 (하루 1편)
 
 1. 그림을 1280×853(3:2) JPEG 로 만들어 `themes/<새 테마 id>/p1.jpg`, `p2.jpg` … 에 넣습니다.
