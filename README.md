@@ -145,7 +145,11 @@ python3 make_audio.py --write-catalog # catalog.json 의 audio 필드를 규칙�
 ## 🔍 매칭 에피소드 (추리 · 성향 · 짝 · 순서)
 
 `catalog.json` 에는 그림책 말고 **놀이형 에피소드**도 담을 수 있다(앱 v1.0.12부터).
-모드는 테마나 쪽에 `"mode"` 로 적고, 값은 `csi`(추리) · `psy`(성향) · `pair`(짝) · `order`(순서) 넷이다.
+모드는 테마나 쪽에 `"mode"` 로 적고, 값은 `csi`(추리) · `psy`(성향 4가지) · `mbti`(성향 16유형) · `pair`(짝) · `order`(순서) 다섯이다.
+
+> **앱 v1.0.14부터 앱 안에는 책이 하나도 없다.** 앱은 엔진(플레이어)일 뿐이고, 책장은 이 `catalog.json` 이 채운다.
+> 한 번 받은 책은 기기에 저장되어 인터넷이 없어도 열린다. 공개 전 책은 `"preview": true` 로 두면
+> **스찾 관리자**(관리자 모드가 켜진 기기)에서만 책장에 꽂힌다.
 
 ```jsonc
 {
@@ -166,8 +170,16 @@ python3 make_audio.py --write-catalog # catalog.json 의 audio 필드를 규칙�
 
 - `case.proof` 에 적은 `key` 는 그 책 안 소품 key 와 같아야 사건 해설에 「단서 이름」으로 인용된다.
 - `mode:"pair"` 는 소품에 `pairId`, `mode:"order"` 는 `orderIndex`(1,2,3…)를 준다. `psy` 는 `type`(A/E/P/L).
+- `mode:"mbti"` 는 소품에 `trait` — `E`/`I` · `S`/`N` · `T`/`F` · `J`/`P` 중 한 글자를 준다.
+  쪽마다 `pick: true`(하나만 고르기)로 두고, **장면 4개**를 E/I · S/N · T/F · J/P 순서로 놓으면
+  네 글자가 모여 16유형 카드가 그려진다(예: `themes/mbti_four`). 한 축에 두 글자를 2개씩 두면
+  양쪽 다 고를 수 있어 결과가 치우치지 않는다. 유형 문구(별명·세 문장·강점·팁)는 앱 엔진 `MX_MBTI_TYPES` 에 있다.
+- 용의자 초상 `case.suspects[].av` 는 **상대 경로**(`themes/<id>/suspect_a.jpg`)와
+  **이 저장소의 https 주소**(`https://raw.githubusercontent.com/1bandit-coder/story-hidden-catalog/main/…jpg`)를
+  모두 받는다(앱 v1.0.14부터). 다른 사이트 주소는 버려진다.
 - 그림은 **jpg·png·webp 파일**이어야 한다(앱이 기기에 받아 캐시한다). `data:image/svg+xml` 은 네이티브 검증에서 쪽이 버려지므로 쓰지 않는다.
-- ⚠️ **네이티브 쪽 확인 필요**: 앱 v1.0.12 의 `ThemeCatalog.kt` 는 `mode`·`category`·`case`·`icon`·`pairId`·`orderIndex` 를 아직 읽지 않아, 그 빌드에서는 서버에서 온 놀이형 에피소드가 **보통 그림책으로 보인다**(HTML 엔진만 지원). 이 필드들을 WebView 로 넘겨 주는 앱 업데이트가 있어야 카탈로그만으로 놀이형이 동작한다.
+- 앱 v1.0.13부터 `ThemeCatalog.kt` 가 `mode`·`category`·`case`·`icon`·`type`·`trait`·`pairId`·`orderIndex` 를
+  그대로 WebView 에 넘긴다. 그래서 이 카탈로그에만 올리면 앱을 다시 올리지 않아도 놀이형이 동작한다(v1.0.12 이하 앱은 보통 그림책으로 보인다).
 
 ## 새 이야기 올리기 (하루 1편)
 
