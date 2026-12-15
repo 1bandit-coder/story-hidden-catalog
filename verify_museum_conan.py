@@ -90,23 +90,58 @@ def absolutize(cat, base):
     return cat
 
 
-def compose(shots, labels, out_path, cols=2):
-    ims = [Image.open(p).convert("RGB") for p in shots]
-    cell_w = max(i.width for i in ims)
-    cell_h = max(i.height for i in ims) + 46
-    rows = (len(ims) + cols - 1) // cols
-    canvas = Image.new("RGB", (cell_w * cols + 20 * (cols + 1), cell_h * rows + 20 * (rows + 1)), (12, 16, 28))
+def trim_dark(im, margin=10):
+    """가장자리의 단색(어두운) 여백을 잘라 낸다 — 세로로 긴 앱 화면이 칸에 꽉 차게."""
+    g = im.convert("RGB")
+    w, h = g.size
+    bg = g.getpixel((2, 2))
+    px = g.load()
+
+    def row_has(r):
+        for x in range(0, w, 3):
+            c = px[x, r]
+            if abs(c[0] - bg[0]) + abs(c[1] - bg[1]) + abs(c[2] - bg[2]) > 24:
+                return True
+        return False
+
+    def col_has(cidx):
+        for y in range(0, h, 3):
+            c = px[cidx, y]
+            if abs(c[0] - bg[0]) + abs(c[1] - bg[1]) + abs(c[2] - bg[2]) > 24:
+                return True
+        return False
+
+    top = next((r for r in range(h) if row_has(r)), 0)
+    bot = next((r for r in range(h - 1, -1, -1) if row_has(r)), h - 1)
+    left = next((c for c in range(w) if col_has(c)), 0)
+    right = next((c for c in range(w - 1, -1, -1) if col_has(c)), w - 1)
+    box = (max(0, left - margin), max(0, top - margin), min(w, right + 1 + margin), min(h, bot + 1 + margin))
+    return g.crop(box)
+
+
+def compose(shots, labels, out_path, cols=2, cell=(820, 560), trim=False):
+    """각 그림을 같은 칸(기본 820x560)에 비율 유지로 맞춰 붙인다."""
+    cw, ch = cell
+    pad, gap, head = 22, 18, 44
+    rows = (len(labels) + cols - 1) // cols
+    canvas = Image.new("RGB", (cw * cols + pad * 2 + gap * (cols - 1),
+                                (ch + head) * rows + pad * 2 + gap * (rows - 1)), (10, 14, 26))
     d = ImageDraw.Draw(canvas)
     try:
-        font = ImageFont.truetype(FONT, 26)
+        font = ImageFont.truetype(FONT, 27)
     except Exception:
         font = ImageFont.load_default()
-    for k, (im, label) in enumerate(zip(ims, labels)):
+    for k, (src, label) in enumerate(zip(shots, labels)):
+        im = Image.open(src).convert("RGB")
+        if trim:
+            im = trim_dark(im)
+        sc = min(cw / im.width, ch / im.height)
+        im = im.resize((max(1, int(im.width * sc)), max(1, int(im.height * sc))), Image.LANCZOS)
         r, c = divmod(k, cols)
-        x = 20 + c * (cell_w + 20)
-        y = 20 + r * (cell_h + 20)
-        d.text((x + 4, y + 6), label, fill=(255, 224, 150), font=font)
-        canvas.paste(im, (x, y + 42))
+        x = pad + c * (cw + gap)
+        y = pad + r * (ch + head + gap)
+        d.text((x + 2, y + 4), label, fill=(255, 226, 158), font=font)
+        canvas.paste(im, (x + (cw - im.width) // 2, y + head + (ch - im.height) // 2))
     canvas.save(out_path)
     print("preview:", out_path, canvas.size)
     return out_path
@@ -159,7 +194,7 @@ def main():
             executable_path=CHROME,
             args=["--no-sandbox", "--allow-file-access-from-files",
                   "--autoplay-policy=no-user-gesture-required"])
-        ctx = browser.new_context(viewport={"width": 412, "height": 915}, device_scale_factor=2,
+        ctx = browser.new_context(viewport={"width": 412, "height": 1500}, device_scale_factor=2,
                                   is_mobile=True, has_touch=True, locale="ko-KR", color_scheme="dark")
         ctx.add_init_script(BRIDGE)
         pg = ctx.new_page()
@@ -205,6 +240,10 @@ def main():
         check("사라진 왕관" in spr["t"], "책 소개가 열린다 (%s)" % spr["t"])
         check("cover.jpg" in spr["cover"], "표지(코난풍 포스터)가 소개에 뜬다")
         pg.screenshot(path=str(SHOTS / "02-spread.png"))
+        try:
+            pg.locator("#sprCover").screenshot(path=str(SHOTS / "02-cover.png"))
+        except Exception as e:
+            print("cover shot skipped:", e)
         pg.click("#sprStart")
         pg.wait_for_timeout(1000)
         check(pg.evaluate("() => document.querySelector('#card button').textContent") == "단서 찾기 시작",
@@ -239,6 +278,7 @@ def main():
                 check(res["found"] and "열쇠" in res["bubble"], "자물쇠 좌표가 맞는다 — 단서 말풍선: %s" % res["bubble"][:38])
                 pg.screenshot(path=str(SHOTS / "04-p1-clue.png"))
         check(all(found), "1쪽 단서 3개 모두 새 좌표에서 잡힌다 %s" % found)
+        pg.locator("#stage").screenshot(path=str(SHOTS / "03-p1-done.png"))
 
         pg.wait_for_function("() => cur === 'game' && G.pi === 1", timeout=20000)
         check(True, "1쪽을 마치면 2쪽으로 넘어간다")
@@ -262,6 +302,7 @@ def main():
             if key == "work_log":
                 check(res["found"] and "22시" in res["bubble"], "복원 일지 좌표가 맞는다 — %s" % res["bubble"][:38])
         check(all(found), "2쪽 단서 3개 모두 새 좌표에서 잡힌다 %s" % found)
+        pg.locator("#stage").screenshot(path=str(SHOTS / "05-p2-done.png"))
 
         pg.wait_for_function("() => cur === 'game' && G.pi === 2", timeout=20000)
         check(True, "2쪽을 마치면 3쪽으로 넘어간다")
@@ -285,15 +326,19 @@ def main():
                 check(res["found"] and "22시 7분" in res["bubble"], "출입 기록 좌표가 맞는다 — %s" % res["bubble"][:40])
                 pg.screenshot(path=str(SHOTS / "07-p3-clue.png"))
         check(all(found), "3쪽 단서 3개 모두 새 좌표에서 잡힌다 %s" % found)
+        pg.locator("#stage").screenshot(path=str(SHOTS / "06-p3-done.png"))
 
         # ---------- ⑦ 범인 지목 → 해설 → 완독 ----------
         pg.wait_for_function("() => cur === 'case'", timeout=30000)
-        pg.wait_for_timeout(400)
         case_ui = pg.evaluate("""() => ({ sus: Array.from(document.querySelectorAll('#caseBody .susCard')).map(e => e.dataset.sid),
           clues: document.querySelectorAll('#caseBody .nbChip').length })""")
         check(len(case_ui["sus"]) == 3 and case_ui["clues"] == 9,
               "지목 화면: 용의자 3명 · 모은 단서 9개 (%d/%d)" % (len(case_ui["sus"]), case_ui["clues"]))
+        pg.wait_for_timeout(1400)
         pg.screenshot(path=str(SHOTS / "08-suspect.png"))
+        pg.evaluate("() => { const b = document.getElementById('caseBody'); b.scrollTop = 520; }")
+        pg.wait_for_timeout(400)
+        pg.screenshot(path=str(SHOTS / "08b-suspect.png"))
 
         pg.click('#caseBody .susCard[data-sid="jiwoo"]')
         pg.wait_for_timeout(700)
@@ -338,12 +383,15 @@ def main():
             print(" ", p_)
         return 1
 
-    compose([SHOTS / "02-spread.png", SHOTS / "04-p1-clue.png", SHOTS / "05-p2.png", SHOTS / "07-p3-clue.png"],
-            ["① 코난풍 표지 (책 소개)", "② 1쪽 · 제1전시실 (열린 자물쇠)", "③ 2쪽 · 복원실", "④ 3쪽 · 경비실 (출입 기록)"],
+    compose([SHOTS / "03-p1-done.png", SHOTS / "05-p2-done.png", SHOTS / "06-p3-done.png", SHOTS / "02-cover.png"],
+            ["① 1쪽 · 제1전시실 — 열린 자물쇠 · 구두 자국 · 사파이어",
+             "② 2쪽 · 복원실 — 복원 일지 · 덧신 · 출입 단말기",
+             "③ 3쪽 · 경비실 — 경비원 CCTV · 출입 기록 · 통화 기록",
+             "④ 코난풍 표지 (책 소개 카드)"],
             OUT / "심야미술관-코난풍-완성-미리보기.png", cols=2)
     compose([SHOTS / "08-suspect.png", SHOTS / "09-solution.png"],
-            ["⑤ 범인은 누구? (용의자 3명 · 단서 9개)", "⑥ 사건 해설 (단서를 이어 붙인 5단계)"],
-            OUT / "심야미술관-코난풍-추리-미리보기.png", cols=2)
+            ["⑤ 범인은 누구? (용의자 3명 · 단서 9개)", "⑥ 사건 해설 (5단계)"],
+            OUT / "심야미술관-코난풍-추리-미리보기.png", cols=2, cell=(520, 1120))
     return 0
 
 
