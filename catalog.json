@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-15T18:20:43+09:00",
+  "updatedAt": "2026-12-15T18:21:44+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -1569,423 +1569,6 @@
       }
     },
     {
-      "id": "alice_special",
-      "bgm": "bgm/bgm_fantasy.mp3",
-      "title": "이상한 나라의 앨리스: 여왕의 정원까지",
-      "subtitle": "장미 문을 지나 하트 여왕의 다과회로 — 4쪽 장편",
-      "accent": "#8f1f3f",
-      "shelf": "환상 모험",
-      "premium": true,
-      "unlockMode": "rewarded",
-      "coverFocus": [
-        50,
-        45
-      ],
-      "intro": [
-        "토끼굴 아래에는 장미로 엮은 정원 문이 있었어요. 문지기 카드 병사들이 창을 세우고 앨리스를 맞아요.",
-        "장미를 칠하는 정원, 크로케 경기장을 지나 하트 여왕의 다과회까지 — 네 장의 그림 속에서 숨은 소품을 찾아보아요."
-      ],
-      "ending": "여왕은 앨리스에게 하트 모양 쿠키를 하나 건넸어요. 앨리스는 정원 문을 나서며 오늘의 모험을 오래오래 기억했답니다.",
-      "pages": [
-        {
-          "id": "alice_special_p1",
-          "title": "여왕의 정원 문",
-          "image": "themes/alice_special/p1.jpg",
-          "aspect": [
-            1280,
-            853
-          ],
-          "hero": {
-            "name": "앨리스",
-            "cx": 39,
-            "cy": 30
-          },
-          "story": [
-            "장미로 엮은 문 앞에 앨리스가 도착했어요. 하트 병사 둘이 창을 세우고 서 있어요.",
-            "문을 열기 전에 챙길 네 가지를 찾아 주세요."
-          ],
-          "congrats": "네 가지를 모두 찾았어요! 이제 정원 문이 활짝 열려요.",
-          "items": [
-            {
-              "key": "key",
-              "name": "황금 열쇠",
-              "x": 13.8,
-              "y": 87.5,
-              "r": 6.0,
-              "hint": "황금 열쇠는 왼쪽 아래, 이끼 낀 돌 위에 놓여 있어요.",
-              "line": "황금 열쇠! 이걸로 정원 문을 열 수 있겠어요.",
-              "audio": {
-                "f": "themes/alice_special/audio/f/p1_key.mp3",
-                "m": "themes/alice_special/audio/m/p1_key.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/alice_special/audio/f/p1_key_hint.mp3",
-                "m": "themes/alice_special/audio/m/p1_key_hint.mp3"
-              }
-            },
-            {
-              "key": "watch",
-              "name": "회중시계",
-              "x": 14.4,
-              "y": 24.1,
-              "r": 4.5,
-              "hint": "회중시계는 왼쪽 위 나뭇가지에 사슬로 매달려 있어요.",
-              "line": "회중시계가 벌써 이만큼 갔어요. 서둘러야 해요.",
-              "audio": {
-                "f": "themes/alice_special/audio/f/p1_watch.mp3",
-                "m": "themes/alice_special/audio/m/p1_watch.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/alice_special/audio/f/p1_watch_hint.mp3",
-                "m": "themes/alice_special/audio/m/p1_watch_hint.mp3"
-              }
-            },
-            {
-              "key": "can",
-              "name": "물뿌리개",
-              "x": 83.9,
-              "y": 85.7,
-              "r": 8.0,
-              "hint": "구리 물뿌리개는 오른쪽 아래, 장미 덤불 앞 잔디에 있어요.",
-              "line": "구리 물뿌리개네요. 장미에 물을 줄까요?",
-              "audio": {
-                "f": "themes/alice_special/audio/f/p1_can.mp3",
-                "m": "themes/alice_special/audio/m/p1_can.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/alice_special/audio/f/p1_can_hint.mp3",
-                "m": "themes/alice_special/audio/m/p1_can_hint.mp3"
-              }
-            },
-            {
-              "key": "rabbit",
-              "name": "흰 토끼",
-              "x": 71.4,
-              "y": 50.7,
-              "r": 5.5,
-              "hint": "빨간 조끼를 입은 흰 토끼가 오른쪽 문틈에서 얼굴을 내밀고 있어요.",
-              "line": "흰 토끼가 문틈에서 기다리고 있었네요!",
-              "audio": {
-                "f": "themes/alice_special/audio/f/p1_rabbit.mp3",
-                "m": "themes/alice_special/audio/m/p1_rabbit.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/alice_special/audio/f/p1_rabbit_hint.mp3",
-                "m": "themes/alice_special/audio/m/p1_rabbit_hint.mp3"
-              }
-            }
-          ],
-          "audio": {
-            "f": "themes/alice_special/audio/f/p1.mp3",
-            "m": "themes/alice_special/audio/m/p1.mp3"
-          },
-          "congratsAudio": {
-            "f": "themes/alice_special/audio/f/p1_congrats.mp3",
-            "m": "themes/alice_special/audio/m/p1_congrats.mp3"
-          }
-        },
-        {
-          "id": "alice_special_p2",
-          "title": "장미를 칠하는 정원",
-          "image": "themes/alice_special/p2.jpg",
-          "aspect": [
-            1280,
-            853
-          ],
-          "hero": {
-            "name": "앨리스",
-            "cx": 50,
-            "cy": 40
-          },
-          "story": [
-            "정원 안에서는 카드 병사들이 흰 장미를 빨갛게 칠하고 있어요.",
-            "페인트가 마르기 전에 네 가지를 찾아 주세요."
-          ],
-          "congrats": "다 찾았어요! 장미가 모두 새빨갛게 물들었네요.",
-          "items": [
-            {
-              "key": "paint",
-              "name": "빨간 페인트 통",
-              "x": 49.0,
-              "y": 87.8,
-              "r": 6.0,
-              "hint": "페인트 통은 아래 가운데, 붓을 꽂은 채 놓여 있어요.",
-              "line": "빨간 페인트 통! 장미를 칠하던 거였군요.",
-              "audio": {
-                "f": "themes/alice_special/audio/f/p2_paint.mp3",
-                "m": "themes/alice_special/audio/m/p2_paint.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/alice_special/audio/f/p2_paint_hint.mp3",
-                "m": "themes/alice_special/audio/m/p2_paint_hint.mp3"
-              }
-            },
-            {
-              "key": "brush",
-              "name": "긴 붓",
-              "x": 30.2,
-              "y": 24.5,
-              "r": 5.5,
-              "hint": "긴 붓은 왼쪽 카드 병사의 손끝, 장미 아치 위쪽을 향해 있어요.",
-              "line": "긴 붓이 장미 꼭대기를 향하고 있어요.",
-              "audio": {
-                "f": "themes/alice_special/audio/f/p2_brush.mp3",
-                "m": "themes/alice_special/audio/m/p2_brush.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/alice_special/audio/f/p2_brush_hint.mp3",
-                "m": "themes/alice_special/audio/m/p2_brush_hint.mp3"
-              }
-            },
-            {
-              "key": "fan",
-              "name": "분홍 부채",
-              "x": 81.6,
-              "y": 66.3,
-              "r": 6.0,
-              "hint": "분홍 부채는 오른쪽 탁자 위, 꽃병 옆에 펼쳐져 있어요.",
-              "line": "분홍 부채! 여왕님이 두고 간 걸까요?",
-              "audio": {
-                "f": "themes/alice_special/audio/f/p2_fan.mp3",
-                "m": "themes/alice_special/audio/m/p2_fan.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/alice_special/audio/f/p2_fan_hint.mp3",
-                "m": "themes/alice_special/audio/m/p2_fan_hint.mp3"
-              }
-            },
-            {
-              "key": "flamingo",
-              "name": "플라밍고",
-              "x": 86.6,
-              "y": 26.8,
-              "r": 7.0,
-              "hint": "플라밍고는 오른쪽 위 연못가에 한 발로 서 있어요.",
-              "line": "플라밍고가 연못가에서 쉬고 있어요.",
-              "audio": {
-                "f": "themes/alice_special/audio/f/p2_flamingo.mp3",
-                "m": "themes/alice_special/audio/m/p2_flamingo.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/alice_special/audio/f/p2_flamingo_hint.mp3",
-                "m": "themes/alice_special/audio/m/p2_flamingo_hint.mp3"
-              }
-            }
-          ],
-          "audio": {
-            "f": "themes/alice_special/audio/f/p2.mp3",
-            "m": "themes/alice_special/audio/m/p2.mp3"
-          },
-          "congratsAudio": {
-            "f": "themes/alice_special/audio/f/p2_congrats.mp3",
-            "m": "themes/alice_special/audio/m/p2_congrats.mp3"
-          }
-        },
-        {
-          "id": "alice_special_p3",
-          "title": "여왕의 크로케 경기",
-          "image": "themes/alice_special/p3.jpg",
-          "aspect": [
-            1280,
-            853
-          ],
-          "hero": {
-            "name": "앨리스",
-            "cx": 46,
-            "cy": 35
-          },
-          "story": [
-            "여왕의 크로케 경기장이에요. 앨리스는 플라밍고를 망치 삼아 공을 치려 해요.",
-            "경기 전에 네 가지를 찾아 주세요."
-          ],
-          "congrats": "네 가지를 모두 찾았어요! 이제 공을 쳐 볼까요?",
-          "items": [
-            {
-              "key": "hedgehog",
-              "name": "고슴도치 공",
-              "x": 21.8,
-              "y": 80.6,
-              "r": 7.0,
-              "hint": "고슴도치는 왼쪽 아래 잔디에서 몸을 동그랗게 말고 있어요.",
-              "line": "고슴도치 공이 잔디에 딱 붙어 있어요.",
-              "audio": {
-                "f": "themes/alice_special/audio/f/p3_hedgehog.mp3",
-                "m": "themes/alice_special/audio/m/p3_hedgehog.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/alice_special/audio/f/p3_hedgehog_hint.mp3",
-                "m": "themes/alice_special/audio/m/p3_hedgehog_hint.mp3"
-              }
-            },
-            {
-              "key": "flamingo2",
-              "name": "플라밍고 망치",
-              "x": 35.9,
-              "y": 16.6,
-              "r": 10.0,
-              "hint": "플라밍고는 앨리스의 두 손 안에서 목을 길게 뻗고 있어요.",
-              "line": "플라밍고 망치를 꽉 잡았어요!",
-              "audio": {
-                "f": "themes/alice_special/audio/f/p3_flamingo2.mp3",
-                "m": "themes/alice_special/audio/m/p3_flamingo2.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/alice_special/audio/f/p3_flamingo2_hint.mp3",
-                "m": "themes/alice_special/audio/m/p3_flamingo2_hint.mp3"
-              }
-            },
-            {
-              "key": "crown",
-              "name": "하트 왕관",
-              "x": 73.0,
-              "y": 58.6,
-              "r": 4.5,
-              "hint": "하트 왕관은 오른쪽 붉은 쿠션 위에 반짝이고 있어요.",
-              "line": "하트 왕관이 쿠션 위에 놓여 있어요.",
-              "audio": {
-                "f": "themes/alice_special/audio/f/p3_crown.mp3",
-                "m": "themes/alice_special/audio/m/p3_crown.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/alice_special/audio/f/p3_crown_hint.mp3",
-                "m": "themes/alice_special/audio/m/p3_crown_hint.mp3"
-              }
-            },
-            {
-              "key": "hoop",
-              "name": "은빛 말뚝",
-              "x": 79.3,
-              "y": 41.3,
-              "r": 6.0,
-              "hint": "은빛 크로케 말뚝은 오른쪽 잔디에 세워져 있어요.",
-              "line": "은빛 말뚝이 길을 가리키고 있어요.",
-              "audio": {
-                "f": "themes/alice_special/audio/f/p3_hoop.mp3",
-                "m": "themes/alice_special/audio/m/p3_hoop.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/alice_special/audio/f/p3_hoop_hint.mp3",
-                "m": "themes/alice_special/audio/m/p3_hoop_hint.mp3"
-              }
-            }
-          ],
-          "audio": {
-            "f": "themes/alice_special/audio/f/p3.mp3",
-            "m": "themes/alice_special/audio/m/p3.mp3"
-          },
-          "congratsAudio": {
-            "f": "themes/alice_special/audio/f/p3_congrats.mp3",
-            "m": "themes/alice_special/audio/m/p3_congrats.mp3"
-          }
-        },
-        {
-          "id": "alice_special_p4",
-          "title": "여왕의 정원 다과회",
-          "image": "themes/alice_special/p4.jpg",
-          "aspect": [
-            1280,
-            853
-          ],
-          "hero": {
-            "name": "앨리스",
-            "cx": 27,
-            "cy": 33
-          },
-          "story": [
-            "해가 기울자 정원에 다과회가 차려졌어요. 하트 여왕이 앨리스를 맞아 주어요.",
-            "차가 식기 전에 네 가지를 찾아 주세요."
-          ],
-          "congrats": "다 찾았어요! 이제 여왕님과 함께 차를 마셔요.",
-          "items": [
-            {
-              "key": "teapot",
-              "name": "하트 티포트",
-              "x": 48.4,
-              "y": 57.5,
-              "r": 6.0,
-              "hint": "하트 모양 분홍 티포트는 탁자 한가운데에 있어요.",
-              "line": "하트 티포트에서 김이 모락모락 나요.",
-              "audio": {
-                "f": "themes/alice_special/audio/f/p4_teapot.mp3",
-                "m": "themes/alice_special/audio/m/p4_teapot.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/alice_special/audio/f/p4_teapot_hint.mp3",
-                "m": "themes/alice_special/audio/m/p4_teapot_hint.mp3"
-              }
-            },
-            {
-              "key": "macaron",
-              "name": "마카롱 접시",
-              "x": 25.5,
-              "y": 69.5,
-              "r": 6.0,
-              "hint": "마카롱 접시는 왼쪽 탁자, 케이크 옆에 있어요.",
-              "line": "마카롱 접시! 색깔이 참 예뻐요.",
-              "audio": {
-                "f": "themes/alice_special/audio/f/p4_macaron.mp3",
-                "m": "themes/alice_special/audio/m/p4_macaron.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/alice_special/audio/f/p4_macaron_hint.mp3",
-                "m": "themes/alice_special/audio/m/p4_macaron_hint.mp3"
-              }
-            },
-            {
-              "key": "garland",
-              "name": "장미 화환",
-              "x": 38.5,
-              "y": 6.0,
-              "r": 6.0,
-              "hint": "장미 화환은 위쪽 아치에 길게 걸려 있어요.",
-              "line": "장미 화환이 아치를 감고 있어요.",
-              "audio": {
-                "f": "themes/alice_special/audio/f/p4_garland.mp3",
-                "m": "themes/alice_special/audio/m/p4_garland.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/alice_special/audio/f/p4_garland_hint.mp3",
-                "m": "themes/alice_special/audio/m/p4_garland_hint.mp3"
-              }
-            },
-            {
-              "key": "hourglass",
-              "name": "모래시계",
-              "x": 90.3,
-              "y": 70.7,
-              "r": 9.0,
-              "hint": "모래시계는 오른쪽 의자 위에 놓여 있어요.",
-              "line": "모래시계의 모래가 다 떨어지기 전에 차를 마셔요.",
-              "audio": {
-                "f": "themes/alice_special/audio/f/p4_hourglass.mp3",
-                "m": "themes/alice_special/audio/m/p4_hourglass.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/alice_special/audio/f/p4_hourglass_hint.mp3",
-                "m": "themes/alice_special/audio/m/p4_hourglass_hint.mp3"
-              }
-            }
-          ],
-          "audio": {
-            "f": "themes/alice_special/audio/f/p4.mp3",
-            "m": "themes/alice_special/audio/m/p4.mp3"
-          },
-          "congratsAudio": {
-            "f": "themes/alice_special/audio/f/p4_congrats.mp3",
-            "m": "themes/alice_special/audio/m/p4_congrats.mp3"
-          }
-        }
-      ],
-      "introAudio": {
-        "f": "themes/alice_special/audio/f/intro.mp3",
-        "m": "themes/alice_special/audio/m/intro.mp3"
-      },
-      "endingAudio": {
-        "f": "themes/alice_special/audio/f/ending.mp3",
-        "m": "themes/alice_special/audio/m/ending.mp3"
-      }
-    },
-    {
       "id": "peterpan",
       "bgm": "bgm/bgm_fantasy.mp3",
       "title": "피터 팬 — 네버랜드로의 비행",
@@ -2425,6 +2008,423 @@
       "endingAudio": {
         "f": "themes/alice/audio/f/ending.mp3",
         "m": "themes/alice/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "alice_special",
+      "bgm": "bgm/bgm_fantasy.mp3",
+      "title": "이상한 나라의 앨리스: 여왕의 정원까지",
+      "subtitle": "장미 문을 지나 하트 여왕의 다과회로 — 4쪽 장편",
+      "accent": "#8f1f3f",
+      "shelf": "환상 모험",
+      "premium": true,
+      "unlockMode": "rewarded",
+      "coverFocus": [
+        50,
+        45
+      ],
+      "intro": [
+        "토끼굴 아래에는 장미로 엮은 정원 문이 있었어요. 문지기 카드 병사들이 창을 세우고 앨리스를 맞아요.",
+        "장미를 칠하는 정원, 크로케 경기장을 지나 하트 여왕의 다과회까지 — 네 장의 그림 속에서 숨은 소품을 찾아보아요."
+      ],
+      "ending": "여왕은 앨리스에게 하트 모양 쿠키를 하나 건넸어요. 앨리스는 정원 문을 나서며 오늘의 모험을 오래오래 기억했답니다.",
+      "pages": [
+        {
+          "id": "alice_special_p1",
+          "title": "여왕의 정원 문",
+          "image": "themes/alice_special/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "앨리스",
+            "cx": 39,
+            "cy": 30
+          },
+          "story": [
+            "장미로 엮은 문 앞에 앨리스가 도착했어요. 하트 병사 둘이 창을 세우고 서 있어요.",
+            "문을 열기 전에 챙길 네 가지를 찾아 주세요."
+          ],
+          "congrats": "네 가지를 모두 찾았어요! 이제 정원 문이 활짝 열려요.",
+          "items": [
+            {
+              "key": "key",
+              "name": "황금 열쇠",
+              "x": 13.8,
+              "y": 87.5,
+              "r": 6.0,
+              "hint": "황금 열쇠는 왼쪽 아래, 이끼 낀 돌 위에 놓여 있어요.",
+              "line": "황금 열쇠! 이걸로 정원 문을 열 수 있겠어요.",
+              "audio": {
+                "f": "themes/alice_special/audio/f/p1_key.mp3",
+                "m": "themes/alice_special/audio/m/p1_key.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p1_key_hint.mp3",
+                "m": "themes/alice_special/audio/m/p1_key_hint.mp3"
+              }
+            },
+            {
+              "key": "watch",
+              "name": "회중시계",
+              "x": 14.4,
+              "y": 24.1,
+              "r": 4.5,
+              "hint": "회중시계는 왼쪽 위 나뭇가지에 사슬로 매달려 있어요.",
+              "line": "회중시계가 벌써 이만큼 갔어요. 서둘러야 해요.",
+              "audio": {
+                "f": "themes/alice_special/audio/f/p1_watch.mp3",
+                "m": "themes/alice_special/audio/m/p1_watch.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p1_watch_hint.mp3",
+                "m": "themes/alice_special/audio/m/p1_watch_hint.mp3"
+              }
+            },
+            {
+              "key": "can",
+              "name": "물뿌리개",
+              "x": 83.9,
+              "y": 85.7,
+              "r": 8.0,
+              "hint": "구리 물뿌리개는 오른쪽 아래, 장미 덤불 앞 잔디에 있어요.",
+              "line": "구리 물뿌리개네요. 장미에 물을 줄까요?",
+              "audio": {
+                "f": "themes/alice_special/audio/f/p1_can.mp3",
+                "m": "themes/alice_special/audio/m/p1_can.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p1_can_hint.mp3",
+                "m": "themes/alice_special/audio/m/p1_can_hint.mp3"
+              }
+            },
+            {
+              "key": "rabbit",
+              "name": "흰 토끼",
+              "x": 71.4,
+              "y": 50.7,
+              "r": 5.5,
+              "hint": "빨간 조끼를 입은 흰 토끼가 오른쪽 문틈에서 얼굴을 내밀고 있어요.",
+              "line": "흰 토끼가 문틈에서 기다리고 있었네요!",
+              "audio": {
+                "f": "themes/alice_special/audio/f/p1_rabbit.mp3",
+                "m": "themes/alice_special/audio/m/p1_rabbit.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p1_rabbit_hint.mp3",
+                "m": "themes/alice_special/audio/m/p1_rabbit_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/alice_special/audio/f/p1.mp3",
+            "m": "themes/alice_special/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/alice_special/audio/f/p1_congrats.mp3",
+            "m": "themes/alice_special/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "alice_special_p2",
+          "title": "장미를 칠하는 정원",
+          "image": "themes/alice_special/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "앨리스",
+            "cx": 50,
+            "cy": 40
+          },
+          "story": [
+            "정원 안에서는 카드 병사들이 흰 장미를 빨갛게 칠하고 있어요.",
+            "페인트가 마르기 전에 네 가지를 찾아 주세요."
+          ],
+          "congrats": "다 찾았어요! 장미가 모두 새빨갛게 물들었네요.",
+          "items": [
+            {
+              "key": "paint",
+              "name": "빨간 페인트 통",
+              "x": 49.0,
+              "y": 87.8,
+              "r": 6.0,
+              "hint": "페인트 통은 아래 가운데, 붓을 꽂은 채 놓여 있어요.",
+              "line": "빨간 페인트 통! 장미를 칠하던 거였군요.",
+              "audio": {
+                "f": "themes/alice_special/audio/f/p2_paint.mp3",
+                "m": "themes/alice_special/audio/m/p2_paint.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p2_paint_hint.mp3",
+                "m": "themes/alice_special/audio/m/p2_paint_hint.mp3"
+              }
+            },
+            {
+              "key": "brush",
+              "name": "긴 붓",
+              "x": 30.2,
+              "y": 24.5,
+              "r": 5.5,
+              "hint": "긴 붓은 왼쪽 카드 병사의 손끝, 장미 아치 위쪽을 향해 있어요.",
+              "line": "긴 붓이 장미 꼭대기를 향하고 있어요.",
+              "audio": {
+                "f": "themes/alice_special/audio/f/p2_brush.mp3",
+                "m": "themes/alice_special/audio/m/p2_brush.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p2_brush_hint.mp3",
+                "m": "themes/alice_special/audio/m/p2_brush_hint.mp3"
+              }
+            },
+            {
+              "key": "fan",
+              "name": "분홍 부채",
+              "x": 81.6,
+              "y": 66.3,
+              "r": 6.0,
+              "hint": "분홍 부채는 오른쪽 탁자 위, 꽃병 옆에 펼쳐져 있어요.",
+              "line": "분홍 부채! 여왕님이 두고 간 걸까요?",
+              "audio": {
+                "f": "themes/alice_special/audio/f/p2_fan.mp3",
+                "m": "themes/alice_special/audio/m/p2_fan.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p2_fan_hint.mp3",
+                "m": "themes/alice_special/audio/m/p2_fan_hint.mp3"
+              }
+            },
+            {
+              "key": "flamingo",
+              "name": "플라밍고",
+              "x": 86.6,
+              "y": 26.8,
+              "r": 7.0,
+              "hint": "플라밍고는 오른쪽 위 연못가에 한 발로 서 있어요.",
+              "line": "플라밍고가 연못가에서 쉬고 있어요.",
+              "audio": {
+                "f": "themes/alice_special/audio/f/p2_flamingo.mp3",
+                "m": "themes/alice_special/audio/m/p2_flamingo.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p2_flamingo_hint.mp3",
+                "m": "themes/alice_special/audio/m/p2_flamingo_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/alice_special/audio/f/p2.mp3",
+            "m": "themes/alice_special/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/alice_special/audio/f/p2_congrats.mp3",
+            "m": "themes/alice_special/audio/m/p2_congrats.mp3"
+          }
+        },
+        {
+          "id": "alice_special_p3",
+          "title": "여왕의 크로케 경기",
+          "image": "themes/alice_special/p3.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "앨리스",
+            "cx": 46,
+            "cy": 35
+          },
+          "story": [
+            "여왕의 크로케 경기장이에요. 앨리스는 플라밍고를 망치 삼아 공을 치려 해요.",
+            "경기 전에 네 가지를 찾아 주세요."
+          ],
+          "congrats": "네 가지를 모두 찾았어요! 이제 공을 쳐 볼까요?",
+          "items": [
+            {
+              "key": "hedgehog",
+              "name": "고슴도치 공",
+              "x": 21.8,
+              "y": 80.6,
+              "r": 7.0,
+              "hint": "고슴도치는 왼쪽 아래 잔디에서 몸을 동그랗게 말고 있어요.",
+              "line": "고슴도치 공이 잔디에 딱 붙어 있어요.",
+              "audio": {
+                "f": "themes/alice_special/audio/f/p3_hedgehog.mp3",
+                "m": "themes/alice_special/audio/m/p3_hedgehog.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p3_hedgehog_hint.mp3",
+                "m": "themes/alice_special/audio/m/p3_hedgehog_hint.mp3"
+              }
+            },
+            {
+              "key": "flamingo2",
+              "name": "플라밍고 망치",
+              "x": 35.9,
+              "y": 16.6,
+              "r": 10.0,
+              "hint": "플라밍고는 앨리스의 두 손 안에서 목을 길게 뻗고 있어요.",
+              "line": "플라밍고 망치를 꽉 잡았어요!",
+              "audio": {
+                "f": "themes/alice_special/audio/f/p3_flamingo2.mp3",
+                "m": "themes/alice_special/audio/m/p3_flamingo2.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p3_flamingo2_hint.mp3",
+                "m": "themes/alice_special/audio/m/p3_flamingo2_hint.mp3"
+              }
+            },
+            {
+              "key": "crown",
+              "name": "하트 왕관",
+              "x": 73.0,
+              "y": 58.6,
+              "r": 4.5,
+              "hint": "하트 왕관은 오른쪽 붉은 쿠션 위에 반짝이고 있어요.",
+              "line": "하트 왕관이 쿠션 위에 놓여 있어요.",
+              "audio": {
+                "f": "themes/alice_special/audio/f/p3_crown.mp3",
+                "m": "themes/alice_special/audio/m/p3_crown.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p3_crown_hint.mp3",
+                "m": "themes/alice_special/audio/m/p3_crown_hint.mp3"
+              }
+            },
+            {
+              "key": "hoop",
+              "name": "은빛 말뚝",
+              "x": 79.3,
+              "y": 41.3,
+              "r": 6.0,
+              "hint": "은빛 크로케 말뚝은 오른쪽 잔디에 세워져 있어요.",
+              "line": "은빛 말뚝이 길을 가리키고 있어요.",
+              "audio": {
+                "f": "themes/alice_special/audio/f/p3_hoop.mp3",
+                "m": "themes/alice_special/audio/m/p3_hoop.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p3_hoop_hint.mp3",
+                "m": "themes/alice_special/audio/m/p3_hoop_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/alice_special/audio/f/p3.mp3",
+            "m": "themes/alice_special/audio/m/p3.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/alice_special/audio/f/p3_congrats.mp3",
+            "m": "themes/alice_special/audio/m/p3_congrats.mp3"
+          }
+        },
+        {
+          "id": "alice_special_p4",
+          "title": "여왕의 정원 다과회",
+          "image": "themes/alice_special/p4.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "앨리스",
+            "cx": 27,
+            "cy": 33
+          },
+          "story": [
+            "해가 기울자 정원에 다과회가 차려졌어요. 하트 여왕이 앨리스를 맞아 주어요.",
+            "차가 식기 전에 네 가지를 찾아 주세요."
+          ],
+          "congrats": "다 찾았어요! 이제 여왕님과 함께 차를 마셔요.",
+          "items": [
+            {
+              "key": "teapot",
+              "name": "하트 티포트",
+              "x": 48.4,
+              "y": 57.5,
+              "r": 6.0,
+              "hint": "하트 모양 분홍 티포트는 탁자 한가운데에 있어요.",
+              "line": "하트 티포트에서 김이 모락모락 나요.",
+              "audio": {
+                "f": "themes/alice_special/audio/f/p4_teapot.mp3",
+                "m": "themes/alice_special/audio/m/p4_teapot.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p4_teapot_hint.mp3",
+                "m": "themes/alice_special/audio/m/p4_teapot_hint.mp3"
+              }
+            },
+            {
+              "key": "macaron",
+              "name": "마카롱 접시",
+              "x": 25.5,
+              "y": 69.5,
+              "r": 6.0,
+              "hint": "마카롱 접시는 왼쪽 탁자, 케이크 옆에 있어요.",
+              "line": "마카롱 접시! 색깔이 참 예뻐요.",
+              "audio": {
+                "f": "themes/alice_special/audio/f/p4_macaron.mp3",
+                "m": "themes/alice_special/audio/m/p4_macaron.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p4_macaron_hint.mp3",
+                "m": "themes/alice_special/audio/m/p4_macaron_hint.mp3"
+              }
+            },
+            {
+              "key": "garland",
+              "name": "장미 화환",
+              "x": 38.5,
+              "y": 6.0,
+              "r": 6.0,
+              "hint": "장미 화환은 위쪽 아치에 길게 걸려 있어요.",
+              "line": "장미 화환이 아치를 감고 있어요.",
+              "audio": {
+                "f": "themes/alice_special/audio/f/p4_garland.mp3",
+                "m": "themes/alice_special/audio/m/p4_garland.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p4_garland_hint.mp3",
+                "m": "themes/alice_special/audio/m/p4_garland_hint.mp3"
+              }
+            },
+            {
+              "key": "hourglass",
+              "name": "모래시계",
+              "x": 90.3,
+              "y": 70.7,
+              "r": 9.0,
+              "hint": "모래시계는 오른쪽 의자 위에 놓여 있어요.",
+              "line": "모래시계의 모래가 다 떨어지기 전에 차를 마셔요.",
+              "audio": {
+                "f": "themes/alice_special/audio/f/p4_hourglass.mp3",
+                "m": "themes/alice_special/audio/m/p4_hourglass.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/alice_special/audio/f/p4_hourglass_hint.mp3",
+                "m": "themes/alice_special/audio/m/p4_hourglass_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/alice_special/audio/f/p4.mp3",
+            "m": "themes/alice_special/audio/m/p4.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/alice_special/audio/f/p4_congrats.mp3",
+            "m": "themes/alice_special/audio/m/p4_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/alice_special/audio/f/intro.mp3",
+        "m": "themes/alice_special/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/alice_special/audio/f/ending.mp3",
+        "m": "themes/alice_special/audio/m/ending.mp3"
       }
     },
     {
