@@ -119,7 +119,7 @@ def trim_dark(im, margin=10):
     return g.crop(box)
 
 
-def compose(shots, labels, out_path, cols=2, cell=(820, 560), trim=False):
+def compose(shots, labels, out_path, cols=2, cell=(820, 560), trim=False, crop_px=None):
     """각 그림을 같은 칸(기본 820x560)에 비율 유지로 맞춰 붙인다."""
     cw, ch = cell
     pad, gap, head = 22, 18, 44
@@ -133,6 +133,10 @@ def compose(shots, labels, out_path, cols=2, cell=(820, 560), trim=False):
         font = ImageFont.load_default()
     for k, (src, label) in enumerate(zip(shots, labels)):
         im = Image.open(src).convert("RGB")
+        if crop_px is not None:
+            cut = crop_px[k] if isinstance(crop_px, (list, tuple)) else crop_px
+            if cut:
+                im = im.crop((0, 0, im.width, min(im.height, cut)))
         if trim:
             im = trim_dark(im)
         sc = min(cw / im.width, ch / im.height)
@@ -391,7 +395,7 @@ def main():
             OUT / "심야미술관-코난풍-완성-미리보기.png", cols=2)
     compose([SHOTS / "08-suspect.png", SHOTS / "09-solution.png"],
             ["⑤ 범인은 누구? (용의자 3명 · 단서 9개)", "⑥ 사건 해설 (5단계)"],
-            OUT / "심야미술관-코난풍-추리-미리보기.png", cols=2, cell=(520, 1120))
+            OUT / "심야미술관-코난풍-추리-미리보기.png", cols=2, cell=(470, 1198), crop_px=(2100, 1760))
     return 0
 
 
