@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-15T14:50:29+09:00",
+  "updatedAt": "2026-12-15T14:53:26+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -3169,7 +3169,7 @@
       "subtitle": "작은 방을 나와 세상에 건넨 용기",
       "accent": "#c2665c",
       "shelf": "꿈과 도전",
-      "preview": true,
+      "preview": false,
       "coverFocus": [
         50,
         42
@@ -3732,7 +3732,7 @@
       "subtitle": "십 년을 건너 다시 만난 첫눈의 약속",
       "accent": "#c66a63",
       "shelf": "K-드라마",
-      "preview": true,
+      "preview": false,
       "coverFocus": [
         50,
         45
@@ -3960,7 +3960,7 @@
       "shelf": "🧠 MBTI 테스트",
       "category": "🧠 MBTI 테스트",
       "mode": "mbti",
-      "preview": true,
+      "preview": false,
       "coverFocus": [
         50,
         45
