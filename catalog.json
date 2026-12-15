@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-15T10:10:00+09:00",
+  "updatedAt": "2026-12-15T10:20:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -3479,7 +3479,15 @@
               "y": 54.2,
               "r": 4.2,
               "hint": "유리함 아래쪽, 달려 있는 자물쇠를 보세요.",
-              "line": "부서진 흔적 없이 열쇠로 열렸어요. 진열장 열쇠는 전시 책임자만 가지고 있어요."
+              "line": "부서진 흔적 없이 열쇠로 열렸어요. 진열장 열쇠는 전시 책임자만 가지고 있어요.",
+              "audio": {
+                "f": "themes/museum_crown/audio/f/p1_case_lock.mp3",
+                "m": "themes/museum_crown/audio/m/p1_case_lock.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/museum_crown/audio/f/p1_case_lock_hint.mp3",
+                "m": "themes/museum_crown/audio/m/p1_case_lock_hint.mp3"
+              }
             },
             {
               "key": "shoe_print",
@@ -3489,7 +3497,15 @@
               "y": 81.1,
               "r": 6.2,
               "hint": "출입구에서 진열대 쪽으로 이어진 바닥을 보세요.",
-              "line": "앞굽과 뒷굽이 나뉜 구두 자국이에요. 운동화도, 덧신도 아니죠."
+              "line": "앞굽과 뒷굽이 나뉜 구두 자국이에요. 운동화도, 덧신도 아니죠.",
+              "audio": {
+                "f": "themes/museum_crown/audio/f/p1_shoe_print.mp3",
+                "m": "themes/museum_crown/audio/m/p1_shoe_print.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/museum_crown/audio/f/p1_shoe_print_hint.mp3",
+                "m": "themes/museum_crown/audio/m/p1_shoe_print_hint.mp3"
+              }
             },
             {
               "key": "gem",
@@ -3499,9 +3515,25 @@
               "y": 78.3,
               "r": 3.4,
               "hint": "진열대 앞 바닥을 살펴보세요.",
-              "line": "왕관에서 떨어진 사파이어 한 알이에요. 누가 급히 옮기다 흘렸겠죠."
+              "line": "왕관에서 떨어진 사파이어 한 알이에요. 누가 급히 옮기다 흘렸겠죠.",
+              "audio": {
+                "f": "themes/museum_crown/audio/f/p1_gem.mp3",
+                "m": "themes/museum_crown/audio/m/p1_gem.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/museum_crown/audio/f/p1_gem_hint.mp3",
+                "m": "themes/museum_crown/audio/m/p1_gem_hint.mp3"
+              }
             }
-          ]
+          ],
+          "audio": {
+            "f": "themes/museum_crown/audio/f/p1.mp3",
+            "m": "themes/museum_crown/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/museum_crown/audio/f/p1_congrats.mp3",
+            "m": "themes/museum_crown/audio/m/p1_congrats.mp3"
+          }
         },
         {
           "id": "museum_crown_p2",
@@ -3531,7 +3563,15 @@
               "y": 57.9,
               "r": 5.4,
               "hint": "작업대 위에 펼쳐진 수첩을 보세요.",
-              "line": "22시 5분부터 22시 30분까지 받침을 닦았다고 적혀 있어요."
+              "line": "22시 5분부터 22시 30분까지 받침을 닦았다고 적혀 있어요.",
+              "audio": {
+                "f": "themes/museum_crown/audio/f/p2_work_log.mp3",
+                "m": "themes/museum_crown/audio/m/p2_work_log.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/museum_crown/audio/f/p2_work_log_hint.mp3",
+                "m": "themes/museum_crown/audio/m/p2_work_log_hint.mp3"
+              }
             },
             {
               "key": "slippers",
@@ -3541,7 +3581,15 @@
               "y": 70.3,
               "r": 4.6,
               "hint": "오른쪽 낮은 의자 위를 보세요.",
-              "line": "복원가는 전시장에 갈 때 꼭 이 덧신을 신어요. 구두 자국과는 달라요."
+              "line": "복원가는 전시장에 갈 때 꼭 이 덧신을 신어요. 구두 자국과는 달라요.",
+              "audio": {
+                "f": "themes/museum_crown/audio/f/p2_slippers.mp3",
+                "m": "themes/museum_crown/audio/m/p2_slippers.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/museum_crown/audio/f/p2_slippers_hint.mp3",
+                "m": "themes/museum_crown/audio/m/p2_slippers_hint.mp3"
+              }
             },
             {
               "key": "door_log",
@@ -3551,9 +3599,25 @@
               "y": 41.0,
               "r": 3.6,
               "hint": "복원실 문 옆 단말기를 보세요.",
-              "line": "22시 4분에 잠기고 22시 31분에 열렸어요. 그동안 문은 잠겨 있었어요."
+              "line": "22시 4분에 잠기고 22시 31분에 열렸어요. 그동안 문은 잠겨 있었어요.",
+              "audio": {
+                "f": "themes/museum_crown/audio/f/p2_door_log.mp3",
+                "m": "themes/museum_crown/audio/m/p2_door_log.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/museum_crown/audio/f/p2_door_log_hint.mp3",
+                "m": "themes/museum_crown/audio/m/p2_door_log_hint.mp3"
+              }
             }
-          ]
+          ],
+          "audio": {
+            "f": "themes/museum_crown/audio/f/p2.mp3",
+            "m": "themes/museum_crown/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/museum_crown/audio/f/p2_congrats.mp3",
+            "m": "themes/museum_crown/audio/m/p2_congrats.mp3"
+          }
         },
         {
           "id": "museum_crown_p3",
@@ -3583,7 +3647,15 @@
               "y": 37.9,
               "r": 5.0,
               "hint": "왼쪽 아래 모니터를 보세요.",
-              "line": "22시 14분, 경비원이 경비실에 앉아 있는 모습이 찍혀 있어요."
+              "line": "22시 14분, 경비원이 경비실에 앉아 있는 모습이 찍혀 있어요.",
+              "audio": {
+                "f": "themes/museum_crown/audio/f/p3_cctv.mp3",
+                "m": "themes/museum_crown/audio/m/p3_cctv.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/museum_crown/audio/f/p3_cctv_hint.mp3",
+                "m": "themes/museum_crown/audio/m/p3_cctv_hint.mp3"
+              }
             },
             {
               "key": "call_log",
@@ -3593,7 +3665,15 @@
               "y": 55.1,
               "r": 3.6,
               "hint": "관장실 책상, 전화 옆 종이를 보세요.",
-              "line": "관장실 전화는 21시 58분에 끊겼고, 그 뒤로 통화가 없어요."
+              "line": "관장실 전화는 21시 58분에 끊겼고, 그 뒤로 통화가 없어요.",
+              "audio": {
+                "f": "themes/museum_crown/audio/f/p3_call_log.mp3",
+                "m": "themes/museum_crown/audio/m/p3_call_log.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/museum_crown/audio/f/p3_call_log_hint.mp3",
+                "m": "themes/museum_crown/audio/m/p3_call_log_hint.mp3"
+              }
             },
             {
               "key": "entry_log",
@@ -3603,11 +3683,262 @@
               "y": 57.7,
               "r": 4.8,
               "hint": "경비실 책상 위 출력물을 보세요.",
-              "line": "22시 7분, 박도현 씨의 카드로 전시장 A 문이 열렸어요."
+              "line": "22시 7분, 박도현 씨의 카드로 전시장 A 문이 열렸어요.",
+              "audio": {
+                "f": "themes/museum_crown/audio/f/p3_entry_log.mp3",
+                "m": "themes/museum_crown/audio/m/p3_entry_log.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/museum_crown/audio/f/p3_entry_log_hint.mp3",
+                "m": "themes/museum_crown/audio/m/p3_entry_log_hint.mp3"
+              }
             }
-          ]
+          ],
+          "audio": {
+            "f": "themes/museum_crown/audio/f/p3.mp3",
+            "m": "themes/museum_crown/audio/m/p3.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/museum_crown/audio/f/p3_congrats.mp3",
+            "m": "themes/museum_crown/audio/m/p3_congrats.mp3"
+          }
         }
-      ]
+      ],
+      "introAudio": {
+        "f": "themes/museum_crown/audio/f/intro.mp3",
+        "m": "themes/museum_crown/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/museum_crown/audio/f/ending.mp3",
+        "m": "themes/museum_crown/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "first_snow_namsan",
+      "bgm": "bgm/bgm_first_snow_namsan.mp3",
+      "title": "첫눈 내리는 남산의 약속",
+      "subtitle": "십 년을 건너 다시 만난 첫눈의 약속",
+      "accent": "#c66a63",
+      "shelf": "K-드라마",
+      "preview": true,
+      "coverFocus": [
+        50,
+        45
+      ],
+      "cover": "themes/first_snow_namsan/p2.jpg",
+      "intro": [
+        "십 년 전 첫눈이 내리던 날, 북촌의 좁은 골목에서 처음 마주친 두 사람이 있었어요.",
+        "그들은 남산 꼭대기에서 '첫눈이 오는 날, 여기서 다시 만나자'고 약속했어요.",
+        "눈송이가 다시 흩날리기 시작한 오늘, 약속의 자리에 숨은 여덟 가지 소품을 찾아 주세요."
+      ],
+      "ending": "약속의 자물쇠에는 두 사람의 이름이 나란히 새겨졌어요. 십 년을 건너 다시 만난 두 사람의 어깨 위로, 첫눈은 그날처럼 조용히 내려앉았답니다.",
+      "pages": [
+        {
+          "id": "first_snow_namsan_p1",
+          "title": "첫눈 내리는 북촌 골목",
+          "image": "themes/first_snow_namsan/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "유진",
+            "cx": 40,
+            "cy": 55
+          },
+          "story": [
+            "해 질 무렵, 북촌의 좁은 골목에 첫눈이 내리기 시작했어요. 기와지붕 위로 눈이 소복이 쌓이고, 골목마다 따뜻한 등불이 하나둘 켜졌어요.",
+            "유진은 처마 끝 청사초롱 불빛 아래에 서서 하늘을 올려다봤어요. 십 년 전 그날처럼 눈송이가 천천히 내려와 코트 위에 내려앉았어요.",
+            "골목 어딘가에 오늘 쓸 네 가지 소품이 숨어 있어요."
+          ],
+          "congrats": "네 가지 소품을 모두 찾았어요! 이제 남산으로 올라갈 시간이에요.",
+          "items": [
+            {
+              "key": "lantern",
+              "name": "청사초롱",
+              "x": 27.4,
+              "y": 25.5,
+              "r": 7.5,
+              "hint": "왼쪽 한옥 처마 끝, 붉고 푸른 비단이 겹쳐진 등이 눈을 맞으며 흔들려요.",
+              "line": "이 초롱불 아래에서 우리는 처음 인사를 나눴어요.",
+              "audio": {
+                "f": "themes/first_snow_namsan/audio/f/p1_lantern.mp3",
+                "m": "themes/first_snow_namsan/audio/m/p1_lantern.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/first_snow_namsan/audio/f/p1_lantern_hint.mp3",
+                "m": "themes/first_snow_namsan/audio/m/p1_lantern_hint.mp3"
+              }
+            },
+            {
+              "key": "scarf",
+              "name": "빨간 목도리",
+              "x": 16.2,
+              "y": 54.5,
+              "r": 9.0,
+              "hint": "골목 초입 빨랫줄에 길게 걸린 빨간 목도리를 찾아보세요.",
+              "line": "그날 그 사람은 목도리를 풀어 내 목에 둘러 주었어요.",
+              "audio": {
+                "f": "themes/first_snow_namsan/audio/f/p1_scarf.mp3",
+                "m": "themes/first_snow_namsan/audio/m/p1_scarf.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/first_snow_namsan/audio/f/p1_scarf_hint.mp3",
+                "m": "themes/first_snow_namsan/audio/m/p1_scarf_hint.mp3"
+              }
+            },
+            {
+              "key": "letter",
+              "name": "손편지",
+              "x": 15.2,
+              "y": 85.2,
+              "r": 8.0,
+              "hint": "왼쪽 아래 나무 평상 위, 눈을 피해 놓인 봉투 한 장을 찾아보세요.",
+              "line": "봉투 안에는 '그날 그 자리에서 기다릴게'라는 한 줄이 있었어요.",
+              "audio": {
+                "f": "themes/first_snow_namsan/audio/f/p1_letter.mp3",
+                "m": "themes/first_snow_namsan/audio/m/p1_letter.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/first_snow_namsan/audio/f/p1_letter_hint.mp3",
+                "m": "themes/first_snow_namsan/audio/m/p1_letter_hint.mp3"
+              }
+            },
+            {
+              "key": "cat",
+              "name": "담 위 고양이",
+              "x": 85.2,
+              "y": 63.0,
+              "r": 8.0,
+              "hint": "오른쪽 돌담 위, 눈을 맞은 채 앉아 있는 삼색 고양이를 찾아보세요.",
+              "line": "이 고양이는 그때도 이 담 위에서 우리를 지켜봤어요.",
+              "audio": {
+                "f": "themes/first_snow_namsan/audio/f/p1_cat.mp3",
+                "m": "themes/first_snow_namsan/audio/m/p1_cat.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/first_snow_namsan/audio/f/p1_cat_hint.mp3",
+                "m": "themes/first_snow_namsan/audio/m/p1_cat_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/first_snow_namsan/audio/f/p1.mp3",
+            "m": "themes/first_snow_namsan/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/first_snow_namsan/audio/f/p1_congrats.mp3",
+            "m": "themes/first_snow_namsan/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "first_snow_namsan_p2",
+          "title": "남산 전망대의 약속",
+          "image": "themes/first_snow_namsan/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "민후",
+            "cx": 69,
+            "cy": 45
+          },
+          "story": [
+            "밤이 되자 남산 전망대에는 눈과 함께 도시의 불빛이 내려앉았어요. 펜스에 걸린 수많은 자물쇠가 작은 등불처럼 반짝였어요.",
+            "민후는 십 년 전과 같은 자리에 서서 아래 도시를 내려다봤어요. 손에는 아직 식지 않은 코코아 두 잔이 들려 있었어요.",
+            "이곳에도 네 가지 소품이 숨어 있어요."
+          ],
+          "congrats": "네 가지 소품을 모두 찾았어요! 뒤에서 발소리 하나가 가까워져요.",
+          "items": [
+            {
+              "key": "lock",
+              "name": "약속의 자물쇠",
+              "x": 11.9,
+              "y": 80.3,
+              "r": 8.0,
+              "hint": "왼쪽 펜스 아래쪽, 유난히 크고 반짝이는 놋쇠 자물쇠를 찾아보세요.",
+              "line": "십 년 전 우리가 채워 두고 열쇠를 버린 자물쇠예요.",
+              "audio": {
+                "f": "themes/first_snow_namsan/audio/f/p2_lock.mp3",
+                "m": "themes/first_snow_namsan/audio/m/p2_lock.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/first_snow_namsan/audio/f/p2_lock_hint.mp3",
+                "m": "themes/first_snow_namsan/audio/m/p2_lock_hint.mp3"
+              }
+            },
+            {
+              "key": "polaroid",
+              "name": "폴라로이드 사진",
+              "x": 20.2,
+              "y": 75.6,
+              "r": 8.0,
+              "hint": "펜스 철망에 끼워진, 흰 테두리 사진 한 장을 찾아보세요.",
+              "line": "사진 속 두 사람은 아직도 그날처럼 웃고 있었어요.",
+              "audio": {
+                "f": "themes/first_snow_namsan/audio/f/p2_polaroid.mp3",
+                "m": "themes/first_snow_namsan/audio/m/p2_polaroid.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/first_snow_namsan/audio/f/p2_polaroid_hint.mp3",
+                "m": "themes/first_snow_namsan/audio/m/p2_polaroid_hint.mp3"
+              }
+            },
+            {
+              "key": "cocoa",
+              "name": "따뜻한 코코아",
+              "x": 30.5,
+              "y": 83.5,
+              "r": 7.0,
+              "hint": "전망대 난간 위, 김이 피어오르는 빨간 종이컵 두 개를 찾아보세요.",
+              "line": "두 잔 중 한 잔은 처음부터 내 자리였어요.",
+              "audio": {
+                "f": "themes/first_snow_namsan/audio/f/p2_cocoa.mp3",
+                "m": "themes/first_snow_namsan/audio/m/p2_cocoa.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/first_snow_namsan/audio/f/p2_cocoa_hint.mp3",
+                "m": "themes/first_snow_namsan/audio/m/p2_cocoa_hint.mp3"
+              }
+            },
+            {
+              "key": "telescope",
+              "name": "전망대 망원경",
+              "x": 91.5,
+              "y": 44.0,
+              "r": 9.0,
+              "hint": "전망대 오른쪽 끝, 동전을 넣고 보는 망원경이 서 있어요.",
+              "line": "이 망원경으로 우리는 함께 별을 세었어요.",
+              "audio": {
+                "f": "themes/first_snow_namsan/audio/f/p2_telescope.mp3",
+                "m": "themes/first_snow_namsan/audio/m/p2_telescope.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/first_snow_namsan/audio/f/p2_telescope_hint.mp3",
+                "m": "themes/first_snow_namsan/audio/m/p2_telescope_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/first_snow_namsan/audio/f/p2.mp3",
+            "m": "themes/first_snow_namsan/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/first_snow_namsan/audio/f/p2_congrats.mp3",
+            "m": "themes/first_snow_namsan/audio/m/p2_congrats.mp3"
+          }
+        }
+      ],
+      "status": "active",
+      "introAudio": {
+        "f": "themes/first_snow_namsan/audio/f/intro.mp3",
+        "m": "themes/first_snow_namsan/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/first_snow_namsan/audio/f/ending.mp3",
+        "m": "themes/first_snow_namsan/audio/m/ending.mp3"
+      }
     }
   ]
 }
