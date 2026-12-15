@@ -42,6 +42,35 @@ def check_audio(v, where, problems, notes):
             problems.append(f"{where}: {voice} 음원이 너무 작습니다 — {rel}")
 
 
+def check_drag_target(v, where, problems):
+    """드래그 미션(v2.0) — 선택 항목. 있으면 소품을 찾은 뒤 그림 위 목표 지점으로 끌어다 놓는다.
+
+    { "x": 0~100, "y": 0~100, "r": 0.5~30, "label": 30자 이내 } — 좌표는 소품 x·y 와 같은 방식(그림 폭·높이 %).
+    없으면 예전처럼 한 번 눌러 찾기만 한다(기존 15편 영향 없음).
+    """
+    if v is None:
+        return
+    if not isinstance(v, dict):
+        problems.append(f"{where}: dragTarget 은 {{ x, y, r, label }} 객체여야 합니다")
+        return
+    for c in ("x", "y"):
+        n = v.get(c)
+        if not isinstance(n, (int, float)) or isinstance(n, bool) or not (0 <= n <= 100):
+            problems.append(f"{where}: dragTarget.{c} 는 0~100 이어야 합니다 ({n!r})")
+    rr = v.get("r")
+    if not isinstance(rr, (int, float)) or isinstance(rr, bool) or not (0.5 <= rr <= 30):
+        problems.append(f"{where}: dragTarget.r 은 0.5~30 이어야 합니다 ({rr!r})")
+    label = v.get("label")
+    if label is not None:
+        if not isinstance(label, str) or not label.strip():
+            problems.append(f"{where}: dragTarget.label 은 비어 있지 않은 글이어야 합니다")
+        elif len(label) > 30:
+            problems.append(f"{where}: dragTarget.label 은 30자까지입니다 ({len(label)})")
+    extra = [k for k in v if k not in ("x", "y", "r", "label")]
+    if extra:
+        problems.append(f"{where}: dragTarget 에 모르는 항목이 있습니다 ({', '.join(extra)})")
+
+
 def check_bgm(v, where, problems, notes):
     """작품별 BGM mp3 — 없으면 BGM 없이 읽으므로 '참고'로만 알린다. 형식·파일 존재는 꼭 본다."""
     if v is None or v == "":
@@ -163,6 +192,7 @@ def check(path: pathlib.Path) -> int:
                     problems.append(f"{iw}: r 은 0.5~20 이어야 합니다 ({r!r})")
                 check_audio(it.get("audio"), iw, problems, notes)
                 check_audio(it.get("hintAudio"), iw + " 힌트", problems, notes)
+                check_drag_target(it.get("dragTarget"), iw, problems)
                 total_items += 1
 
         for img in covers:
