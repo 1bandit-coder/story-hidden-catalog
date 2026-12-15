@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-16T06:20:03+09:00",
+  "updatedAt": "2026-12-16T10:00:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -4411,6 +4411,234 @@
       "endingAudio": {
         "f": "themes/mbti_four/audio/f/ending.mp3",
         "m": "themes/mbti_four/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "gwanghwamun_santa",
+      "bgm": "bgm/bgm_gwanghwamun_santa.mp3",
+      "title": "시간이 멈춘 산타마을",
+      "subtitle": "광화문 마켓과 청계천 빛초롱, 눈 내리는 서울의 겨울밤",
+      "accent": "#c1502e",
+      "shelf": "트렌드·일상",
+      "preview": true,
+      "coverFocus": [
+        50,
+        42
+      ],
+      "cover": "themes/gwanghwamun_santa/p1.jpg",
+      "intro": [
+        "2026년 겨울, 광화문광장에 '시간이 멈춘 산타마을'이 문을 열었어요. 열다섯 미터 크리스마스트리 아래로 서른두 채의 나무 부스에 불이 하나둘 들어왔지요.",
+        "골목을 따라 청계광장으로 내려가면, 청계천 물길 위로 서울빛초롱축제의 등불이 삼일교까지 길게 이어져요.",
+        "눈 내리는 서울의 밤, 두 곳에 숨은 여덟 가지 소품을 찾아 주세요."
+      ],
+      "ending": "광화문의 별빛과 청계천의 등불 사이에서, 우리는 잊고 있던 소원 하나를 다시 꺼내 보았어요. 시간이 멈춘 산타마을의 밤은 그렇게 오래 기억될 겨울이 되었답니다.",
+      "pages": [
+        {
+          "id": "gwanghwamun_santa_p1",
+          "title": "시간이 멈춘 산타마을",
+          "image": "themes/gwanghwamun_santa/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "하준",
+            "cx": 36,
+            "cy": 86
+          },
+          "story": [
+            "해가 지자 광화문광장은 금빛으로 물들었어요. 열다섯 미터 크리스마스트리에 불이 들어오고, 눈송이가 트리 위로 조용히 내려앉았어요.",
+            "빨간 지붕 산타의 집 앞에는 아이들이 줄을 서고, 회전목마에서는 흰 목마들이 노래에 맞춰 오르내렸어요.",
+            "부스마다 호떡과 붕어빵 김이 피어오르고, 광화문 성문 위로는 미디어파사드의 빛이 흘러내렸어요.",
+            "광장 구석구석에 오늘 쓸 네 가지 소품이 숨어 있어요."
+          ],
+          "congrats": "네 가지 소품을 모두 찾았어요! 이제 청계천 물길을 따라 내려가 볼까요?",
+          "items": [
+            {
+              "key": "postbox",
+              "name": "산타의 우편함",
+              "x": 15.8,
+              "y": 79.3,
+              "r": 4.6,
+              "hint": "왼쪽 빨간 산타의 집 문 옆, 눈을 인 채 서 있는 빨간 우체통을 찾아보세요.",
+              "line": "여기에 소원을 적어 넣으면 산타마을 우체국이 직접 배달해 준대요.",
+              "audio": {
+                "f": "themes/gwanghwamun_santa/audio/f/p1_postbox.mp3",
+                "m": "themes/gwanghwamun_santa/audio/m/p1_postbox.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/gwanghwamun_santa/audio/f/p1_postbox_hint.mp3",
+                "m": "themes/gwanghwamun_santa/audio/m/p1_postbox_hint.mp3"
+              }
+            },
+            {
+              "key": "wreath",
+              "name": "문 위의 소나무 리스",
+              "x": 8.9,
+              "y": 62.7,
+              "r": 4.4,
+              "hint": "산타의 집 아치문 바로 위, 전구를 두른 초록 리스를 찾아보세요.",
+              "line": "리스에 달린 빨간 열매는 지나가는 사람들의 소원을 하나씩 담고 있어요.",
+              "audio": {
+                "f": "themes/gwanghwamun_santa/audio/f/p1_wreath.mp3",
+                "m": "themes/gwanghwamun_santa/audio/m/p1_wreath.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/gwanghwamun_santa/audio/f/p1_wreath_hint.mp3",
+                "m": "themes/gwanghwamun_santa/audio/m/p1_wreath_hint.mp3"
+              }
+            },
+            {
+              "key": "tree_star",
+              "name": "트리 꼭대기 별",
+              "x": 46.9,
+              "y": 26.4,
+              "r": 4.0,
+              "hint": "광장 한가운데, 하늘까지 닿을 듯한 트리의 가장 높은 곳을 올려다보세요.",
+              "line": "이 별에 불이 들어오면 산타마을의 겨울이 시작된대요.",
+              "audio": {
+                "f": "themes/gwanghwamun_santa/audio/f/p1_tree_star.mp3",
+                "m": "themes/gwanghwamun_santa/audio/m/p1_tree_star.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/gwanghwamun_santa/audio/f/p1_tree_star_hint.mp3",
+                "m": "themes/gwanghwamun_santa/audio/m/p1_tree_star_hint.mp3"
+              }
+            },
+            {
+              "key": "carousel_horse",
+              "name": "파란 안장의 흰 목마",
+              "x": 88.0,
+              "y": 69.8,
+              "r": 6.0,
+              "hint": "오른쪽 회전목마, 파란 안장을 얹고 앞발을 든 목마를 찾아보세요.",
+              "line": "이 목마는 서른두 채 부스가 문을 열 때마다 가장 먼저 달리기 시작해요.",
+              "audio": {
+                "f": "themes/gwanghwamun_santa/audio/f/p1_carousel_horse.mp3",
+                "m": "themes/gwanghwamun_santa/audio/m/p1_carousel_horse.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/gwanghwamun_santa/audio/f/p1_carousel_horse_hint.mp3",
+                "m": "themes/gwanghwamun_santa/audio/m/p1_carousel_horse_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/gwanghwamun_santa/audio/f/p1.mp3",
+            "m": "themes/gwanghwamun_santa/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/gwanghwamun_santa/audio/f/p1_congrats.mp3",
+            "m": "themes/gwanghwamun_santa/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "gwanghwamun_santa_p2",
+          "title": "청계천 빛초롱 축제",
+          "image": "themes/gwanghwamun_santa/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "서아",
+            "cx": 64,
+            "cy": 56
+          },
+          "story": [
+            "청계광장에서 삼일교까지, 청계천 물길이 등불로 가득 찼어요. 수많은 작은 전구가 만든 긴 터널이 어둠 속으로 이어졌어요.",
+            "기둥마다 소원을 적은 소원지가 매달려 바람에 흔들리고, 물가에는 토끼와 눈사람 빛조형이 환하게 빛났어요.",
+            "포장마차 아저씨는 어묵을 삶느라 분주했고, 어떤 사람은 삼각대를 세우고 그 빛을 오래 담고 있었어요.",
+            "이곳에도 네 가지 소품이 숨어 있어요."
+          ],
+          "congrats": "여덟 가지 소품을 모두 찾았어요! 소원지에 적은 마음이 등불을 타고 하늘로 올라갔어요.",
+          "items": [
+            {
+              "key": "rabbit",
+              "name": "토끼 빛조형",
+              "x": 17.3,
+              "y": 48.4,
+              "r": 10.0,
+              "hint": "물길 왼쪽, 주황색 목도리를 두른 커다란 토끼 등불을 찾아보세요.",
+              "line": "토끼 등불은 이 물길이 등불로 물들 때마다 가장 먼저 자리를 지켜요.",
+              "audio": {
+                "f": "themes/gwanghwamun_santa/audio/f/p2_rabbit.mp3",
+                "m": "themes/gwanghwamun_santa/audio/m/p2_rabbit.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/gwanghwamun_santa/audio/f/p2_rabbit_hint.mp3",
+                "m": "themes/gwanghwamun_santa/audio/m/p2_rabbit_hint.mp3"
+              }
+            },
+            {
+              "key": "snowman",
+              "name": "눈사람 빛조형",
+              "x": 30.5,
+              "y": 54.3,
+              "r": 8.5,
+              "hint": "토끼 옆, 빨간 모자와 줄무늬 목도리를 한 눈사람 등불을 찾아보세요.",
+              "line": "눈사람 등불은 손을 흔들어 지나가는 사람마다 인사를 건네요.",
+              "audio": {
+                "f": "themes/gwanghwamun_santa/audio/f/p2_snowman.mp3",
+                "m": "themes/gwanghwamun_santa/audio/m/p2_snowman.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/gwanghwamun_santa/audio/f/p2_snowman_hint.mp3",
+                "m": "themes/gwanghwamun_santa/audio/m/p2_snowman_hint.mp3"
+              }
+            },
+            {
+              "key": "camera",
+              "name": "필름 카메라",
+              "x": 64.1,
+              "y": 56.2,
+              "r": 4.5,
+              "hint": "터널 가운데, 삼각대 위에서 파란 화면을 밝힌 카메라를 찾아보세요.",
+              "line": "이 카메라 주인은 해마다 같은 자리에서 같은 빛을 찍는대요.",
+              "audio": {
+                "f": "themes/gwanghwamun_santa/audio/f/p2_camera.mp3",
+                "m": "themes/gwanghwamun_santa/audio/m/p2_camera.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/gwanghwamun_santa/audio/f/p2_camera_hint.mp3",
+                "m": "themes/gwanghwamun_santa/audio/m/p2_camera_hint.mp3"
+              }
+            },
+            {
+              "key": "skewers",
+              "name": "어묵 꼬치 다발",
+              "x": 93.5,
+              "y": 65.0,
+              "r": 4.0,
+              "hint": "오른쪽 포장마차 카운터, 김이 오르는 냄비 옆에 꽂힌 나무 꼬치 다발을 찾아보세요.",
+              "line": "아저씨는 꼬치를 하나 건네며 '손 녹이고 가라'고 말했어요.",
+              "audio": {
+                "f": "themes/gwanghwamun_santa/audio/f/p2_skewers.mp3",
+                "m": "themes/gwanghwamun_santa/audio/m/p2_skewers.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/gwanghwamun_santa/audio/f/p2_skewers_hint.mp3",
+                "m": "themes/gwanghwamun_santa/audio/m/p2_skewers_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/gwanghwamun_santa/audio/f/p2.mp3",
+            "m": "themes/gwanghwamun_santa/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/gwanghwamun_santa/audio/f/p2_congrats.mp3",
+            "m": "themes/gwanghwamun_santa/audio/m/p2_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/gwanghwamun_santa/audio/f/intro.mp3",
+        "m": "themes/gwanghwamun_santa/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/gwanghwamun_santa/audio/f/ending.mp3",
+        "m": "themes/gwanghwamun_santa/audio/m/ending.mp3"
       }
     }
   ],
