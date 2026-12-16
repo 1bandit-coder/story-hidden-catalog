@@ -20,6 +20,8 @@ AUDIO = re.compile(r"^[A-Za-z0-9_-][A-Za-z0-9_./-]{0,140}\.(mp3|m4a|ogg)$")
 VIDEO = re.compile(r"^[A-Za-z0-9_-][A-Za-z0-9_./-]{0,120}\.(mp4|m4v|webm)$")
 # 드래그 적중 연출 이름 — 앱(v2.0.2)이 아는 값만 쓴다. 모르는 값은 앱이 그냥 무시한다.
 IMPACTS = ("cannon",)
+# v2.0.5 — 드래그 착지 연출 구분자. battle=포격 불꽃, move=포격 없이 별가루·물결 착지.
+FX = ("battle", "move")
 ACCENT = re.compile(r"^#[0-9a-fA-F]{6}$")
 
 
@@ -48,7 +50,8 @@ def check_audio(v, where, problems, notes):
 def check_drag_target(v, where, problems):
     """드래그 미션(v2.0) — 선택 항목. 있으면 소품을 찾은 뒤 그림 위 목표 지점으로 끌어다 놓는다.
 
-    { "x": 0~100, "y": 0~100, "r": 0.5~30, "label": 30자 이내 } — 좌표는 소품 x·y 와 같은 방식(그림 폭·높이 %).
+    { "x": 0~100, "y": 0~100, "r": 0.5~30, "label": 30자 이내, "impact": "cannon", "fx": "battle"|"move" }
+    — 좌표는 소품 x·y 와 같은 방식(그림 폭·높이 %).
     없으면 예전처럼 한 번 눌러 찾기만 한다(기존 15편 영향 없음).
     """
     if v is None:
@@ -76,7 +79,14 @@ def check_drag_target(v, where, problems):
             problems.append(f"{where}: dragTarget.impact 는 비어 있지 않은 글이어야 합니다")
         elif impact not in IMPACTS:
             problems.append(f"{where}: dragTarget.impact 는 {', '.join(IMPACTS)} 중 하나여야 합니다 ({impact!r})")
-    extra = [k for k in v if k not in ("x", "y", "r", "label", "impact")]
+    fx = v.get("fx")
+    if fx is not None:
+        # v2.0.5 — 착지 연출 구분자: "battle"(포격) / "move"(별가루·물결 착지).
+        if not isinstance(fx, str) or not fx.strip():
+            problems.append(f"{where}: dragTarget.fx 는 비어 있지 않은 글이어야 합니다")
+        elif fx not in FX:
+            problems.append(f"{where}: dragTarget.fx 는 {', '.join(FX)} 중 하나여야 합니다 ({fx!r})")
+    extra = [k for k in v if k not in ("x", "y", "r", "label", "impact", "fx")]
     if extra:
         problems.append(f"{where}: dragTarget 에 모르는 항목이 있습니다 ({', '.join(extra)})")
 

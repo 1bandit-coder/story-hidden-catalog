@@ -135,6 +135,31 @@ def main() -> int:
     code, out = problems_of(with_impact("cannon"))
     expect("impact cannon 은 통과한다", code == 0, out[-200:])
 
+    # ⑤-b v2.0.5 — 착지 연출 구분자(dragTarget.fx): battle / move
+    def with_fx(value):
+        d = json.loads(json.dumps(real))
+        t = next(x for x in d["themes"] if x["id"] == "hansando_battle")
+        t["pages"][1]["items"][2]["dragTarget"]["fx"] = value
+        return d
+
+    code, out = problems_of(with_fx("laser"))
+    expect("모르는 fx 이름을 짚는다", code == 1 and "fx" in out, out[-200:])
+
+    code, out = problems_of(with_fx(""))
+    expect("빈 fx 를 짚는다", code == 1 and "fx" in out, out[-200:])
+
+    code, out = problems_of(with_fx("battle"))
+    expect("fx battle 은 통과한다", code == 0, out[-200:])
+
+    code, out = problems_of(with_fx("move"))
+    expect("fx move 는 통과한다", code == 0, out[-200:])
+
+    # v2.0.5 실제 값 — 한산도 대첩 2쪽 거북선 battle · 판옥선 move
+    h2 = next(x for x in real["themes"] if x["id"] == "hansando_battle")
+    hfx = {i["key"]: (i.get("dragTarget") or {}).get("fx") for i in h2["pages"][1]["items"]}
+    expect("2쪽 거북선은 fx battle · 판옥선은 fx move",
+           hfx.get("geobukseon") == "battle" and hfx.get("right_wing_panokseon") == "move", repr(hfx))
+
     # ④ 고친 뒤의 실제 값 — 2쪽 30초 · 고추기름 1 · 쪽파와 통깨 2
     t = next(x for x in real["themes"] if x["id"] == "chili_shrimp")
     p2 = t["pages"][1]
@@ -159,8 +184,8 @@ def main() -> int:
     # v2.0.2 엔딩 영상 — 뮤직비디오 1편(가편)
     mv = next(x for x in real["themes"] if x["id"] == "mv_rainy_stage")
     expect("《비 오는 밤의 앙코르》는 가편(preview) 이다", mv.get("preview") is True)
-    expect("《비 오는 밤의 앙코르》는 🎬 뮤직비디오 책장에 있다",
-           mv.get("shelf") == "🎬 뮤직비디오" and "🎬 뮤직비디오" in real.get("shelves", []),
+    expect("《비 오는 밤의 앙코르》는 뮤직비디오 책장에 있다",
+           mv.get("shelf") == "🎬 뮤직비디오" and "뮤직비디오" in real.get("shelves", []),
            repr((mv.get("shelf"), real.get("shelves"))))
     msize = (ROOT / mv["endingVideo"]).stat().st_size
     expect("뮤직비디오 엔딩 영상이 3MB 이하다 (%.2fMB)" % (msize / 1048576), msize <= 3 * 1024 * 1024, str(msize))
