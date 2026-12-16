@@ -202,6 +202,21 @@ python3 make_audio.py --write-catalog # catalog.json 의 audio 필드를 규칙�
   `[⏱️ 0:30]` 버튼이 생긴다. 누르면 세기 시작(다시 누르면 멈춤/이어서), 0초에 띠리링·진동·완료 배너.
 - 셋 다 없으면 예전 그대로(하위 호환). `python3 validate_catalog.py` 가 형식과 같은 쪽 `dragOrder` 중복까지 본다.
 
+### 포격 연출 · 완독 엔딩 영상 (앱 v2.0.2)
+```json
+{ "id": "hansando_battle", "endingVideo": "themes/hansando_battle/ending.mp4",
+  "pages": [ … { "items": [
+      { "key": "geobukseon", "name": "거북선", "x": 21.0, "y": 58.5, "r": 9.5, "dragOrder": 1,
+        "dragTarget": { "x": 51.0, "y": 33.0, "r": 12.0, "label": "거북선 선봉 돌파!", "impact": "cannon" } } ] } ] }
+```
+- `dragTarget.impact`(v2.0.2·선택) — 지금은 **`"cannon"` 하나**. 목표에 놓으면 소품이 그 자리에서 목표까지
+  날아가 **화염 폭발·하얀 물기둥·나무 파편·연기·화면 흔들림·폭음**이 터진다. 없으면 금빛 링·지글(요리·바둑).
+  (앱 v2.0.2부터 `impact` 가 없어도 드래그한 소품은 **놓은 자리에서 목표까지 날아가 착지**한다.)
+- `endingVideo`(v2.0.2·선택) — 완독 화면 카드 맨 위에서 자동 재생할 **mp4**(경로 또는 https 주소).
+  웹뷰가 그대로 스트리밍하므로 **H.264 + AAC · faststart · 720p · 2MB 안팎**을 권한다(4초면 1.5MB 정도).
+  없으면 지금처럼 글·낭독으로 마무리하고, 불러오지 못하면 앱이 표지 그림으로 대신한다.
+- `python3 validate_catalog.py` 가 `endingVideo`(형식·파일 존재·3MB 참고)와 `impact`(아는 이름만)를 함께 본다.
+
 ## 새 이야기 올리기 (하루 1편)
 
 1. 그림을 1280×853(3:2) JPEG 로 만들어 `themes/<새 테마 id>/p1.jpg`, `p2.jpg` … 에 넣습니다.

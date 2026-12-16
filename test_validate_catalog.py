@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""validate_catalog.py 검사 — v2.0.1 에 더한 `dragOrder` · 쪽 타이머(`timerSeconds`·`timerLabel`).
+"""validate_catalog.py 검사 — v2.0.1 의 `dragOrder`·쪽 타이머, v2.0.2 의 `endingVideo`·`dragTarget.impact`.
 
     cd /workspace/work/story-hidden-catalog && python3 test_validate_catalog.py
 
-① 실제 catalog.json(17편)이 그대로 통과한다.
+① 실제 catalog.json(19편)이 그대로 통과한다.
 ② 새 선택 항목이 빠진 옛 카탈로그도 그대로 통과한다(하위 호환 — 15편 영향 없음).
 ③ 값이 틀리면 그 자리를 짚어 준다(1 이상의 정수 · 1~3600초 · 30자).
 ④ 같은 쪽에 같은 dragOrder 가 둘이면 잡는다.
@@ -54,8 +54,8 @@ def base_catalog() -> dict:
 def main() -> int:
     real = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
 
-    # ① 정상 17편
-    expect("실제 catalog.json 17편이 통과한다", run(real) == 0)
+    # ① 정상 19편
+    expect("실제 catalog.json 19편이 통과한다", run(real) == 0)
 
     # ② 옛 카탈로그(새 항목 없음)도 그대로 통과한다 — chili_shrimp 만 새 항목을 뺀다.
     old = json.loads(json.dumps(real))
@@ -101,6 +101,40 @@ def main() -> int:
     code, out = broken(lambda p: p.pop("timerSeconds"))
     expect("timerLabel 만 있으면 timerSeconds 를 요구한다", code == 1 and "timerSeconds" in out, out[-200:])
 
+    # ⑤ v2.0.2 — 엔딩 영상(endingVideo) · 포격 연출(dragTarget.impact)
+    def with_video(**patch):
+        d = json.loads(json.dumps(real))
+        t = next(x for x in d["themes"] if x["id"] == "hansando_battle")
+        t.update(patch)
+        return d
+
+    code, out = problems_of(with_video(endingVideo="themes/hansando_battle/no-such.mp4"))
+    expect("없는 엔딩 영상 파일을 짚는다", code == 1 and "endingVideo" in out, out[-200:])
+
+    code, out = problems_of(with_video(endingVideo="themes/hansando_battle/ending.txt"))
+    expect("mp4 가 아닌 엔딩 영상을 거부한다", code == 1 and "endingVideo" in out, out[-200:])
+
+    code, out = problems_of(with_video(endingVideo="../ending.mp4"))
+    expect("테마 밖으로 나가는 엔딩 영상 경로를 거부한다", code == 1 and "endingVideo" in out, out[-200:])
+
+    code, out = problems_of(with_video(endingVideo="https://example.test/ending.mp4"))
+    expect("https 엔딩 영상 주소는 받는다", code == 0, out[-200:])
+
+    def with_impact(value):
+        d = json.loads(json.dumps(real))
+        t = next(x for x in d["themes"] if x["id"] == "hansando_battle")
+        t["pages"][1]["items"][2]["dragTarget"]["impact"] = value
+        return d
+
+    code, out = problems_of(with_impact("laser"))
+    expect("모르는 impact 이름을 짚는다", code == 1 and "impact" in out, out[-200:])
+
+    code, out = problems_of(with_impact(""))
+    expect("빈 impact 를 짚는다", code == 1 and "impact" in out, out[-200:])
+
+    code, out = problems_of(with_impact("cannon"))
+    expect("impact cannon 은 통과한다", code == 0, out[-200:])
+
     # ④ 고친 뒤의 실제 값 — 2쪽 30초 · 고추기름 1 · 쪽파와 통깨 2
     t = next(x for x in real["themes"] if x["id"] == "chili_shrimp")
     p2 = t["pages"][1]
@@ -109,6 +143,18 @@ def main() -> int:
     orders = {it["key"]: it.get("dragOrder") for it in p2["items"] if it.get("dragOrder")}
     expect("2쪽 드래그 차례 — 고추기름 1 · 쪽파와 통깨 2", orders == {"chili_oil": 1, "garnish_plate": 2}, repr(orders))
     expect("《원팬 칠리새우》는 아직 preview(관리자만) 이다", t.get("preview") is True)
+
+    # v2.0.2 실제 값 — 한산도 대첩 2쪽 포격 + 엔딩 영상
+    h = next(x for x in real["themes"] if x["id"] == "hansando_battle")
+    expect("《한산도 대첩》에 엔딩 영상이 걸려 있다",
+           h.get("endingVideo") == "themes/hansando_battle/ending.mp4", repr(h.get("endingVideo")))
+    drags = {i["key"]: (i.get("dragTarget") or {}).get("impact") for i in h["pages"][1]["items"]}
+    expect("2쪽 거북선·오른쪽 날개 판옥선이 impact cannon",
+           drags.get("geobukseon") == "cannon" and drags.get("right_wing_panokseon") == "cannon", repr(drags))
+    others = [x["id"] for x in real["themes"] if x["id"] != "hansando_battle" and x.get("endingVideo")]
+    expect("엔딩 영상은 한산도 대첩에만 있다", others == [], repr(others))
+    size = (ROOT / h["endingVideo"]).stat().st_size
+    expect("엔딩 영상이 1.5~2.5MB 안팎이다 (%.2fMB)" % (size / 1048576), 1_000_000 <= size <= 2_700_000, str(size))
 
     print("\n통과 %d · 실패 %d" % (len(OK), len(BAD)))
     return 0 if not BAD else 1

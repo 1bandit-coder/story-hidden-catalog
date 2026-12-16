@@ -17,6 +17,9 @@ ROOT = pathlib.Path(__file__).resolve().parent
 ID = re.compile(r"^[a-z0-9][a-z0-9_]{1,31}$")
 IMAGE = re.compile(r"^[A-Za-z0-9_-][A-Za-z0-9_./-]{0,120}\.(jpg|jpeg|png|webp)$")
 AUDIO = re.compile(r"^[A-Za-z0-9_-][A-Za-z0-9_./-]{0,140}\.(mp3|m4a|ogg)$")
+VIDEO = re.compile(r"^[A-Za-z0-9_-][A-Za-z0-9_./-]{0,120}\.(mp4|m4v|webm)$")
+# 드래그 적중 연출 이름 — 앱(v2.0.2)이 아는 값만 쓴다. 모르는 값은 앱이 그냥 무시한다.
+IMPACTS = ("cannon",)
 ACCENT = re.compile(r"^#[0-9a-fA-F]{6}$")
 
 
@@ -66,7 +69,14 @@ def check_drag_target(v, where, problems):
             problems.append(f"{where}: dragTarget.label 은 비어 있지 않은 글이어야 합니다")
         elif len(label) > 30:
             problems.append(f"{where}: dragTarget.label 은 30자까지입니다 ({len(label)})")
-    extra = [k for k in v if k not in ("x", "y", "r", "label")]
+    impact = v.get("impact")
+    if impact is not None:
+        # v2.0.2 — 드래그 목표에 놓았을 때의 연출. 지금은 "cannon"(포격·폭발·물기둥·화면 흔들림) 하나.
+        if not isinstance(impact, str) or not impact.strip():
+            problems.append(f"{where}: dragTarget.impact 는 비어 있지 않은 글이어야 합니다")
+        elif impact not in IMPACTS:
+            problems.append(f"{where}: dragTarget.impact 는 {', '.join(IMPACTS)} 중 하나여야 합니다 ({impact!r})")
+    extra = [k for k in v if k not in ("x", "y", "r", "label", "impact")]
     if extra:
         problems.append(f"{where}: dragTarget 에 모르는 항목이 있습니다 ({', '.join(extra)})")
 
@@ -102,6 +112,29 @@ def check_timer(p, where, problems):
             problems.append(f"{where}: timerLabel 은 비어 있지 않은 글이어야 합니다")
         elif len(label) > 30:
             problems.append(f"{where}: timerLabel 은 30자까지입니다 ({len(label)})")
+
+
+def check_ending_video(v, where, problems, notes):
+    """완독 화면 엔딩 영상(v2.0.2) — 선택 항목. 없으면 지금처럼 글·낭독으로 끝난다.
+
+    카탈로그 기준 상대 경로(`themes/<id>/ending.mp4`) 또는 https 주소.
+    웹뷰가 그대로 재생하므로 형식·파일 존재를 꼭 보고, 3MB 를 넘으면 '참고'로 알린다.
+    """
+    if v is None or v == "":
+        return
+    rel = str(v)
+    if rel.startswith("https://"):
+        return
+    if not VIDEO.match(rel) or rel.startswith("/") or ".." in rel:
+        problems.append(f"{where}: endingVideo 경로가 잘못되었습니다 ({rel!r})")
+        return
+    f = ROOT / rel
+    if not f.is_file():
+        problems.append(f"{where}: endingVideo 파일이 없습니다 — {rel}")
+    elif f.stat().st_size < 10000:
+        problems.append(f"{where}: endingVideo 가 너무 작습니다 — {rel}")
+    elif f.stat().st_size > 3 * 1024 * 1024:
+        notes.append(f"{where}: endingVideo 가 3MB 를 넘습니다 — {rel} (모바일 스트리밍에 무겁습니다)")
 
 
 def check_bgm(v, where, problems, notes):
@@ -167,6 +200,9 @@ def check(path: pathlib.Path) -> int:
 
         # 작품별 배경음악(BGM) — 책을 펼치면 잔잔히 깔리고, 성우 낭독 중에는 앱이 볼륨을 낮춘다.
         check_bgm(t.get("bgm"), where, problems, notes)
+
+        # 완독 화면 엔딩 영상 — 없으면 앱이 지금처럼 글과 낭독으로 마무리한다.
+        check_ending_video(t.get("endingVideo"), where, problems, notes)
 
         # 책 소개(intro)·엔딩 성우 음원 — 없으면 앱이 TTS 로 읽으므로 '참고'로만 알린다.
         check_audio(t.get("introAudio"), where + " 소개", problems, notes)
