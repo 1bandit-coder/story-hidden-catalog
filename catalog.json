@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-17T06:28:45+09:00",
+  "updatedAt": "2026-12-17T06:30:53+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -6519,7 +6519,7 @@
       "subtitle": "달을 향해 떠난 배가, 87시간 만에 지구로 돌아온 실화",
       "accent": "#14243f",
       "shelf": "🚀 인류의 도전",
-      "preview": true,
+      "preview": false,
       "cover": "themes/apollo_13/p2.jpg",
       "coverFocus": [
         50,
