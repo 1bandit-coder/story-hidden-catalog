@@ -217,6 +217,18 @@ python3 make_audio.py --write-catalog # catalog.json 의 audio 필드를 규칙�
   없으면 지금처럼 글·낭독으로 마무리하고, 불러오지 못하면 앱이 표지 그림으로 대신한다.
 - `python3 validate_catalog.py` 가 `endingVideo`(형식·파일 존재·3MB 참고)와 `impact`(아는 이름만)를 함께 본다.
 
+### 무소품 배경 · cleanBg (앱 v2.0.7)
+```json
+"pages": [{ "id": "x_p1", "image": "themes/x/p1.jpg", "cleanBg": "themes/x/p1_bg.jpg", … }]
+```
+- `cleanBg`(v2.0.7·선택) — 드래그한 소품이 떠난 **원래 자리를 덮어 지울 무소품 배경**. 원본(`image`)에서
+  **드래그 소품만** 지운 같은 그림을 제미나이로 뽑아 쓴다(찾기만 하는 소품은 그대로 둔다).
+- `image` 와 **같은 1280×853** 이어야 픽셀이 어긋나지 않는다. 구도가 1:1이라 `|image − cleanBg|`
+  차분만으로 소품만 정확히 떼어낼 수 있다.
+- 앱은 `cleanBg` 가 있으면 1순위로 쓰고, 없으면 예전처럼 주변 픽셀 보간으로 지운다(하위 호환).
+- `python3 validate_catalog.py` 가 경로·파일 존재를 보고, 드래그 소품이 있는데 `cleanBg` 가 없으면 '참고'로 알린다.
+- 지금 7쪽: 원팬 칠리새우 1·2쪽, 한산도 대첩 2쪽, 커튼콜 2쪽, 오페라의 유령 2쪽, 비 오는 밤의 앙코르 2쪽, 이세돌 vs 알파고 2쪽.
+
 ## 새 이야기 올리기 (하루 1편)
 
 1. 그림을 1280×853(3:2) JPEG 로 만들어 `themes/<새 테마 id>/p1.jpg`, `p2.jpg` … 에 넣습니다.
@@ -224,6 +236,8 @@ python3 make_audio.py --write-catalog # catalog.json 의 audio 필드를 규칙�
    (`shelf` 로 책꽂이를 정해 주면 책장이 분류됩니다.)
 3. `python3 make_audio.py --theme <새 id> --write-catalog` — 성우 mp3 와 `audio` 필드를 만듭니다.
 4. `python3 validate_catalog.py` — 형식·좌표·그림·음원을 앱과 같은 규칙으로 검사합니다(통과해야 올립니다).
+   드래그 미션을 넣는 쪽은 소품만 지운 `p<n>_bg.jpg`(같은 1280×853)를 만들어 `cleanBg` 에 걸어 주면
+   소품이 떠난 자리가 1픽셀도 안 깨집니다.
 5. `git add -A && git commit -m "테마 추가: <제목>" && git push`.
 6. `https://raw.githubusercontent.com/1bandit-coder/story-hidden-catalog/main/catalog.json` 이 200 인지 확인합니다.
 

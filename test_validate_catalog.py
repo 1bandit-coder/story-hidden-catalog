@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""validate_catalog.py 검사 — v2.0.1 의 `dragOrder`·쪽 타이머, v2.0.2 의 `endingVideo`·`dragTarget.impact`.
+"""validate_catalog.py 검사 — v2.0.1 의 `dragOrder`·쪽 타이머, v2.0.2 의 `endingVideo`·`dragTarget.impact`,
+v2.0.7 의 무소품 배경(`cleanBg`).
 
     cd /workspace/work/story-hidden-catalog && python3 test_validate_catalog.py
 
@@ -63,9 +64,10 @@ def main() -> int:
         for p in t["pages"]:
             p.pop("timerSeconds", None)
             p.pop("timerLabel", None)
+            p.pop("cleanBg", None)
             for it in p["items"]:
                 it.pop("dragOrder", None)
-    expect("dragOrder·타이머가 없는 옛 카탈로그도 통과한다", run(old) == 0)
+    expect("dragOrder·타이머·cleanBg 가 없는 옛 카탈로그도 통과한다", run(old) == 0)
 
     # ③ 값이 틀린 경우 — 그 자리를 짚는다
     def broken(mutate):
@@ -192,6 +194,55 @@ def main() -> int:
     drags_mv = [(i["key"], (i.get("dragTarget") or {}).get("label")) for i in mv["pages"][1]["items"] if i.get("dragTarget")]
     expect("뮤직비디오 2쪽에 드래그 미션 2개(마이크·악보)",
            [d[0] for d in drags_mv] == ["encore_mic", "glowing_score"], repr(drags_mv))
+
+    # ⑥ v2.0.7 — 무소품 배경(cleanBg): 형식·테마 안 경로·파일 존재
+    def with_clean_bg(value):
+        d = json.loads(json.dumps(real))
+        t = next(x for x in d["themes"] if x["id"] == "chili_shrimp")
+        t["pages"][0]["cleanBg"] = value
+        return d
+
+    code, out = problems_of(with_clean_bg("themes/chili_shrimp/p1_none.jpg"))
+    expect("없는 cleanBg 파일을 짚는다", code == 1 and "cleanBg" in out, out[-200:])
+
+    code, out = problems_of(with_clean_bg("themes/chili_shrimp/p1_bg.txt"))
+    expect("그림이 아닌 cleanBg 를 거부한다", code == 1 and "cleanBg" in out, out[-200:])
+
+    code, out = problems_of(with_clean_bg("../p1_bg.jpg"))
+    expect("테마 밖으로 나가는 cleanBg 경로를 거부한다", code == 1 and "cleanBg" in out, out[-200:])
+
+    code, out = problems_of(with_clean_bg("themes/chili_shrimp/p1_bg.jpg"))
+    expect("제자리 cleanBg 는 통과한다", code == 0, out[-200:])
+
+    # 실제 값 — 드래그 미션이 있는 7쪽 모두 cleanBg 가 있고, 파일 크기가 같은 쪽 image 와 같다(1280×853).
+    drag_pages = [(t["id"], i + 1, p) for t in real["themes"] for i, p in enumerate(t["pages"])
+                  if any(it.get("dragTarget") for it in p["items"])]
+    expect("드래그 미션 7쪽이 모두 cleanBg 를 갖는다",
+           len(drag_pages) == 7 and all(p.get("cleanBg") == "themes/%s/p%d_bg.jpg" % (tid, n) for tid, n, p in drag_pages),
+           repr([(tid, n, p.get("cleanBg")) for tid, n, p in drag_pages]))
+    mism = []
+    for tid, n, p in drag_pages:
+        bg = ROOT / p["cleanBg"]
+        if not bg.is_file():
+            mism.append((tid, n, "missing"))
+            continue
+        b = bg.stat().st_size
+        if not (150_000 <= b <= 600_000):
+            mism.append((tid, n, b))
+    expect("cleanBg 7장이 150~600KB 안판이다", not mism, repr(mism))
+
+    # 크기는 같은 쪽 image 와 1픽셀도 달라서는 안 된다(앱이 덮어쓸 때 어긋난다).
+    try:
+        from PIL import Image
+        dims = []
+        for tid, n, p in drag_pages:
+            a = Image.open(ROOT / p["image"]).size
+            b = Image.open(ROOT / p["cleanBg"]).size
+            if a != b:
+                dims.append((tid, n, a, b))
+        expect("cleanBg 가 같은 쪽 그림과 같은 픽셀 크기다", not dims, repr(dims))
+    except ImportError:
+        print("SKIP cleanBg 크기 대조 — PIL 없음")
 
     print("\n통과 %d · 실패 %d" % (len(OK), len(BAD)))
     return 0 if not BAD else 1

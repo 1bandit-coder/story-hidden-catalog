@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-16T22:59:04+09:00",
+  "updatedAt": "2026-12-16T23:52:07+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -5099,6 +5099,7 @@
           "id": "chili_shrimp_p1",
           "title": "Step 1 · 재료 손질과 밑간",
           "image": "themes/chili_shrimp/p1.jpg",
+          "cleanBg": "themes/chili_shrimp/p1_bg.jpg",
           "aspect": [
             1280,
             853
@@ -5199,6 +5200,7 @@
           "id": "chili_shrimp_p2",
           "title": "Step 2 · 원팬 볶음과 플레이팅",
           "image": "themes/chili_shrimp/p2.jpg",
+          "cleanBg": "themes/chili_shrimp/p2_bg.jpg",
           "aspect": [
             1280,
             853
@@ -5433,6 +5435,7 @@
           "id": "hansando_battle_p2",
           "title": "학익진, 날개를 펼치다",
           "image": "themes/hansando_battle/p2.jpg",
+          "cleanBg": "themes/hansando_battle/p2_bg.jpg",
           "aspect": [
             1280,
             853
@@ -5669,6 +5672,7 @@
           "id": "curtain_call_p2",
           "title": "제2쪽 · 커튼콜, 달빛 무대",
           "image": "themes/curtain_call/p2.jpg",
+          "cleanBg": "themes/curtain_call/p2_bg.jpg",
           "aspect": [
             1280,
             853
@@ -5892,6 +5896,7 @@
           "id": "opera_mask_p2",
           "title": "제2쪽 · 샹들리에와 두 개의 목소리",
           "image": "themes/opera_mask/p2.jpg",
+          "cleanBg": "themes/opera_mask/p2_bg.jpg",
           "aspect": [
             1280,
             853
@@ -6141,6 +6146,7 @@
           "id": "mv_rainy_stage_p2",
           "title": "제2쪽 · 스포트라이트, 앙코르 무대",
           "image": "themes/mv_rainy_stage/p2.jpg",
+          "cleanBg": "themes/mv_rainy_stage/p2_bg.jpg",
           "aspect": [
             1280,
             853
@@ -6394,6 +6400,7 @@
           "id": "leesedol_alphago_p2",
           "title": "제2쪽 · 백 78수, 신의 한 수",
           "image": "themes/leesedol_alphago/p2.jpg",
+          "cleanBg": "themes/leesedol_alphago/p2_bg.jpg",
           "aspect": [
             1280,
             853
