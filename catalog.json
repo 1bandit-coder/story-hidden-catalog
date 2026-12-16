@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-16T09:36:19+09:00",
+  "updatedAt": "2026-12-16T09:37:21+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -5250,9 +5250,9 @@
             {
               "key": "chili_oil",
               "name": "고추기름 병",
-              "x": 91.1,
-              "y": 41.0,
-              "r": 9.0,
+              "x": 90.5,
+              "y": 40.3,
+              "r": 9.5,
               "dragOrder": 1,
               "dragTarget": {
                 "x": 52.0,
