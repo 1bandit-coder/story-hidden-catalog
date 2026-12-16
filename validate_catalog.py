@@ -147,6 +147,30 @@ def check_ending_video(v, where, problems, notes):
         notes.append(f"{where}: endingVideo 가 3MB 를 넘습니다 — {rel} (모바일 스트리밍에 무겁습니다)")
 
 
+def check_clean_bg(v, where, tid, problems, notes):
+    """무소품 배경 cleanBg(v2.0.7) — 선택 항목. 드래그한 소품이 떠난 원래 자리를 이 그림으로 덮어 지운다.
+
+    카탈로그 기준 상대 경로(`themes/<id>/p<n>_bg.jpg`) 또는 https 주소.
+    크기는 같은 쪽 `image` 와 같은 1280×853 이어야 픽셀이 어긋나지 않는다(그래서 파일 존재를 꼭 본다).
+    없으면 앱이 예전처럼 주변 픽셀을 보간해 지운다.
+    """
+    if v is None or v == "":
+        return
+    rel = str(v)
+    if rel.startswith("https://"):
+        return
+    if not IMAGE.match(rel) or rel.startswith("/") or ".." in rel:
+        problems.append(f"{where}: cleanBg 경로가 잘못되었습니다 ({rel!r})")
+        return
+    if not rel.startswith(f"themes/{tid}/"):
+        notes.append(f"{where}: cleanBg 가 themes/{tid}/ 밖에 있습니다 ({rel})")
+    f = ROOT / rel
+    if not f.is_file():
+        problems.append(f"{where}: cleanBg 파일이 없습니다 — {rel}")
+    elif f.stat().st_size == 0:
+        problems.append(f"{where}: cleanBg 파일이 비어 있습니다 — {rel}")
+
+
 def check_bgm(v, where, problems, notes):
     """작품별 BGM mp3 — 없으면 BGM 없이 읽으므로 '참고'로만 알린다. 형식·파일 존재는 꼭 본다."""
     if v is None or v == "":
@@ -244,6 +268,7 @@ def check(path: pathlib.Path) -> int:
             story = p.get("story") or []
             if len(story) > 5 or any(len(str(s)) > 300 for s in story):
                 problems.append(f"{pw}: story 는 5줄·각 300자까지입니다")
+            check_clean_bg(p.get("cleanBg"), pw, tid, problems, notes)
             check_audio(p.get("audio"), pw, problems, notes)
             check_audio(p.get("congratsAudio"), pw + " 축하 인사", problems, notes)
             check_timer(p, pw, problems)
@@ -252,6 +277,9 @@ def check(path: pathlib.Path) -> int:
                 problems.append(f"{pw}: items 는 1~6개여야 합니다 ({len(items)})")
             keys = set()
             orders = {}
+            has_drag = any(isinstance(it, dict) and it.get("dragTarget") for it in items)
+            if has_drag and not p.get("cleanBg"):
+                notes.append(f"{pw}: 드래그 소품이 있는데 cleanBg 가 없습니다 — 원래 자리를 보간으로 지운다")
             for ii, it in enumerate(items):
                 iw = f"{pw} 소품{ii + 1}"
                 key = str(it.get("key", ""))
