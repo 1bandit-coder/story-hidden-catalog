@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-16T12:14:17+09:00",
+  "updatedAt": "2026-12-16T12:40:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -5779,6 +5779,461 @@
       "endingAudio": {
         "f": "themes/hansando_battle/audio/f/ending.mp3",
         "m": "themes/hansando_battle/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "curtain_call",
+      "bgm": "bgm/bgm_curtain_call.mp3",
+      "title": "커튼콜의 기적: 달빛 무대의 주연",
+      "subtitle": "개막 20분 전, 스탠바이 소녀가 무대의 주인이 되는 밤",
+      "accent": "#7a1f35",
+      "shelf": "뮤지컬",
+      "preview": true,
+      "cover": "themes/curtain_call/p2.jpg",
+      "coverFocus": [
+        50,
+        46
+      ],
+      "intro": [
+        "달빛 극장의 500번째 공연이 열리는 밤. 개막 20분 전, 주연 배우의 목이 쉬었다는 소식이 백스테이지에 떨어집니다.",
+        "남은 것은 무대에 한 번도 서 보지 못했던 스탠바이, 서윤. 3년 동안 주연의 대사를 대신 외워 온 소녀가 대본집과 무대 슈즈를 챙겨 어두운 무대 뒤에 섭니다.",
+        "1쪽은 개막 직전의 분장실, 2쪽은 커튼콜이 쏟아지는 황금빛 무대입니다. 소품을 하나 찾을 때마다 무대 뒤의 규칙을 하나씩 알려 드릴게요.",
+        "무대 정중앙, 주연의 자리에 황금 왕관을 끌어다 놓으면 커튼콜이 완성됩니다."
+      ],
+      "ending": "커튼이 다시 열리고, 관객석 맨 뒷줄에서 한 사람이 일어나 박수를 보냅니다. 열두 살에 처음 이 극장에 데려와 준, 첫 스승이었습니다. 무대는 누군가의 자리를 비워 두지 않습니다. 그 자리는 매일 밤, 무대를 사랑하는 사람에게로 갑니다.",
+      "pages": [
+        {
+          "id": "curtain_call_p1",
+          "title": "제1쪽 · 개막 20분 전, 분장실",
+          "image": "themes/curtain_call/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "story": [
+            "달빛 극장의 500번째 공연, 개막까지 20분. 분장실 문이 벌컥 열리고 단장이 숨을 몰아쉬며 말합니다. \"주연이 목이 나갔어. 서윤, 오늘 네가 서.\"",
+            "스탠바이 서윤은 3년 동안 이 순간을 준비해 왔습니다. 무대 감독이 되라는 아버지의 말을 뒤로하고, 매일 밤 빈 무대에 서서 혼자 노래하던 시간이 있었으니까요.",
+            "손때 묻은 대본집에는 주연의 대사 옆에 자기 필체로 빽빽하게 해석이 적혀 있습니다. 무대 슈즈는 이미 발에 맞게 길들여져 있고, 회중시계는 20분을 가리킵니다.",
+            "문 앞에 놓인 응원 꽃다발에는 카드 대신 분홍 리본만 묶여 있습니다. 오늘 이 방에 들어온 네 가지를 찾아 주세요."
+          ],
+          "congrats": "네 가지를 모두 찾았습니다. 대본집을 가슴에 안고, 회중시계를 주머니에 넣고, 꽃다발의 리본을 손목에 감습니다. 무대 감독의 큐 사인이 울립니다. 이제, 무대로.",
+          "items": [
+            {
+              "key": "script_book",
+              "name": "손때 묻은 대본집",
+              "x": 46.5,
+              "y": 55.0,
+              "r": 12.0,
+              "hint": "분장대 가운데, 가죽 표지에 종이쪽지가 삐져나온 두툼한 책을 찾아보세요.",
+              "line": "3년 동안 주연의 대사를 대신 외운 대본집입니다. 서윤의 필체로 빽빽하게 적힌 해석 — 오늘 밤 이 대사들이 처음으로 관객에게 닿습니다.",
+              "audio": {
+                "f": "themes/curtain_call/audio/f/p1_script_book.mp3",
+                "m": "themes/curtain_call/audio/m/p1_script_book.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/curtain_call/audio/f/p1_script_book_hint.mp3",
+                "m": "themes/curtain_call/audio/m/p1_script_book_hint.mp3"
+              }
+            },
+            {
+              "key": "pocket_watch",
+              "name": "황금 회중시계",
+              "x": 58.2,
+              "y": 64.5,
+              "r": 5.0,
+              "hint": "대본집 오른쪽, 금빛 사슬이 길게 늘어진 작은 시계를 찾아보세요.",
+              "line": "개막 20분을 가리키는 황금 회중시계. 무대 뒤에서 시간은 늘 적보다 무섭습니다. 뚜껑 안쪽에는 '한 번 더'라는 작은 글씨가 새겨져 있습니다.",
+              "audio": {
+                "f": "themes/curtain_call/audio/f/p1_pocket_watch.mp3",
+                "m": "themes/curtain_call/audio/m/p1_pocket_watch.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/curtain_call/audio/f/p1_pocket_watch_hint.mp3",
+                "m": "themes/curtain_call/audio/m/p1_pocket_watch_hint.mp3"
+              }
+            },
+            {
+              "key": "bouquet",
+              "name": "응원 꽃다발",
+              "x": 76.2,
+              "y": 29.3,
+              "r": 11.0,
+              "hint": "거울을 가득 채운 분홍 장미, 커다란 꽃다발을 찾아보세요.",
+              "line": "누가 두고 갔는지 모를 응원 꽃다발. 카드 대신 분홍 리본만 묶여 있습니다. 이 극장에서 꽃은 늘 이름 없는 응원으로 옵니다.",
+              "audio": {
+                "f": "themes/curtain_call/audio/f/p1_bouquet.mp3",
+                "m": "themes/curtain_call/audio/m/p1_bouquet.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/curtain_call/audio/f/p1_bouquet_hint.mp3",
+                "m": "themes/curtain_call/audio/m/p1_bouquet_hint.mp3"
+              }
+            },
+            {
+              "key": "stage_shoes",
+              "name": "무대 슈즈",
+              "x": 42.2,
+              "y": 87.3,
+              "r": 8.0,
+              "hint": "분장대 아래 나무 바닥, 나란히 놓인 검은 구두 한 켤레를 찾아보세요.",
+              "line": "3년 동안 닳고 닳은 무대 슈즈. 굽 소리가 커튼콜의 박자와 맞을 때까지, 이 신발로 몇 번이나 빈 무대를 걸었는지 모릅니다.",
+              "audio": {
+                "f": "themes/curtain_call/audio/f/p1_stage_shoes.mp3",
+                "m": "themes/curtain_call/audio/m/p1_stage_shoes.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/curtain_call/audio/f/p1_stage_shoes_hint.mp3",
+                "m": "themes/curtain_call/audio/m/p1_stage_shoes_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/curtain_call/audio/f/p1.mp3",
+            "m": "themes/curtain_call/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/curtain_call/audio/f/p1_congrats.mp3",
+            "m": "themes/curtain_call/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "curtain_call_p2",
+          "title": "제2쪽 · 커튼콜, 달빛 무대",
+          "image": "themes/curtain_call/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "story": [
+            "오케스트라 피트에서 지휘봉이 들리고, 붉은 커튼이 양옆으로 열립니다. 1200석이 한꺼번에 숨을 삼킵니다.",
+            "첫 소절이 나오는 순간 서윤의 다리에서 힘이 빠집니다. 그때 어둠 속에서 지휘자의 손끝이 아주 작게, 한 번 더 앞으로 움직입니다. 따라오라는 신호였습니다.",
+            "2막 마지막 넘버, 황금빛 스포트라이트가 무대 정중앙을 비춥니다. 관객은 아무도 모르지만, 그 자리는 3년 동안 서윤이 혼자 서서 노래하던 바로 그 자리입니다.",
+            "무대의 네 가지를 찾고, 황금 왕관을 무대 정중앙 주연의 자리로 끌어다 놓아 커튼콜을 완성해 주세요."
+          ],
+          "congrats": "커튼콜이 완성되었습니다! 꽃가루가 쏟아지고 1200명이 일어나 박수를 보냅니다. 무대 뒤에서 단장이 손수건을 꺼내 눈을 닦고 있습니다.",
+          "items": [
+            {
+              "key": "spotlight",
+              "name": "무대 스포트라이트",
+              "x": 48.5,
+              "y": 16.5,
+              "r": 9.0,
+              "hint": "무대 위 천장에서 내리쬐는 눈부신 빛줄기, 그 꼭대기를 올려다보세요.",
+              "line": "무대 감독이 '빛 한 줄만 남겨라' 하고 외치면, 조명 기사는 이 스포트라이트 하나만 남깁니다. 오늘 밤 그 빛은 서윤을 따라다녔습니다.",
+              "audio": {
+                "f": "themes/curtain_call/audio/f/p2_spotlight.mp3",
+                "m": "themes/curtain_call/audio/m/p2_spotlight.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/curtain_call/audio/f/p2_spotlight_hint.mp3",
+                "m": "themes/curtain_call/audio/m/p2_spotlight_hint.mp3"
+              }
+            },
+            {
+              "key": "baton",
+              "name": "지휘자 지휘봉",
+              "x": 53.0,
+              "y": 85.0,
+              "r": 7.0,
+              "hint": "아래쪽 오케스트라 피트, 검은 악보대 위에 놓인 가느다란 흰 막대기를 찾아보세요.",
+              "line": "지휘자의 지휘봉입니다. 오늘 이 손끝이 한 번 더 앞으로 움직여 준 덕분에, 서윤은 첫 소절을 놓치지 않았습니다.",
+              "audio": {
+                "f": "themes/curtain_call/audio/f/p2_baton.mp3",
+                "m": "themes/curtain_call/audio/m/p2_baton.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/curtain_call/audio/f/p2_baton_hint.mp3",
+                "m": "themes/curtain_call/audio/m/p2_baton_hint.mp3"
+              }
+            },
+            {
+              "key": "curtain_tie",
+              "name": "붉은 벨벳 커튼 끈",
+              "x": 85.2,
+              "y": 52.2,
+              "r": 7.0,
+              "hint": "오른쪽 붉은 커튼을 묶어 내린, 금빛 술이 달린 끈을 찾아보세요.",
+              "line": "커튼을 묶어 두는 끈입니다. 커튼콜이 시작되면 이 끈이 풀리고 무대는 다시 한 번 열립니다. 앙코르의 신호예요.",
+              "audio": {
+                "f": "themes/curtain_call/audio/f/p2_curtain_tie.mp3",
+                "m": "themes/curtain_call/audio/m/p2_curtain_tie.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/curtain_call/audio/f/p2_curtain_tie_hint.mp3",
+                "m": "themes/curtain_call/audio/m/p2_curtain_tie_hint.mp3"
+              }
+            },
+            {
+              "key": "golden_crown",
+              "name": "황금 왕관",
+              "x": 21.5,
+              "y": 63.3,
+              "r": 8.0,
+              "dragTarget": {
+                "x": 50.0,
+                "y": 73.0,
+                "r": 13.0,
+                "label": "무대 정중앙 주연의 자리"
+              },
+              "hint": "왼쪽 붉은 벨벳 방석 위, 작게 빛나는 황금 왕관을 찾아보세요.",
+              "line": "무대 소품으로 쓰이는 황금 왕관. 오늘 밤 이 왕관은 정해진 주연의 것이 아니라, 무대를 지켜낸 사람의 것이 됩니다. 무대 정중앙으로 끌어다 놓아 보세요.",
+              "audio": {
+                "f": "themes/curtain_call/audio/f/p2_golden_crown.mp3",
+                "m": "themes/curtain_call/audio/m/p2_golden_crown.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/curtain_call/audio/f/p2_golden_crown_hint.mp3",
+                "m": "themes/curtain_call/audio/m/p2_golden_crown_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/curtain_call/audio/f/p2.mp3",
+            "m": "themes/curtain_call/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/curtain_call/audio/f/p2_congrats.mp3",
+            "m": "themes/curtain_call/audio/m/p2_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/curtain_call/audio/f/intro.mp3",
+        "m": "themes/curtain_call/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/curtain_call/audio/f/ending.mp3",
+        "m": "themes/curtain_call/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "opera_mask",
+      "bgm": "bgm/bgm_opera_mask.mp3",
+      "title": "오페라 하우스의 가면: 샹들리에의 비밀",
+      "subtitle": "1910년 파리, 5번 박스석의 붉은 봉투와 두 개의 목소리",
+      "accent": "#2e2a5c",
+      "shelf": "뮤지컬",
+      "preview": true,
+      "cover": "themes/opera_mask/p2.jpg",
+      "coverFocus": [
+        50,
+        40
+      ],
+      "intro": [
+        "1910년 파리 오페라 하우스. 개막 전 5번 박스석에는 매번 붉은 밀랍으로 봉한 봉투가 놓여 있습니다. 극장은 그 봉투의 주인을 20년째 '박스 5의 손님'이라 부릅니다.",
+        "합창단 막내 리제트는 어느 밤 무대 뒤에서 두 개의 목소리를 듣습니다. 땅 밑에서 올라오는 묵직한 저음, 그리고 그 위로 솟는 천상의 높은 선율 — 두 목소리는 한 사람의 목에서 번갈아 나옵니다.",
+        "1쪽은 5번 박스석과 복도, 2쪽은 샹들리에가 빛나는 대강당입니다. 소품을 하나 찾을 때마다 20년 묵은 비밀의 조각을 하나씩 맞춰 보세요.",
+        "하얀 장미를 무대 조명 아래로, 황금 열쇠를 오르골에 끌어다 놓으면 비밀이 마지막 한 겹 열립니다."
+      ],
+      "ending": "샹들리에가 흔들린 밤, 리제트는 무대 중앙에서 노래했습니다. 낮게 시작된 그 노래는 마지막 소절에서 한 옥타브를 뛰어넘어 천장까지 솟았습니다. 두 목소리가 한 사람의 것임을 극장 전체가 처음으로 알게 된 순간이었습니다. 다음 날 5번 박스석에는 봉투 대신 하얀 장미 한 송이가 놓여 있었습니다. 20년 동안 이름을 감춰 온 사람이, 마침내 자기 이야기를 무대 위에 남긴 밤이었습니다.",
+      "pages": [
+        {
+          "id": "opera_mask_p1",
+          "title": "제1쪽 · 5번 박스석, 붉은 봉투",
+          "image": "themes/opera_mask/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "story": [
+            "1910년 파리. 오페라 하우스 개막 30분 전, 5번 박스석 난간에는 오늘도 붉은 밀랍으로 봉한 봉투가 놓여 있습니다. 지배인도 안내원도 그 봉투를 열지 않습니다.",
+            "합창단 막내 리제트는 소품을 옮기다 이 박스석에 들어왔다가, 난간에 걸린 오페라 글라스와 낡은 악보를 발견합니다. 악보 가장자리에는 연필로 아주 작게 화음이 고쳐져 있습니다.",
+            "촛대의 촛농이 아직 따뜻합니다. 누군가 방금까지 여기 앉아 있었다는 뜻이지요. 박스석에 남겨진 네 가지를 찾아 주세요."
+          ],
+          "congrats": "네 가지를 모두 찾았습니다. 봉투를 뒤집자 밀랍 아래에서 아주 작은 글씨가 비칩니다. '오늘 밤, 두 번째 목소리를 들어 보세요.'",
+          "items": [
+            {
+              "key": "candelabra",
+              "name": "은빛 촛대",
+              "x": 27.0,
+              "y": 43.5,
+              "r": 8.0,
+              "hint": "박스석 난간 왼쪽, 촛불 세 개가 타오르는 은빛 촛대를 찾아보세요.",
+              "line": "촛농이 아직 따뜻한 촛대입니다. 가스등이 들어온 뒤로 이 극장에서 촛불을 쓰는 방은 하나뿐 — 5번 박스석뿐입니다.",
+              "audio": {
+                "f": "themes/opera_mask/audio/f/p1_candelabra.mp3",
+                "m": "themes/opera_mask/audio/m/p1_candelabra.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/opera_mask/audio/f/p1_candelabra_hint.mp3",
+                "m": "themes/opera_mask/audio/m/p1_candelabra_hint.mp3"
+              }
+            },
+            {
+              "key": "opera_glasses",
+              "name": "오페라 글라스",
+              "x": 35.5,
+              "y": 68.6,
+              "r": 8.0,
+              "hint": "난간 위, 놋쇠 쌍안경 두 개가 나란히 붙은 물건을 찾아보세요.",
+              "line": "오페라 글라스입니다. 관객은 이걸로 무대를 당겨 봅니다. 리제트는 반대로 이 글라스를 관객석 쪽으로 돌려 봅니다 — 어둠 속에서 흰 가면 하나가 이쪽을 보고 있습니다.",
+              "audio": {
+                "f": "themes/opera_mask/audio/f/p1_opera_glasses.mp3",
+                "m": "themes/opera_mask/audio/m/p1_opera_glasses.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/opera_mask/audio/f/p1_opera_glasses_hint.mp3",
+                "m": "themes/opera_mask/audio/m/p1_opera_glasses_hint.mp3"
+              }
+            },
+            {
+              "key": "old_score",
+              "name": "낡은 악보",
+              "x": 51.2,
+              "y": 69.2,
+              "r": 13.0,
+              "hint": "난간 가운데, 가장자리가 너덜너덜한 악보 뭉치를 찾아보세요.",
+              "line": "20년 된 악보입니다. 가장자리마다 연필로 화음이 고쳐져 있어요. 원곡보다 한 옥타브 높게, 아니면 아주 낮게 — 같은 선율이 두 가지 목소리로 적혀 있습니다.",
+              "audio": {
+                "f": "themes/opera_mask/audio/f/p1_old_score.mp3",
+                "m": "themes/opera_mask/audio/m/p1_old_score.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/opera_mask/audio/f/p1_old_score_hint.mp3",
+                "m": "themes/opera_mask/audio/m/p1_old_score_hint.mp3"
+              }
+            },
+            {
+              "key": "wax_envelope",
+              "name": "붉은 밀랍 봉투",
+              "x": 79.3,
+              "y": 87.3,
+              "r": 9.0,
+              "hint": "오른쪽 아래, 붉은 밀랍 도장이 찍힌 봉투를 찾아보세요.",
+              "line": "붉은 밀랍으로 봉한 봉투. 도장에는 글자 대신 가면 하나가 새겨져 있습니다. 20년 동안 이 극장의 지배인들은 이 봉투의 지시를 한 번도 어긴 적이 없습니다.",
+              "audio": {
+                "f": "themes/opera_mask/audio/f/p1_wax_envelope.mp3",
+                "m": "themes/opera_mask/audio/m/p1_wax_envelope.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/opera_mask/audio/f/p1_wax_envelope_hint.mp3",
+                "m": "themes/opera_mask/audio/m/p1_wax_envelope_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/opera_mask/audio/f/p1.mp3",
+            "m": "themes/opera_mask/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/opera_mask/audio/f/p1_congrats.mp3",
+            "m": "themes/opera_mask/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "opera_mask_p2",
+          "title": "제2쪽 · 샹들리에와 두 개의 목소리",
+          "image": "themes/opera_mask/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "story": [
+            "대강당의 거대한 샹들리에가 켜지고, 수천 개의 크리스털이 무대를 향해 빛을 흩뿌립니다. 리제트는 피아노 곁에서 하얀 가면을 발견합니다.",
+            "가면 뒤에서 목소리가 흘러나옵니다. 처음엔 땅속처럼 낮은 저음 — '이 극장의 모든 문은 나에게 열려 있다.' 그리고 같은 입에서, 갑자기 천장을 뚫을 듯 맑고 높은 선율이 솟습니다.",
+            "한 사람이 두 개의 목소리를 냅니다. 어둠의 저음과 빛의 고음이 한 무대에서 번갈아 오가고, 리제트는 그 사이에서 자기 노래를 찾습니다.",
+            "무대의 네 가지를 찾고, 하얀 장미를 무대 조명 아래로, 황금 열쇠를 오르골에 끌어다 놓아 비밀을 완성해 주세요."
+          ],
+          "congrats": "네 가지를 모두 찾았습니다. 오르골에 열쇠를 끼우자 태엽이 돌고, 낡은 악보의 두 화음이 처음으로 한꺼번에 울립니다. 낮은 목소리와 높은 목소리가, 드디어 같은 박자에 놓였습니다.",
+          "items": [
+            {
+              "key": "white_mask",
+              "name": "하얀 반쪽 가면",
+              "x": 58.2,
+              "y": 69.2,
+              "r": 7.0,
+              "hint": "피아노 뚜껑 위, 눈과 입만 뚫린 하얀 가면을 찾아보세요.",
+              "line": "하얀 반쪽 가면입니다. 쓰고 있던 사람은 보이지 않습니다. 그런데 가면 안쪽에서 방금 전까지 숨소리가 났던 것 같습니다.",
+              "audio": {
+                "f": "themes/opera_mask/audio/f/p2_white_mask.mp3",
+                "m": "themes/opera_mask/audio/m/p2_white_mask.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/opera_mask/audio/f/p2_white_mask_hint.mp3",
+                "m": "themes/opera_mask/audio/m/p2_white_mask_hint.mp3"
+              }
+            },
+            {
+              "key": "white_rose",
+              "name": "하얀 장미",
+              "x": 64.5,
+              "y": 49.2,
+              "r": 8.0,
+              "dragTarget": {
+                "x": 22.0,
+                "y": 82.0,
+                "r": 11.0,
+                "label": "무대 조명 아래 주연의 자리"
+              },
+              "hint": "가면 오른쪽, 유리병에 꽂힌 하얀 장미 한 송이를 찾아보세요.",
+              "line": "하얀 장미 한 송이. 이 극장에서 하얀 장미는 한 사람의 서명입니다. 줄기에 아주 작은 가시 자국이 남아 있어요. 무대 조명 아래로 끌어다 놓아 보세요.",
+              "audio": {
+                "f": "themes/opera_mask/audio/f/p2_white_rose.mp3",
+                "m": "themes/opera_mask/audio/m/p2_white_rose.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/opera_mask/audio/f/p2_white_rose_hint.mp3",
+                "m": "themes/opera_mask/audio/m/p2_white_rose_hint.mp3"
+              }
+            },
+            {
+              "key": "music_box",
+              "name": "오르골",
+              "x": 78.1,
+              "y": 71.5,
+              "r": 8.0,
+              "hint": "오른쪽, 뚜껑이 열린 채 작은 인형이 서 있는 금빛 상자를 찾아보세요.",
+              "line": "오르골입니다. 태엽을 감으면 낮은 저음이 먼저 나오고, 이어서 같은 선율이 한 옥타브 위의 맑은 소리로 되돌아옵니다. 이 곡을 아는 사람은 이 극장에서 한 명뿐입니다.",
+              "audio": {
+                "f": "themes/opera_mask/audio/f/p2_music_box.mp3",
+                "m": "themes/opera_mask/audio/m/p2_music_box.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/opera_mask/audio/f/p2_music_box_hint.mp3",
+                "m": "themes/opera_mask/audio/m/p2_music_box_hint.mp3"
+              }
+            },
+            {
+              "key": "golden_key",
+              "name": "황금 열쇠",
+              "x": 67.4,
+              "y": 82.5,
+              "r": 5.0,
+              "dragTarget": {
+                "x": 78.1,
+                "y": 71.5,
+                "r": 9.0,
+                "label": "오르골에 열쇠를 끼워 태엽 감기"
+              },
+              "hint": "가면과 오르골 사이, 피아노 위에 놓인 작은 금빛 열쇠를 찾아보세요.",
+              "line": "황금 열쇠 하나. 이 열쇠로 열리는 문은 지하 호수로 내려가는 문 하나뿐이라고 합니다. 오르골에 끼워 태엽을 감아 보세요.",
+              "audio": {
+                "f": "themes/opera_mask/audio/f/p2_golden_key.mp3",
+                "m": "themes/opera_mask/audio/m/p2_golden_key.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/opera_mask/audio/f/p2_golden_key_hint.mp3",
+                "m": "themes/opera_mask/audio/m/p2_golden_key_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/opera_mask/audio/f/p2.mp3",
+            "m": "themes/opera_mask/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/opera_mask/audio/f/p2_congrats.mp3",
+            "m": "themes/opera_mask/audio/m/p2_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/opera_mask/audio/f/intro.mp3",
+        "m": "themes/opera_mask/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/opera_mask/audio/f/ending.mp3",
+        "m": "themes/opera_mask/audio/m/ending.mp3"
       }
     }
   ],
