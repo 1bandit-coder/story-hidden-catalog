@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-17T08:02:28+09:00",
+  "updatedAt": "2026-12-17T08:05:03+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -5779,7 +5779,7 @@
       "subtitle": "네온 거리 가로등 아래 한 자루 기타, 5년 만에 다시 켜진 무대",
       "accent": "#3a2d7c",
       "shelf": "🎬 뮤직비디오",
-      "preview": true,
+      "preview": false,
       "cover": "themes/mv_rainy_stage/p2.jpg",
       "endingVideo": "themes/mv_rainy_stage/ending.mp4",
       "coverFocus": [
