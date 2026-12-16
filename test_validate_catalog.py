@@ -152,9 +152,21 @@ def main() -> int:
     expect("2쪽 거북선·오른쪽 날개 판옥선이 impact cannon",
            drags.get("geobukseon") == "cannon" and drags.get("right_wing_panokseon") == "cannon", repr(drags))
     others = [x["id"] for x in real["themes"] if x["id"] != "hansando_battle" and x.get("endingVideo")]
-    expect("엔딩 영상은 한산도 대첩에만 있다", others == [], repr(others))
+    expect("엔딩 영상은 한산도 대첩과 뮤직비디오 1편 두 곳에 있다", sorted(others) == ["mv_rainy_stage"], repr(others))
     size = (ROOT / h["endingVideo"]).stat().st_size
     expect("엔딩 영상이 1.5~2.5MB 안팎이다 (%.2fMB)" % (size / 1048576), 1_000_000 <= size <= 2_700_000, str(size))
+
+    # v2.0.2 엔딩 영상 — 뮤직비디오 1편(가편)
+    mv = next(x for x in real["themes"] if x["id"] == "mv_rainy_stage")
+    expect("《비 오는 밤의 앙코르》는 가편(preview) 이다", mv.get("preview") is True)
+    expect("《비 오는 밤의 앙코르》는 🎬 뮤직비디오 책장에 있다",
+           mv.get("shelf") == "🎬 뮤직비디오" and "🎬 뮤직비디오" in real.get("shelves", []),
+           repr((mv.get("shelf"), real.get("shelves"))))
+    msize = (ROOT / mv["endingVideo"]).stat().st_size
+    expect("뮤직비디오 엔딩 영상이 3MB 이하다 (%.2fMB)" % (msize / 1048576), msize <= 3 * 1024 * 1024, str(msize))
+    drags_mv = [(i["key"], (i.get("dragTarget") or {}).get("label")) for i in mv["pages"][1]["items"] if i.get("dragTarget")]
+    expect("뮤직비디오 2쪽에 드래그 미션 2개(마이크·악보)",
+           [d[0] for d in drags_mv] == ["encore_mic", "glowing_score"], repr(drags_mv))
 
     print("\n통과 %d · 실패 %d" % (len(OK), len(BAD)))
     return 0 if not BAD else 1
