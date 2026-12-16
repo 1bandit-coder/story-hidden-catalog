@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-16T21:08:09+09:00",
+  "updatedAt": "2026-12-16T21:09:59+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -6500,7 +6500,8 @@
       "endingAudio": {
         "f": "themes/leesedol_alphago/audio/f/ending.mp3",
         "m": "themes/leesedol_alphago/audio/m/ending.mp3"
-      }
+      },
+      "preview": true
     }
   ],
   "shelves": [
