@@ -3,6 +3,11 @@
 """《신의 한 수: 이세돌 vs 알파고 제4국》 가편(preview) 테마를 catalog.json 에 넣는다.
 
 이미 있으면 통째로 교체한다(재실행 안전). 음원 필드는 make_audio.py --write-catalog 가 채운다.
+
+⚠️ 최초 등록용 스크립트다. 그림과 핀 좌표는 이제 아래 두 스크립트가 관리하므로,
+   여기를 다시 돌리면 2쪽 좌표가 옛값으로 되돌아간다.
+     그림  : render_leesedol_p2.py   (실제 제4국 1~77수 기보로 p2.jpg 를 다시 그린다)
+     좌표  : apply_leesedol_pins.py  (p2_layout.json 좌표를 catalog.json 에 반영)
 """
 import json
 import pathlib
