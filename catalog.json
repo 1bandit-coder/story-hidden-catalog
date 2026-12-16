@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-17T08:01:53+09:00",
+  "updatedAt": "2026-12-17T08:02:28+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -5318,242 +5318,6 @@
       }
     },
     {
-      "id": "hansando_battle",
-      "bgm": "bgm/bgm_hansando_battle.mp3",
-      "endingVideo": "themes/hansando_battle/ending.mp4",
-      "title": "한산도 대첩: 학익진의 결전",
-      "subtitle": "1592년 7월 8일, 견내량의 유인에서 학익진 포위까지",
-      "accent": "#17384f",
-      "shelf": "역사",
-      "cover": "themes/hansando_battle/p2.jpg",
-      "coverFocus": [
-        50,
-        38
-      ],
-      "intro": [
-        "1592년 7월 8일, 통영 앞바다. 이순신이 이끄는 조선 수군 56척과 와키자카의 왜선 73척이 한산도 앞 넓은 바다에서 맞부딪칩니다.",
-        "좁고 암초 많은 견내량에서 넓은 바다로 적을 끌어낸 유인 작전, 그리고 학의 날개처럼 적을 에워싼 학익진. 임진왜란 3대첩의 하나로 꼽히는 해전입니다.",
-        "1쪽에서는 유인 작전의 신호를, 2쪽에서는 거북선과 판옥선을 끌어다 학익진을 완성합니다. 소품을 하나 찾을 때마다 그날의 기록을 하나씩 풀어 드릴게요."
-      ],
-      "ending": "1592년 7월 8일, 한산도 앞바다. 유인과 포위, 그리고 학익진 — 이순신의 판단 하나로 남해의 바다가 조선의 것이 되었습니다. 이 승리로 왜군의 수륙병진은 꺾였고, 곡창지대인 전라도가 지켜졌습니다. 오늘도 그날의 북소리는 바다 위에 남아 있습니다.",
-      "pages": [
-        {
-          "id": "hansando_battle_p1",
-          "title": "견내량을 빠져나와 한산도 앞바다로",
-          "image": "themes/hansando_battle/p1.jpg",
-          "aspect": [
-            1280,
-            853
-          ],
-          "story": [
-            "1592년 7월 8일, 이순신은 견내량에 와키자카의 왜선 73척이 정박해 있다는 소식을 듣습니다. 견내량은 폭이 백여 미터에 암초가 가득해 판옥선이 마음대로 움직일 수 없는 좁은 물길이었습니다.",
-            "이순신은 판옥선 대여섯 척만 내보내 공격하는 시늉을 하게 했습니다. 왜선들이 돛을 올리고 뒤쫓자, 조선 수군은 싸움을 피하는 척하며 한산도 앞바다까지 아홉 킬로미터를 끌고 나옵니다.",
-            "좁은 해협을 벗어나 넓은 바다로 나온 순간, 판은 뒤집힙니다. 이순신은 기함의 깃발과 북과 징으로 신호를 보내 전선을 돌리게 합니다.",
-            "돛대 꼭대기의 붉은 장군기, 바람을 가득 문 큰 돛, 우레 같은 북소리, 그리고 펼쳐 든 해전 지도 — 승부를 가른 네 가지를 찾아 주세요."
-          ],
-          "congrats": "네 가지 모두 찾았습니다. 좁은 견내량을 빠져나온 조선 수군 56척이 넓은 바다에서 배를 돌렸습니다. 이제 학익진이 펼쳐집니다.",
-          "items": [
-            {
-              "key": "janggun_flag",
-              "name": "장군기 깃발",
-              "x": 52.0,
-              "y": 14.5,
-              "r": 6.5,
-              "hint": "돛대 꼭대기, 바람에 크게 펄럭이는 붉은 기를 올려다보세요.",
-              "line": "이순신의 장군기입니다. 이 날 명령은 깃발과 북, 징으로 내려졌습니다. 장군기가 돌자 56척이 한꺼번에 뱃머리를 돌렸습니다.",
-              "audio": {
-                "f": "themes/hansando_battle/audio/f/p1_janggun_flag.mp3",
-                "m": "themes/hansando_battle/audio/m/p1_janggun_flag.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/hansando_battle/audio/f/p1_janggun_flag_hint.mp3",
-                "m": "themes/hansando_battle/audio/m/p1_janggun_flag_hint.mp3"
-              }
-            },
-            {
-              "key": "big_sail",
-              "name": "큰 돛",
-              "x": 55.5,
-              "y": 41.0,
-              "r": 13.0,
-              "hint": "기함 한가운데, 바람을 가득 문 커다란 돛을 찾아보세요.",
-              "line": "판옥선의 큰 돛입니다. 판옥선은 높은 뱃전 위에 지붕을 얹은 배로, 육십여 명이 타고 천자·지자·현자총통을 실어 포격전에 강했습니다.",
-              "audio": {
-                "f": "themes/hansando_battle/audio/f/p1_big_sail.mp3",
-                "m": "themes/hansando_battle/audio/m/p1_big_sail.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/hansando_battle/audio/f/p1_big_sail_hint.mp3",
-                "m": "themes/hansando_battle/audio/m/p1_big_sail_hint.mp3"
-              }
-            },
-            {
-              "key": "war_drum",
-              "name": "큰 북",
-              "x": 44.3,
-              "y": 76.1,
-              "r": 7.5,
-              "hint": "갑판 왼쪽, 붉은 받침대에 걸린 큰 북을 찾아보세요.",
-              "line": "북소리는 진격의 신호였습니다. 북이 울리면 노를 젓고, 징이 울리면 물러섰습니다. 파도 소리보다 크게 — 바다의 지휘는 소리로 이뤄졌습니다.",
-              "audio": {
-                "f": "themes/hansando_battle/audio/f/p1_war_drum.mp3",
-                "m": "themes/hansando_battle/audio/m/p1_war_drum.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/hansando_battle/audio/f/p1_war_drum_hint.mp3",
-                "m": "themes/hansando_battle/audio/m/p1_war_drum_hint.mp3"
-              }
-            },
-            {
-              "key": "battle_chart",
-              "name": "해전 지도",
-              "x": 69.0,
-              "y": 84.5,
-              "r": 9.0,
-              "hint": "갑판 오른쪽, 펼쳐 놓은 종이 지도를 찾아보세요.",
-              "line": "견내량에서 한산도까지는 약 9킬로미터. 이순신은 좁고 암초 많은 견내량 대신 넓은 한산도 앞바다를 싸움터로 골랐습니다. 지형을 읽는 것이 곧 승리였습니다.",
-              "audio": {
-                "f": "themes/hansando_battle/audio/f/p1_battle_chart.mp3",
-                "m": "themes/hansando_battle/audio/m/p1_battle_chart.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/hansando_battle/audio/f/p1_battle_chart_hint.mp3",
-                "m": "themes/hansando_battle/audio/m/p1_battle_chart_hint.mp3"
-              }
-            }
-          ],
-          "audio": {
-            "f": "themes/hansando_battle/audio/f/p1.mp3",
-            "m": "themes/hansando_battle/audio/m/p1.mp3"
-          },
-          "congratsAudio": {
-            "f": "themes/hansando_battle/audio/f/p1_congrats.mp3",
-            "m": "themes/hansando_battle/audio/m/p1_congrats.mp3"
-          }
-        },
-        {
-          "id": "hansando_battle_p2",
-          "title": "학익진, 날개를 펼치다",
-          "image": "themes/hansando_battle/p2.jpg",
-          "cleanBg": "themes/hansando_battle/p2_bg.jpg",
-          "aspect": [
-            1280,
-            853
-          ],
-          "story": [
-            "넓은 바다로 유인해 낸 왜선 73척. 이순신이 신호를 보내자 조선 전선 56척이 일제히 뱃머리를 돌려, 학이 두 날개를 펼치듯 크게 둥글게 적을 에워쌉니다. 이것이 학익진입니다.",
-            "먼저 거북선이 적진 한가운데로 돌진합니다. 등껍질에 숨은 군사들이 사방으로 포를 쏘고, 지자총통과 현자총통이 불을 뿜자 왜선의 지휘 체계가 무너집니다.",
-            "오른쪽 날개가 닫혀 포위가 완성되자 조선 전선은 화포와 불화살을 쏟아 부었습니다. 이 날 왜선 47척이 불타 가라앉고 12척이 나포되었습니다.",
-            "거북선을 적진 선봉으로, 오른쪽 날개 판옥선을 포위망의 빈자리로 끌어다 놓아 학익진을 완성해 주세요."
-          ],
-          "congrats": "학익진 완성! 왜선 47척이 불탔고 12척이 나포되었습니다. 조선 수군은 단 한 척의 전선도 잃지 않고 임진왜란 3대첩의 하나, 한산도 대첩을 이뤄 냈습니다.",
-          "items": [
-            {
-              "key": "cheonja_cannon",
-              "name": "천자총통",
-              "x": 16.1,
-              "y": 85.0,
-              "r": 9.5,
-              "hint": "화면 아래 갑판, 나무 받침에 올려진 청동 대포를 찾아보세요.",
-              "line": "천자총통은 조선 수군의 가장 큰 화포입니다. 판옥선은 지자·현자·승자총통을 함께 실어, 왜선의 조총 사거리 밖에서 먼저 쏠 수 있었습니다.",
-              "audio": {
-                "f": "themes/hansando_battle/audio/f/p2_cheonja_cannon.mp3",
-                "m": "themes/hansando_battle/audio/m/p2_cheonja_cannon.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/hansando_battle/audio/f/p2_cheonja_cannon_hint.mp3",
-                "m": "themes/hansando_battle/audio/m/p2_cheonja_cannon_hint.mp3"
-              }
-            },
-            {
-              "key": "fire_arrow",
-              "name": "불화살",
-              "x": 89.5,
-              "y": 68.4,
-              "r": 6.5,
-              "hint": "오른쪽, 활시위를 당긴 병사의 손끝에서 타오르는 화살을 찾아보세요.",
-              "line": "화전, 곧 불화살입니다. 화포로 배를 부수고 불화살로 돛과 노를 태웠습니다. 이 날 왜선 47척이 불에 타 가라앉았습니다.",
-              "audio": {
-                "f": "themes/hansando_battle/audio/f/p2_fire_arrow.mp3",
-                "m": "themes/hansando_battle/audio/m/p2_fire_arrow.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/hansando_battle/audio/f/p2_fire_arrow_hint.mp3",
-                "m": "themes/hansando_battle/audio/m/p2_fire_arrow_hint.mp3"
-              }
-            },
-            {
-              "key": "geobukseon",
-              "name": "거북선",
-              "x": 21.0,
-              "y": 58.5,
-              "r": 9.5,
-              "dragOrder": 1,
-              "dragTarget": {
-                "x": 51.0,
-                "y": 33.0,
-                "r": 12.0,
-                "label": "거북선 선봉 돌파!",
-                "impact": "cannon",
-                "fx": "battle"
-              },
-              "hint": "화면 왼쪽 아래, 등껍질에 쇠못이 박힌 배를 찾아보세요.",
-              "line": "거북선이 적진 한가운데로 돌진합니다. 지붕에 쇠못이 박혀 적이 뛰어오르지 못하고, 사방에 난 구멍으로 포를 쏩니다. 왜군이 가장 무서워한 배였습니다.",
-              "audio": {
-                "f": "themes/hansando_battle/audio/f/p2_geobukseon.mp3",
-                "m": "themes/hansando_battle/audio/m/p2_geobukseon.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/hansando_battle/audio/f/p2_geobukseon_hint.mp3",
-                "m": "themes/hansando_battle/audio/m/p2_geobukseon_hint.mp3"
-              }
-            },
-            {
-              "key": "right_wing_panokseon",
-              "name": "오른쪽 날개 판옥선",
-              "x": 76.2,
-              "y": 56.1,
-              "r": 9.0,
-              "dragOrder": 2,
-              "dragTarget": {
-                "x": 78.0,
-                "y": 36.0,
-                "r": 10.0,
-                "label": "학익진 날개 완성!",
-                "fx": "move"
-              },
-              "hint": "오른쪽 안쪽, 아직 진형에 들지 않고 돛을 반쯤 접은 채 기다리는 판옥선을 찾아보세요.",
-              "line": "학익진의 마지막 고리입니다. 두 날개가 닫혀 원이 완성될 때 포위가 끝납니다. 이 날 포위망을 빠져나간 왜선은 14척뿐이었습니다.",
-              "audio": {
-                "f": "themes/hansando_battle/audio/f/p2_right_wing_panokseon.mp3",
-                "m": "themes/hansando_battle/audio/m/p2_right_wing_panokseon.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/hansando_battle/audio/f/p2_right_wing_panokseon_hint.mp3",
-                "m": "themes/hansando_battle/audio/m/p2_right_wing_panokseon_hint.mp3"
-              }
-            }
-          ],
-          "audio": {
-            "f": "themes/hansando_battle/audio/f/p2.mp3",
-            "m": "themes/hansando_battle/audio/m/p2.mp3"
-          },
-          "congratsAudio": {
-            "f": "themes/hansando_battle/audio/f/p2_congrats.mp3",
-            "m": "themes/hansando_battle/audio/m/p2_congrats.mp3"
-          }
-        }
-      ],
-      "introAudio": {
-        "f": "themes/hansando_battle/audio/f/intro.mp3",
-        "m": "themes/hansando_battle/audio/m/intro.mp3"
-      },
-      "endingAudio": {
-        "f": "themes/hansando_battle/audio/f/ending.mp3",
-        "m": "themes/hansando_battle/audio/m/ending.mp3"
-      }
-    },
-    {
       "id": "curtain_call",
       "bgm": "bgm/bgm_curtain_call.mp3",
       "title": "커튼콜의 기적: 달빛 무대의 주연",
@@ -6732,6 +6496,242 @@
       "endingAudio": {
         "f": "themes/apollo_13/audio/f/ending.mp3",
         "m": "themes/apollo_13/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "hansando_battle",
+      "bgm": "bgm/bgm_hansando_battle.mp3",
+      "endingVideo": "themes/hansando_battle/ending.mp4",
+      "title": "한산도 대첩: 학익진의 결전",
+      "subtitle": "1592년 7월 8일, 견내량의 유인에서 학익진 포위까지",
+      "accent": "#17384f",
+      "shelf": "역사",
+      "cover": "themes/hansando_battle/p2.jpg",
+      "coverFocus": [
+        50,
+        38
+      ],
+      "intro": [
+        "1592년 7월 8일, 통영 앞바다. 이순신이 이끄는 조선 수군 56척과 와키자카의 왜선 73척이 한산도 앞 넓은 바다에서 맞부딪칩니다.",
+        "좁고 암초 많은 견내량에서 넓은 바다로 적을 끌어낸 유인 작전, 그리고 학의 날개처럼 적을 에워싼 학익진. 임진왜란 3대첩의 하나로 꼽히는 해전입니다.",
+        "1쪽에서는 유인 작전의 신호를, 2쪽에서는 거북선과 판옥선을 끌어다 학익진을 완성합니다. 소품을 하나 찾을 때마다 그날의 기록을 하나씩 풀어 드릴게요."
+      ],
+      "ending": "1592년 7월 8일, 한산도 앞바다. 유인과 포위, 그리고 학익진 — 이순신의 판단 하나로 남해의 바다가 조선의 것이 되었습니다. 이 승리로 왜군의 수륙병진은 꺾였고, 곡창지대인 전라도가 지켜졌습니다. 오늘도 그날의 북소리는 바다 위에 남아 있습니다.",
+      "pages": [
+        {
+          "id": "hansando_battle_p1",
+          "title": "견내량을 빠져나와 한산도 앞바다로",
+          "image": "themes/hansando_battle/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "story": [
+            "1592년 7월 8일, 이순신은 견내량에 와키자카의 왜선 73척이 정박해 있다는 소식을 듣습니다. 견내량은 폭이 백여 미터에 암초가 가득해 판옥선이 마음대로 움직일 수 없는 좁은 물길이었습니다.",
+            "이순신은 판옥선 대여섯 척만 내보내 공격하는 시늉을 하게 했습니다. 왜선들이 돛을 올리고 뒤쫓자, 조선 수군은 싸움을 피하는 척하며 한산도 앞바다까지 아홉 킬로미터를 끌고 나옵니다.",
+            "좁은 해협을 벗어나 넓은 바다로 나온 순간, 판은 뒤집힙니다. 이순신은 기함의 깃발과 북과 징으로 신호를 보내 전선을 돌리게 합니다.",
+            "돛대 꼭대기의 붉은 장군기, 바람을 가득 문 큰 돛, 우레 같은 북소리, 그리고 펼쳐 든 해전 지도 — 승부를 가른 네 가지를 찾아 주세요."
+          ],
+          "congrats": "네 가지 모두 찾았습니다. 좁은 견내량을 빠져나온 조선 수군 56척이 넓은 바다에서 배를 돌렸습니다. 이제 학익진이 펼쳐집니다.",
+          "items": [
+            {
+              "key": "janggun_flag",
+              "name": "장군기 깃발",
+              "x": 52.0,
+              "y": 14.5,
+              "r": 6.5,
+              "hint": "돛대 꼭대기, 바람에 크게 펄럭이는 붉은 기를 올려다보세요.",
+              "line": "이순신의 장군기입니다. 이 날 명령은 깃발과 북, 징으로 내려졌습니다. 장군기가 돌자 56척이 한꺼번에 뱃머리를 돌렸습니다.",
+              "audio": {
+                "f": "themes/hansando_battle/audio/f/p1_janggun_flag.mp3",
+                "m": "themes/hansando_battle/audio/m/p1_janggun_flag.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/hansando_battle/audio/f/p1_janggun_flag_hint.mp3",
+                "m": "themes/hansando_battle/audio/m/p1_janggun_flag_hint.mp3"
+              }
+            },
+            {
+              "key": "big_sail",
+              "name": "큰 돛",
+              "x": 55.5,
+              "y": 41.0,
+              "r": 13.0,
+              "hint": "기함 한가운데, 바람을 가득 문 커다란 돛을 찾아보세요.",
+              "line": "판옥선의 큰 돛입니다. 판옥선은 높은 뱃전 위에 지붕을 얹은 배로, 육십여 명이 타고 천자·지자·현자총통을 실어 포격전에 강했습니다.",
+              "audio": {
+                "f": "themes/hansando_battle/audio/f/p1_big_sail.mp3",
+                "m": "themes/hansando_battle/audio/m/p1_big_sail.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/hansando_battle/audio/f/p1_big_sail_hint.mp3",
+                "m": "themes/hansando_battle/audio/m/p1_big_sail_hint.mp3"
+              }
+            },
+            {
+              "key": "war_drum",
+              "name": "큰 북",
+              "x": 44.3,
+              "y": 76.1,
+              "r": 7.5,
+              "hint": "갑판 왼쪽, 붉은 받침대에 걸린 큰 북을 찾아보세요.",
+              "line": "북소리는 진격의 신호였습니다. 북이 울리면 노를 젓고, 징이 울리면 물러섰습니다. 파도 소리보다 크게 — 바다의 지휘는 소리로 이뤄졌습니다.",
+              "audio": {
+                "f": "themes/hansando_battle/audio/f/p1_war_drum.mp3",
+                "m": "themes/hansando_battle/audio/m/p1_war_drum.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/hansando_battle/audio/f/p1_war_drum_hint.mp3",
+                "m": "themes/hansando_battle/audio/m/p1_war_drum_hint.mp3"
+              }
+            },
+            {
+              "key": "battle_chart",
+              "name": "해전 지도",
+              "x": 69.0,
+              "y": 84.5,
+              "r": 9.0,
+              "hint": "갑판 오른쪽, 펼쳐 놓은 종이 지도를 찾아보세요.",
+              "line": "견내량에서 한산도까지는 약 9킬로미터. 이순신은 좁고 암초 많은 견내량 대신 넓은 한산도 앞바다를 싸움터로 골랐습니다. 지형을 읽는 것이 곧 승리였습니다.",
+              "audio": {
+                "f": "themes/hansando_battle/audio/f/p1_battle_chart.mp3",
+                "m": "themes/hansando_battle/audio/m/p1_battle_chart.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/hansando_battle/audio/f/p1_battle_chart_hint.mp3",
+                "m": "themes/hansando_battle/audio/m/p1_battle_chart_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/hansando_battle/audio/f/p1.mp3",
+            "m": "themes/hansando_battle/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/hansando_battle/audio/f/p1_congrats.mp3",
+            "m": "themes/hansando_battle/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "hansando_battle_p2",
+          "title": "학익진, 날개를 펼치다",
+          "image": "themes/hansando_battle/p2.jpg",
+          "cleanBg": "themes/hansando_battle/p2_bg.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "story": [
+            "넓은 바다로 유인해 낸 왜선 73척. 이순신이 신호를 보내자 조선 전선 56척이 일제히 뱃머리를 돌려, 학이 두 날개를 펼치듯 크게 둥글게 적을 에워쌉니다. 이것이 학익진입니다.",
+            "먼저 거북선이 적진 한가운데로 돌진합니다. 등껍질에 숨은 군사들이 사방으로 포를 쏘고, 지자총통과 현자총통이 불을 뿜자 왜선의 지휘 체계가 무너집니다.",
+            "오른쪽 날개가 닫혀 포위가 완성되자 조선 전선은 화포와 불화살을 쏟아 부었습니다. 이 날 왜선 47척이 불타 가라앉고 12척이 나포되었습니다.",
+            "거북선을 적진 선봉으로, 오른쪽 날개 판옥선을 포위망의 빈자리로 끌어다 놓아 학익진을 완성해 주세요."
+          ],
+          "congrats": "학익진 완성! 왜선 47척이 불탔고 12척이 나포되었습니다. 조선 수군은 단 한 척의 전선도 잃지 않고 임진왜란 3대첩의 하나, 한산도 대첩을 이뤄 냈습니다.",
+          "items": [
+            {
+              "key": "cheonja_cannon",
+              "name": "천자총통",
+              "x": 16.1,
+              "y": 85.0,
+              "r": 9.5,
+              "hint": "화면 아래 갑판, 나무 받침에 올려진 청동 대포를 찾아보세요.",
+              "line": "천자총통은 조선 수군의 가장 큰 화포입니다. 판옥선은 지자·현자·승자총통을 함께 실어, 왜선의 조총 사거리 밖에서 먼저 쏠 수 있었습니다.",
+              "audio": {
+                "f": "themes/hansando_battle/audio/f/p2_cheonja_cannon.mp3",
+                "m": "themes/hansando_battle/audio/m/p2_cheonja_cannon.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/hansando_battle/audio/f/p2_cheonja_cannon_hint.mp3",
+                "m": "themes/hansando_battle/audio/m/p2_cheonja_cannon_hint.mp3"
+              }
+            },
+            {
+              "key": "fire_arrow",
+              "name": "불화살",
+              "x": 89.5,
+              "y": 68.4,
+              "r": 6.5,
+              "hint": "오른쪽, 활시위를 당긴 병사의 손끝에서 타오르는 화살을 찾아보세요.",
+              "line": "화전, 곧 불화살입니다. 화포로 배를 부수고 불화살로 돛과 노를 태웠습니다. 이 날 왜선 47척이 불에 타 가라앉았습니다.",
+              "audio": {
+                "f": "themes/hansando_battle/audio/f/p2_fire_arrow.mp3",
+                "m": "themes/hansando_battle/audio/m/p2_fire_arrow.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/hansando_battle/audio/f/p2_fire_arrow_hint.mp3",
+                "m": "themes/hansando_battle/audio/m/p2_fire_arrow_hint.mp3"
+              }
+            },
+            {
+              "key": "geobukseon",
+              "name": "거북선",
+              "x": 21.0,
+              "y": 58.5,
+              "r": 9.5,
+              "dragOrder": 1,
+              "dragTarget": {
+                "x": 51.0,
+                "y": 33.0,
+                "r": 12.0,
+                "label": "거북선 선봉 돌파!",
+                "impact": "cannon",
+                "fx": "battle"
+              },
+              "hint": "화면 왼쪽 아래, 등껍질에 쇠못이 박힌 배를 찾아보세요.",
+              "line": "거북선이 적진 한가운데로 돌진합니다. 지붕에 쇠못이 박혀 적이 뛰어오르지 못하고, 사방에 난 구멍으로 포를 쏩니다. 왜군이 가장 무서워한 배였습니다.",
+              "audio": {
+                "f": "themes/hansando_battle/audio/f/p2_geobukseon.mp3",
+                "m": "themes/hansando_battle/audio/m/p2_geobukseon.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/hansando_battle/audio/f/p2_geobukseon_hint.mp3",
+                "m": "themes/hansando_battle/audio/m/p2_geobukseon_hint.mp3"
+              }
+            },
+            {
+              "key": "right_wing_panokseon",
+              "name": "오른쪽 날개 판옥선",
+              "x": 76.2,
+              "y": 56.1,
+              "r": 9.0,
+              "dragOrder": 2,
+              "dragTarget": {
+                "x": 78.0,
+                "y": 36.0,
+                "r": 10.0,
+                "label": "학익진 날개 완성!",
+                "fx": "move"
+              },
+              "hint": "오른쪽 안쪽, 아직 진형에 들지 않고 돛을 반쯤 접은 채 기다리는 판옥선을 찾아보세요.",
+              "line": "학익진의 마지막 고리입니다. 두 날개가 닫혀 원이 완성될 때 포위가 끝납니다. 이 날 포위망을 빠져나간 왜선은 14척뿐이었습니다.",
+              "audio": {
+                "f": "themes/hansando_battle/audio/f/p2_right_wing_panokseon.mp3",
+                "m": "themes/hansando_battle/audio/m/p2_right_wing_panokseon.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/hansando_battle/audio/f/p2_right_wing_panokseon_hint.mp3",
+                "m": "themes/hansando_battle/audio/m/p2_right_wing_panokseon_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/hansando_battle/audio/f/p2.mp3",
+            "m": "themes/hansando_battle/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/hansando_battle/audio/f/p2_congrats.mp3",
+            "m": "themes/hansando_battle/audio/m/p2_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/hansando_battle/audio/f/intro.mp3",
+        "m": "themes/hansando_battle/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/hansando_battle/audio/f/ending.mp3",
+        "m": "themes/hansando_battle/audio/m/ending.mp3"
       }
     }
   ],
