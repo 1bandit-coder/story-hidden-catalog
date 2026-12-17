@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-17T22:53:56+09:00",
+  "updatedAt": "2026-12-18T04:58:33+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -24,6 +24,7 @@
           "id": "cinderella_p1",
           "title": "새벽 부엌",
           "image": "themes/cinderella/p1.jpg",
+          "cleanBg": "themes/cinderella/p1_bg.jpg",
           "aspect": [
             1280,
             853
@@ -121,6 +122,7 @@
           "id": "cinderella_p2",
           "title": "호박밭의 마법",
           "image": "themes/cinderella/p2.jpg",
+          "cleanBg": "themes/cinderella/p2_bg.jpg",
           "aspect": [
             1280,
             853
@@ -218,6 +220,7 @@
           "id": "cinderella_p3",
           "title": "가면무도회",
           "image": "themes/cinderella/p3.jpg",
+          "cleanBg": "themes/cinderella/p3_bg.jpg",
           "aspect": [
             1280,
             853
@@ -315,6 +318,7 @@
           "id": "cinderella_p4",
           "title": "열두 시 종소리",
           "image": "themes/cinderella/p4.jpg",
+          "cleanBg": "themes/cinderella/p4_bg.jpg",
           "aspect": [
             1280,
             853
@@ -1198,6 +1202,7 @@
           "id": "alice_p1",
           "title": "토끼굴 앞",
           "image": "themes/alice/p1.jpg",
+          "cleanBg": "themes/alice/p1_bg.jpg",
           "aspect": [
             1280,
             853
@@ -1295,6 +1300,7 @@
           "id": "alice_p2",
           "title": "이상한 다과회",
           "image": "themes/alice/p2.jpg",
+          "cleanBg": "themes/alice/p2_bg.jpg",
           "aspect": [
             1280,
             853
