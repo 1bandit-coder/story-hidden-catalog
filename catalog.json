@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-17T22:51:18+09:00",
+  "updatedAt": "2026-12-17T22:52:25+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -4647,7 +4647,7 @@
       "subtitle": "빗소리 따라 끓는 된장찌개, 북촌 기와집의 저녁 밥상",
       "accent": "#a8552c",
       "shelf": "마음 동화",
-      "preview": false,
+      "preview": true,
       "coverFocus": [
         52,
         50
