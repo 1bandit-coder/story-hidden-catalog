@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T10:19:18+09:00",
+  "updatedAt": "2026-12-18T10:20:36+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -6747,7 +6747,7 @@
       "subtitle": "달빛 궁궐의 비밀 · 텅 빈 옥새함의 수수께끼",
       "accent": "#232a4d",
       "shelf": "추리·미스터리",
-      "preview": true,
+      "preview": false,
       "cover": "themes/gyeongbok_moon_seal/p2.jpg",
       "coverFocus": [
         55,
