@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T11:49:41+09:00",
+  "updatedAt": "2026-12-18T13:10:03+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -7193,6 +7193,83 @@
       "accent": "#a8587a",
       "shelf": "💕 연애",
       "preview": true,
+      "mode": "match",
+      "matchPairs": [
+        {
+          "id": "watch_postcards",
+          "left": "pocket_watch",
+          "right": "two_postcards",
+          "line": "회중시계와 두 장의 엽서 — 늘 반 보 뒤에서 걸음을 맞춰 주던 사람과, 먼저 엽서를 보내고 있던 사람이었어요."
+        },
+        {
+          "id": "pearl_ring",
+          "left": "pearl_pin",
+          "right": "ring_case",
+          "line": "진주 머리핀과 반지 케이스 — 할머니의 첫 만남을 이어받은 사람과, 빈 케이스를 채우러 온 사람이었어요."
+        },
+        {
+          "id": "camera_invite",
+          "left": "film_camera",
+          "right": "invite_envelope",
+          "line": "필름 카메라와 초대장 봉투 — 첫 장면을 찍고 싶던 사람과, 첫 초대장을 뜯지 않고 기다린 사람이었어요."
+        },
+        {
+          "id": "gloves_sparkler",
+          "left": "knit_gloves",
+          "right": "sparkler",
+          "line": "손뜨개 장갑과 불꽃놀이 폭죽 — 손 시린 사람을 위해 장갑을 뜬 사람과, 폭죽을 챙겨 온 사람이었어요."
+        }
+      ],
+      "matchPeople": [
+        {
+          "id": "watch_postcards",
+          "left": {
+            "name": "회중시계의 주인",
+            "emoji": "🕰️"
+          },
+          "right": {
+            "name": "두 장의 엽서의 주인",
+            "emoji": "💌"
+          },
+          "line": "회중시계의 주인 💗 두 장의 엽서의 주인 — 반 보 뒤에서 걸음을 맞춰 주던 두 사람이 만났어요."
+        },
+        {
+          "id": "pearl_ring",
+          "left": {
+            "name": "진주 머리핀의 주인",
+            "emoji": "🌸"
+          },
+          "right": {
+            "name": "반지 케이스의 주인",
+            "emoji": "💍"
+          },
+          "line": "진주 머리핀의 주인 💗 반지 케이스의 주인 — 빈 케이스에 반지가 들어갈 시간이에요."
+        },
+        {
+          "id": "camera_invite",
+          "left": {
+            "name": "필름 카메라의 주인",
+            "emoji": "📷"
+          },
+          "right": {
+            "name": "초대장 봉투의 주인",
+            "emoji": "✉️"
+          },
+          "line": "필름 카메라의 주인 💗 초대장 봉투의 주인 — 이제 첫 장면을 찍을 준비가 됐어요."
+        },
+        {
+          "id": "gloves_sparkler",
+          "left": {
+            "name": "손뜨개 장갑의 주인",
+            "emoji": "🧤"
+          },
+          "right": {
+            "name": "불꽃놀이 폭죽의 주인",
+            "emoji": "🎇"
+          },
+          "line": "손뜨개 장갑의 주인 💗 불꽃놀이 폭죽의 주인 — 마주 보자 불꽃이 유난히 크게 터졌어요."
+        }
+      ],
       "coverFocus": [
         50,
         55
@@ -7203,7 +7280,7 @@
         "규칙은 단 하나예요. 이름을 말하지 않기. 대신 자기 물건에 속마음 한 줄만 붙여 둡니다. 은빛 회중시계, 진주 머리핀, 낡은 필름 카메라, 손뜨개 장갑.",
         "누가 누구를 신경 쓰는지는 오직 그 소품과 한 줄에만 적혀 있어요. 첫 장의 블라인드 테이블에서 단서를 모으고, 마지막 장의 별빛 정원에서 가면이 벗겨지는 순간을 맞이해요."
       ],
-      "ending": "별빛 정원에서 네 사람이 가면을 벗었어요. 회중시계와 두 장의 엽서, 진주 머리핀과 반지 케이스, 필름 카메라와 초대장 봉투, 그리고 장갑과 폭죽. 팝업북이 천천히 닫히는 동안, 종이 아치는 마지막 불꽃을 오래오래 기억하고 있었답니다.",
+      "ending": "별빛 정원에서 여덟 사람이 가면을 벗었어요. 회중시계와 두 장의 엽서, 진주 머리핀과 반지 케이스, 필름 카메라와 초대장 봉투, 그리고 장갑과 폭죽. 팝업북이 천천히 닫히는 동안, 종이 아치는 마지막 불꽃을 오래오래 기억하고 있었답니다.",
       "pages": [
         {
           "id": "secret_keepsake_match_p1",
@@ -7241,7 +7318,8 @@
               "hintAudio": {
                 "f": "themes/secret_keepsake_match/audio/f/p1_pocket_watch_hint.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p1_pocket_watch_hint.mp3"
-              }
+              },
+              "icon": "🕰️"
             },
             {
               "key": "pearl_pin",
@@ -7258,7 +7336,8 @@
               "hintAudio": {
                 "f": "themes/secret_keepsake_match/audio/f/p1_pearl_pin_hint.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p1_pearl_pin_hint.mp3"
-              }
+              },
+              "icon": "🌸"
             },
             {
               "key": "film_camera",
@@ -7275,7 +7354,8 @@
               "hintAudio": {
                 "f": "themes/secret_keepsake_match/audio/f/p1_film_camera_hint.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p1_film_camera_hint.mp3"
-              }
+              },
+              "icon": "📷"
             },
             {
               "key": "knit_gloves",
@@ -7292,17 +7372,10 @@
               "hintAudio": {
                 "f": "themes/secret_keepsake_match/audio/f/p1_knit_gloves_hint.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p1_knit_gloves_hint.mp3"
-              }
+              },
+              "icon": "🧤"
             }
-          ],
-          "audio": {
-            "f": "themes/secret_keepsake_match/audio/f/p1.mp3",
-            "m": "themes/secret_keepsake_match/audio/m/p1.mp3"
-          },
-          "congratsAudio": {
-            "f": "themes/secret_keepsake_match/audio/f/p1_congrats.mp3",
-            "m": "themes/secret_keepsake_match/audio/m/p1_congrats.mp3"
-          }
+          ]
         },
         {
           "id": "secret_keepsake_match_p2",
@@ -7340,7 +7413,8 @@
               "hintAudio": {
                 "f": "themes/secret_keepsake_match/audio/f/p2_two_postcards_hint.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p2_two_postcards_hint.mp3"
-              }
+              },
+              "icon": "💌"
             },
             {
               "key": "ring_case",
@@ -7357,7 +7431,8 @@
               "hintAudio": {
                 "f": "themes/secret_keepsake_match/audio/f/p2_ring_case_hint.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p2_ring_case_hint.mp3"
-              }
+              },
+              "icon": "💍"
             },
             {
               "key": "sparkler",
@@ -7374,7 +7449,8 @@
               "hintAudio": {
                 "f": "themes/secret_keepsake_match/audio/f/p2_sparkler_hint.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p2_sparkler_hint.mp3"
-              }
+              },
+              "icon": "🎇"
             },
             {
               "key": "invite_envelope",
@@ -7391,17 +7467,10 @@
               "hintAudio": {
                 "f": "themes/secret_keepsake_match/audio/f/p2_invite_envelope_hint.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p2_invite_envelope_hint.mp3"
-              }
+              },
+              "icon": "✉️"
             }
-          ],
-          "audio": {
-            "f": "themes/secret_keepsake_match/audio/f/p2.mp3",
-            "m": "themes/secret_keepsake_match/audio/m/p2.mp3"
-          },
-          "congratsAudio": {
-            "f": "themes/secret_keepsake_match/audio/f/p2_congrats.mp3",
-            "m": "themes/secret_keepsake_match/audio/m/p2_congrats.mp3"
-          }
+          ]
         }
       ],
       "introAudio": {
