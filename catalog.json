@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T10:20:36+09:00",
+  "updatedAt": "2026-12-18T10:47:13+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -8,7 +8,7 @@
       "title": "신데렐라와 유리 구두",
       "subtitle": "자정의 종소리와 잃어버린 구두 한 짝",
       "accent": "#7b2d4e",
-      "shelf": "고전 동화",
+      "shelf": "📖 고전 동화",
       "coverFocus": [
         55,
         70
@@ -730,7 +730,7 @@
           }
         }
       ],
-      "shelf": "마음 동화",
+      "shelf": "🌿 마음 동화",
       "introAudio": {
         "f": "themes/littleprince/audio/f/intro.mp3",
         "m": "themes/littleprince/audio/m/intro.mp3"
@@ -951,7 +951,7 @@
           }
         }
       ],
-      "shelf": "추리·미스터리",
+      "shelf": "🕵️ 추리·미스터리",
       "introAudio": {
         "f": "themes/sherlock/audio/f/intro.mp3",
         "m": "themes/sherlock/audio/m/intro.mp3"
@@ -1172,7 +1172,7 @@
           }
         }
       ],
-      "shelf": "환상 모험",
+      "shelf": "✨ 환상 모험",
       "introAudio": {
         "f": "themes/peterpan/audio/f/intro.mp3",
         "m": "themes/peterpan/audio/m/intro.mp3"
@@ -1395,7 +1395,7 @@
           }
         }
       ],
-      "shelf": "환상 모험",
+      "shelf": "✨ 환상 모험",
       "introAudio": {
         "f": "themes/alice/audio/f/intro.mp3",
         "m": "themes/alice/audio/m/intro.mp3"
@@ -1411,7 +1411,7 @@
       "title": "오즈의 마법사: 에메랄드 성 대모험",
       "subtitle": "회오리바람을 타고 노란 벽돌길 끝까지 — 6쪽 장편",
       "accent": "#1f7a4d",
-      "shelf": "환상 모험",
+      "shelf": "✨ 환상 모험",
       "premium": true,
       "unlockMode": "rewarded",
       "coverFocus": [
@@ -2022,7 +2022,7 @@
       "title": "이상한 나라의 앨리스: 여왕의 정원까지",
       "subtitle": "장미 문을 지나 하트 여왕의 다과회로 — 4쪽 장편",
       "accent": "#8f1f3f",
-      "shelf": "환상 모험",
+      "shelf": "✨ 환상 모험",
       "premium": true,
       "unlockMode": "rewarded",
       "coverFocus": [
@@ -2439,7 +2439,7 @@
       "title": "K-POP 스타 탄생",
       "subtitle": "7번 번호표, 그리고 낡은 카세트테이프",
       "accent": "#26508f",
-      "shelf": "케이팝 스토리",
+      "shelf": "🎤 케이팝 스토리",
       "coverFocus": [
         55,
         50
@@ -2952,7 +2952,7 @@
       "title": "방구석을 나온 소녀의 첫 노래",
       "subtitle": "작은 방을 나와 세상에 건넨 용기",
       "accent": "#c2665c",
-      "shelf": "케이팝 스토리",
+      "shelf": "🎤 케이팝 스토리",
       "preview": false,
       "coverFocus": [
         50,
@@ -3176,7 +3176,7 @@
       "title": "보라의 어린 시절",
       "subtitle": "한옥 마당에서 시작된 첫 노래",
       "accent": "#7b3fa0",
-      "shelf": "케이팝 스토리",
+      "shelf": "🎤 케이팝 스토리",
       "coverFocus": [
         50,
         42
@@ -3737,7 +3737,7 @@
       "title": "첫눈 내리는 남산의 약속",
       "subtitle": "십 년을 건너 다시 만난 첫눈의 약속",
       "accent": "#c66a63",
-      "shelf": "K-드라마",
+      "shelf": "💌 K-드라마",
       "preview": false,
       "coverFocus": [
         50,
@@ -4425,7 +4425,7 @@
       "title": "시간이 멈춘 산타마을",
       "subtitle": "광화문 마켓과 청계천 빛초롱, 눈 내리는 서울의 겨울밤",
       "accent": "#c1502e",
-      "shelf": "트렌드·일상",
+      "shelf": "☕ 트렌드·일상",
       "coverFocus": [
         50,
         42
@@ -4652,7 +4652,7 @@
       "title": "비 오는 날의 한옥 부엌",
       "subtitle": "빗소리 따라 끓는 된장찌개, 북촌 기와집의 저녁 밥상",
       "accent": "#a8552c",
-      "shelf": "마음 동화",
+      "shelf": "🌿 마음 동화",
       "preview": true,
       "coverFocus": [
         52,
@@ -4870,7 +4870,7 @@
       "title": "별빛 서울, 케이팝 성지순례",
       "subtitle": "남산타워와 잠실주경기장, 화면 너머 꿈꾸던 그 무대",
       "accent": "#5b3fa8",
-      "shelf": "케데헌",
+      "shelf": "⚔️ 케데헌",
       "cover": "themes/kpop_pilgrimage/p1.jpg",
       "coverFocus": [
         50,
@@ -5087,7 +5087,7 @@
       "title": "원팬 칠리새우 황금 레시피",
       "subtitle": "프라이팬 하나로 15분, 튀김부터 소스 코팅까지",
       "accent": "#b8352b",
-      "shelf": "요리",
+      "shelf": "🍳 요리",
       "preview": true,
       "cover": "themes/chili_shrimp/p2.jpg",
       "coverFocus": [
@@ -5329,7 +5329,7 @@
       "title": "커튼콜의 기적: 달빛 무대의 주연",
       "subtitle": "개막 20분 전, 스탠바이 소녀가 무대의 주인이 되는 밤",
       "accent": "#7a1f35",
-      "shelf": "뮤지컬",
+      "shelf": "🎭 뮤지컬",
       "cover": "themes/curtain_call/p2.jpg",
       "coverFocus": [
         50,
@@ -5554,7 +5554,7 @@
       "title": "오페라 하우스의 가면: 샹들리에의 비밀",
       "subtitle": "1910년 파리, 5번 박스석의 붉은 봉투와 두 개의 목소리",
       "accent": "#2e2a5c",
-      "shelf": "뮤지컬",
+      "shelf": "🎭 뮤지컬",
       "cover": "themes/opera_mask/p2.jpg",
       "coverFocus": [
         50,
@@ -6053,7 +6053,7 @@
       "title": "신의 한 수: 이세돌 vs 알파고 제4국",
       "subtitle": "0대 3의 벼랑 끝, 백 78수가 판을 뒤집은 날",
       "accent": "#1d3b5c",
-      "shelf": "바둑",
+      "shelf": "⚫ 바둑",
       "cover": "themes/leesedol_alphago/p2.jpg",
       "coverFocus": [
         50,
@@ -6511,7 +6511,7 @@
       "title": "한산도 대첩: 학익진의 결전",
       "subtitle": "1592년 7월 8일, 견내량의 유인에서 학익진 포위까지",
       "accent": "#17384f",
-      "shelf": "역사",
+      "shelf": "🏯 역사",
       "cover": "themes/hansando_battle/p2.jpg",
       "coverFocus": [
         50,
@@ -6746,7 +6746,7 @@
       "title": "경복궁 달빛 야행: 사라진 옥새",
       "subtitle": "달빛 궁궐의 비밀 · 텅 빈 옥새함의 수수께끼",
       "accent": "#232a4d",
-      "shelf": "추리·미스터리",
+      "shelf": "🕵️ 추리·미스터리",
       "preview": false,
       "cover": "themes/gyeongbok_moon_seal/p2.jpg",
       "coverFocus": [
@@ -6961,22 +6961,21 @@
   "shelves": [
     "🧠 MBTI 테스트",
     "🔍 CSI 추리",
-    "트렌드·일상",
-    "요리",
-    "고전 동화",
-    "꿈과 도전",
-    "환상 모험",
+    "☕ 트렌드·일상",
+    "🍳 요리",
+    "📖 고전 동화",
+    "🌟 꿈과 도전",
+    "✨ 환상 모험",
     "🚀 인류의 도전",
-    "역사",
-    "마음 동화",
+    "🏯 역사",
+    "🌿 마음 동화",
     "🎬 뮤직비디오",
-    "추리·미스터리",
-    "케이팝 스토리",
-    "K-드라마",
-    "뮤지컬",
-    "케데헌",
-    "바둑",
-    "연애",
-    "뮤직비디오"
+    "🕵️ 추리·미스터리",
+    "🎤 케이팝 스토리",
+    "💌 K-드라마",
+    "🎭 뮤지컬",
+    "⚔️ 케데헌",
+    "⚫ 바둑",
+    "💕 연애"
   ]
 }
