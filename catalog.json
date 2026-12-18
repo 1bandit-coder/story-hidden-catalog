@@ -7189,7 +7189,7 @@
       "id": "secret_keepsake_match",
       "bgm": "bgm/bgm_secret_keepsake_match.mp3",
       "title": "비밀의 애장품: 그림자 뒤의 짝",
-      "subtitle": "플로팅 복선으로 찾는 진짜 한 커플 · 연애 추리 2쪽",
+      "subtitle": "말풍선 속마음 한 줄로 찾는 진짜 한 커플 · 연애 추리 2쪽",
       "accent": "#a8587a",
       "shelf": "💕 연애",
       "preview": true,
@@ -7243,9 +7243,9 @@
       "cover": "themes/secret_keepsake_match/p2.jpg",
       "intro": [
         "작년 겨울, 솔로 하우스의 테라스에는 유자차 두 잔이 나란히 놓였어요. 그 집의 안주인이 그 뒤로 해마다 '비밀의 애장품의 밤'을 열기 시작했지요.",
-        "올해는 여덟 사람이 가면을 쓰고 별빛 정원에 모였어요. 이름 대신 애장품 하나씩을 테이블에 올리고, 속마음은 소품에 붙인 한 줄로만 남겼습니다.",
+        "올해는 여덟 사람이 가면을 쓰고 별빛 정원에 모였어요. 이름 대신 애장품 하나씩을 테이블에 올리고, 속마음은 소품에 붙은 한 줄로만 남겼습니다.",
         "하지만 이 밤의 화살표는 어느 것 하나 곧게 뻗지 않아요. 뻔해 보이는 짝은 미끼이고, 다정해 보이는 시선은 엇갈리지요.",
-        "소품을 찾을 때마다 화면에 살짝 떠오르는 플로팅 단서를 모아, 마음이 진짜로 통한 단 한 커플을 찾아내세요."
+        "소품을 찾을 때마다 말풍선으로 흘러나오는 속마음 한 줄을 모아, 마음이 진짜로 통한 단 한 커플을 찾아내세요."
       ],
       "ending": "별빛 정원의 화살표를 따라가 보니, 서로를 향해 곧게 뻗은 화살표는 단 하나 — 미래와 재민의 것이었어요. 손 시린 사람을 위해 장갑을 뜨던 미래, 그 창가로 매년 겨울 엽서를 썼던 재민. 두 사람은 아무 말 없이 같은 방향만 챙겼지요. 팝업북이 천천히 닫히는 동안, 테라스에는 유자차 두 잔이 나란히 놓였답니다.",
       "pages": [
@@ -7266,7 +7266,7 @@
             "팝업북 첫 장이 겹겹이 일어서며 작은 무대가 되었어요. 앞쪽 계단, 가운데 분홍 벨벳 테이블, 뒤쪽 종이 커튼까지 — 책장을 넘기자 종이가 입체로 살아났습니다.",
             "테이블 위에는 주인이 누구인지 모를 네 가지 애장품이 놓여 있어요. 은빛 회중시계, 진주 머리핀, 낡은 필름 카메라, 손뜨개 장갑.",
             "이름표는 전부 뒤집혀 있고, 소품마다 속마음 한 줄이 붙어 있어요. 하지만 그 한 줄은 정직하지 않아요 — 누구를 향한 말인지 일부러 슬쩍 흘려 둔 것뿐이지요.",
-            "소품을 찾을 때마다 화면에 살짝 떠오르는 플로팅 단서에 귀 기울여 보세요. 그림자 뒤의 진실은 그 떠오르는 한 줄들 속에 숨어 있답니다."
+            "소품을 찾을 때마다 말풍선으로 흘러나오는 속마음 한 줄에 귀 기울여 보세요. 그림자 뒤의 진실은 그 한 줄들 속에 숨어 있답니다."
           ],
           "congrats": "네 가지 애장품을 모두 찾았어요! 촛불을 끄고, 별빛 정원으로 넘어가요.",
           "items": [
@@ -7277,7 +7277,7 @@
               "y": 47.5,
               "r": 6.2,
               "hint": "테이블 왼쪽, 뚜껑이 열린 채 은빛으로 빛나는 회중시계를 찾아보세요. 줄이 테이블 아래로 길게 늘어져 있어요.",
-              "line": "회중시계의 주인 도현은 늘 반 보 뒤에서 걷는 사람이에요. 그런데 시계바늘은 늘 5분이 빨라요 — 누군가의 창문 불이 꺼지는 시각에 맞춰 둔 시계였더군요.",
+              "line": "회중시계의 주인 도현은 늘 반 보 뒤에서 걷는 사람이에요. 그런데 시계바늘은 5분이 빨라요. 밤마다 몰래 바라보던 늦게까지 켜진 그 창문 불빛은 — 초대장을 쓰는 다은의 창문이었답니다.",
               "audio": {
                 "f": "themes/secret_keepsake_match/audio/f/p1_pocket_watch.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p1_pocket_watch.mp3"
@@ -7286,8 +7286,7 @@
                 "f": "themes/secret_keepsake_match/audio/f/p1_pocket_watch_hint.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p1_pocket_watch_hint.mp3"
               },
-              "icon": "🕰️",
-              "whisper": "도현은 밤마다 몰래 다른 쪽 창문을 바라보고 있었어. 늦게까지 켜진 그 불빛은 — 초대장을 쓰는 다은의 창문이야."
+              "icon": "🕰️"
             },
             {
               "key": "pearl_pin",
@@ -7296,7 +7295,7 @@
               "y": 48.5,
               "r": 4.8,
               "hint": "테이블 가운데 왼쪽, 분홍 쿠션 위에 비스듬히 놓인 진주 머리핀을 찾아보세요.",
-              "line": "백 년도 더 된 머리핀은 주인 소연의 할머니가 첫 만남에 꽂고 나오셨던 거예요. 다들 이 머리핀을 반지 케이스와 짝지어 놓았지만, 소연의 시선은 정원의 불꽃 쪽을 따라갑니다.",
+              "line": "백 년도 더 된 머리핀은 주인 소연의 할머니가 첫 만남에 꽂고 나오셨던 거예요. 다들 반지 케이스와 짝지어 놓았지만, 소연의 시선은 반지가 아니라 정원에 불꽃을 피우는 준호 쪽으로 날아갔답니다.",
               "audio": {
                 "f": "themes/secret_keepsake_match/audio/f/p1_pearl_pin.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p1_pearl_pin.mp3"
@@ -7305,8 +7304,7 @@
                 "f": "themes/secret_keepsake_match/audio/f/p1_pearl_pin_hint.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p1_pearl_pin_hint.mp3"
               },
-              "icon": "🌸",
-              "whisper": "진주 머리핀↔반지 케이스는 뻔한 미끼야. 소연이 눈을 반짝이는 건 반지가 아니라, 정원에 불꽃을 피우는 준호 쪽이었어."
+              "icon": "🌸"
             },
             {
               "key": "film_camera",
@@ -7315,7 +7313,7 @@
               "y": 45.4,
               "r": 6.5,
               "hint": "테이블 가운데, 가죽 몸체에 은색 렌즈가 달린 낡은 카메라를 찾아보세요.",
-              "line": "카메라 안에는 아직 필름이 없어요. 주인 시우는 '찍고 싶은 사람이 생기면 그때 필름을 넣으려고요'라고 적어 두었지요. 뷰파인더가 매일 밤 향하는 곳은 활짝 열린 빈 반지 케이스예요.",
+              "line": "카메라 안에는 아직 필름이 없어요. 주인 시우는 '찍고 싶은 사람이 생기면 그때 필름을 넣으려고요'라고 적어 두었지요. 매일 밤 렌즈가 조준한 건 반지가 아니라, 케이스를 여는 하니의 손이었답니다.",
               "audio": {
                 "f": "themes/secret_keepsake_match/audio/f/p1_film_camera.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p1_film_camera.mp3"
@@ -7324,8 +7322,7 @@
                 "f": "themes/secret_keepsake_match/audio/f/p1_film_camera_hint.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p1_film_camera_hint.mp3"
               },
-              "icon": "📷",
-              "whisper": "시우의 렌즈가 매일 밤 조준하는 건 반짝이는 반지가 아니야. 케이스를 여는 하니의 손이었지."
+              "icon": "📷"
             },
             {
               "key": "knit_gloves",
@@ -7334,7 +7331,7 @@
               "y": 52.9,
               "r": 7.5,
               "hint": "테이블 오른쪽, 손가락이 다섯 개 달린 크림색 털장갑 한 켤레를 찾아보세요.",
-              "line": "'손 시린 사람이 있으면 이걸 드리려고요'라는 한 줄 옆에, 지우다 만 듯 작은 글씨로 '유자차는 늘 두 잔'이라고 적혀 있었어요. 주인 미래는 한 잔은 자기 것, 한 잔은 단 쪽으로 타 둡니다.",
+              "line": "'손 시린 사람이 있으면 이걸 드리려고요'라는 한 줄 옆에 지우다 만 듯 '유자차는 늘 두 잔'이라고 적혀 있었어요. 주인 미래가 단 쪽 컵을 늘 엽서를 쓰는 재민의 손 앞에 놓아 둔 거였답니다.",
               "audio": {
                 "f": "themes/secret_keepsake_match/audio/f/p1_knit_gloves.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p1_knit_gloves.mp3"
@@ -7343,8 +7340,7 @@
                 "f": "themes/secret_keepsake_match/audio/f/p1_knit_gloves_hint.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p1_knit_gloves_hint.mp3"
               },
-              "icon": "🧤",
-              "whisper": "미래가 유자차를 두 잔 타는 건, 단 쪽 컵이 늘 엽서를 쓰는 손 앞에 놓이기 때문이야. 장갑↔유자차는 미끼고, 그 컵의 진짜 주인은 재민."
+              "icon": "🧤"
             }
           ],
           "cleanBg": "themes/secret_keepsake_match/p1_bg.jpg",
@@ -7374,7 +7370,7 @@
             "두 번째 장이 넘어가자 팝업북이 활짝 펼쳐졌어요. 종이 나무가 별을 이고 일어서고, 장미 아치에 불이 하나씩 켜졌습니다.",
             "별빛 정원 무대 위에 나란히 놓인 두 장의 엽서, 뚜껑이 열린 빈 반지 케이스, 불꽃놀이 폭죽, 그리고 아직 뜯지 않은 초대장 봉투.",
             "사회자가 말했어요. '이제 이름을 말해도 좋습니다.' 그런데 아무도 입을 열지 않았어요. 대신 각자의 소품이, 누구를 향했는지 한 줄씩 속삭이기 시작했습니다.",
-            "여기서도 플로팅 단서가 화면에 떠올라요. 뻔한 짝에 홀린 순간, 진짜 화살표는 반대쪽을 가리키지요."
+            "여기서도 소품을 찾으면 말풍선으로 속마음 한 줄이 흘러나와요. 뻔한 짝에 홀린 순간, 진짜 화살표는 반대쪽을 가리키지요."
           ],
           "congrats": "여덟 가지 애장품을 모두 찾았어요! 이제 엇갈린 시선을 하나씩 풀어낼 차례예요.",
           "items": [
@@ -7385,7 +7381,7 @@
               "y": 64.5,
               "r": 8.6,
               "hint": "왼쪽 종이 계단 위, 하얀 엽서 두 장이 나란히 기대어 서 있어요.",
-              "line": "한 장은 삼 년 전, 한 장은 올해 것이에요. 두 장 모두 주소가 비어 있었어요. 주인 재민은 삼 년째 같은 사람에게만 엽서를 쓰지만, 한 번도 부치지 못했지요.",
+              "line": "한 장은 삼 년 전, 한 장은 올해 것이에요. 주소가 비어 있는 두 장의 엽서, 주인 재민은 삼 년째 같은 사람에게만 썼지요. 유자차를 타러 창가에 서는 사람 — 장갑의 주인 미래였답니다.",
               "audio": {
                 "f": "themes/secret_keepsake_match/audio/f/p2_two_postcards.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p2_two_postcards.mp3"
@@ -7394,8 +7390,7 @@
                 "f": "themes/secret_keepsake_match/audio/f/p2_two_postcards_hint.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p2_two_postcards_hint.mp3"
               },
-              "icon": "💌",
-              "whisper": "재민의 엽서가 향한 사람은 늘 같아. 유자차를 타러 창가에 서는 사람 — 장갑의 주인 미래야."
+              "icon": "💌"
             },
             {
               "key": "ring_case",
@@ -7404,7 +7399,7 @@
               "y": 74.2,
               "r": 5.2,
               "hint": "무대 앞 가운데, 뚜껑이 열린 채 비어 있는 작은 반지 케이스를 찾아보세요.",
-              "line": "빈 반지 케이스 안에 반지 대신 할머니의 편지가 접혀 있었어요. 받는 이는 소연의 할머니. 하니가 소연에게 간 건 마음이 아니라, 두 할머니의 옛 약속을 전하려는 마음이었지요.",
+              "line": "빈 반지 케이스 안에 반지 대신 할머니의 편지가 접혀 있었어요. 받는 이는 소연의 할머니. 하니가 소연에게 간 건 마음이 아니라, 두 할머니의 옛 약속을 전하려는 마음이었답니다.",
               "audio": {
                 "f": "themes/secret_keepsake_match/audio/f/p2_ring_case.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p2_ring_case.mp3"
@@ -7413,8 +7408,7 @@
                 "f": "themes/secret_keepsake_match/audio/f/p2_ring_case_hint.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p2_ring_case_hint.mp3"
               },
-              "icon": "💍",
-              "whisper": "빈 반지 케이스는 반지를 기다리는 게 아니야. 하니가 소연을 따라다닌 건 마음이 아니라, 두 할머니의 옛 약속을 전하려는 마음이었지."
+              "icon": "💍"
             },
             {
               "key": "sparkler",
@@ -7423,7 +7417,7 @@
               "y": 62.0,
               "r": 7.8,
               "hint": "오른쪽 계단, 작은 종이컵에 꽂혀 금빛 불꽃을 뿜는 폭죽을 찾아보세요.",
-              "line": "아무도 시키지 않았는데 폭죽을 챙겨 온 사람이 있었어요. 주인 준호는 도현의 5분 빠른 시계를 알아챘지요. 그 5분이 누구를 기다리는 시간인지 궁금해서, 시계가 정각을 가리킬 때 불꽃을 터뜨려 보려고 챙겨 왔대요.",
+              "line": "아무도 시키지 않았는데 폭죽을 챙겨 온 준호는 도현의 5분 빠른 시계를 알아챘어요. 그 5분이 누구를 기다리는 시간인지 궁금해서, 시계가 정각을 가리킬 때 불꽃을 터뜨려 보려고 챙겨 왔답니다.",
               "audio": {
                 "f": "themes/secret_keepsake_match/audio/f/p2_sparkler.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p2_sparkler.mp3"
@@ -7432,8 +7426,7 @@
                 "f": "themes/secret_keepsake_match/audio/f/p2_sparkler_hint.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p2_sparkler_hint.mp3"
               },
-              "icon": "🎇",
-              "whisper": "폭죽의 짝은 장갑이 아니라 시계야. 준호는 도현의 5분 빠른 시계에 불꽃을 맞춰 보려던 장난꾸러기였지."
+              "icon": "🎇"
             },
             {
               "key": "invite_envelope",
@@ -7442,7 +7435,7 @@
               "y": 56.6,
               "r": 7.0,
               "hint": "무대 가운데, 붉은 왁스 도장이 찍힌 크림색 봉투를 찾아보세요.",
-              "line": "봉투는 아직 뜯지 않은 채였어요. '첫 초대장이라서요.' 밤마다 초대장을 쓰던 다은도, 시우가 처음 연 사진전의 초대장만은 어떤 마음으로 보낸 건지 읽을 용기가 없어 뜯지 못했대요.",
+              "line": "봉투는 아직 뜯지 않은 채였어요. 밤마다 초대장을 쓰던 다은도, 시우가 처음 연 사진전의 초대장만은 어떤 마음으로 보낸 건지 읽을 용기가 없어 뜯지 못했답니다. 다은의 마음이 향한 곳은 초대장을 건넨 시우예요.",
               "audio": {
                 "f": "themes/secret_keepsake_match/audio/f/p2_invite_envelope.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p2_invite_envelope.mp3"
@@ -7451,8 +7444,7 @@
                 "f": "themes/secret_keepsake_match/audio/f/p2_invite_envelope_hint.mp3",
                 "m": "themes/secret_keepsake_match/audio/m/p2_invite_envelope_hint.mp3"
               },
-              "icon": "✉️",
-              "whisper": "뜯지 못한 초대장 봉투 — 다은의 마음이 향한 곳은 초대장을 건넨 필름 카메라의 주인 시우야."
+              "icon": "✉️"
             }
           ],
           "cleanBg": "themes/secret_keepsake_match/p2_bg.jpg",
@@ -7481,7 +7473,8 @@
           "item": "pocket_watch",
           "emoji": "🕰️",
           "role": "은빛 회중시계의 주인",
-          "sprite": "themes/secret_keepsake_match/chars/dohyun.png"
+          "sprite": "themes/secret_keepsake_match/chars/dohyun.png",
+          "gender": "m"
         },
         {
           "id": "soyeon",
@@ -7489,7 +7482,8 @@
           "item": "pearl_pin",
           "emoji": "🌸",
           "role": "진주 머리핀의 주인",
-          "sprite": "themes/secret_keepsake_match/chars/soyeon.png"
+          "sprite": "themes/secret_keepsake_match/chars/soyeon.png",
+          "gender": "f"
         },
         {
           "id": "siwoo",
@@ -7497,7 +7491,8 @@
           "item": "film_camera",
           "emoji": "📷",
           "role": "낡은 필름 카메라의 주인",
-          "sprite": "themes/secret_keepsake_match/chars/siwoo.png"
+          "sprite": "themes/secret_keepsake_match/chars/siwoo.png",
+          "gender": "m"
         },
         {
           "id": "mirae",
@@ -7505,7 +7500,8 @@
           "item": "knit_gloves",
           "emoji": "🧤",
           "role": "손뜨개 장갑의 주인",
-          "sprite": "themes/secret_keepsake_match/chars/mirae.png"
+          "sprite": "themes/secret_keepsake_match/chars/mirae.png",
+          "gender": "f"
         },
         {
           "id": "jaemin",
@@ -7513,7 +7509,8 @@
           "item": "two_postcards",
           "emoji": "💌",
           "role": "두 장의 엽서의 주인",
-          "sprite": "themes/secret_keepsake_match/chars/jaemin.png"
+          "sprite": "themes/secret_keepsake_match/chars/jaemin.png",
+          "gender": "m"
         },
         {
           "id": "hani",
@@ -7521,7 +7518,8 @@
           "item": "ring_case",
           "emoji": "💍",
           "role": "반지 케이스의 주인",
-          "sprite": "themes/secret_keepsake_match/chars/hani.png"
+          "sprite": "themes/secret_keepsake_match/chars/hani.png",
+          "gender": "f"
         },
         {
           "id": "junho",
@@ -7529,7 +7527,8 @@
           "item": "sparkler",
           "emoji": "🎇",
           "role": "불꽃놀이 폭죽의 주인",
-          "sprite": "themes/secret_keepsake_match/chars/junho.png"
+          "sprite": "themes/secret_keepsake_match/chars/junho.png",
+          "gender": "m"
         },
         {
           "id": "daeun",
@@ -7537,7 +7536,8 @@
           "item": "invite_envelope",
           "emoji": "✉️",
           "role": "초대장 봉투의 주인",
-          "sprite": "themes/secret_keepsake_match/chars/daeun.png"
+          "sprite": "themes/secret_keepsake_match/chars/daeun.png",
+          "gender": "f"
         }
       ],
       "matchLinks": [
@@ -7593,52 +7593,38 @@
       ],
       "matchAudio": {
         "p3Intro": {
-          "line": "1쪽 소품의 주인이 누구를 향했는지 맞춰 보세요. 왼쪽 소품과 오른쪽 소품을 차례로 눌러 화살표를 이어 주세요.",
+          "line": "1쪽 그림과 2쪽 그림 위에서 소품의 주인이 향한 소품을 차례로 눌러 짝지어 보세요.",
           "audio": {
             "f": "themes/secret_keepsake_match/audio/f/p3_intro.mp3",
             "m": "themes/secret_keepsake_match/audio/m/p3_intro.mp3"
           }
         },
         "p3Wrong": {
-          "line": "음, 그 방향이 아니에요. 떠올랐던 플로팅 단서를 다시 떠올려 보세요.",
+          "line": "음, 그 방향이 아니에요. 소품을 찾았을 때 말풍선으로 들었던 속마음 한 줄을 다시 떠올려 보세요.",
           "audio": {
             "f": "themes/secret_keepsake_match/audio/f/p3_wrong.mp3",
             "m": "themes/secret_keepsake_match/audio/m/p3_wrong.mp3"
           }
         },
         "p3Done": {
-          "line": "네 개의 화살표가 놓였어요. 이제 2쪽 주인들의 마음을 이어 볼 차례예요.",
+          "line": "네 개의 화살표가 놓였어요. 이제 별빛 정원으로 넘어가 종이 인형들의 마음을 이어 볼 차례예요.",
           "audio": {
             "f": "themes/secret_keepsake_match/audio/f/p3_done.mp3",
             "m": "themes/secret_keepsake_match/audio/m/p3_done.mp3"
           }
         },
         "p4Intro": {
-          "line": "이제 2쪽 주인들의 차례예요. 마음이 향한 소품을 눌러 화살표를 이어 주세요.",
+          "line": "여자 네 명과 남자 네 명이 정원에 마주 섰어요. 한 사람을 누르고, 마음에 드는 반대편 사람을 누르면 뚜벅뚜벅 걸어가 옆에 서요.",
           "audio": {
             "f": "themes/secret_keepsake_match/audio/f/p4_intro.mp3",
             "m": "themes/secret_keepsake_match/audio/m/p4_intro.mp3"
           }
         },
-        "p4WrongItem": {
-          "line": "아직 그쪽이 아니에요. 상대의 속마음을 다시 떠올려 보세요.",
+        "p4Wrong": {
+          "line": "아쉽지만 두 사람은 서로를 향하지 않았어요. 마음이 향한 곳을 다시 떠올려 보세요.",
           "audio": {
-            "f": "themes/secret_keepsake_match/audio/f/p4_wrong_item.mp3",
-            "m": "themes/secret_keepsake_match/audio/m/p4_wrong_item.mp3"
-          }
-        },
-        "p4AllArrows": {
-          "line": "여덟 개의 화살표가 모두 놓였어요. 서로를 향한 단 한 쌍을 찾아보세요.",
-          "audio": {
-            "f": "themes/secret_keepsake_match/audio/f/p4_all_arrows.mp3",
-            "m": "themes/secret_keepsake_match/audio/m/p4_all_arrows.mp3"
-          }
-        },
-        "p4WrongCouple": {
-          "line": "두 사람의 화살표는 서로를 향하지 않았어요. 한 번 더 따라가 보세요.",
-          "audio": {
-            "f": "themes/secret_keepsake_match/audio/f/p4_wrong_couple.mp3",
-            "m": "themes/secret_keepsake_match/audio/m/p4_wrong_couple.mp3"
+            "f": "themes/secret_keepsake_match/audio/f/p4_wrong.mp3",
+            "m": "themes/secret_keepsake_match/audio/m/p4_wrong.mp3"
           }
         }
       }

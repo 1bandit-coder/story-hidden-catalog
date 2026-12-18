@@ -208,17 +208,18 @@ def _check_match_sprite(v, where, tid, problems):
         problems.append(f"{where}: sprite 파일이 너무 작습니다 — {rel}")
 
 
-MATCH_AUDIO_KEYS = ("p3Intro", "p3Wrong", "p3Done", "p4Intro", "p4WrongItem", "p4AllArrows", "p4WrongCouple")
+MATCH_AUDIO_KEYS = ("p3Intro", "p3Wrong", "p3Done", "p4Intro", "p4Wrong")
 
 
 def check_match(t, where, problems, notes):
-    """💕 연애 추리 모드(mode: \"match\") — v2.0.12 + v2.0.13.
+    """💕 연애 추리 모드(mode: \"match\") — v2.0.12 ~ v2.0.14.
 
-    v2.0.13 (플로팅 복선 연애 추리)
-      · 소품 `whisper` — 소품을 찾으면 화면에 떠오르는 플로팅 단서(120자까지, 선택)
-      · `matchCharss`[8]   — { id, name, item, role?, emoji?, sprite? } 8명의 주인
+    v2.0.14 (말풍선 복선 · 펼침면 직접 짝짓기 · 정원 무대 《나는 솔로》 종이 인형)
+      · 소품 `whisper`(플로팅 배지)는 없앴다 — 복선은 소품의 `line`(말풍선 대사) 안에 녹인다.
+        (옛 카탈로그의 whisper 가 남아 있으면 120자 제한만 본다)
+      · `matchChars`[8]   — { id, name, item, role?, emoji?, sprite?, gender?("f"|"m") } 8명의 주인
       · `matchPairs`[4]    — 3단계: 1쪽 소품 → 2쪽 소품 (화살표) { id, left, right, line?, audio? }
-      · `matchLinks`[4]    — 4단계: 2쪽 주인 → 1쪽 소품 (화살표) { from, item, line?, audio? }
+      · `matchLinks`[4]    — 2쪽 주인 → 1쪽 소품 (화살표) { from, item, line?, audio? } — 4단계 짝짓기 단서
       · `matchCouples`[1..2] — 서로를 향한 진짜 한 커플 { ids: [a, b], line?, audio? }
       · `matchAudio`       — 3·4단계 공통 안내 { 키: { line, audio } } (모두 성우 mp3)
     옛 v2.0.12 형식(`matchPeople`)만 있는 책도 그대로 통과시킨다(하위 호환).
@@ -352,7 +353,7 @@ def check_match(t, where, problems, notes):
         if not isinstance(ch, dict):
             problems.append(f"{cw}: 객체여야 합니다")
             continue
-        extra = [k for k in ch if k not in ("id", "name", "item", "role", "emoji", "sprite")]
+        extra = [k for k in ch if k not in ("id", "name", "item", "role", "emoji", "sprite", "gender")]
         if extra:
             problems.append(f"{cw}: 모르는 항목이 있습니다 ({', '.join(extra)})")
         cid = str(ch.get("id") or "")
@@ -377,6 +378,8 @@ def check_match(t, where, problems, notes):
             problems.append(f"{cw}: role 은 30자까지입니다")
         if ch.get("emoji") is not None and not isinstance(ch.get("emoji"), str):
             problems.append(f"{cw}: emoji 는 글이어야 합니다")
+        if ch.get("gender") is not None and str(ch.get("gender")) not in ("f", "m"):
+            problems.append(f"{cw}: gender 는 \"f\" 또는 \"m\" 이어야 합니다 ({ch.get('gender')!r})")
         _check_match_sprite(ch.get("sprite"), cw, where, problems)
 
     # ---------- v2.0.13: 4단계 사람→소품 화살표(matchLinks) ----------
