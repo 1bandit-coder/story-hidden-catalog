@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T11:27:24+09:00",
+  "updatedAt": "2026-12-18T11:28:11+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -6964,7 +6964,7 @@
       "subtitle": "소품으로 읽는 짝짓기 심리극 · 2쪽",
       "accent": "#cc6a7c",
       "shelf": "💕 연애",
-      "preview": true,
+      "preview": false,
       "coverFocus": [
         50,
         55
