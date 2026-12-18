@@ -108,7 +108,56 @@ def jobs(catalog, theme_filter=None, voice_filter=None):
                         out.append((v, os.path.join(ROOT, base, "p%d_%s.mp3" % (pi, item["key"])), line))
                     if hint:
                         out.append((v, os.path.join(ROOT, base, "p%d_%s_hint.mp3" % (pi, item["key"])), hint))
+        # 💕 연애 추리(match) v2.0.13 — 3·4단계 대사도 성우 mp3 로 읽는다(TTS 금지).
+        #   · matchPairs[i].line   → m3_<id>.mp3      (3단계 소품 화살표)
+        #   · matchLinks[i].line   → m4_<from>.mp3    (4단계 사람→소품 화살표)
+        #   · matchCouples[i].line → couple_<n>.mp3   (진짜 한 커플)
+        #   · matchAudio[key].line → <snake_key>.mp3  (공통 안내)
+        for pr in theme.get("matchPairs") or []:
+            line = (pr.get("line") or "").strip()
+            pid = str(pr.get("id") or "").strip()
+            if not line or not pid:
+                continue
+            for v in VOICES:
+                if voice_filter and v != voice_filter:
+                    continue
+                out.append((v, os.path.join(ROOT, rel("themes", tid, "audio", v), "m3_%s.mp3" % pid), line))
+        for lk in theme.get("matchLinks") or []:
+            line = (lk.get("line") or "").strip()
+            fid = str(lk.get("from") or "").strip()
+            if not line or not fid:
+                continue
+            for v in VOICES:
+                if voice_filter and v != voice_filter:
+                    continue
+                out.append((v, os.path.join(ROOT, rel("themes", tid, "audio", v), "m4_%s.mp3" % fid), line))
+        for ci, cp in enumerate(theme.get("matchCouples") or []):
+            line = (cp.get("line") or "").strip()
+            if not line:
+                continue
+            for v in VOICES:
+                if voice_filter and v != voice_filter:
+                    continue
+                out.append((v, os.path.join(ROOT, rel("themes", tid, "audio", v), "couple_%d.mp3" % (ci + 1)), line))
+        for mk, mv in (theme.get("matchAudio") or {}).items():
+            line = ((mv.get("line") if isinstance(mv, dict) else str(mv)) or "").strip()
+            if not line:
+                continue
+            for v in VOICES:
+                if voice_filter and v != voice_filter:
+                    continue
+                out.append((v, os.path.join(ROOT, rel("themes", tid, "audio", v), "%s.mp3" % _snake(mk)), line))
     return out
+
+
+def _snake(s):
+    """p3Intro → p3_intro (공통 대사 음원 파일 이름)."""
+    out = []
+    for i, ch in enumerate(str(s)):
+        if ch.isupper() and i > 0:
+            out.append("_")
+        out.append(ch.lower())
+    return "".join(out)
 
 
 async def speak(voice, path, text):
@@ -194,6 +243,19 @@ def write_catalog(catalog):
                     item["hintAudio"] = {
                         v: audio(tid, v, "p%d_%s_hint.mp3" % (pi, item["key"])) for v in VOICES
                     }
+        # 💕 연애 추리(match) v2.0.13 — 3·4단계 대사 음원 경로
+        for pr in theme.get("matchPairs") or []:
+            if (pr.get("line") or "").strip() and pr.get("id"):
+                pr["audio"] = {v: audio(tid, v, "m3_%s.mp3" % pr["id"]) for v in VOICES}
+        for lk in theme.get("matchLinks") or []:
+            if (lk.get("line") or "").strip() and lk.get("from"):
+                lk["audio"] = {v: audio(tid, v, "m4_%s.mp3" % lk["from"]) for v in VOICES}
+        for ci, cp in enumerate(theme.get("matchCouples") or []):
+            if (cp.get("line") or "").strip():
+                cp["audio"] = {v: audio(tid, v, "couple_%d.mp3" % (ci + 1)) for v in VOICES}
+        for mk, mv in (theme.get("matchAudio") or {}).items():
+            if isinstance(mv, dict) and (mv.get("line") or "").strip():
+                mv["audio"] = {v: audio(tid, v, "%s.mp3" % _snake(mk)) for v in VOICES}
         # 🔍 CSI 해설·용의자 오답 음원 (v1.0.15)
         case = theme.get("case") or {}
         suspects = [s for s in (case.get("suspects") or []) if isinstance(s, dict)]

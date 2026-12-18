@@ -188,25 +188,83 @@ def check_bgm(v, where, problems, notes):
         notes.append(f"{where}: bgm 이 4MB 를 넘습니다 — {rel} (모바일 스트리밍에 무겁습니다)")
 
 
-def check_match(t, where, problems):
-    """v2.0.12 — 💕 연애 짝짓기 모드(mode: "match").
+def _check_match_sprite(v, where, tid, problems):
+    """v2.0.13 — 종이 인형 캐릭터 그림(matchChars[].sprite). 상대 경로 또는 https."""
+    if v is None or v == "":
+        return
+    rel = str(v)
+    if rel.startswith("https://"):
+        return
+    if not IMAGE.match(rel) or rel.startswith("/") or ".." in rel:
+        problems.append(f"{where}: sprite 경로가 잘못되었습니다 ({rel!r})")
+        return
+    if not rel.startswith(f"themes/{tid}/"):
+        problems.append(f"{where}: sprite 가 themes/{tid}/ 밖에 있습니다 ({rel})")
+        return
+    f = ROOT / rel
+    if not f.is_file():
+        problems.append(f"{where}: sprite 파일이 없습니다 — {rel}")
+    elif f.stat().st_size < 500:
+        problems.append(f"{where}: sprite 파일이 너무 작습니다 — {rel}")
 
-    matchPairs  3단계(소품끼리 짝짓기): [{ id, left, right, line? }]  left·right 는 그 책 쪽 소품 key.
-    matchPeople 4단계(사람끼리 짝짓기): [{ id, left: { name, emoji? }, right: { name, emoji? }, line? }]
-    없으면 예전 숨은그림 책과 똑같이 동작한다.
+
+MATCH_AUDIO_KEYS = ("p3Intro", "p3Wrong", "p3Done", "p4Intro", "p4WrongItem", "p4AllArrows", "p4WrongCouple")
+
+
+def check_match(t, where, problems, notes):
+    """💕 연애 추리 모드(mode: \"match\") — v2.0.12 + v2.0.13.
+
+    v2.0.13 (플로팅 복선 연애 추리)
+      · 소품 `whisper` — 소품을 찾으면 화면에 떠오르는 플로팅 단서(120자까지, 선택)
+      · `matchCharss`[8]   — { id, name, item, role?, emoji?, sprite? } 8명의 주인
+      · `matchPairs`[4]    — 3단계: 1쪽 소품 → 2쪽 소품 (화살표) { id, left, right, line?, audio? }
+      · `matchLinks`[4]    — 4단계: 2쪽 주인 → 1쪽 소품 (화살표) { from, item, line?, audio? }
+      · `matchCouples`[1..2] — 서로를 향한 진짜 한 커플 { ids: [a, b], line?, audio? }
+      · `matchAudio`       — 3·4단계 공통 안내 { 키: { line, audio } } (모두 성우 mp3)
+    옛 v2.0.12 형식(`matchPeople`)만 있는 책도 그대로 통과시킨다(하위 호환).
     """
     pairs = t.get("matchPairs")
+    chars = t.get("matchChars")
+    links = t.get("matchLinks")
+    couples = t.get("matchCouples")
+    maudio = t.get("matchAudio")
     people = t.get("matchPeople")
     mode = str(t.get("mode") or "").strip().lower()
-    if mode != "match" and (pairs or people):
-        problems.append(f"{where}: mode 가 match 가 아닌데 matchPairs/matchPeople 이 있습니다")
+    has_any = pairs or chars or links or couples or maudio or people
+    if mode != "match" and has_any:
+        problems.append(f"{where}: mode 가 match 가 아닌데 matchPairs/matchChars 등이 있습니다")
     if mode != "match":
+        # match 가 아니어도 whisper 길이는 본다.
+        for p in t.get("pages") or []:
+            for it in p.get("items") or []:
+                if isinstance(it, dict) and it.get("whisper") is not None:
+                    w = it.get("whisper")
+                    if len(str(w)) > 120:
+                        problems.append(f"{where}: 소품 {it.get('key')} whisper 는 120자까지입니다")
         return
+
     keys = set()
-    for p in t.get("pages") or []:
+    page_of = {}
+    for pi, p in enumerate(t.get("pages") or []):
         for it in p.get("items") or []:
             if isinstance(it, dict) and it.get("key"):
                 keys.add(str(it["key"]))
+                page_of[str(it["key"])] = pi
+
+    # 플로팅 복선(whisper) — 선택, 120자까지
+    for p in t.get("pages") or []:
+        for it in p.get("items") or []:
+            if not isinstance(it, dict):
+                continue
+            w = it.get("whisper")
+            if w is None:
+                continue
+            if not isinstance(w, str) or not w.strip():
+                problems.append(f"{where}: 소품 {it.get('key')} whisper 가 비어 있습니다")
+            elif len(w) > 120:
+                problems.append(f"{where}: 소품 {it.get('key')} whisper 는 120자까지입니다 ({len(w)})")
+
+    # ---------- 3단계 소품 화살표: matchPairs ----------
     if not isinstance(pairs, list) or not (1 <= len(pairs) <= 8):
         problems.append(f"{where}: matchPairs 는 1~8쌍의 배열이어야 합니다 ({pairs!r})")
         pairs = []
@@ -216,7 +274,7 @@ def check_match(t, where, problems):
         if not isinstance(pr, dict):
             problems.append(f"{pw}: 객체여야 합니다")
             continue
-        extra = [k for k in pr if k not in ("id", "left", "right", "line")]
+        extra = [k for k in pr if k not in ("id", "left", "right", "line", "audio")]
         if extra:
             problems.append(f"{pw}: 모르는 항목이 있습니다 ({', '.join(extra)})")
         pid = str(pr.get("id") or "")
@@ -241,43 +299,192 @@ def check_match(t, where, problems):
             problems.append(f"{pw}: left 와 right 가 같은 소품입니다 ({pr.get('left')})")
         if pr.get("line") is not None and len(str(pr.get("line"))) > 200:
             problems.append(f"{pw}: line 은 200자까지입니다")
-    if people is None:
-        problems.append(f"{where}: mode match 인데 matchPeople(4단계 사람 쌍)이 없습니다")
-        return
-    if not isinstance(people, list) or not (1 <= len(people) <= 8):
-        problems.append(f"{where}: matchPeople 는 1~8쌍의 배열이어야 합니다")
-        return
-    pids = []
-    for i, mp in enumerate(people):
-        pw = f"{where} matchPeople[{i}]"
-        if not isinstance(mp, dict):
-            problems.append(f"{pw}: 객체여야 합니다")
-            continue
-        extra = [k for k in mp if k not in ("id", "left", "right", "line")]
-        if extra:
-            problems.append(f"{pw}: 모르는 항목이 있습니다 ({', '.join(extra)})")
-        pid = str(mp.get("id") or "")
-        if not ID.match(pid):
-            problems.append(f"{pw}: id 형식이 잘못되었습니다 ({pid!r})")
-        elif pid in pids:
-            problems.append(f"{pw}: id 가 중복입니다 ({pid})")
-        pids.append(pid)
-        for side in ("left", "right"):
-            who = mp.get(side)
-            if not isinstance(who, dict):
-                problems.append(f"{pw}: {side} 는 {{ name, emoji }} 객체여야 합니다")
+        check_audio(pr.get("audio"), pw + " 성우", problems, notes)
+
+    # ---------- 옛 v2.0.12 형식(matchPeople 만 있는 책) — 하위 호환 ----------
+    if chars is None and people is not None:
+        if not isinstance(people, list) or not (1 <= len(people) <= 8):
+            problems.append(f"{where}: matchPeople 는 1~8쌍의 배열이어야 합니다")
+            return
+        pids = []
+        for i, mp in enumerate(people):
+            pw = f"{where} matchPeople[{i}]"
+            if not isinstance(mp, dict):
+                problems.append(f"{pw}: 객체여야 합니다")
                 continue
-            if not str(who.get("name") or "").strip():
-                problems.append(f"{pw}: {side}.name 이 없습니다")
-            elif len(str(who.get("name"))) > 24:
-                problems.append(f"{pw}: {side}.name 은 24자까지입니다")
-            if who.get("emoji") is not None and not isinstance(who.get("emoji"), str):
-                problems.append(f"{pw}: {side}.emoji 는 글이어야 합니다")
-        if mp.get("line") is not None and len(str(mp.get("line"))) > 200:
-            problems.append(f"{pw}: line 은 200자까지입니다")
-    missing = [p for p in seen_ids if p not in pids]
-    if missing:
-        problems.append(f"{where}: matchPeople 에 빠진 짝이 있습니다 ({', '.join(sorted(missing))})")
+            extra = [k for k in mp if k not in ("id", "left", "right", "line")]
+            if extra:
+                problems.append(f"{pw}: 모르는 항목이 있습니다 ({', '.join(extra)})")
+            pid = str(mp.get("id") or "")
+            if not ID.match(pid):
+                problems.append(f"{pw}: id 형식이 잘못되었습니다 ({pid!r})")
+            elif pid in pids:
+                problems.append(f"{pw}: id 가 중복입니다 ({pid})")
+            pids.append(pid)
+            for side in ("left", "right"):
+                who = mp.get(side)
+                if not isinstance(who, dict):
+                    problems.append(f"{pw}: {side} 는 {{ name, emoji }} 객체여야 합니다")
+                    continue
+                if not str(who.get("name") or "").strip():
+                    problems.append(f"{pw}: {side}.name 이 없습니다")
+                elif len(str(who.get("name"))) > 24:
+                    problems.append(f"{pw}: {side}.name 은 24자까지입니다")
+                if who.get("emoji") is not None and not isinstance(who.get("emoji"), str):
+                    problems.append(f"{pw}: {side}.emoji 는 글이어야 합니다")
+            if mp.get("line") is not None and len(str(mp.get("line"))) > 200:
+                problems.append(f"{pw}: line 은 200자까지입니다")
+        missing = [p for p in seen_ids if p not in pids]
+        if missing:
+            problems.append(f"{where}: matchPeople 에 빠진 짝이 있습니다 ({', '.join(sorted(missing))})")
+        return
+
+    # ---------- v2.0.13: 8명의 주인(matchChars) ----------
+    if chars is None:
+        problems.append(f"{where}: mode match 인데 matchChars(8명의 주인)가 없습니다")
+        return
+    if not isinstance(chars, list) or not (2 <= len(chars) <= 8):
+        problems.append(f"{where}: matchChars 는 2~8명의 배열이어야 합니다")
+        return
+    char_ids, char_items = [], {}
+    for i, ch in enumerate(chars):
+        cw = f"{where} matchChars[{i}]"
+        if not isinstance(ch, dict):
+            problems.append(f"{cw}: 객체여야 합니다")
+            continue
+        extra = [k for k in ch if k not in ("id", "name", "item", "role", "emoji", "sprite")]
+        if extra:
+            problems.append(f"{cw}: 모르는 항목이 있습니다 ({', '.join(extra)})")
+        cid = str(ch.get("id") or "")
+        if not ID.match(cid):
+            problems.append(f"{cw}: id 형식이 잘못되었습니다 ({cid!r})")
+        elif cid in char_ids:
+            problems.append(f"{cw}: id 가 중복입니다 ({cid})")
+        char_ids.append(cid)
+        nm = str(ch.get("name") or "").strip()
+        if not nm:
+            problems.append(f"{cw}: name 이 없습니다")
+        elif len(nm) > 24:
+            problems.append(f"{cw}: name 은 24자까지입니다")
+        itk = str(ch.get("item") or "")
+        if itk not in keys:
+            problems.append(f"{cw}: item 소품 key 가 이 책 쪽에 없습니다 ({itk!r})")
+        elif itk in char_items:
+            problems.append(f"{cw}: item 소품이 다른 주인에게도 있습니다 ({itk})")
+        else:
+            char_items[itk] = cid
+        if ch.get("role") is not None and len(str(ch.get("role"))) > 30:
+            problems.append(f"{cw}: role 은 30자까지입니다")
+        if ch.get("emoji") is not None and not isinstance(ch.get("emoji"), str):
+            problems.append(f"{cw}: emoji 는 글이어야 합니다")
+        _check_match_sprite(ch.get("sprite"), cw, where, problems)
+
+    # ---------- v2.0.13: 4단계 사람→소품 화살표(matchLinks) ----------
+    if links is None:
+        problems.append(f"{where}: mode match 인데 matchLinks(4단계 화살표)가 없습니다")
+        links = []
+    elif not isinstance(links, list) or not (1 <= len(links) <= 8):
+        problems.append(f"{where}: matchLinks 는 1~8개의 배열이어야 합니다")
+        links = []
+    froms, litems = set(), set()
+    for i, lk in enumerate(links):
+        lw = f"{where} matchLinks[{i}]"
+        if not isinstance(lk, dict):
+            problems.append(f"{lw}: 객체여야 합니다")
+            continue
+        extra = [k for k in lk if k not in ("from", "item", "line", "audio")]
+        if extra:
+            problems.append(f"{lw}: 모르는 항목이 있습니다 ({', '.join(extra)})")
+        fr = str(lk.get("from") or "")
+        if fr not in char_ids:
+            problems.append(f"{lw}: from 이 matchChars 에 없습니다 ({fr!r})")
+        elif fr in froms:
+            problems.append(f"{lw}: from 이 다른 링크에 또 있습니다 ({fr})")
+        froms.add(fr)
+        itk = str(lk.get("item") or "")
+        if itk not in keys:
+            problems.append(f"{lw}: item 소품 key 가 이 책 쪽에 없습니다 ({itk!r})")
+        elif itk in litems:
+            problems.append(f"{lw}: item 이 다른 링크에 또 있습니다 ({itk})")
+        litems.add(itk)
+        if lk.get("line") is not None and len(str(lk.get("line"))) > 200:
+            problems.append(f"{lw}: line 은 200자까지입니다")
+        check_audio(lk.get("audio"), lw + " 성우", problems, notes)
+
+    # ---------- v2.0.13: 진짜 한 커플(matchCouples) + 화살표 정합성 ----------
+    if couples is None:
+        problems.append(f"{where}: mode match 인데 matchCouples(진짜 한 커플)가 없습니다")
+        couples = []
+    elif not isinstance(couples, list) or not (1 <= len(couples) <= 2):
+        problems.append(f"{where}: matchCouples 는 1~2쌍의 배열이어야 합니다")
+        couples = []
+    # item→주인, 그리고 소품 화살표를 사람 사이 화살표로 바꾼다.
+    arrow = {}
+    for pr in pairs:
+        if not isinstance(pr, dict):
+            continue
+        a, b = char_items.get(str(pr.get("left") or "")), char_items.get(str(pr.get("right") or ""))
+        if a and b:
+            arrow[a] = b
+    for lk in links:
+        if not isinstance(lk, dict):
+            continue
+        a, b = str(lk.get("from") or ""), char_items.get(str(lk.get("item") or ""))
+        if a and b:
+            arrow[a] = b
+    mutual = {frozenset((a, b)) for a, b in arrow.items() if b != a and arrow.get(b) == a}
+    declared = set()
+    for i, cp in enumerate(couples):
+        cw = f"{where} matchCouples[{i}]"
+        if not isinstance(cp, dict):
+            problems.append(f"{cw}: 객체여야 합니다")
+            continue
+        extra = [k for k in cp if k not in ("ids", "line", "audio")]
+        if extra:
+            problems.append(f"{cw}: 모르는 항목이 있습니다 ({', '.join(extra)})")
+        ids = cp.get("ids")
+        if not (isinstance(ids, list) and len(ids) == 2 and all(isinstance(x, str) for x in ids)):
+            problems.append(f"{cw}: ids 는 두 사람의 id 배열이어야 합니다")
+        else:
+            a, b = ids[0], ids[1]
+            if a == b:
+                problems.append(f"{cw}: ids 가 같은 사람입니다 ({a})")
+            for x in (a, b):
+                if x not in char_ids:
+                    problems.append(f"{cw}: ids 의 {x!r} 가 matchChars 에 없습니다")
+            if a != b and a in char_ids and b in char_ids:
+                declared.add(frozenset((a, b)))
+        if not str(cp.get("line") or "").strip():
+            problems.append(f"{cw}: line 이 없습니다")
+        elif len(str(cp.get("line"))) > 240:
+            problems.append(f"{cw}: line 은 240자까지입니다")
+        check_audio(cp.get("audio"), cw + " 성우", problems, notes)
+    if declared != mutual:
+        problems.append(
+            f"{where}: matchCouples {sorted(sorted(x) for x in declared)} 가 화살표상 서로를 향한 짝 "
+            f"{sorted(sorted(x) for x in mutual)} 와 다릅니다"
+        )
+
+    # ---------- v2.0.13: 3·4단계 공통 대사(matchAudio) ----------
+    if maudio is not None:
+        if not isinstance(maudio, dict):
+            problems.append(f"{where}: matchAudio 는 객체여야 합니다")
+        else:
+            for mk, mv in maudio.items():
+                mw = f"{where} matchAudio.{mk}"
+                if mk not in MATCH_AUDIO_KEYS:
+                    problems.append(f"{mw}: 모르는 키입니다 (허용: {', '.join(MATCH_AUDIO_KEYS)})")
+                if not isinstance(mv, dict):
+                    problems.append(f"{mw}: {{ line, audio }} 객체여야 합니다")
+                    continue
+                extra = [k for k in mv if k not in ("line", "audio")]
+                if extra:
+                    problems.append(f"{mw}: 모르는 항목이 있습니다 ({', '.join(extra)})")
+                if not str(mv.get("line") or "").strip():
+                    problems.append(f"{mw}: line 이 없습니다")
+                elif len(str(mv.get("line"))) > 200:
+                    problems.append(f"{mw}: line 은 200자까지입니다")
+                check_audio(mv.get("audio"), mw + " 성우", problems, notes)
 
 
 def check(path: pathlib.Path) -> int:
@@ -328,7 +535,7 @@ def check(path: pathlib.Path) -> int:
         check_bgm(t.get("bgm"), where, problems, notes)
 
         # v2.0.12 — 💕 연애 짝짓기 모드(matchPairs·matchPeople).
-        check_match(t, where, problems)
+        check_match(t, where, problems, notes)
 
         # 완독 화면 엔딩 영상 — 없으면 앱이 지금처럼 글과 낭독으로 마무리한다.
         check_ending_video(t.get("endingVideo"), where, problems, notes)
