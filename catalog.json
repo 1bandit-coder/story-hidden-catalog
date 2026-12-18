@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T10:47:13+09:00",
+  "updatedAt": "2026-12-18T11:05:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -6955,6 +6955,234 @@
       "endingAudio": {
         "f": "themes/gyeongbok_moon_seal/audio/f/ending.mp3",
         "m": "themes/gyeongbok_moon_seal/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "solo_heart_signal",
+      "bgm": "bgm/bgm_solo_heart_signal.mp3",
+      "title": "솔로 하우스: 첫눈에 들킨 속마음",
+      "subtitle": "소품으로 읽는 짝짓기 심리극 · 2쪽",
+      "accent": "#cc6a7c",
+      "shelf": "💕 연애",
+      "preview": true,
+      "coverFocus": [
+        50,
+        55
+      ],
+      "cover": "themes/solo_heart_signal/p2.jpg",
+      "intro": [
+        "솔로 하우스에 여섯 사람이 모였어요. 철수·건우·태풍, 그리고 옥분·금주·별하.",
+        "이 집의 규칙은 하나예요. 마음은 말로 하지 않고 소품으로만 말합니다. 컵 하나, 접힌 쪽지 하나에 누가 누구를 신경 쓰는지가 다 적혀 있지요.",
+        "첫날 밤 달빛 테라스와 마지막 밤 모닥불 앞, 여덟 가지 소품을 찾아 세 쌍의 속마음을 읽어 주세요."
+      ],
+      "ending": "그날 밤 세 쌍이 손을 잡았어요. 철수와 옥분, 건우와 금주, 그리고 태풍과 별하. 미리 시켜 둔 짜장면은 아무도 혼자 먹지 않았고, 모닥불은 새벽까지 조용히 타올랐답니다. 다음 날 아침, 테라스 테이블에는 유자차 두 잔이 나란히 놓여 있었어요.",
+      "pages": [
+        {
+          "id": "solo_heart_signal_p1",
+          "title": "달빛 테라스의 첫인상 티타임",
+          "image": "themes/solo_heart_signal/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "철수",
+            "cx": 20,
+            "cy": 53
+          },
+          "story": [
+            "솔로 하우스 첫날 밤, 옥상 테라스에는 달빛과 전구 불빛이 함께 내려앉았어요. 긴 나무 테이블 위로 유자차 김이 모락모락 피어올랐지요.",
+            "남자 셋 철수·건우·태풍, 여자 셋 옥분·금주·별하. 여섯 사람은 서로의 눈치만 살피며 웃기만 했어요.",
+            "그런데 이상하게도 마음은 벌써 말을 하고 있었어요. 누구의 컵이 누구 앞에 놓였는지, 누구의 시선이 어디에 오래 머무는지.",
+            "테라스 곳곳에 오늘의 속마음이 담긴 네 가지 소품이 숨어 있어요. 하나씩 찾아 '누가 누구를 신경 쓰는지' 읽어 보세요."
+          ],
+          "congrats": "네 가지 소품을 모두 찾았어요! 첫인상의 속마음은 다 읽었으니, 이제 마지막 선택의 밤으로 가요.",
+          "items": [
+            {
+              "key": "citron_tea",
+              "name": "유자차 컵",
+              "x": 39.6,
+              "y": 72.5,
+              "r": 5.6,
+              "hint": "테이블 왼쪽 앞, 노란 유자청이 반짝이며 김이 오르는 유리컵을 찾아보세요.",
+              "line": "철수만 좋아한다고 말한 유자차인데, 잔은 왜 철수 앞이 아니라 옥분 앞에 놓여 있었을까요? 옥분이 두 잔을 타면서 단 쪽을 철수에게 밀어 준 거예요. 마음은 이미 컵으로 말하고 있었어요.",
+              "audio": {
+                "f": "themes/solo_heart_signal/audio/f/p1_citron_tea.mp3",
+                "m": "themes/solo_heart_signal/audio/m/p1_citron_tea.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/solo_heart_signal/audio/f/p1_citron_tea_hint.mp3",
+                "m": "themes/solo_heart_signal/audio/m/p1_citron_tea_hint.mp3"
+              }
+            },
+            {
+              "key": "folded_note",
+              "name": "접힌 이름표 메모",
+              "x": 57.6,
+              "y": 71.2,
+              "r": 4.6,
+              "hint": "테이블 가운데 오른쪽, 네모 반듯하게 반으로 접힌 작은 종이를 찾아보세요.",
+              "line": "여섯 장의 이름표 중 건우 것만 접혀 있었어요. 펼치면 금주의 글씨 위에 '오늘 저 사람이 제일 웃겼다'는 건우의 한 줄이 겹쳐 있었답니다.",
+              "audio": {
+                "f": "themes/solo_heart_signal/audio/f/p1_folded_note.mp3",
+                "m": "themes/solo_heart_signal/audio/m/p1_folded_note.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/solo_heart_signal/audio/f/p1_folded_note_hint.mp3",
+                "m": "themes/solo_heart_signal/audio/m/p1_folded_note_hint.mp3"
+              }
+            },
+            {
+              "key": "cake_fork",
+              "name": "케이크 위 포크",
+              "x": 51.6,
+              "y": 60.4,
+              "r": 4.2,
+              "hint": "테이블 가운데, 크림 케이크 위에 살짝 얹힌 은빛 포크를 찾아보세요.",
+              "line": "케이크는 한 조각도 잘리지 않았는데 포크만 두 자루였어요. 태풍이 별하 쪽으로 포크를 슬쩍 밀어 두고, 자기는 손을 턱에 괸 채 웃고 있었거든요.",
+              "audio": {
+                "f": "themes/solo_heart_signal/audio/f/p1_cake_fork.mp3",
+                "m": "themes/solo_heart_signal/audio/m/p1_cake_fork.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/solo_heart_signal/audio/f/p1_cake_fork_hint.mp3",
+                "m": "themes/solo_heart_signal/audio/m/p1_cake_fork_hint.mp3"
+              }
+            },
+            {
+              "key": "wristwatch",
+              "name": "테이블 위 손목시계",
+              "x": 62.7,
+              "y": 76.8,
+              "r": 6.2,
+              "hint": "테이블 오른쪽 앞, 갈색 가죽줄이 달린 손목시계를 찾아보세요.",
+              "line": "옥분의 손목시계는 첫인상 선택 5분 전에 맞춰져 있었어요. 초조한 사람은 시계를 자꾸 보는 법이니까요. 시계줄 안쪽엔 테라스에서 찍은 작은 사진 한 장이 끼워져 있었답니다.",
+              "audio": {
+                "f": "themes/solo_heart_signal/audio/f/p1_wristwatch.mp3",
+                "m": "themes/solo_heart_signal/audio/m/p1_wristwatch.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/solo_heart_signal/audio/f/p1_wristwatch_hint.mp3",
+                "m": "themes/solo_heart_signal/audio/m/p1_wristwatch_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/solo_heart_signal/audio/f/p1.mp3",
+            "m": "themes/solo_heart_signal/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/solo_heart_signal/audio/f/p1_congrats.mp3",
+            "m": "themes/solo_heart_signal/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "solo_heart_signal_p2",
+          "title": "최종 선택의 밤, 모닥불 앞",
+          "image": "themes/solo_heart_signal/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "옥분",
+            "cx": 58,
+            "cy": 42
+          },
+          "story": [
+            "마지막 밤, 옥상 가운데에 작은 모닥불이 타올랐어요. 여섯 사람은 불빛을 사이에 두고 반원으로 둘러섰지요.",
+            "사회자가 말했어요. '마음을 정한 사람은 한 걸음 앞으로 나와 주세요.'",
+            "그런데 아무도 먼저 나서지 않았어요. 대신 누군가의 목도리, 누군가의 그릇, 누군가의 사진이 먼저 말을 걸어왔어요.",
+            "모닥불 주변의 네 가지 소품을 찾아, 오늘 밤의 마지막 선택이 누구와 누구인지 읽어 보세요."
+          ],
+          "congrats": "네 가지 소품을 모두 찾았어요! 불꽃이 튀는 순간, 마지막 선택이 시작돼요.",
+          "items": [
+            {
+              "key": "red_scarf",
+              "name": "붉은 목도리",
+              "x": 6.7,
+              "y": 64.5,
+              "r": 7.0,
+              "hint": "왼쪽 의자 등받이에 길게 걸린 붉은 목도리를 찾아보세요.",
+              "line": "금주가 가방에서 꺼낸 목도리는 목이 긴 사람 것도 아니었어요. 아침부터 건우가 콜록거리는 걸 보고 챙겨 온 거였죠. 둘러 주지도 않고 의자에 걸어 두고는 모르는 척했답니다.",
+              "audio": {
+                "f": "themes/solo_heart_signal/audio/f/p2_red_scarf.mp3",
+                "m": "themes/solo_heart_signal/audio/m/p2_red_scarf.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/solo_heart_signal/audio/f/p2_red_scarf_hint.mp3",
+                "m": "themes/solo_heart_signal/audio/m/p2_red_scarf_hint.mp3"
+              }
+            },
+            {
+              "key": "jjajang_bowl",
+              "name": "빈 짜장면 그릇",
+              "x": 83.4,
+              "y": 80.9,
+              "r": 6.5,
+              "hint": "오른쪽 작은 상 위, 젓가락이 걸쳐진 검은 그릇을 찾아보세요.",
+              "line": "짜장면 그릇은 사실 고독정식이 아니었어요. 태풍이 혹시 혼자 남으면 먹으려고 미리 시켜 둔 건데, 별하가 '저도 짜장면 좋아하는데요' 하며 젓가락을 하나 더 꺼냈죠. 결국 그릇은 비었고, 두 사람은 나란히 앉아 있었어요.",
+              "audio": {
+                "f": "themes/solo_heart_signal/audio/f/p2_jjajang_bowl.mp3",
+                "m": "themes/solo_heart_signal/audio/m/p2_jjajang_bowl.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/solo_heart_signal/audio/f/p2_jjajang_bowl_hint.mp3",
+                "m": "themes/solo_heart_signal/audio/m/p2_jjajang_bowl_hint.mp3"
+              }
+            },
+            {
+              "key": "polaroid",
+              "name": "폴라로이드 사진",
+              "x": 32.4,
+              "y": 84.6,
+              "r": 4.2,
+              "hint": "왼쪽 아래 나무 바닥에 떨어진, 흰 테두리 사진 한 장을 찾아보세요.",
+              "line": "첫날 테라스에서 몰래 찍힌 사진이에요. 여섯 명이 다 나왔지만, 사진 속에서 서로를 보고 있는 사람은 딱 세 쌍뿐이었어요.",
+              "audio": {
+                "f": "themes/solo_heart_signal/audio/f/p2_polaroid.mp3",
+                "m": "themes/solo_heart_signal/audio/m/p2_polaroid.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/solo_heart_signal/audio/f/p2_polaroid_hint.mp3",
+                "m": "themes/solo_heart_signal/audio/m/p2_polaroid_hint.mp3"
+              }
+            },
+            {
+              "key": "love_card",
+              "name": "손글씨 고백 카드",
+              "x": 60.3,
+              "y": 86.8,
+              "r": 5.5,
+              "hint": "모닥불 돌 위에 기대어 선, 하트가 그려진 카드를 찾아보세요.",
+              "line": "마지막 카드는 사회자 것도, 제작진 것도 아니었어요. 철수가 밤새 쓴 카드였죠. '유자차, 다음에도 같이 마셔요.' 카드 한 장에 하트 하나. 그게 첫눈에 들킨 속마음의 마지막 조각이었어요.",
+              "audio": {
+                "f": "themes/solo_heart_signal/audio/f/p2_love_card.mp3",
+                "m": "themes/solo_heart_signal/audio/m/p2_love_card.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/solo_heart_signal/audio/f/p2_love_card_hint.mp3",
+                "m": "themes/solo_heart_signal/audio/m/p2_love_card_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/solo_heart_signal/audio/f/p2.mp3",
+            "m": "themes/solo_heart_signal/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/solo_heart_signal/audio/f/p2_congrats.mp3",
+            "m": "themes/solo_heart_signal/audio/m/p2_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/solo_heart_signal/audio/f/intro.mp3",
+        "m": "themes/solo_heart_signal/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/solo_heart_signal/audio/f/ending.mp3",
+        "m": "themes/solo_heart_signal/audio/m/ending.mp3"
       }
     }
   ],
