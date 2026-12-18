@@ -6,6 +6,11 @@ catalog.json 의 themes 끝에 한 편을 더한다(이미 있으면 내용만 �
 그림: themes/secret_keepsake_match/p1.jpg · p2.jpg (1280×853)
 BGM: bgm/bgm_secret_keepsake_match.mp3
 
+v2.0.12 — 💕 연애 짝짓기 모드(mode: "match"):
+  · matchPairs 4쌍 — 1·2쪽에서 찾은 소품끼리 짝짓기 (3단계)
+  · matchPeople 4쌍 — 주인(사람)끼리 짝짓기 (4단계, 뚜벅뚜벅 걸어와 포옹)
+  · 엔딩 "네 사람" → "여덟 사람"
+
     python3 add_secret_keepsake.py
 """
 import json
@@ -33,8 +38,15 @@ def item(key, name, x, y, r, hint, line):
     }
 
 
+ICONS = {
+    "pocket_watch": "🕰️", "pearl_pin": "🌸", "film_camera": "📷", "knit_gloves": "🧤",
+    "two_postcards": "💌", "ring_case": "💍", "sparkler": "🎇", "invite_envelope": "✉️",
+}
+
+
 def pin(items, page):
     for it in items:
+        it["icon"] = ICONS.get(it["key"], "")
         for field in ("audio", "hintAudio"):
             for v in ("f", "m"):
                 it[field][v] = it[field][v].replace("{P}", str(page))
@@ -49,6 +61,37 @@ THEME = {
     "accent": "#a8587a",
     "shelf": "💕 연애",
     "preview": True,
+    "mode": "match",
+    # 3단계 — 1·2쪽에서 찾은 소품끼리 짝짓기 (왼쪽 소품 key ↔ 오른쪽 소품 key)
+    "matchPairs": [
+        {"id": "watch_postcards", "left": "pocket_watch", "right": "two_postcards",
+         "line": "회중시계와 두 장의 엽서 — 늘 반 보 뒤에서 걸음을 맞춰 주던 사람과, 먼저 엽서를 보내고 있던 사람이었어요."},
+        {"id": "pearl_ring", "left": "pearl_pin", "right": "ring_case",
+         "line": "진주 머리핀과 반지 케이스 — 할머니의 첫 만남을 이어받은 사람과, 빈 케이스를 채우러 온 사람이었어요."},
+        {"id": "camera_invite", "left": "film_camera", "right": "invite_envelope",
+         "line": "필름 카메라와 초대장 봉투 — 첫 장면을 찍고 싶던 사람과, 첫 초대장을 뜯지 않고 기다린 사람이었어요."},
+        {"id": "gloves_sparkler", "left": "knit_gloves", "right": "sparkler",
+         "line": "손뜨개 장갑과 불꽃놀이 폭죽 — 손 시린 사람을 위해 장갑을 뜬 사람과, 폭죽을 챙겨 온 사람이었어요."},
+    ],
+    # 4단계 — 가면을 쓴 주인(사람)끼리 짝짓기 (맞으면 바닥 높이 y 를 고정한 채 좌우로만 걸어와 나란히 선다)
+    "matchPeople": [
+        {"id": "watch_postcards",
+         "left": {"name": "회중시계의 주인", "emoji": "🕰️"},
+         "right": {"name": "두 장의 엽서의 주인", "emoji": "💌"},
+         "line": "회중시계의 주인 💗 두 장의 엽서의 주인 — 반 보 뒤에서 걸음을 맞춰 주던 두 사람이 만났어요."},
+        {"id": "pearl_ring",
+         "left": {"name": "진주 머리핀의 주인", "emoji": "🌸"},
+         "right": {"name": "반지 케이스의 주인", "emoji": "💍"},
+         "line": "진주 머리핀의 주인 💗 반지 케이스의 주인 — 빈 케이스에 반지가 들어갈 시간이에요."},
+        {"id": "camera_invite",
+         "left": {"name": "필름 카메라의 주인", "emoji": "📷"},
+         "right": {"name": "초대장 봉투의 주인", "emoji": "✉️"},
+         "line": "필름 카메라의 주인 💗 초대장 봉투의 주인 — 이제 첫 장면을 찍을 준비가 됐어요."},
+        {"id": "gloves_sparkler",
+         "left": {"name": "손뜨개 장갑의 주인", "emoji": "🧤"},
+         "right": {"name": "불꽃놀이 폭죽의 주인", "emoji": "🎇"},
+         "line": "손뜨개 장갑의 주인 💗 불꽃놀이 폭죽의 주인 — 마주 보자 불꽃이 유난히 크게 터졌어요."},
+    ],
     "coverFocus": [50, 55],
     "cover": f"themes/{TID}/p2.jpg",
     "intro": [
@@ -56,7 +99,7 @@ THEME = {
         "규칙은 단 하나예요. 이름을 말하지 않기. 대신 자기 물건에 속마음 한 줄만 붙여 둡니다. 은빛 회중시계, 진주 머리핀, 낡은 필름 카메라, 손뜨개 장갑.",
         "누가 누구를 신경 쓰는지는 오직 그 소품과 한 줄에만 적혀 있어요. 첫 장의 블라인드 테이블에서 단서를 모으고, 마지막 장의 별빛 정원에서 가면이 벗겨지는 순간을 맞이해요.",
     ],
-    "ending": "별빛 정원에서 네 사람이 가면을 벗었어요. 회중시계와 두 장의 엽서, 진주 머리핀과 반지 케이스, 필름 카메라와 초대장 봉투, 그리고 장갑과 폭죽. 팝업북이 천천히 닫히는 동안, 종이 아치는 마지막 불꽃을 오래오래 기억하고 있었답니다.",
+    "ending": "별빛 정원에서 여덟 사람이 가면을 벗었어요. 회중시계와 두 장의 엽서, 진주 머리핀과 반지 케이스, 필름 카메라와 초대장 봉투, 그리고 장갑과 폭죽. 팝업북이 천천히 닫히는 동안, 종이 아치는 마지막 불꽃을 오래오래 기억하고 있었답니다.",
     "pages": [
         {
             "id": f"{TID}_p1",
@@ -125,6 +168,15 @@ def main():
         data = json.load(f)
     for i, t in enumerate(data["themes"]):
         if t.get("id") == TID:
+            # 관리자 앱에서 저장한 핀 좌표(x·y·r)는 그대로 둔다(스크립트의 기본값으로 덮지 않는다).
+            old = {it.get("key"): it for pg in (t.get("pages") or []) for it in (pg.get("items") or []) if isinstance(it, dict)}
+            for pg in THEME["pages"]:
+                for it in pg["items"]:
+                    o = old.get(it["key"])
+                    if o:
+                        for c in ("x", "y", "r"):
+                            if c in o:
+                                it[c] = o[c]
             data["themes"][i] = THEME
             print("갱신:", TID)
             break

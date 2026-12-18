@@ -244,6 +244,43 @@ def main() -> int:
     except ImportError:
         print("SKIP cleanBg 크기 대조 — PIL 없음")
 
+    # ⑦ v2.0.12 — 💕 연애 짝짓기 모드(mode: match · matchPairs · matchPeople)
+    km = next(x for x in real["themes"] if x["id"] == "secret_keepsake_match")
+    expect("《비밀의 애장품》은 mode match · 소품 4쌍 · 사람 4쌍",
+           km.get("mode") == "match" and len(km.get("matchPairs") or []) == 4 and len(km.get("matchPeople") or []) == 4,
+           repr((km.get("mode"), len(km.get("matchPairs") or []), len(km.get("matchPeople") or []))))
+    expect("《비밀의 애장품》 엔딩은 '여덟 사람'", "여덟 사람" in km.get("ending", "") and "네 사람" not in km.get("ending", ""))
+
+    def broken_match(mutate):
+        d = json.loads(json.dumps(real))
+        t = next(x for x in d["themes"] if x["id"] == "secret_keepsake_match")
+        mutate(t)
+        return problems_of(d)
+
+    code, out = broken_match(lambda t: t["matchPairs"][0].__setitem__("right", "no_such_item"))
+    expect("matchPairs 의 없는 소품 key 를 짚는다", code == 1 and "matchPairs" in out, out[-200:])
+
+    code, out = broken_match(lambda t: t["matchPairs"][1].__setitem__("left", t["matchPairs"][0]["left"]))
+    expect("matchPairs 의 중복 left 소품을 짚는다", code == 1 and "matchPairs" in out, out[-200:])
+
+    code, out = broken_match(lambda t: t["matchPeople"][0]["left"].__setitem__("name", ""))
+    expect("matchPeople 의 빈 이름을 짚는다", code == 1 and "matchPeople" in out, out[-200:])
+
+    code, out = broken_match(lambda t: t["matchPeople"].pop())
+    expect("matchPeople 에 빠진 짝을 짚는다", code == 1 and "matchPeople" in out, out[-200:])
+
+    code, out = broken_match(lambda t: t.pop("matchPeople"))
+    expect("mode match 인데 matchPeople 이 없으면 짚는다", code == 1 and "matchPeople" in out, out[-200:])
+
+    def not_match(d):
+        t = next(x for x in d["themes"] if x["id"] == "secret_keepsake_match")
+        t.pop("mode", None)
+
+    d2 = json.loads(json.dumps(real))
+    not_match(d2)
+    code, out = problems_of(d2)
+    expect("matchPairs·matchPeople 이 있는데 mode 가 match 가 아니면 짚는다", code == 1 and "mode" in out, out[-200:])
+
     print("\n통과 %d · 실패 %d" % (len(OK), len(BAD)))
     return 0 if not BAD else 1
 
