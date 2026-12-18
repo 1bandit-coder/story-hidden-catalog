@@ -244,9 +244,9 @@ def main() -> int:
     except ImportError:
         print("SKIP cleanBg 크기 대조 — PIL 없음")
 
-    # ⑦ v2.0.13 — 💕 연애 추리 모드(mode: match · whisper · matchChars · matchLinks · matchCouples · matchAudio)
+    # ⑦ v2.0.14 — 💕 연애 추리 모드(mode: match · 말풍선 복선 · matchChars · matchLinks · matchCouples · matchAudio)
     km = next(x for x in real["themes"] if x["id"] == "secret_keepsake_match")
-    expect("《비밀의 애장품》은 mode match · 소품 화살표 4쌍 · 주인 8명 · 4단계 화살표 4개 · 진짜 커플 1쌍",
+    expect("《비밀의 애장품》은 mode match · 소품 화살표 4쌍 · 주인 8명 · 2쪽 화살표 4개 · 진짜 커플 1쌍",
            km.get("mode") == "match" and len(km.get("matchPairs") or []) == 4
            and len(km.get("matchChars") or []) == 8 and len(km.get("matchLinks") or []) == 4
            and len(km.get("matchCouples") or []) == 1,
@@ -254,12 +254,28 @@ def main() -> int:
                  len(km.get("matchLinks") or []), len(km.get("matchCouples") or []))))
     expect("《비밀의 애장품》 엔딩은 진짜 커플(미래·재민) 이야기",
            "미래와 재민" in km.get("ending", "") and "여덟 사람" not in km.get("ending", ""))
-    expect("8개 소품 모두 플로팅 복선(whisper)을 갖는다",
-           all(it.get("whisper") for pg in km["pages"] for it in pg["items"]))
+    expect("v2.0.14 — 플로팅 복선(whisper) 배지를 없앴다",
+           all(not it.get("whisper") for pg in km["pages"] for it in pg["items"]))
+    clue_to = {"pocket_watch": "다은", "pearl_pin": "준호", "film_camera": "하니", "knit_gloves": "재민",
+               "two_postcards": "미래", "ring_case": "소연", "sparkler": "도현", "invite_envelope": "시우"}
+    km_items = {it["key"]: it for pg in km["pages"] for it in pg["items"]}
+    expect("8개 소품 모두 말풍선 line 안에 복선(마음이 향한 상대)을 녹였다",
+           all(clue_to[k] in (km_items[k].get("line") or "") for k in clue_to),
+           repr({k: clue_to[k] in (km_items[k].get("line") or "") for k in clue_to}))
+    expect("《비밀의 애장품》 소개·쪽 이야기에서 플로팅 단서 문구를 걷어냈다",
+           "플로팅" not in " ".join(km.get("intro") or [])
+           and "플로팅" not in " ".join(sum([pg.get("story") or [] for pg in km["pages"]], []))
+           and "플로팅" not in (km.get("subtitle") or ""))
     expect("진짜 커플은 미래·재민",
            sorted(km["matchCouples"][0]["ids"]) == ["jaemin", "mirae"], repr(km["matchCouples"][0]["ids"]))
-    expect("3·4단계 공통 대사 7개에 성우 mp3 가 붙어 있다",
-           len(km.get("matchAudio") or {}) == 7
+    gm = {c["id"]: c.get("gender") for c in km["matchChars"]}
+    expect("v2.0.14 — 주인 8명 모두 여(f)/남(m) 4명씩 나뉜다",
+           set(gm.values()) == {"f", "m"}
+           and {k for k, v in gm.items() if v == "f"} == {"soyeon", "mirae", "hani", "daeun"}
+           and {k for k, v in gm.items() if v == "m"} == {"dohyun", "siwoo", "jaemin", "junho"}, repr(gm))
+    expect("3·4단계 공통 대사 5개에 성우 mp3 가 붙어 있다",
+           len(km.get("matchAudio") or {}) == 5
+           and set(km["matchAudio"].keys()) == {"p3Intro", "p3Wrong", "p3Done", "p4Intro", "p4Wrong"}
            and all((v.get("audio") or {}).get("f") and (v.get("audio") or {}).get("m")
                    for v in km["matchAudio"].values()))
     expect("3단계 소품 화살표·4단계 화살표·커플 대사에 성우 mp3 가 붙어 있다",
@@ -325,6 +341,9 @@ def main() -> int:
 
     code, out = broken_match(lambda t: t["pages"][0]["items"][0].__setitem__("whisper", "가" * 121))
     expect("whisper 가 120자를 넘으면 짚는다", code == 1 and "whisper" in out, out[-200:])
+
+    code, out = broken_match(lambda t: t["matchChars"][0].__setitem__("gender", "x"))
+    expect("matchChars 의 잘못된 gender 를 짚는다", code == 1 and "gender" in out, out[-200:])
 
     def not_match(d):
         t = next(x for x in d["themes"] if x["id"] == "secret_keepsake_match")
