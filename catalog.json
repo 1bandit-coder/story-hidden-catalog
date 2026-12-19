@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T06:31:40+09:00",
+  "updatedAt": "2026-12-20T06:35:36+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -4864,7 +4864,7 @@
       "subtitle": "프라이팬 하나로 15분, 튀김부터 소스 코팅까지",
       "accent": "#b8352b",
       "shelf": "🍳 요리",
-      "preview": true,
+      "preview": false,
       "cover": "themes/chili_shrimp/p2.jpg",
       "coverFocus": [
         50,
