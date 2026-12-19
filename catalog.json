@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19T10:05:00+09:00",
+  "updatedAt": "2026-12-19T11:40:18+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -7862,7 +7862,7 @@
       "subtitle": "연못가의 수상한 초대 · 용궁에 숨은 여덟 가지 단서",
       "accent": "#1d5a6b",
       "shelf": "🇰🇷 한국 전래",
-      "preview": true,
+      "preview": false,
       "cover": "themes/byeoljubujeon_secret/p2.jpg",
       "coverFocus": [
         50,
