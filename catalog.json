@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T08:10:00+09:00",
+  "updatedAt": "2026-12-20T07:58:36+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -8097,7 +8097,7 @@
       "shelf": "🔍 CSI 추리",
       "category": "🔍 CSI 추리",
       "mode": "csi",
-      "preview": false,
+      "preview": true,
       "bgm": "bgm/bgm_snow_night_train.mp3",
       "cover": "themes/snow_night_train/p1.jpg",
       "coverFocus": [
