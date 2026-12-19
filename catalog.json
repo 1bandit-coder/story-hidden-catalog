@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T06:35:36+09:00",
+  "updatedAt": "2026-12-20T10:00:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -7858,6 +7858,235 @@
       "endingAudio": {
         "f": "themes/byeoljubujeon_secret/audio/f/ending.mp3",
         "m": "themes/byeoljubujeon_secret/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "nutcracker",
+      "bgm": "bgm/bgm_nutcracker.mp3",
+      "title": "호두까기 인형: 자정의 장난감 왕국",
+      "subtitle": "자정의 종소리 · 시계 공방에서 열린 여덟 가지 소품",
+      "accent": "#2c4a7c",
+      "shelf": "📖 고전 동화",
+      "preview": true,
+      "cover": "themes/nutcracker/p2.jpg",
+      "coverFocus": [
+        50,
+        50
+      ],
+      "intro": [
+        "눈 내리는 밤, 시계 공방 다락방에서 소담이는 할아버지가 남긴 나무 인형 '호두 기사'를 꺼냈어요.",
+        "자정을 알리는 종이 울리자, 놀랍게도 호두 기사가 눈을 깜빡이며 작은 등불을 들어 보였어요.",
+        "열린 여행 가방 속 톱니바퀴가 돌기 시작하고, 시계 공방의 벽이 톱니바퀴 장난감 왕국으로 활짝 열렸답니다.",
+        "자정 직전의 시계 공방과 톱니바퀴 장난감 왕국, 두 장면에 숨은 여덟 가지 소품을 찾아 자정의 비밀을 함께 풀어 보세요."
+      ],
+      "ending": "소담이는 장난감 왕국에서 톱니바퀴 왕관을 호두 기사에게 돌려주고, 자정 회중시계의 바늘이 열두 시를 가리키는 순간 약속했어요. '매일 자정, 장난감들이 다시 깨어나요.' 아침 햇살이 들자 왕국은 다시 조용한 나무 상자가 되었지만, 소담이의 주머니 속 태엽 열쇠는 아직 반짝이고 있었답니다. 그날부터 소담이의 시계 공방에는 자정마다 작은 음악 소리가 들린다고 해요.",
+      "pages": [
+        {
+          "id": "nutcracker_p1",
+          "title": "제1쪽 · 자정 직전, 시계 공방",
+          "image": "themes/nutcracker/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "소담",
+            "cx": 78,
+            "cy": 55
+          },
+          "story": [
+            "눈이 소복이 쌓인 밤, 다락방 시계 공방에는 똑딱똑딱하고 나무 시계 소리만 고즈넉하게 울려 퍼집니다.",
+            "체크무늬 털조끼와 노란 목도리를 단단히 여민 소담이가 할아버지의 낡은 여행 가방을 열자, 톱니바퀴 망토를 두른 호박빛 나무 기사 '호두 기사'가 작은 등불을 켜며 일어섭니다.",
+            "자정까지는 아직 몇 분! 선반 위 눈사람 오르골, 작업대 위 모래시계, 바닥의 양철 기차, 벽 판넬의 놋쇠 태엽 열쇠가 자정을 기다리고 있어요.",
+            "네 가지 소품을 찾아, 호두 기사가 깨어난 진짜 이유를 알아보세요."
+          ],
+          "congrats": "네 가지 소품을 모두 찾았어요! 놋쇠 태엽 열쇠로 가방의 톱니를 감으니, 시계탑 문이 활짝 열렸어요. 이제 장난감 왕국으로 출발해 볼까요?",
+          "items": [
+            {
+              "key": "brass_key",
+              "name": "놋쇠 태엽 열쇠",
+              "x": 33.1,
+              "y": 31.4,
+              "r": 4.8,
+              "hint": "왼쪽 큰 괘종시계 옆 벽 판넬에 걸린, 나비 날개 모양 손잡이의 놋쇠 열쇠를 찾아보세요.",
+              "line": "할아버지가 쓰던 태엽 열쇠예요! 이 열쇠로 가방 속 톱니바퀴를 감으면 장난감 왕국이 깨어난대요.",
+              "audio": {
+                "f": "themes/nutcracker/audio/f/p1_brass_key.mp3",
+                "m": "themes/nutcracker/audio/m/p1_brass_key.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/nutcracker/audio/f/p1_brass_key_hint.mp3",
+                "m": "themes/nutcracker/audio/m/p1_brass_key_hint.mp3"
+              }
+            },
+            {
+              "key": "hourglass",
+              "name": "황금 모래시계",
+              "x": 46.9,
+              "y": 45.6,
+              "r": 5.0,
+              "hint": "작업대 가운데, 램프 옆에서 금빛 모래가 떨어지는 유리 모래시계를 찾아보세요.",
+              "line": "모래시계 아래쪽에 모래가 거의 다 쌓였어요. 자정까지 한 줌도 안 남았나 봐요!",
+              "audio": {
+                "f": "themes/nutcracker/audio/f/p1_hourglass.mp3",
+                "m": "themes/nutcracker/audio/m/p1_hourglass.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/nutcracker/audio/f/p1_hourglass_hint.mp3",
+                "m": "themes/nutcracker/audio/m/p1_hourglass_hint.mp3"
+              }
+            },
+            {
+              "key": "snow_globe",
+              "name": "눈사람 오르골",
+              "x": 93.4,
+              "y": 46.8,
+              "r": 5.5,
+              "hint": "오른쪽 위 선반, 초록빛 유리병들 사이에 놓인 눈사람 오르골을 찾아보세요.",
+              "line": "오르골을 흔들면 눈송이가 날리고 작은 종소리가 나요. 눈사람이 고개를 끄덕이는 것 같네요.",
+              "audio": {
+                "f": "themes/nutcracker/audio/f/p1_snow_globe.mp3",
+                "m": "themes/nutcracker/audio/m/p1_snow_globe.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/nutcracker/audio/f/p1_snow_globe_hint.mp3",
+                "m": "themes/nutcracker/audio/m/p1_snow_globe_hint.mp3"
+              }
+            },
+            {
+              "key": "toy_train",
+              "name": "양철 장난감 기차",
+              "x": 65.5,
+              "y": 87.6,
+              "r": 6.5,
+              "hint": "화면 아래 가운데, 여행 가방 앞마루 바닥에 서 있는 초록·빨강 양철 기차를 찾아보세요.",
+              "line": "초록 양철 기차가 '칙칙폭폭' 하고 기적을 울려요. 이 기차를 타고 장난감 왕국으로 가는 걸까요?",
+              "audio": {
+                "f": "themes/nutcracker/audio/f/p1_toy_train.mp3",
+                "m": "themes/nutcracker/audio/m/p1_toy_train.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/nutcracker/audio/f/p1_toy_train_hint.mp3",
+                "m": "themes/nutcracker/audio/m/p1_toy_train_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/nutcracker/audio/f/p1.mp3",
+            "m": "themes/nutcracker/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/nutcracker/audio/f/p1_congrats.mp3",
+            "m": "themes/nutcracker/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "nutcracker_p2",
+          "title": "제2쪽 · 톱니바퀴 장난감 왕국",
+          "image": "themes/nutcracker/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "호두 기사",
+            "cx": 66,
+            "cy": 55
+          },
+          "story": [
+            "자정 종소리와 함께 열린 회중시계 문 너머, 나무 블록 탑과 톱니바퀴 다리가 놓인 장난감 왕국이 펼쳐집니다.",
+            "자 우는 냇물 위 규칙표 다리를 건너, 소담이가 손가락으로 가리킨 곳에는 북 위에 선 호두 기사와 작은 동물 악사들이 모여 있어요.",
+            "하늘에는 시계 달이 둥실 떠오르고, 종이 눈꽃과 별 등불이 줄줄이 매달려 반짝입니다.",
+            "다리 기둥 위 톱니바퀴 왕관, 오른쪽 탑에 매달린 은빛 회중시계, 계단 위 태엽 쥐, 왼쪽 위 종이 눈꽃 — 네 가지 소품을 찾아 자정의 축제를 시작해 보세요."
+          ],
+          "congrats": "장난감 왕국의 네 가지 소품까지 모두 찾았어요! 톱니바퀴 왕관이 제자리를 찾자, 시계 달이 환하게 빛나며 축제의 음악이 울려 퍼집니다.",
+          "items": [
+            {
+              "key": "gear_crown",
+              "name": "톱니바퀴 왕관",
+              "x": 18.0,
+              "y": 65.9,
+              "r": 5.2,
+              "hint": "왼쪽 아래 다리 입구 돌기둥 위, 황금빛 톱니가 달린 작은 왕관을 찾아보세요.",
+              "line": "톱니바퀴 왕관이 여기 있네요! 이 왕관을 호두 기사에게 돌려주면 장난감 왕국이 다시 빛을 되찾을 거예요.",
+              "audio": {
+                "f": "themes/nutcracker/audio/f/p2_gear_crown.mp3",
+                "m": "themes/nutcracker/audio/m/p2_gear_crown.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/nutcracker/audio/f/p2_gear_crown_hint.mp3",
+                "m": "themes/nutcracker/audio/m/p2_gear_crown_hint.mp3"
+              }
+            },
+            {
+              "key": "pocket_watch",
+              "name": "자정 회중시계",
+              "x": 84.0,
+              "y": 27.9,
+              "r": 4.8,
+              "hint": "오른쪽 위 탑 옆, 톱니 장식 고리에 사슬로 매달린 은빛 회중시계를 찾아보세요.",
+              "line": "시곗바늘이 열두 시를 가리키고 있어요. 이 회중시계가 장난감 왕국을 열고 닫는 열쇠랍니다.",
+              "audio": {
+                "f": "themes/nutcracker/audio/f/p2_pocket_watch.mp3",
+                "m": "themes/nutcracker/audio/m/p2_pocket_watch.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/nutcracker/audio/f/p2_pocket_watch_hint.mp3",
+                "m": "themes/nutcracker/audio/m/p2_pocket_watch_hint.mp3"
+              }
+            },
+            {
+              "key": "clockwork_mouse",
+              "name": "태엽 쥐",
+              "x": 40.4,
+              "y": 83.0,
+              "r": 5.0,
+              "hint": "아래 가운데 다리 계단 위, 등에 톱니가 달린 작은 태엽 쥐를 찾아보세요.",
+              "line": "태엽을 감아 주니 쥐가 빙글빙글 돌며 악사들 앞으로 달려가요. 축제의 시작을 알리는 신호래요.",
+              "audio": {
+                "f": "themes/nutcracker/audio/f/p2_clockwork_mouse.mp3",
+                "m": "themes/nutcracker/audio/m/p2_clockwork_mouse.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/nutcracker/audio/f/p2_clockwork_mouse_hint.mp3",
+                "m": "themes/nutcracker/audio/m/p2_clockwork_mouse_hint.mp3"
+              }
+            },
+            {
+              "key": "paper_snowflake",
+              "name": "종이 눈꽃",
+              "x": 18.7,
+              "y": 27.0,
+              "r": 5.2,
+              "hint": "왼쪽 위 밤하늘, 별 등불 옆에서 유난히 환하게 빛나는 종이 눈꽃을 찾아보세요.",
+              "line": "종이 눈꽃이 은은하게 빛나요. 호두 기사가 걸어 둔 자정의 표식이 틀림없어요.",
+              "audio": {
+                "f": "themes/nutcracker/audio/f/p2_paper_snowflake.mp3",
+                "m": "themes/nutcracker/audio/m/p2_paper_snowflake.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/nutcracker/audio/f/p2_paper_snowflake_hint.mp3",
+                "m": "themes/nutcracker/audio/m/p2_paper_snowflake_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/nutcracker/audio/f/p2.mp3",
+            "m": "themes/nutcracker/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/nutcracker/audio/f/p2_congrats.mp3",
+            "m": "themes/nutcracker/audio/m/p2_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/nutcracker/audio/f/intro.mp3",
+        "m": "themes/nutcracker/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/nutcracker/audio/f/ending.mp3",
+        "m": "themes/nutcracker/audio/m/ending.mp3"
       }
     }
   ],
