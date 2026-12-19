@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T10:00:00+09:00",
+  "updatedAt": "2026-12-20T07:15:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -8087,6 +8087,301 @@
       "endingAudio": {
         "f": "themes/nutcracker/audio/f/ending.mp3",
         "m": "themes/nutcracker/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "snow_night_train",
+      "title": "눈보라 야간열차 심야 객실의 비밀",
+      "subtitle": "🔍 CSI 추리 · 단서 8개 · 용의자 3명",
+      "accent": "#1f3a5f",
+      "shelf": "🔍 CSI 추리",
+      "category": "🔍 CSI 추리",
+      "mode": "csi",
+      "preview": true,
+      "bgm": "bgm/bgm_snow_night_train.mp3",
+      "cover": "themes/snow_night_train/p1.jpg",
+      "coverFocus": [
+        50,
+        50
+      ],
+      "intro": [
+        "폭설로 멈춰 선 심야열차 「은별호」, 밤 11시 47분 라운지 칸의 진열 쇼케이스에서 「눈꽃 사파이어 목걸이」가 사라졌어요.",
+        "쇼케이스는 잠겨 있었고, 유리에는 동그랗게 잘린 구멍만 남아 있었죠.",
+        "감식관 서윤이 눈보라 속 객차를 오가며 흩어진 단서 여덟 개를 모읍니다.",
+        "라운지 칸과 특실 침대칸, 두 현장의 단서를 이어 세 사람 중 범인을 짚어 보세요."
+      ],
+      "ending": "눈꽃 사파이어 목걸이는 최태오 씨의 베개 밑 벨벳 파우치에서 무사히 돌아왔어요. 유리 절단기와 젖은 방한화, 차량 배치도의 빨간 동그라미까지—흩어진 단서를 한 줄로 꿰어 낸 서윤의 눈썰미가 눈보라보다 반짝였답니다.",
+      "case": {
+        "suspects": [
+          {
+            "id": "doyun",
+            "name": "강도윤",
+            "role": "열차 승무원 · 28",
+            "av": "https://raw.githubusercontent.com/1bandit-coder/story-hidden-catalog/main/themes/snow_night_train/suspect_doyun.jpg",
+            "alibi": "23시 40분부터 23시 52분까지 라운지 차 카운터에서 손님들 차를 끓이고 있었어요. 정전 때도 주전자 앞에 있었죠.",
+            "wrong": "차 카운터의 은색 주전자는 23시 50분까지 김이 올라왔어요. 강도윤 씨는 그때 주전자 앞에 서 있었고, 진열 쇼케이스 근처에는 가지 않았어요.",
+            "wrongAudio": {
+              "f": "themes/snow_night_train/audio/f/case_wrong_doyun.mp3",
+              "m": "themes/snow_night_train/audio/m/case_wrong_doyun.mp3"
+            }
+          },
+          {
+            "id": "haram",
+            "name": "임하람",
+            "role": "미술품 큐레이터 · 36",
+            "av": "https://raw.githubusercontent.com/1bandit-coder/story-hidden-catalog/main/themes/snow_night_train/suspect_haram.jpg",
+            "alibi": "23시 30분부터 이 소파에 앉아 도록을 읽고 있었어요. 정전 때 놀라서 촛불을 켰고, 23시 50분까지 자리를 뜨지 않았죠.",
+            "wrong": "소파 위 도록에 떨어진 촛농은 23시 47분 정전 때 굳은 거예요. 임하람 씨는 촛불을 켠 채 소파에 있었고, 유리를 자를 도구도 가지고 있지 않았어요.",
+            "wrongAudio": {
+              "f": "themes/snow_night_train/audio/f/case_wrong_haram.mp3",
+              "m": "themes/snow_night_train/audio/m/case_wrong_haram.mp3"
+            }
+          },
+          {
+            "id": "taeho",
+            "name": "최태오",
+            "role": "보석 세공사 · 47",
+            "right": true,
+            "av": "https://raw.githubusercontent.com/1bandit-coder/story-hidden-catalog/main/themes/snow_night_train/suspect_taeho.jpg",
+            "alibi": "23시 30분부터 특실 침대칸에서 자고 있었어요. 눈보라가 그렇게 부는데 밖에 나갈 수 있었겠어요?"
+          }
+        ],
+        "culprit": "taeho",
+        "proof": [
+          "cut_glass",
+          "glass_cutter",
+          "wet_boots",
+          "car_map"
+        ],
+        "lead": "\"침대칸에서 자고 있었다\"던 말이 젖은 방한화와 차량 배치도 앞에서 무너졌어요.",
+        "steps": [
+          "쇼케이스는 부서지지 않았어요. 유리 모서리만 동그랗게 잘려 있었죠. 유리 절단기로 조용히 오려 낸 흔적이에요.",
+          "라운지 발매트에 떨어진 눈 묻은 소나무 가지는 누군가 눈보라 치는 뒤쪽 개방 데크를 다녀왔다는 증거예요.",
+          "특실 침대칸 협탁에서는 붉은 손잡이 유리 절단기가, 침대 밑에서는 눈 녹은 물이 고인 방한화가 나왔어요.",
+          "벽에 붙은 차량 배치도에는 라운지 쇼케이스 자리에만 빨간 동그라미가 그려져 있었고, 베개 밑에서는 훔쳐진 목걸이가 나왔죠.",
+          "차 카운터의 주전자는 23시 50분까지 김이 올랐고, 소파의 도록에는 정전 때 떨어진 촛농이 굳어 있었어요. 두 사람의 알리바이는 진짜였죠."
+        ],
+        "last": "유리 절단기도, 젖은 방한화도, 빨간 동그라미도 모두 최태오 씨를 가리켜요. 사건 해결!",
+        "leadAudio": {
+          "f": "themes/snow_night_train/audio/f/case_lead.mp3",
+          "m": "themes/snow_night_train/audio/m/case_lead.mp3"
+        }
+      },
+      "pages": [
+        {
+          "id": "snow_night_train_p1",
+          "title": "제1현장 · 라운지 칸",
+          "image": "themes/snow_night_train/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "서윤",
+            "cx": 32,
+            "cy": 58
+          },
+          "story": [
+            "밤 11시 47분, 폭설로 잠시 멈춘 심야열차 「은별호」 라운지 칸에 눈보라가 몰아칩니다. 10초간 정전이 깜빡인 뒤, 진열 쇼케이스의 「눈꽃 사파이어 목걸이」가 사라졌어요.",
+            "짙은 남색 코트에 돋보기 안경을 쓴 감식관 서윤이 케이스를 펼치고 현장을 살피기 시작합니다.",
+            "쇼케이스 유리의 동그란 구멍, 소파 위 도록에 떨어진 촛농, 김이 오르는 은색 주전자, 발매트 위 눈 묻은 소나무 가지—단서 네 개가 보여요.",
+            "네 가지 단서를 찾아, 범인이 어떻게 쇼케이스를 열었는지 알아보세요."
+          ],
+          "congrats": "라운지 칸의 단서 네 개를 모두 찾았어요! 유리 절단기 흔적과 눈 묻은 소나무 가지—이제 특실 침대칸으로 가 볼까요?",
+          "items": [
+            {
+              "key": "cut_glass",
+              "name": "동그랗게 잘린 유리",
+              "icon": "🔍",
+              "x": 22.0,
+              "y": 56.2,
+              "r": 4.6,
+              "hint": "왼쪽 진열 쇼케이스의 오른쪽 유리판, 모서리 가까이를 자세히 보세요.",
+              "line": "유리가 깨진 게 아니라 동그랗게 잘려 나갔어요. 유리 절단기로 조용히 오려 낸 흔적이에요.",
+              "audio": {
+                "f": "themes/snow_night_train/audio/f/p1_cut_glass.mp3",
+                "m": "themes/snow_night_train/audio/m/p1_cut_glass.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/snow_night_train/audio/f/p1_cut_glass_hint.mp3",
+                "m": "themes/snow_night_train/audio/m/p1_cut_glass_hint.mp3"
+              }
+            },
+            {
+              "key": "wax_catalog",
+              "name": "촛농 묻은 도록",
+              "icon": "🕯️",
+              "x": 47.8,
+              "y": 58.0,
+              "r": 5.2,
+              "hint": "가운데 빨간 소파 위, 펼쳐진 책과 촛불을 보세요.",
+              "line": "정전 때 흘러내린 촛농이 도록 위에서 굳었어요. 임하람 씨가 그때 소파에 앉아 있었다는 증거죠.",
+              "audio": {
+                "f": "themes/snow_night_train/audio/f/p1_wax_catalog.mp3",
+                "m": "themes/snow_night_train/audio/m/p1_wax_catalog.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/snow_night_train/audio/f/p1_wax_catalog_hint.mp3",
+                "m": "themes/snow_night_train/audio/m/p1_wax_catalog_hint.mp3"
+              }
+            },
+            {
+              "key": "steam_kettle",
+              "name": "김이 오르는 주전자",
+              "icon": "🫖",
+              "x": 75.0,
+              "y": 50.4,
+              "r": 5.6,
+              "hint": "오른쪽 차 서비스 카운터 위, 하얀 김이 피어오르는 은색 주전자를 보세요.",
+              "line": "23시 50분까지 김이 모락모락 올라와요. 강도윤 씨가 정전 때도 여기서 차를 끓이고 있었다는 뜻이죠.",
+              "audio": {
+                "f": "themes/snow_night_train/audio/f/p1_steam_kettle.mp3",
+                "m": "themes/snow_night_train/audio/m/p1_steam_kettle.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/snow_night_train/audio/f/p1_steam_kettle_hint.mp3",
+                "m": "themes/snow_night_train/audio/m/p1_steam_kettle_hint.mp3"
+              }
+            },
+            {
+              "key": "snow_twig",
+              "name": "눈 묻은 소나무 가지",
+              "icon": "🌿",
+              "x": 79.0,
+              "y": 83.2,
+              "r": 7.2,
+              "hint": "오른쪽 아래 출입문 발매트 위, 눈 녹은 물웅덩이와 함께 놓인 가지를 보세요.",
+              "line": "라운지 발매트에 떨어진 눈 묻은 소나무 가지예요. 누군가 눈보라 치는 뒤쪽 개방 데크를 다녀온 모양이에요.",
+              "audio": {
+                "f": "themes/snow_night_train/audio/f/p1_snow_twig.mp3",
+                "m": "themes/snow_night_train/audio/m/p1_snow_twig.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/snow_night_train/audio/f/p1_snow_twig_hint.mp3",
+                "m": "themes/snow_night_train/audio/m/p1_snow_twig_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/snow_night_train/audio/f/p1.mp3",
+            "m": "themes/snow_night_train/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/snow_night_train/audio/f/p1_congrats.mp3",
+            "m": "themes/snow_night_train/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "snow_night_train_p2",
+          "title": "제2현장 · 특실 침대칸",
+          "image": "themes/snow_night_train/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "서윤",
+            "cx": 27,
+            "cy": 48
+          },
+          "story": [
+            "복도 끝 특실 침대칸. 문이 열린 틈으로 초록 커튼과 작은 창밖의 눈보라가 보입니다.",
+            "세공사 최태오 씨는 '자고 있었다'고 했지만, 침대 위 베개는 한쪽이 들려 있고 방 안에는 낯선 물건들이 흩어져 있어요.",
+            "벽의 차량 배치도, 협탁 위 붉은 손잡이 도구, 침대 밑 젖은 신발, 베개 옆 반짝이는 목걸이—결정적 증거 네 가지를 찾아보세요.",
+            "네 가지 증거를 모으면, 범인을 지목할 수 있어요."
+          ],
+          "congrats": "특실 침대칸의 결정적 증거 네 가지를 모두 찾았어요! 이제 모은 단서로 범인을 지목해 보세요.",
+          "items": [
+            {
+              "key": "car_map",
+              "name": "빨간 동그라미 배치도",
+              "icon": "🗺️",
+              "x": 47.7,
+              "y": 33.7,
+              "r": 5.4,
+              "hint": "벽 가운데 액자에 걸린 객차 배치도에서 빨간 동그라미를 찾아보세요.",
+              "line": "차량 배치도에 라운지 쇼케이스 자리만 빨갛게 동그라미가 쳐져 있어요. 처음부터 노린 거예요.",
+              "audio": {
+                "f": "themes/snow_night_train/audio/f/p2_car_map.mp3",
+                "m": "themes/snow_night_train/audio/m/p2_car_map.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/snow_night_train/audio/f/p2_car_map_hint.mp3",
+                "m": "themes/snow_night_train/audio/m/p2_car_map_hint.mp3"
+              }
+            },
+            {
+              "key": "glass_cutter",
+              "name": "붉은 손잡이 유리 절단기",
+              "icon": "🛠️",
+              "x": 40.5,
+              "y": 62.5,
+              "r": 4.6,
+              "hint": "침대 옆 협탁 위, 작은 노란 바퀴가 달린 붉은 손잡이 도구를 보세요.",
+              "line": "쇼케이스 유리에 뚫린 구멍과 똑같은 크기의 유리 절단기예요. 보석 세공사의 도구죠.",
+              "audio": {
+                "f": "themes/snow_night_train/audio/f/p2_glass_cutter.mp3",
+                "m": "themes/snow_night_train/audio/m/p2_glass_cutter.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/snow_night_train/audio/f/p2_glass_cutter_hint.mp3",
+                "m": "themes/snow_night_train/audio/m/p2_glass_cutter_hint.mp3"
+              }
+            },
+            {
+              "key": "wet_boots",
+              "name": "젖은 방한화",
+              "icon": "🥾",
+              "x": 52.3,
+              "y": 83.5,
+              "r": 6.8,
+              "hint": "침대 밑 바닥, 물이 고인 곳에 놓인 검은 방한화를 보세요.",
+              "line": "눈이 녹아 물이 고인 방한화예요. 눈보라 속 개방 데크를 다녀온 사람의 신발이죠.",
+              "audio": {
+                "f": "themes/snow_night_train/audio/f/p2_wet_boots.mp3",
+                "m": "themes/snow_night_train/audio/m/p2_wet_boots.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/snow_night_train/audio/f/p2_wet_boots_hint.mp3",
+                "m": "themes/snow_night_train/audio/m/p2_wet_boots_hint.mp3"
+              }
+            },
+            {
+              "key": "snowflake_necklace",
+              "name": "눈꽃 사파이어 목걸이",
+              "icon": "💎",
+              "x": 69.6,
+              "y": 65.4,
+              "r": 6.2,
+              "hint": "침대 위 베개 옆, 벨벳 파우치에서 반짝이는 파란 눈꽃 장식을 보세요.",
+              "line": "사라졌던 눈꽃 사파이어 목걸이예요! 베개 밑 벨벳 파우치에 숨겨져 있었네요.",
+              "audio": {
+                "f": "themes/snow_night_train/audio/f/p2_snowflake_necklace.mp3",
+                "m": "themes/snow_night_train/audio/m/p2_snowflake_necklace.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/snow_night_train/audio/f/p2_snowflake_necklace_hint.mp3",
+                "m": "themes/snow_night_train/audio/m/p2_snowflake_necklace_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/snow_night_train/audio/f/p2.mp3",
+            "m": "themes/snow_night_train/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/snow_night_train/audio/f/p2_congrats.mp3",
+            "m": "themes/snow_night_train/audio/m/p2_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/snow_night_train/audio/f/intro.mp3",
+        "m": "themes/snow_night_train/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/snow_night_train/audio/f/ending.mp3",
+        "m": "themes/snow_night_train/audio/m/ending.mp3"
       }
     }
   ],
