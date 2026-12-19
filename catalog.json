@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T06:29:58+09:00",
+  "updatedAt": "2026-12-20T06:31:40+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -6055,7 +6055,7 @@
         "f": "themes/leesedol_alphago/audio/f/ending.mp3",
         "m": "themes/leesedol_alphago/audio/m/ending.mp3"
       },
-      "preview": true
+      "preview": false
     },
     {
       "id": "apollo_13",
