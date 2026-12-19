@@ -8126,6 +8126,14 @@
             }
           },
           {
+            "id": "taeho",
+            "name": "최태오",
+            "role": "보석 세공사 · 47",
+            "right": true,
+            "av": "https://raw.githubusercontent.com/1bandit-coder/story-hidden-catalog/main/themes/snow_night_train/suspect_taeho.jpg",
+            "alibi": "23시 30분부터 특실 침대칸에서 자고 있었어요. 눈보라가 그렇게 부는데 밖에 나갈 수 있었겠어요?"
+          },
+          {
             "id": "haram",
             "name": "임하람",
             "role": "미술품 큐레이터 · 36",
@@ -8136,14 +8144,6 @@
               "f": "themes/snow_night_train/audio/f/case_wrong_haram.mp3",
               "m": "themes/snow_night_train/audio/m/case_wrong_haram.mp3"
             }
-          },
-          {
-            "id": "taeho",
-            "name": "최태오",
-            "role": "보석 세공사 · 47",
-            "right": true,
-            "av": "https://raw.githubusercontent.com/1bandit-coder/story-hidden-catalog/main/themes/snow_night_train/suspect_taeho.jpg",
-            "alibi": "23시 30분부터 특실 침대칸에서 자고 있었어요. 눈보라가 그렇게 부는데 밖에 나갈 수 있었겠어요?"
           }
         ],
         "culprit": "taeho",
