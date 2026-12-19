@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T18:27:40+09:00",
+  "updatedAt": "2026-12-19T10:05:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -7854,6 +7854,235 @@
           }
         }
       }
+    },
+    {
+      "id": "byeoljubujeon_secret",
+      "bgm": "bgm/bgm_byeoljubujeon_secret.mp3",
+      "title": "별주부전: 용궁 비밀 작전",
+      "subtitle": "연못가의 수상한 초대 · 용궁에 숨은 여덟 가지 단서",
+      "accent": "#1d5a6b",
+      "shelf": "🇰🇷 한국 전래",
+      "preview": true,
+      "cover": "themes/byeoljubujeon_secret/p2.jpg",
+      "coverFocus": [
+        50,
+        45
+      ],
+      "intro": [
+        "옛날 옛적, 동해 바다 깊은 곳에 용왕이 다스리는 용궁이 있었습니다. 어느 날 용왕이 알 수 없는 큰 병에 걸려 궁궐이 낙담에 잠겼지요.",
+        "한의원에서 들은 처방은 오직 한 가지, '토끼의 간'. 그러나 토끼는 육지에 사는 영리한 동물이었습니다.",
+        "용왕은 신하 자라 별주부에게 밀명을 내립니다. '토끼를 용궁으로 데려오라.' 이름하여 용궁 비밀 작전.",
+        "연못가의 자라와 바닷속 용궁, 두 장면에 숨은 여덟 가지 소품을 찾아 토끼의 운명과 용궁의 비밀을 함께 풀어 보세요."
+      ],
+      "ending": "토끼는 용궁 대전에서 보물함 속 약방문을 찾아냈습니다. 용왕의 병은 간이 아니라, 오랫동안 빛을 잃어 가던 여의주 때문이었지요. 토끼는 연못가에서 캐 온 산삼 뿌리를 여의주와 함께 달여 바치고, 그 공으로 용궁의 옥새를 증표 삼아 육지로 돌아옵니다. 욕심으로 시작된 비밀 작전은 지혜로 끝난 셈입니다. 그날 이후 동해에는 '영리한 토끼와 느긋한 자라'의 이야기가 물결을 타고 퍼졌답니다.",
+      "pages": [
+        {
+          "id": "byeoljubujeon_secret_p1",
+          "title": "제1쪽 · 연못가, 자라의 유혹",
+          "image": "themes/byeoljubujeon_secret/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "토끼",
+            "cx": 26,
+            "cy": 48
+          },
+          "story": [
+            "봄볕이 잔잔한 연못가, 영리한 토끼가 풀밭에 앉아 귀를 쫑긋 세우고 있습니다. 그때 물결을 가르며 느긋한 자라 한 마리가 기어 나옵니다.",
+            "'토끼야, 용왕님이 너를 특별히 초대하셨단다. 바닷속 용궁에는 보지 못한 보물이 가득하지.' 자라는 그럴듯한 말솜씨로 토끼를 꾀고 있습니다.",
+            "그런데 연못가에는 이상한 것들이 보입니다. 붉은 끈으로 묶인 비단 보따리, 소나무 아래 산삼, 울타리에 걸린 대나무 삿갓, 바위 위의 거북 등딱지 나침반.",
+            "네 가지 소품을 찾아, 자라의 초대에 숨은 진짜 이유를 알아채 보세요."
+          ],
+          "congrats": "네 가지 소품을 모두 찾았어요! 비단 보따리에는 용궁의 초대장이, 나침반은 바닷길을 가리키고 있습니다. 이제 자라를 따라 용궁으로 내려가 볼까요?",
+          "items": [
+            {
+              "key": "silk_bundle",
+              "name": "비단 보따리",
+              "x": 18.0,
+              "y": 77.8,
+              "r": 6.5,
+              "hint": "왼쪽 아래 바위 위, 붉은 끈으로 단정히 묶인 비단 보따리를 찾아보세요.",
+              "line": "용궁에서 온 초대 선물입니다. 보따리 속에는 용왕의 병을 고할 귀한 손님을 모셔 오라는 비단 편지가 들어 있어요. 그런데 끝부분이 얼룩져 있습니다.",
+              "audio": {
+                "f": "themes/byeoljubujeon_secret/audio/f/p1_silk_bundle.mp3",
+                "m": "themes/byeoljubujeon_secret/audio/m/p1_silk_bundle.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/byeoljubujeon_secret/audio/f/p1_silk_bundle_hint.mp3",
+                "m": "themes/byeoljubujeon_secret/audio/m/p1_silk_bundle_hint.mp3"
+              }
+            },
+            {
+              "key": "ginseng",
+              "name": "산삼 뿌리",
+              "x": 60.0,
+              "y": 37.0,
+              "r": 8.0,
+              "hint": "가운데 오른쪽 큰 소나무 아래, 빨간 열매를 단 산삼 한 뿌리를 찾아보세요.",
+              "line": "산삼은 오래 묵을수록 약효가 좋습니다. 뿌리 모양이 꼭 사람을 닮았네요. 용왕의 병이 간 때문이라던 자라의 말과는 어딘가 어긋납니다.",
+              "audio": {
+                "f": "themes/byeoljubujeon_secret/audio/f/p1_ginseng.mp3",
+                "m": "themes/byeoljubujeon_secret/audio/m/p1_ginseng.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/byeoljubujeon_secret/audio/f/p1_ginseng_hint.mp3",
+                "m": "themes/byeoljubujeon_secret/audio/m/p1_ginseng_hint.mp3"
+              }
+            },
+            {
+              "key": "bamboo_hat",
+              "name": "대나무 삿갓",
+              "x": 84.5,
+              "y": 35.0,
+              "r": 6.0,
+              "hint": "오른쪽 울타리에 걸린, 둥글고 노랗게 짠 대나무 삿갓을 찾아보세요.",
+              "line": "자라가 쓰고 다니던 삿갓입니다. 안쪽에 적힌 한 줄 — '용궁 비밀 작전 제1호: 토끼를 꾀어 모셔 온다.' 정말 거짓말쟁이 자라네요.",
+              "audio": {
+                "f": "themes/byeoljubujeon_secret/audio/f/p1_bamboo_hat.mp3",
+                "m": "themes/byeoljubujeon_secret/audio/m/p1_bamboo_hat.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/byeoljubujeon_secret/audio/f/p1_bamboo_hat_hint.mp3",
+                "m": "themes/byeoljubujeon_secret/audio/m/p1_bamboo_hat_hint.mp3"
+              }
+            },
+            {
+              "key": "shell_compass",
+              "name": "거북 등딱지 나침반",
+              "x": 54.7,
+              "y": 86.5,
+              "r": 5.8,
+              "hint": "아래 가운데 평평한 바위 위, 둥근 나침반을 찾아보세요.",
+              "line": "거북 등딱지 무늬를 새긴 나침반입니다. 바늘이 북쪽이 아니라 연못 깊은 곳을 가리키고 있어요. 물속에 용궁으로 가는 길이 열려 있다는 뜻일까요?",
+              "audio": {
+                "f": "themes/byeoljubujeon_secret/audio/f/p1_shell_compass.mp3",
+                "m": "themes/byeoljubujeon_secret/audio/m/p1_shell_compass.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/byeoljubujeon_secret/audio/f/p1_shell_compass_hint.mp3",
+                "m": "themes/byeoljubujeon_secret/audio/m/p1_shell_compass_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/byeoljubujeon_secret/audio/f/p1.mp3",
+            "m": "themes/byeoljubujeon_secret/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/byeoljubujeon_secret/audio/f/p1_congrats.mp3",
+            "m": "themes/byeoljubujeon_secret/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "byeoljubujeon_secret_p2",
+          "title": "제2쪽 · 동해 용궁 대전",
+          "image": "themes/byeoljubujeon_secret/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "용왕",
+            "cx": 50,
+            "cy": 52
+          },
+          "story": [
+            "자라를 따라 물속으로 들어가니, 보석 같은 빛이 감도는 동해 용궁 대전이 펼쳐집니다. 산호 기둥과 진주 등불 사이로 물고기들이 헤엄쳐 다닙니다.",
+            "옥좌에는 기운이 약해 보이는 용왕이 앉아 있고, 그 옆에는 자라 대신 궁궐로 들어온 토끼가 조심스레 둘러보고 있습니다.",
+            "여의주는 빛이 흐리고, 옥새는 함이 아닌 붉은 방석 위에 놓여 있습니다. 산호 부채와 자개 보물함도 눈에 띕니다. 용궁 비밀 작전의 진실이 저 안에 있을까요?",
+            "대전에 흩어진 네 가지 소품을 찾아, 용왕의 병과 여의주의 비밀을 밝혀 보세요."
+          ],
+          "congrats": "용궁의 네 가지 소품까지 모두 찾았어요! 여의주, 옥새, 산호 부채, 자개 보물함 — 이제 완독 화면에서 비밀 작전의 결말을 확인해 보세요.",
+          "items": [
+            {
+              "key": "yeouiju",
+              "name": "여의주",
+              "x": 15.3,
+              "y": 54.5,
+              "r": 6.5,
+              "hint": "왼쪽 연꽃 받침대 위, 빛이 흐릿해진 구슬을 찾아보세요.",
+              "line": "용왕의 힘이 담긴 여의주인데, 빛이 예전 같지 않습니다. 구슬 안에 작은 금이 가 있어요. 병의 원인이 간이 아니라 이 여의주일지도 모릅니다.",
+              "audio": {
+                "f": "themes/byeoljubujeon_secret/audio/f/p2_yeouiju.mp3",
+                "m": "themes/byeoljubujeon_secret/audio/m/p2_yeouiju.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/byeoljubujeon_secret/audio/f/p2_yeouiju_hint.mp3",
+                "m": "themes/byeoljubujeon_secret/audio/m/p2_yeouiju_hint.mp3"
+              }
+            },
+            {
+              "key": "jade_seal",
+              "name": "옥새",
+              "x": 24.5,
+              "y": 83.5,
+              "r": 6.0,
+              "hint": "왼쪽 아래 붉은 방석 위, 초록빛 옥으로 된 도장을 찾아보세요.",
+              "line": "용궁의 명령을 내릴 때 찍는 옥새입니다. 방석 밑에서 접힌 약방문 한 장이 나옵니다. '여의주에 산삼을 달인 물을 부으라'고 적혀 있어요.",
+              "audio": {
+                "f": "themes/byeoljubujeon_secret/audio/f/p2_jade_seal.mp3",
+                "m": "themes/byeoljubujeon_secret/audio/m/p2_jade_seal.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/byeoljubujeon_secret/audio/f/p2_jade_seal_hint.mp3",
+                "m": "themes/byeoljubujeon_secret/audio/m/p2_jade_seal_hint.mp3"
+              }
+            },
+            {
+              "key": "coral_fan",
+              "name": "산호 부채",
+              "x": 80.5,
+              "y": 63.0,
+              "r": 7.0,
+              "hint": "오른쪽 낮은 탁자 위, 붉은 산호로 만든 부채를 찾아보세요.",
+              "line": "용왕비가 부치던 산호 부채입니다. 부채를 펼치자 약방문 뒷면의 글씨가 드러납니다. '토끼의 간은 필요 없다. 산삼과 여의주면 충분하다.'",
+              "audio": {
+                "f": "themes/byeoljubujeon_secret/audio/f/p2_coral_fan.mp3",
+                "m": "themes/byeoljubujeon_secret/audio/m/p2_coral_fan.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/byeoljubujeon_secret/audio/f/p2_coral_fan_hint.mp3",
+                "m": "themes/byeoljubujeon_secret/audio/m/p2_coral_fan_hint.mp3"
+              }
+            },
+            {
+              "key": "pearl_chest",
+              "name": "자개 보물함",
+              "x": 87.6,
+              "y": 84.5,
+              "r": 7.2,
+              "hint": "오른쪽 아래 구석, 자개 무늬가 반짝이는 상자를 찾아보세요.",
+              "line": "자개로 꽃무늬를 박은 보물함입니다. 안에는 잃어버린 약방문과 함께 육지로 돌아갈 수 있는 옥 나침반 조각이 들어 있습니다. 이제 토끼가 돌아갈 길이 보입니다.",
+              "audio": {
+                "f": "themes/byeoljubujeon_secret/audio/f/p2_pearl_chest.mp3",
+                "m": "themes/byeoljubujeon_secret/audio/m/p2_pearl_chest.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/byeoljubujeon_secret/audio/f/p2_pearl_chest_hint.mp3",
+                "m": "themes/byeoljubujeon_secret/audio/m/p2_pearl_chest_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/byeoljubujeon_secret/audio/f/p2.mp3",
+            "m": "themes/byeoljubujeon_secret/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/byeoljubujeon_secret/audio/f/p2_congrats.mp3",
+            "m": "themes/byeoljubujeon_secret/audio/m/p2_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/byeoljubujeon_secret/audio/f/intro.mp3",
+        "m": "themes/byeoljubujeon_secret/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/byeoljubujeon_secret/audio/f/ending.mp3",
+        "m": "themes/byeoljubujeon_secret/audio/m/ending.mp3"
+      }
     }
   ],
   "shelves": [
@@ -7862,6 +8091,7 @@
     "☕ 트렌드·일상",
     "🍳 요리",
     "📖 고전 동화",
+    "🇰🇷 한국 전래",
     "🌟 꿈과 도전",
     "✨ 환상 모험",
     "🚀 인류의 도전",
