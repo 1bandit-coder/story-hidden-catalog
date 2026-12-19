@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T07:15:00+09:00",
+  "updatedAt": "2026-12-20T07:55:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -8382,6 +8382,255 @@
       "endingAudio": {
         "f": "themes/snow_night_train/audio/f/ending.mp3",
         "m": "themes/snow_night_train/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "mbti_hideout",
+      "title": "비 오는 주말 아지트로 보는 나의 MBTI 테스트",
+      "subtitle": "🧠 그림 심리 · 장면 2개 · 여덟 가지 소품",
+      "accent": "#3f6f8f",
+      "shelf": "🧠 MBTI 테스트",
+      "category": "🧠 MBTI 테스트",
+      "mode": "mbti",
+      "preview": true,
+      "bgm": "bgm/bgm_mbti_hideout.mp3",
+      "cover": "themes/mbti_hideout/p1.jpg",
+      "coverFocus": [
+        50,
+        50
+      ],
+      "intro": [
+        "비가 추적추적 내리는 주말, 우리만의 아지트에 도착했어요.",
+        "빗방울 맺힌 거실 창가와 비 갠 뒤의 옥상 정원, 두 장면을 천천히 둘러보세요.",
+        "장면마다 ‘가장 먼저 눈이 가는 물건’ 하나를 고르면, 그 선택이 네 글자로 모여요.",
+        "두 번의 선택으로 오늘의 나를 닮은 MBTI 유형 카드를 확인해요."
+      ],
+      "ending": "두 장면의 선택으로 나의 유형 카드를 확인했어요. 친구와 바꿔 보면 더 재미있어요!",
+      "pages": [
+        {
+          "id": "mbti_hideout_p1",
+          "title": "비 오는 토요일, 아지트 거실",
+          "image": "themes/mbti_hideout/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "모아",
+            "cx": 50,
+            "cy": 12
+          },
+          "story": [
+            "토요일 오후, 아지트 창밖으로 빗줄기가 길게 내려요. 유리창에는 동그란 빗방울이 한가득 맺혔어요.",
+            "소파에는 폭신한 담요가 걸쳐 있고, 낮은 탁자 위에는 간식과 놀이가 준비되어 있어요.",
+            "빗소리를 들으며 천천히 방 안을 둘러보세요. 가장 먼저 눈이 가는 물건 하나를 골라 주세요."
+          ],
+          "congrats": "좋아요! 이제 창문을 열고 비 갠 옥상 정원으로 가 볼까요?",
+          "items": [
+            {
+              "key": "board_game",
+              "name": "보드게임 상자",
+              "icon": "🎲",
+              "trait": "E",
+              "x": 54.5,
+              "y": 70.0,
+              "r": 8.5,
+              "hint": "낮은 나무 탁자 위, 알록달록한 판과 주사위가 놓인 상자를 찾아보세요.",
+              "line": "보드게임 상자가 먼저 눈에 들어왔네요. 다 같이 둘러앉아 웃는 게 좋은 E, 외향 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_hideout/audio/f/p1_board_game.mp3",
+                "m": "themes/mbti_hideout/audio/m/p1_board_game.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_hideout/audio/f/p1_board_game_hint.mp3",
+                "m": "themes/mbti_hideout/audio/m/p1_board_game_hint.mp3"
+              }
+            },
+            {
+              "key": "diary",
+              "name": "담요 속 일기장",
+              "icon": "📔",
+              "trait": "I",
+              "x": 81.0,
+              "y": 64.2,
+              "r": 6.3,
+              "hint": "소파 오른쪽, 담요에 반쯤 덮인 자물쇠 일기장을 찾아보세요.",
+              "line": "담요 속 일기장이 먼저 손에 잡혔네요. 혼자만의 이야기를 적는 I, 내향 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_hideout/audio/f/p1_diary.mp3",
+                "m": "themes/mbti_hideout/audio/m/p1_diary.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_hideout/audio/f/p1_diary_hint.mp3",
+                "m": "themes/mbti_hideout/audio/m/p1_diary_hint.mp3"
+              }
+            },
+            {
+              "key": "knitting",
+              "name": "뜨개 바구니",
+              "icon": "🧶",
+              "trait": "S",
+              "x": 17.6,
+              "y": 70.0,
+              "r": 9.0,
+              "hint": "창가 왼쪽 바닥, 털실 뭉치와 대바늘이 꽂힌 바구니를 찾아보세요.",
+              "line": "뜨개 바구니에 먼저 손이 갔네요. 직접 짜고 만져 보는 S, 감각 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_hideout/audio/f/p1_knitting.mp3",
+                "m": "themes/mbti_hideout/audio/m/p1_knitting.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_hideout/audio/f/p1_knitting_hint.mp3",
+                "m": "themes/mbti_hideout/audio/m/p1_knitting_hint.mp3"
+              }
+            },
+            {
+              "key": "mobile",
+              "name": "우주 모빌",
+              "icon": "🪐",
+              "trait": "N",
+              "x": 37.5,
+              "y": 28.5,
+              "r": 9.0,
+              "hint": "큰 창 앞 천장에 매달린 작은 행성과 별 모빌을 찾아보세요.",
+              "line": "우주 모빌에 먼저 눈이 갔네요. 저 너머를 상상하는 N, 직관 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_hideout/audio/f/p1_mobile.mp3",
+                "m": "themes/mbti_hideout/audio/m/p1_mobile.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_hideout/audio/f/p1_mobile_hint.mp3",
+                "m": "themes/mbti_hideout/audio/m/p1_mobile_hint.mp3"
+              }
+            }
+          ],
+          "mode": "mbti",
+          "pick": true,
+          "audio": {
+            "f": "themes/mbti_hideout/audio/f/p1.mp3",
+            "m": "themes/mbti_hideout/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/mbti_hideout/audio/f/p1_congrats.mp3",
+            "m": "themes/mbti_hideout/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "mbti_hideout_p2",
+          "title": "비 갠 오후, 옥상 정원",
+          "image": "themes/mbti_hideout/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "모아",
+            "cx": 50,
+            "cy": 12
+          },
+          "story": [
+            "비가 그친 옥상 정원에 햇살이 스며들어요. 물웅덩이에 하늘이 반짝이고, 화단은 초록빛이 한결 짙어졌어요.",
+            "작은 나무 탁자와 원예 작업대, 양쪽 기둥 사이에 매달린 해먹까지—아지트의 또 다른 얼굴이에요.",
+            "마지막 장면이에요. 가장 먼저 눈이 가는 물건 하나를 골라 주세요."
+          ],
+          "congrats": "두 장면의 선택이 끝났어요! 이제 나의 MBTI 유형 카드를 열어 볼까요?",
+          "items": [
+            {
+              "key": "rain_gauge",
+              "name": "빗물 측정컵",
+              "icon": "🌧️",
+              "trait": "T",
+              "x": 15.2,
+              "y": 63.0,
+              "r": 6.5,
+              "hint": "왼쪽 화단에 꽂힌, 눈금이 그어진 투명한 빗물컵을 찾아보세요.",
+              "line": "빗물 측정컵이 먼저 눈에 들어왔네요. 비가 얼마나 왔는지 재어 보는 T, 사고 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_hideout/audio/f/p2_rain_gauge.mp3",
+                "m": "themes/mbti_hideout/audio/m/p2_rain_gauge.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_hideout/audio/f/p2_rain_gauge_hint.mp3",
+                "m": "themes/mbti_hideout/audio/m/p2_rain_gauge_hint.mp3"
+              }
+            },
+            {
+              "key": "flower_gift",
+              "name": "리본 묶은 화분",
+              "icon": "💐",
+              "trait": "F",
+              "x": 40.5,
+              "y": 55.5,
+              "r": 6.0,
+              "hint": "둥근 나무 탁자 위, 리본으로 곱게 묶은 꽃 화분을 찾아보세요.",
+              "line": "리본 묶은 화분이 먼저 눈에 밟혔네요. 누군가에게 건넬 마음을 챙기는 F, 감정 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_hideout/audio/f/p2_flower_gift.mp3",
+                "m": "themes/mbti_hideout/audio/m/p2_flower_gift.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_hideout/audio/f/p2_flower_gift_hint.mp3",
+                "m": "themes/mbti_hideout/audio/m/p2_flower_gift_hint.mp3"
+              }
+            },
+            {
+              "key": "seed_box",
+              "name": "씨앗 봉투 상자",
+              "icon": "🌱",
+              "trait": "J",
+              "x": 63.8,
+              "y": 45.5,
+              "r": 6.5,
+              "hint": "작업대 위, 씨앗 봉투가 반듯하게 줄 맞춰 꽂힌 나무 상자를 찾아보세요.",
+              "line": "반듯하게 정리된 씨앗 상자가 먼저 보였네요. 하나하나 제자리에 두는 J, 판단 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_hideout/audio/f/p2_seed_box.mp3",
+                "m": "themes/mbti_hideout/audio/m/p2_seed_box.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_hideout/audio/f/p2_seed_box_hint.mp3",
+                "m": "themes/mbti_hideout/audio/m/p2_seed_box_hint.mp3"
+              }
+            },
+            {
+              "key": "hammock",
+              "name": "그늘 해먹",
+              "icon": "🪢",
+              "trait": "P",
+              "x": 81.5,
+              "y": 52.0,
+              "r": 11.5,
+              "hint": "오른쪽 기둥 두 개 사이에 느슨하게 매달린 줄무늬 해먹을 찾아보세요.",
+              "line": "느슨하게 매달린 해먹이 먼저 눈에 들어왔네요. 되는 대로 쉬어 가는 P, 인식 쪽이에요.",
+              "audio": {
+                "f": "themes/mbti_hideout/audio/f/p2_hammock.mp3",
+                "m": "themes/mbti_hideout/audio/m/p2_hammock.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/mbti_hideout/audio/f/p2_hammock_hint.mp3",
+                "m": "themes/mbti_hideout/audio/m/p2_hammock_hint.mp3"
+              }
+            }
+          ],
+          "mode": "mbti",
+          "pick": true,
+          "audio": {
+            "f": "themes/mbti_hideout/audio/f/p2.mp3",
+            "m": "themes/mbti_hideout/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/mbti_hideout/audio/f/p2_congrats.mp3",
+            "m": "themes/mbti_hideout/audio/m/p2_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/mbti_hideout/audio/f/intro.mp3",
+        "m": "themes/mbti_hideout/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/mbti_hideout/audio/f/ending.mp3",
+        "m": "themes/mbti_hideout/audio/m/ending.mp3"
       }
     }
   ],
