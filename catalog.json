@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T10:00:00+09:00",
+  "updatedAt": "2026-12-20T17:20:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -9296,11 +9296,241 @@
         "f": "themes/hong_gildong/audio/f/ending.mp3",
         "m": "themes/hong_gildong/audio/m/ending.mp3"
       }
+    },
+    {
+      "id": "twinkle_star",
+      "bgm": "bgm/bgm_twinkle_star.mp3",
+      "title": "반짝반짝 작은 별: 밤하늘 별자리 여행",
+      "subtitle": "별빛 다락 창가 · 은하수 구름 배 위에 숨은 여덟 가지 소품",
+      "accent": "#22306b",
+      "shelf": "🎵 동요",
+      "preview": true,
+      "cover": "themes/twinkle_star/p1.jpg",
+      "coverFocus": [
+        50,
+        50
+      ],
+      "intro": [
+        "반짝반짝 작은 별, 하늘에 총총. 잠자리에 들기 전, 별이와 하늘이는 다락방 창가에 모여 밤하늘을 올려다봅니다.",
+        "다락방 구석 낡은 황동 망원경을 들여다보니, 별빛이 흐르는 은하수 너머로 달빛 구름 배 한 척이 보였어요.",
+        "한밤의 별자리 나라로 떠난 두 아이. 별빛 다락방과 은하수 구름 배, 두 장면에 숨은 여덟 가지 소품을 찾아 주세요.",
+        "소품을 하나 찾을 때마다 작은 별 하나가 반짝이며, 여행의 길을 밝혀 줍니다."
+      ],
+      "ending": "은하수 구름 배는 별 등불이 반짝이는 포구에 닿았습니다. 별이는 황금 별자리 나침반을 품에 안고, 하늘이는 북두칠성 국자를 가리키며 웃었어요. 작은 여우와 황금 물고기 별자리가 긴 꼬리를 흔들며 작별 인사를 했습니다. 다락방 창가에 돌아온 두 아이는 노란 고양이와 함께 이불 속으로 쏙 들어갔습니다. '반짝반짝 작은 별, 오늘 밤도 고마워!' 잠이 든 아이들의 꿈속에서 별자리 여행은 매일 밤 다시 시작된답니다.",
+      "pages": [
+        {
+          "id": "twinkle_star_p1",
+          "title": "제1쪽 · 별빛 다락 창가",
+          "image": "themes/twinkle_star/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "별이",
+            "cx": 43,
+            "cy": 50
+          },
+          "story": [
+            "달빛이 스며드는 아늑한 다락방. 커다란 아치형 창가 앞에서 별이와 하늘이가 무릎을 꿇고 밤하늘을 바라봅니다. 하늘이는 황동 망원경에 한쪽 눈을 대고 있어요.",
+            "창틀에는 노란 고양이가 나른하게 앉아 별빛을 등에 받고 있고, 창가 화분에는 하얀 들꽃이 활짝 피었습니다.",
+            "다락방 기둥에는 별이가 접어 만든 종이별 모빌이 바람에 살랑이고, 작은 침대 위에는 별 모양 베개가 놓여 있습니다. 둥근 나무 상자 위에는 별빛이 담긴 유리병이 환하게 빛나고 있지요.",
+            "아치형 창가의 황동 망원경, 종이별 모빌, 별 모양 베개, 별빛 유리병 — 네 가지 소품을 모두 찾아 주세요."
+          ],
+          "congrats": "네 가지 소품을 모두 찾았어요! 별빛 유리병 속 작은 별들이 뿅뿅 쏟아져 나오더니, 다락방 창밖으로 반짝이는 길을 만들었습니다. 노란 고양이가 '야옹' 하고 울자, 은하수 구름 배가 창가 앞에 미끄러지듯 다가왔어요.",
+          "items": [
+            {
+              "key": "brass_telescope",
+              "name": "황동 망원경",
+              "x": 66.0,
+              "y": 48.5,
+              "r": 5.2,
+              "hint": "아치형 창가 오른쪽, 하늘이가 한쪽 눈을 대고 밤하늘을 보는 긴 황동 망원경을 찾아보세요.",
+              "line": "다락방 구석에서 찾은 황동 망원경이에요. 이 망원경으로 보면 은하수 너머 별자리 여행길이 보인답니다.",
+              "audio": {
+                "f": "themes/twinkle_star/audio/f/p1_brass_telescope.mp3",
+                "m": "themes/twinkle_star/audio/m/p1_brass_telescope.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/twinkle_star/audio/f/p1_brass_telescope_hint.mp3",
+                "m": "themes/twinkle_star/audio/m/p1_brass_telescope_hint.mp3"
+              }
+            },
+            {
+              "key": "paper_star_mobile",
+              "name": "종이별 모빌",
+              "x": 39.0,
+              "y": 33.5,
+              "r": 5.5,
+              "hint": "다락방 천장 기둥에 매달려 사각사각 흔들리는, 금색과 은색 종이별 여러 개를 찾아보세요.",
+              "line": "별이가 밤마다 직접 접은 종이별 모빌이에요. 바람이 불면 작은 별들이 제일 먼저 반짝인답니다.",
+              "audio": {
+                "f": "themes/twinkle_star/audio/f/p1_paper_star_mobile.mp3",
+                "m": "themes/twinkle_star/audio/m/p1_paper_star_mobile.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/twinkle_star/audio/f/p1_paper_star_mobile_hint.mp3",
+                "m": "themes/twinkle_star/audio/m/p1_paper_star_mobile_hint.mp3"
+              }
+            },
+            {
+              "key": "star_pillow",
+              "name": "별 모양 베개",
+              "x": 33.6,
+              "y": 50.4,
+              "r": 2.8,
+              "hint": "왼쪽 작은 침대 위, 노란 별 모양으로 도톰하게 솟은 베개를 찾아보세요.",
+              "line": "별 모양 베개는 별이가 가장 아끼는 물건이에요. 이 베개에 기대면 반짝반짝 작은 별 꿈을 꾼다지요.",
+              "audio": {
+                "f": "themes/twinkle_star/audio/f/p1_star_pillow.mp3",
+                "m": "themes/twinkle_star/audio/m/p1_star_pillow.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/twinkle_star/audio/f/p1_star_pillow_hint.mp3",
+                "m": "themes/twinkle_star/audio/m/p1_star_pillow_hint.mp3"
+              }
+            },
+            {
+              "key": "star_jar",
+              "name": "별빛 유리병",
+              "x": 26.8,
+              "y": 71.5,
+              "r": 5.2,
+              "hint": "아래 왼쪽 둥근 나무 상자 위, 금빛 작은 별들이 가득 담긴 유리병을 찾아보세요.",
+              "line": "유리병마다 밤에 모은 별빛이 가득 담겨 있어요. 이 별빛이 은하수 구름 배를 불러 준답니다.",
+              "audio": {
+                "f": "themes/twinkle_star/audio/f/p1_star_jar.mp3",
+                "m": "themes/twinkle_star/audio/m/p1_star_jar.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/twinkle_star/audio/f/p1_star_jar_hint.mp3",
+                "m": "themes/twinkle_star/audio/m/p1_star_jar_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/twinkle_star/audio/f/p1.mp3",
+            "m": "themes/twinkle_star/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/twinkle_star/audio/f/p1_congrats.mp3",
+            "m": "themes/twinkle_star/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "twinkle_star_p2",
+          "title": "제2쪽 · 은하수 구름 배 여행",
+          "image": "themes/twinkle_star/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "별이",
+            "cx": 44,
+            "cy": 56
+          },
+          "story": [
+            "밤하늘 가득 은하수가 흐릅니다. 초승달 모양 구름 배를 탄 별이와 하늘이는 보드라운 구름 돛을 타고 별자리 나라로 미끄러져 갑니다.",
+            "하늘이는 손에 쥔 황금 별자리 나침반을 돌려 보며 환하게 웃고, 별이는 구름 배 앞머리에 매달린 별 모양 등불을 가리킵니다.",
+            "위쪽 하늘에는 국자 모양의 북두칠성과 황금 물고기 별자리가 금빛 선으로 이어져 있고, 구름 사이에는 작은 여우 별자리가 살금살금 걸어가고 있지요.",
+            "북두칠성 국자 별자리, 황금 물고기 별자리, 작은 여우 별자리, 별 모양 등불 — 네 가지 소품을 찾아 주세요."
+          ],
+          "congrats": "네 가지 소품을 모두 찾았어요! 북두칠성 국자가 반짝이며 길을 가리키고, 황금 물고기와 작은 여우 별자리가 꼬리를 흔들어요. 별 등불이 환하게 빛나자 구름 배는 다시 다락방 창가로 미끄러져 돌아갑니다.",
+          "items": [
+            {
+              "key": "big_dipper",
+              "name": "북두칠성 국자 별자리",
+              "x": 28.6,
+              "y": 24.8,
+              "r": 12.2,
+              "hint": "왼쪽 위 밤하늘, 금빛 선으로 이어진 일곱 별이 국자 모양을 이루고 있어요.",
+              "line": "북두칠성은 북쪽 하늘에서 길을 알려 주는 일곱 별이에요. 국자 손잡이 끝별을 따라가면 별자리 나라가 나온답니다.",
+              "audio": {
+                "f": "themes/twinkle_star/audio/f/p2_big_dipper.mp3",
+                "m": "themes/twinkle_star/audio/m/p2_big_dipper.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/twinkle_star/audio/f/p2_big_dipper_hint.mp3",
+                "m": "themes/twinkle_star/audio/m/p2_big_dipper_hint.mp3"
+              }
+            },
+            {
+              "key": "golden_fish",
+              "name": "황금 물고기 별자리",
+              "x": 76.8,
+              "y": 27.4,
+              "r": 8.8,
+              "hint": "오른쪽 위 밤하늘, 통통한 몸에 꼬리를 흔드는 금빛 물고기 모양 별자리를 찾아보세요.",
+              "line": "황금 물고기 별자리는 은하수 강을 헤엄치며 구름 배가 길을 잃지 않게 지켜 준대요.",
+              "audio": {
+                "f": "themes/twinkle_star/audio/f/p2_golden_fish.mp3",
+                "m": "themes/twinkle_star/audio/m/p2_golden_fish.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/twinkle_star/audio/f/p2_golden_fish_hint.mp3",
+                "m": "themes/twinkle_star/audio/m/p2_golden_fish_hint.mp3"
+              }
+            },
+            {
+              "key": "little_fox",
+              "name": "작은 여우 별자리",
+              "x": 75.8,
+              "y": 59.3,
+              "r": 6.3,
+              "hint": "오른쪽 아래 구름 사이, 뾰족한 귀와 복슬복슬한 꼬리를 가진 금빛 여우 별자리를 찾아보세요.",
+              "line": "작은 여우 별자리는 밤하늘을 살금살금 걸으며 잃어버린 별빛을 하나씩 찾아 모은답니다.",
+              "audio": {
+                "f": "themes/twinkle_star/audio/f/p2_little_fox.mp3",
+                "m": "themes/twinkle_star/audio/m/p2_little_fox.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/twinkle_star/audio/f/p2_little_fox_hint.mp3",
+                "m": "themes/twinkle_star/audio/m/p2_little_fox_hint.mp3"
+              }
+            },
+            {
+              "key": "star_lantern",
+              "name": "별 모양 등불",
+              "x": 22.6,
+              "y": 70.5,
+              "r": 4.2,
+              "hint": "구름 배 앞머리에 따뜻한 노란빛을 내며 매달린 별 모양 등불을 찾아보세요.",
+              "line": "구름 배 앞머리의 별 등불은 어두운 은하수에서도 길을 잃지 않게 비춰 주는 작은 등대예요.",
+              "audio": {
+                "f": "themes/twinkle_star/audio/f/p2_star_lantern.mp3",
+                "m": "themes/twinkle_star/audio/m/p2_star_lantern.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/twinkle_star/audio/f/p2_star_lantern_hint.mp3",
+                "m": "themes/twinkle_star/audio/m/p2_star_lantern_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/twinkle_star/audio/f/p2.mp3",
+            "m": "themes/twinkle_star/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/twinkle_star/audio/f/p2_congrats.mp3",
+            "m": "themes/twinkle_star/audio/m/p2_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/twinkle_star/audio/f/intro.mp3",
+        "m": "themes/twinkle_star/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/twinkle_star/audio/f/ending.mp3",
+        "m": "themes/twinkle_star/audio/m/ending.mp3"
+      }
     }
   ],
   "shelves": [
     "📖 고전 동화",
     "✨ 환상 모험",
+    "🎵 동요",
     "🇰🇷 한국 전래",
     "🧠 MBTI 테스트",
     "🔍 CSI 추리",
