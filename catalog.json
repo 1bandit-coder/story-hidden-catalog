@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T08:37:40+09:00",
+  "updatedAt": "2026-12-20T10:00:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -9066,6 +9066,235 @@
       "endingAudio": {
         "f": "themes/mbti_hideout/audio/f/ending.mp3",
         "m": "themes/mbti_hideout/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "hong_gildong",
+      "bgm": "bgm/bgm_hong_gildong.mp3",
+      "title": "홍길동전: 활빈당의 비밀 작전",
+      "subtitle": "달빛 아래 곳간 지붕 · 율도국 새벽 포구에 숨은 여덟 가지 소품",
+      "accent": "#22395c",
+      "shelf": "🇰🇷 한국 전래",
+      "preview": true,
+      "cover": "themes/hong_gildong/p1.jpg",
+      "coverFocus": [
+        45,
+        45
+      ],
+      "intro": [
+        "조선 후기, 탐관오리들이 백성의 곡식을 쌓아 둔 곳간을 노리는 의적 무리 활빈당. 그 우두머리는 검은 머리띠를 두른 날랜 소년 홍길동입니다.",
+        "비 내리는 달빛 밤, 길동과 단짝 연화는 곳간 지붕 위에서 오늘의 작전을 시작합니다. 빼돌려진 곡식이 어디로 사라지는지 밝혀야 하지요.",
+        "곳간에서 찾아낸 비리 장부 한 권! 장부에는 백성의 곡식을 훔친 관리들의 이름과, 곡식을 숨겨 둔 섬 율도국으로 가는 뱃길이 적혀 있었습니다.",
+        "비 오는 기와지붕 위 작전의 밤과 안개 걷히는 율도국 새벽 포구, 두 장면에 숨은 여덟 가지 소품을 찾아 활빈당의 비밀 작전을 완성해 보세요."
+      ],
+      "ending": "길동은 탐관오리 곳간에서 꺼낸 쌀자루를 붉은 돛 배에 싣고, 안개 낀 율도국의 새벽 포구에 닿았습니다. 청사초롱이 흔들리는 정자 아래에서 곡식을 나눠 받은 마을 사람들의 얼굴에 환한 웃음이 번졌지요. 탐관오리의 비리 장부는 백성의 손에, 곳간의 곡식은 굶주린 이들의 밥상에 돌아갔습니다. 그날 새벽, 율도국 포구에는 '백성을 구하는 자가 진짜 영웅'이라는 이야기가 파도처럼 퍼졌답니다.",
+      "pages": [
+        {
+          "id": "hong_gildong_p1",
+          "title": "제1쪽 · 비 오는 달빛, 곳간 지붕 위",
+          "image": "themes/hong_gildong/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "길동",
+            "cx": 25,
+            "cy": 40
+          },
+          "story": [
+            "빗줄기 내리는 달빛 밤, 탐관오리의 곳간 기와지붕 위에 검은 머리띠의 소년 길동과 붉은 댕기를 매단 소녀 연화가 엎드려 있습니다. 길동의 손에는 은은한 등불이 들려 있어요.",
+            "마당 아래는 한밤중인데도 소란합니다. 곳간 문이 열려 있고 쌀자루가 층층이 쌓여 있으며, 경비 군졸들이 무언가를 찾아 우왕좌왕하고 있지요.",
+            "연화는 사뭇 진지한 눈빛으로 마당을 내려다보며 말합니다. '길동아, 오늘 꼭 장부를 찾아야 해. 곡식이 어디로 사라지는지 그 장부에 다 적혀 있다니까.'",
+            "지붕 위 활빈당의 붉은 깃발, 연화 무릎 옆 대나무 신호 피리, 곳간 앞 쌀자루, 마당 탁자 위 붉은 장부 — 네 가지 소품을 모두 찾아보세요."
+          ],
+          "congrats": "네 가지 소품을 모두 찾았어요! 길동은 붉은 장부를 품에 넣고 연화는 대나무 피리를 힘차게 붑니다. 활빈당의 신호가 밤하늘에 울려 퍼지고, 다음 목적지는 율도국 새벽 포구랍니다.",
+          "items": [
+            {
+              "key": "signal_flute",
+              "name": "대나무 신호 피리",
+              "x": 46.4,
+              "y": 52.9,
+              "r": 3.4,
+              "hint": "연화가 짚은 기와 바로 옆, 초록빛 대나무로 만든 짧은 피리를 찾아보세요.",
+              "line": "활빈당의 신호 피리예요. 이 피리를 불면 곳간 마당의 동료들이 한순간에 흩어져 달아난답니다.",
+              "audio": {
+                "f": "themes/hong_gildong/audio/f/p1_signal_flute.mp3",
+                "m": "themes/hong_gildong/audio/m/p1_signal_flute.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/hong_gildong/audio/f/p1_signal_flute_hint.mp3",
+                "m": "themes/hong_gildong/audio/m/p1_signal_flute_hint.mp3"
+              }
+            },
+            {
+              "key": "red_flag",
+              "name": "활빈당 붉은 깃발",
+              "x": 90.0,
+              "y": 20.5,
+              "r": 4.0,
+              "hint": "오른쪽 위 하늘 높이, 처마 끝 장대에 나부끼는 붉은 삼각 깃발을 찾아보세요.",
+              "line": "활빈당의 붉은 깃발입니다. 이 깃발이 걸리면 곡식은 반드시 백성의 몫으로 돌아간다는 약속이지요.",
+              "audio": {
+                "f": "themes/hong_gildong/audio/f/p1_red_flag.mp3",
+                "m": "themes/hong_gildong/audio/m/p1_red_flag.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/hong_gildong/audio/f/p1_red_flag_hint.mp3",
+                "m": "themes/hong_gildong/audio/m/p1_red_flag_hint.mp3"
+              }
+            },
+            {
+              "key": "rice_sack",
+              "name": "활빈당 쌀자루",
+              "x": 55.1,
+              "y": 92.1,
+              "r": 5.0,
+              "hint": "아래 가운데 곳간 계단 앞, 붉은 끈으로 동여맨 하얀 쌀자루를 찾아보세요.",
+              "line": "붉은 끈으로 매듭지어진 쌀자루는 활빈당이 미리 표시해 둔 곡식이에요. 굶주린 백성에게 나눠 줄 거예요.",
+              "audio": {
+                "f": "themes/hong_gildong/audio/f/p1_rice_sack.mp3",
+                "m": "themes/hong_gildong/audio/m/p1_rice_sack.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/hong_gildong/audio/f/p1_rice_sack_hint.mp3",
+                "m": "themes/hong_gildong/audio/m/p1_rice_sack_hint.mp3"
+              }
+            },
+            {
+              "key": "secret_ledger",
+              "name": "탐관오리 비리 장부",
+              "x": 76.1,
+              "y": 85.2,
+              "r": 3.8,
+              "hint": "오른쪽 아래 마당의 나무 탁자 위, 놓여 있는 붉은 표지 장부를 찾아보세요.",
+              "line": "찾았다, 탐관오리의 비리 장부! 빼돌린 곡식의 양과 숨겨 둔 섬 율도국으로 가는 뱃길까지 적혀 있네요.",
+              "audio": {
+                "f": "themes/hong_gildong/audio/f/p1_secret_ledger.mp3",
+                "m": "themes/hong_gildong/audio/m/p1_secret_ledger.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/hong_gildong/audio/f/p1_secret_ledger_hint.mp3",
+                "m": "themes/hong_gildong/audio/m/p1_secret_ledger_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/hong_gildong/audio/f/p1.mp3",
+            "m": "themes/hong_gildong/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/hong_gildong/audio/f/p1_congrats.mp3",
+            "m": "themes/hong_gildong/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "hong_gildong_p2",
+          "title": "제2쪽 · 안개 걷히는 율도국 새벽 포구",
+          "image": "themes/hong_gildong/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "길동",
+            "cx": 36,
+            "cy": 62
+          },
+          "story": [
+            "안개가 서서히 걷히는 새벽, 분홍빛 노을이 번지는 바닷가 포구에 붉은 돛을 단 조선 목선 한 척이 닻을 내렸습니다.",
+            "정자 아래에서 길동과 연화가 마을 사람들에게 곡식을 나누고 있습니다. 바구니를 받아 든 아낙과 아이들의 얼굴이 새벽 햇살처럼 환해졌어요.",
+            "정자 처마에는 청사초롱이 바람에 살랑이고, 계단 앞에는 붉은 끈으로 묶인 곡식 자루와 황금빛 벼 한 단이 놓여 있지요.",
+            "새벽 포구의 붉은 돛, 곡식 자루, 보리쌀 대바구니, 청사초롱 — 네 가지 소품을 찾아 활빈당의 약속을 완성해 보세요."
+          ],
+          "congrats": "율도국 새벽 포구의 네 가지 소품까지 모두 찾았어요! 길동이 붉은 돛을 올리자 배가 천천히 출렁이고, 포구에는 환한 웃음소리와 파도 소리가 가득 번집니다.",
+          "items": [
+            {
+              "key": "red_sail",
+              "name": "율도국 붉은 돛",
+              "x": 75.4,
+              "y": 31.1,
+              "r": 8.8,
+              "hint": "오른쪽 바다 위, 돛대에 가득 바람을 머금은 커다란 붉은 돛을 찾아보세요.",
+              "line": "활빈당의 붉은 돛입니다. 이 돛만 보이면 백성들은 활빈당이 곡식을 싣고 온 줄 안다지요.",
+              "audio": {
+                "f": "themes/hong_gildong/audio/f/p2_red_sail.mp3",
+                "m": "themes/hong_gildong/audio/m/p2_red_sail.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/hong_gildong/audio/f/p2_red_sail_hint.mp3",
+                "m": "themes/hong_gildong/audio/m/p2_red_sail_hint.mp3"
+              }
+            },
+            {
+              "key": "grain_sack",
+              "name": "나눔 곡식 자루",
+              "x": 34.5,
+              "y": 83.9,
+              "r": 5.4,
+              "hint": "화면 아래 가운데, 정자 계단 앞에 붉은 끈으로 묶여 놓인 하얀 곡식 자루를 찾아보세요.",
+              "line": "곳간에서 가져온 곡식 자루예요. 옆에 놓인 황금빛 벼 한 단은 정성껏 거둔 첫 수확이랍니다.",
+              "audio": {
+                "f": "themes/hong_gildong/audio/f/p2_grain_sack.mp3",
+                "m": "themes/hong_gildong/audio/m/p2_grain_sack.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/hong_gildong/audio/f/p2_grain_sack_hint.mp3",
+                "m": "themes/hong_gildong/audio/m/p2_grain_sack_hint.mp3"
+              }
+            },
+            {
+              "key": "grain_basket",
+              "name": "보리쌀 대바구니",
+              "x": 25.9,
+              "y": 72.9,
+              "r": 4.2,
+              "hint": "왼쪽 아래, 마을 할머니가 두 손으로 받아 든 노란 보리쌀 바구니를 찾아보세요.",
+              "line": "대바구니에 보리쌀이 수북합니다. 할머니는 '올겨울 굶는 아이가 없겠구나' 하며 환하게 웃으시네요.",
+              "audio": {
+                "f": "themes/hong_gildong/audio/f/p2_grain_basket.mp3",
+                "m": "themes/hong_gildong/audio/m/p2_grain_basket.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/hong_gildong/audio/f/p2_grain_basket_hint.mp3",
+                "m": "themes/hong_gildong/audio/m/p2_grain_basket_hint.mp3"
+              }
+            },
+            {
+              "key": "dawn_lantern",
+              "name": "새벽 청사초롱",
+              "x": 52.3,
+              "y": 56.7,
+              "r": 3.4,
+              "hint": "정자 오른쪽 기둥 아래, 붉고 푸른 빛이 드는 작은 등불을 찾아보세요.",
+              "line": "새벽을 밝히는 청사초롱입니다. 안개가 짙은 날에도 배가 포구를 찾아오도록 길동이 미리 달아 둔 것이지요.",
+              "audio": {
+                "f": "themes/hong_gildong/audio/f/p2_dawn_lantern.mp3",
+                "m": "themes/hong_gildong/audio/m/p2_dawn_lantern.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/hong_gildong/audio/f/p2_dawn_lantern_hint.mp3",
+                "m": "themes/hong_gildong/audio/m/p2_dawn_lantern_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/hong_gildong/audio/f/p2.mp3",
+            "m": "themes/hong_gildong/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/hong_gildong/audio/f/p2_congrats.mp3",
+            "m": "themes/hong_gildong/audio/m/p2_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/hong_gildong/audio/f/intro.mp3",
+        "m": "themes/hong_gildong/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/hong_gildong/audio/f/ending.mp3",
+        "m": "themes/hong_gildong/audio/m/ending.mp3"
       }
     }
   ],
