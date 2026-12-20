@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T19:06:48+09:00",
+  "updatedAt": "2026-12-20T19:07:29+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -9075,7 +9075,7 @@
       "subtitle": "달빛 아래 곳간 지붕 · 율도국 새벽 포구에 숨은 여덟 가지 소품",
       "accent": "#22395c",
       "shelf": "🇰🇷 한국 전래",
-      "preview": true,
+      "preview": false,
       "cover": "themes/hong_gildong/p1.jpg",
       "coverFocus": [
         45,
