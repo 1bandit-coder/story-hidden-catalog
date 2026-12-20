@@ -366,6 +366,99 @@ def main() -> int:
     code, out = problems_of(oldm)
     expect("옛 v2.0.12 matchPeople 형식도 그대로 통과한다", code == 0, out[-300:])
 
+    # ⑧ v2.0.19 재발 방지 — 모든 편의 소품 대사·힌트·쪽·소개의 성우 음원(f·m)이 실제 mp3 로 있어야 한다.
+    def broken_audio(mutate):
+        d = json.loads(json.dumps(real))
+        t = next(x for x in d["themes"] if x["id"] == "scarborough_fair")
+        mutate(t)
+        return problems_of(d)
+
+    code, out = broken_audio(lambda t: t["pages"][1]["items"][1].pop("hintAudio"))
+    expect("소품 hintAudio 가 없으면 짚는다(무음·TTS 방지)",
+           code == 1 and "힌트" in out and "성우 음원이 없습니다" in out, out[-300:])
+
+    code, out = broken_audio(lambda t: t["pages"][1]["items"][1].pop("audio"))
+    expect("소품 audio 가 없으면 짚는다(선택지 대사)", code == 1 and "성우 음원이 없습니다" in out, out[-300:])
+
+    code, out = broken_audio(lambda t: t["pages"][0]["items"][0]["hintAudio"].pop("m"))
+    expect("힌트 음원에서 남성(m) 성우가 빠지면 짚는다",
+           code == 1 and "m 성우 음원이 빠졌습니다" in out, out[-300:])
+
+    code, out = broken_audio(lambda t: t["pages"][0]["items"][0]["audio"].pop("f"))
+    expect("소품 대사에서 여성(f) 성우가 빠지면 짚는다",
+           code == 1 and "f 성우 음원이 빠졌습니다" in out, out[-300:])
+
+    code, out = broken_audio(lambda t: t["pages"][0]["items"][0]["hintAudio"].__setitem__("f", "themes/scarborough_fair/audio/f/no_such_hint.mp3"))
+    expect("없는 성우 mp3 파일은 참고가 아니라 고칠 곳으로 짚는다",
+           code == 1 and "음원 파일이 없습니다" in out, out[-300:])
+
+    code, out = broken_audio(lambda t: t["pages"][0]["items"][0]["hintAudio"].__setitem__("f", t["pages"][0]["items"][0]["hintAudio"]["m"]))
+    expect("여성·남성 음원이 같은 파일이면 짚는다",
+           code == 1 and "같은 파일" in out, out[-300:])
+
+    code, out = broken_audio(lambda t: t["pages"][0].pop("audio"))
+    expect("쪽 내레이션 audio 가 없으면 짚는다", code == 1 and "성우 음원이 없습니다" in out, out[-300:])
+
+    code, out = broken_audio(lambda t: t["pages"][0].pop("congratsAudio"))
+    expect("쪽 축하 인사 congratsAudio 가 없으면 짚는다", code == 1 and "성우 음원이 없습니다" in out, out[-300:])
+
+    code, out = broken_audio(lambda t: t.pop("introAudio"))
+    expect("책 소개 introAudio 가 없으면 짚는다", code == 1 and "성우 음원이 없습니다" in out, out[-300:])
+
+    code, out = broken_audio(lambda t: t.pop("endingAudio"))
+    expect("엔딩 endingAudio 가 없으면 짚는다", code == 1 and "성우 음원이 없습니다" in out, out[-300:])
+
+    def broken_csi(mutate):
+        d = json.loads(json.dumps(real))
+        t = next(x for x in d["themes"] if x["id"] == "museum_crown")
+        mutate(t)
+        return problems_of(d)
+
+    code, out = broken_csi(lambda t: t["case"]["suspects"][0].pop("wrongAudio"))
+    expect("CSI 오답 대사가 있는데 wrongAudio 가 없으면 짚는다",
+           code == 1 and "용의자" in out and "성우 음원이 없습니다" in out, out[-300:])
+
+    # 실제 mp3 바이트 검사 — 작은 파일·MP3 헤더가 아닌 파일
+    tmp_audio = ROOT / "themes" / "scarborough_fair" / "audio" / "f" / "_tmp_guard_test.mp3"
+    try:
+        tmp_audio.write_bytes(b"not an mp3 file " * 100)
+        code, out = broken_audio(lambda t: t["pages"][0]["items"][0]["hintAudio"].__setitem__("f", "themes/scarborough_fair/audio/f/_tmp_guard_test.mp3"))
+        expect("MP3 헤더가 아닌 파일을 짚는다", code == 1 and "MP3 파일이 아닙니다" in out, out[-300:])
+
+        tmp_audio.write_bytes(b"ID3" + b"\x00" * 10)
+        code, out = broken_audio(lambda t: t["pages"][0]["items"][0]["hintAudio"].__setitem__("f", "themes/scarborough_fair/audio/f/_tmp_guard_test.mp3"))
+        expect("1KB 미만의 빈 mp3 를 짚는다", code == 1 and "너무 작습니다" in out, out[-300:])
+    finally:
+        try:
+            tmp_audio.unlink()
+        except OSError:
+            pass
+
+    # 실제 34편 전수 — 모든 소품에 audio·hintAudio(f·m)가 있고, 파일이 1KB 이상 유효한 mp3 다.
+    missing_fields = []
+    bad_files = []
+    total_items = 0
+    for t in real["themes"]:
+        for p in t["pages"]:
+            for it in p["items"]:
+                total_items += 1
+                for k in ("audio", "hintAudio"):
+                    v = it.get(k)
+                    if not isinstance(v, dict) or not v.get("f") or not v.get("m"):
+                        missing_fields.append((t["id"], it.get("key"), k))
+                    else:
+                        for voice in ("f", "m"):
+                            fp = ROOT / v[voice]
+                            if not fp.is_file():
+                                bad_files.append((t["id"], it.get("key"), k, voice, "missing"))
+                            else:
+                                head = fp.open("rb").read(4)
+                                if fp.stat().st_size < 1000 or not validate_catalog.is_mp3_bytes(head):
+                                    bad_files.append((t["id"], it.get("key"), k, voice, fp.stat().st_size))
+    expect("34편 모든 소품에 성우 음원 audio·hintAudio(f·m) 필드가 있다", not missing_fields, repr(missing_fields[:5]))
+    expect("34편 모든 소품 성우 음원 파일이 실제 유효한 mp3(≥1KB)다", not bad_files, repr(bad_files[:5]))
+    expect("검사한 소품 수가 300개 이상이다", total_items >= 300, str(total_items))
+
     print("\n통과 %d · 실패 %d" % (len(OK), len(BAD)))
     return 0 if not BAD else 1
 
