@@ -1,6 +1,7 @@
 {
   "id": "heungnam_evacuation",
   "bgm": "bgm/bgm_heungnam_evacuation.mp3",
+  "endingVideo": "themes/heungnam_evacuation/ending.mp4",
   "title": "흥남부두 철수 작전: 크리스마스의 기적",
   "subtitle": "1950년 12월, 눈 내리는 흥남항에서 거제도까지 — 193척의 배와 14,000명의 항해",
   "accent": "#223b5e",
