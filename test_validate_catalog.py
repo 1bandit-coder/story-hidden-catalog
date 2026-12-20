@@ -245,126 +245,130 @@ def main() -> int:
         print("SKIP cleanBg 크기 대조 — PIL 없음")
 
     # ⑦ v2.0.14 — 💕 연애 추리 모드(mode: match · 말풍선 복선 · matchChars · matchLinks · matchCouples · matchAudio)
-    km = next(x for x in real["themes"] if x["id"] == "secret_keepsake_match")
-    expect("《비밀의 애장품》은 mode match · 소품 화살표 4쌍 · 주인 8명 · 2쪽 화살표 4개 · 진짜 커플 1쌍",
-           km.get("mode") == "match" and len(km.get("matchPairs") or []) == 4
-           and len(km.get("matchChars") or []) == 8 and len(km.get("matchLinks") or []) == 4
-           and len(km.get("matchCouples") or []) == 1,
-           repr((km.get("mode"), len(km.get("matchPairs") or []), len(km.get("matchChars") or []),
-                 len(km.get("matchLinks") or []), len(km.get("matchCouples") or []))))
-    expect("《비밀의 애장품》 엔딩은 진짜 커플(미래·재민) 이야기",
-           "미래와 재민" in km.get("ending", "") and "여덟 사람" not in km.get("ending", ""))
-    expect("v2.0.14 — 플로팅 복선(whisper) 배지를 없앴다",
-           all(not it.get("whisper") for pg in km["pages"] for it in pg["items"]))
-    clue_to = {"pocket_watch": "다은", "pearl_pin": "준호", "film_camera": "하니", "knit_gloves": "재민",
-               "two_postcards": "미래", "ring_case": "소연", "sparkler": "도현", "invite_envelope": "시우"}
-    km_items = {it["key"]: it for pg in km["pages"] for it in pg["items"]}
-    expect("8개 소품 모두 말풍선 line 안에 복선(마음이 향한 상대)을 녹였다",
-           all(clue_to[k] in (km_items[k].get("line") or "") for k in clue_to),
-           repr({k: clue_to[k] in (km_items[k].get("line") or "") for k in clue_to}))
-    expect("《비밀의 애장품》 소개·쪽 이야기에서 플로팅 단서 문구를 걷어냈다",
-           "플로팅" not in " ".join(km.get("intro") or [])
-           and "플로팅" not in " ".join(sum([pg.get("story") or [] for pg in km["pages"]], []))
-           and "플로팅" not in (km.get("subtitle") or ""))
-    expect("진짜 커플은 미래·재민",
-           sorted(km["matchCouples"][0]["ids"]) == ["jaemin", "mirae"], repr(km["matchCouples"][0]["ids"]))
-    gm = {c["id"]: c.get("gender") for c in km["matchChars"]}
-    expect("v2.0.14 — 주인 8명 모두 여(f)/남(m) 4명씩 나뉜다",
-           set(gm.values()) == {"f", "m"}
-           and {k for k, v in gm.items() if v == "f"} == {"soyeon", "mirae", "hani", "daeun"}
-           and {k for k, v in gm.items() if v == "m"} == {"dohyun", "siwoo", "jaemin", "junho"}, repr(gm))
-    expect("3·4단계 공통 대사 5개에 성우 mp3 가 붙어 있다",
-           len(km.get("matchAudio") or {}) == 5
-           and set(km["matchAudio"].keys()) == {"p3Intro", "p3Wrong", "p3Done", "p4Intro", "p4Wrong"}
-           and all((v.get("audio") or {}).get("f") and (v.get("audio") or {}).get("m")
-                   for v in km["matchAudio"].values()))
-    expect("3단계 소품 화살표·4단계 화살표·커플 대사에 성우 mp3 가 붙어 있다",
-           all(p.get("audio", {}).get("f") for p in km["matchPairs"])
-           and all(l.get("audio", {}).get("f") for l in km["matchLinks"])
-           and bool(km["matchCouples"][0].get("audio", {}).get("f")))
-    expect("8명 모두 종이 인형 sprite 파일이 있다",
-           all((ROOT / c["sprite"]).is_file() for c in km["matchChars"]))
+    # 2026-12-20 — 《비밀의 애장품》은 solo_keepsake(2쪽 숨은그림)로 대체되어 match 모드 테마가 없다. 그때는 이 묶음을 건너뛴다.
+    km = next((x for x in real["themes"] if x["id"] == "secret_keepsake_match"), None)
+    if km is None:
+        print("SKIP 💕 연애 추리(mode: match) 검사 — 카탈로그에 match 테마가 없습니다(2026-12-20 solo_keepsake로 대체)")
+    else:
+        expect("《비밀의 애장품》은 mode match · 소품 화살표 4쌍 · 주인 8명 · 2쪽 화살표 4개 · 진짜 커플 1쌍",
+               km.get("mode") == "match" and len(km.get("matchPairs") or []) == 4
+               and len(km.get("matchChars") or []) == 8 and len(km.get("matchLinks") or []) == 4
+               and len(km.get("matchCouples") or []) == 1,
+               repr((km.get("mode"), len(km.get("matchPairs") or []), len(km.get("matchChars") or []),
+                     len(km.get("matchLinks") or []), len(km.get("matchCouples") or []))))
+        expect("《비밀의 애장품》 엔딩은 진짜 커플(미래·재민) 이야기",
+               "미래와 재민" in km.get("ending", "") and "여덟 사람" not in km.get("ending", ""))
+        expect("v2.0.14 — 플로팅 복선(whisper) 배지를 없앴다",
+               all(not it.get("whisper") for pg in km["pages"] for it in pg["items"]))
+        clue_to = {"pocket_watch": "다은", "pearl_pin": "준호", "film_camera": "하니", "knit_gloves": "재민",
+                   "two_postcards": "미래", "ring_case": "소연", "sparkler": "도현", "invite_envelope": "시우"}
+        km_items = {it["key"]: it for pg in km["pages"] for it in pg["items"]}
+        expect("8개 소품 모두 말풍선 line 안에 복선(마음이 향한 상대)을 녹였다",
+               all(clue_to[k] in (km_items[k].get("line") or "") for k in clue_to),
+               repr({k: clue_to[k] in (km_items[k].get("line") or "") for k in clue_to}))
+        expect("《비밀의 애장품》 소개·쪽 이야기에서 플로팅 단서 문구를 걷어냈다",
+               "플로팅" not in " ".join(km.get("intro") or [])
+               and "플로팅" not in " ".join(sum([pg.get("story") or [] for pg in km["pages"]], []))
+               and "플로팅" not in (km.get("subtitle") or ""))
+        expect("진짜 커플은 미래·재민",
+               sorted(km["matchCouples"][0]["ids"]) == ["jaemin", "mirae"], repr(km["matchCouples"][0]["ids"]))
+        gm = {c["id"]: c.get("gender") for c in km["matchChars"]}
+        expect("v2.0.14 — 주인 8명 모두 여(f)/남(m) 4명씩 나뉜다",
+               set(gm.values()) == {"f", "m"}
+               and {k for k, v in gm.items() if v == "f"} == {"soyeon", "mirae", "hani", "daeun"}
+               and {k for k, v in gm.items() if v == "m"} == {"dohyun", "siwoo", "jaemin", "junho"}, repr(gm))
+        expect("3·4단계 공통 대사 5개에 성우 mp3 가 붙어 있다",
+               len(km.get("matchAudio") or {}) == 5
+               and set(km["matchAudio"].keys()) == {"p3Intro", "p3Wrong", "p3Done", "p4Intro", "p4Wrong"}
+               and all((v.get("audio") or {}).get("f") and (v.get("audio") or {}).get("m")
+                       for v in km["matchAudio"].values()))
+        expect("3단계 소품 화살표·4단계 화살표·커플 대사에 성우 mp3 가 붙어 있다",
+               all(p.get("audio", {}).get("f") for p in km["matchPairs"])
+               and all(l.get("audio", {}).get("f") for l in km["matchLinks"])
+               and bool(km["matchCouples"][0].get("audio", {}).get("f")))
+        expect("8명 모두 종이 인형 sprite 파일이 있다",
+               all((ROOT / c["sprite"]).is_file() for c in km["matchChars"]))
 
-    def broken_match(mutate):
-        d = json.loads(json.dumps(real))
-        t = next(x for x in d["themes"] if x["id"] == "secret_keepsake_match")
-        mutate(t)
-        return problems_of(d)
+        def broken_match(mutate):
+            d = json.loads(json.dumps(real))
+            t = next(x for x in d["themes"] if x["id"] == "secret_keepsake_match")
+            mutate(t)
+            return problems_of(d)
 
-    code, out = broken_match(lambda t: t["matchPairs"][0].__setitem__("right", "no_such_item"))
-    expect("matchPairs 의 없는 소품 key 를 짚는다", code == 1 and "matchPairs" in out, out[-200:])
+        code, out = broken_match(lambda t: t["matchPairs"][0].__setitem__("right", "no_such_item"))
+        expect("matchPairs 의 없는 소품 key 를 짚는다", code == 1 and "matchPairs" in out, out[-200:])
 
-    code, out = broken_match(lambda t: t["matchPairs"][1].__setitem__("left", t["matchPairs"][0]["left"]))
-    expect("matchPairs 의 중복 left 소품을 짚는다", code == 1 and "matchPairs" in out, out[-200:])
+        code, out = broken_match(lambda t: t["matchPairs"][1].__setitem__("left", t["matchPairs"][0]["left"]))
+        expect("matchPairs 의 중복 left 소품을 짚는다", code == 1 and "matchPairs" in out, out[-200:])
 
-    code, out = broken_match(lambda t: t["matchChars"][0].__setitem__("name", ""))
-    expect("matchChars 의 빈 이름을 짚는다", code == 1 and "matchChars" in out, out[-200:])
+        code, out = broken_match(lambda t: t["matchChars"][0].__setitem__("name", ""))
+        expect("matchChars 의 빈 이름을 짚는다", code == 1 and "matchChars" in out, out[-200:])
 
-    code, out = broken_match(lambda t: t["matchChars"][0].__setitem__("item", "no_item"))
-    expect("matchChars 의 없는 소품을 짚는다", code == 1 and "matchChars" in out, out[-200:])
+        code, out = broken_match(lambda t: t["matchChars"][0].__setitem__("item", "no_item"))
+        expect("matchChars 의 없는 소품을 짚는다", code == 1 and "matchChars" in out, out[-200:])
 
-    code, out = broken_match(lambda t: t["matchChars"][1].__setitem__("item", t["matchChars"][0]["item"]))
-    expect("matchChars 의 중복 소품을 짚는다", code == 1 and "matchChars" in out, out[-200:])
+        code, out = broken_match(lambda t: t["matchChars"][1].__setitem__("item", t["matchChars"][0]["item"]))
+        expect("matchChars 의 중복 소품을 짚는다", code == 1 and "matchChars" in out, out[-200:])
 
-    code, out = broken_match(lambda t: t["matchChars"][0].__setitem__("sprite", "themes/secret_keepsake_match/chars/none.png"))
-    expect("matchChars 의 없는 sprite 파일을 짚는다", code == 1 and "sprite" in out, out[-200:])
+        code, out = broken_match(lambda t: t["matchChars"][0].__setitem__("sprite", "themes/secret_keepsake_match/chars/none.png"))
+        expect("matchChars 의 없는 sprite 파일을 짚는다", code == 1 and "sprite" in out, out[-200:])
 
-    code, out = broken_match(lambda t: t["matchLinks"][0].__setitem__("from", "nobody"))
-    expect("matchLinks 의 모르는 from 을 짚는다", code == 1 and "matchLinks" in out, out[-200:])
+        code, out = broken_match(lambda t: t["matchLinks"][0].__setitem__("from", "nobody"))
+        expect("matchLinks 의 모르는 from 을 짚는다", code == 1 and "matchLinks" in out, out[-200:])
 
-    code, out = broken_match(lambda t: t["matchLinks"][1].__setitem__("item", t["matchLinks"][0]["item"]))
-    expect("matchLinks 의 중복 item 을 짚는다", code == 1 and "matchLinks" in out, out[-200:])
+        code, out = broken_match(lambda t: t["matchLinks"][1].__setitem__("item", t["matchLinks"][0]["item"]))
+        expect("matchLinks 의 중복 item 을 짚는다", code == 1 and "matchLinks" in out, out[-200:])
 
-    def swap_links(t):
-        a, b = t["matchLinks"][0], t["matchLinks"][2]
-        a["item"], b["item"] = b["item"], a["item"]
-    code, out = broken_match(swap_links)
-    expect("화살표가 바뀌어 서로를 향하지 않게 되면 matchCouples 와 다르다고 짚는다", code == 1 and "matchCouples" in out, out[-200:])
+        def swap_links(t):
+            a, b = t["matchLinks"][0], t["matchLinks"][2]
+            a["item"], b["item"] = b["item"], a["item"]
+        code, out = broken_match(swap_links)
+        expect("화살표가 바뀌어 서로를 향하지 않게 되면 matchCouples 와 다르다고 짚는다", code == 1 and "matchCouples" in out, out[-200:])
 
-    code, out = broken_match(lambda t: t["matchCouples"][0].__setitem__("ids", ["dohyun", "daeun"]))
-    expect("matchCouples 가 화살표상 서로를 향한 짝이 아니면 짚는다", code == 1 and "matchCouples" in out, out[-200:])
+        code, out = broken_match(lambda t: t["matchCouples"][0].__setitem__("ids", ["dohyun", "daeun"]))
+        expect("matchCouples 가 화살표상 서로를 향한 짝이 아니면 짚는다", code == 1 and "matchCouples" in out, out[-200:])
 
-    code, out = broken_match(lambda t: t.pop("matchChars"))
-    expect("mode match 인데 matchChars 가 없으면 짚는다", code == 1 and "matchChars" in out, out[-200:])
+        code, out = broken_match(lambda t: t.pop("matchChars"))
+        expect("mode match 인데 matchChars 가 없으면 짚는다", code == 1 and "matchChars" in out, out[-200:])
 
-    code, out = broken_match(lambda t: t.pop("matchLinks"))
-    expect("mode match 인데 matchLinks 가 없으면 짚는다", code == 1 and "matchLinks" in out, out[-200:])
+        code, out = broken_match(lambda t: t.pop("matchLinks"))
+        expect("mode match 인데 matchLinks 가 없으면 짚는다", code == 1 and "matchLinks" in out, out[-200:])
 
-    code, out = broken_match(lambda t: t.pop("matchCouples"))
-    expect("mode match 인데 matchCouples 가 없으면 짚는다", code == 1 and "matchCouples" in out, out[-200:])
+        code, out = broken_match(lambda t: t.pop("matchCouples"))
+        expect("mode match 인데 matchCouples 가 없으면 짚는다", code == 1 and "matchCouples" in out, out[-200:])
 
-    code, out = broken_match(lambda t: t["matchAudio"]["p3Intro"].__setitem__("line", ""))
-    expect("matchAudio 의 빈 대사를 짚는다", code == 1 and "matchAudio" in out, out[-200:])
+        code, out = broken_match(lambda t: t["matchAudio"]["p3Intro"].__setitem__("line", ""))
+        expect("matchAudio 의 빈 대사를 짚는다", code == 1 and "matchAudio" in out, out[-200:])
 
-    code, out = broken_match(lambda t: t["matchAudio"].__setitem__("p9Nope", {"line": "x"}))
-    expect("matchAudio 의 모르는 키를 짚는다", code == 1 and "matchAudio" in out, out[-200:])
+        code, out = broken_match(lambda t: t["matchAudio"].__setitem__("p9Nope", {"line": "x"}))
+        expect("matchAudio 의 모르는 키를 짚는다", code == 1 and "matchAudio" in out, out[-200:])
 
-    code, out = broken_match(lambda t: t["pages"][0]["items"][0].__setitem__("whisper", "가" * 121))
-    expect("whisper 가 120자를 넘으면 짚는다", code == 1 and "whisper" in out, out[-200:])
+        code, out = broken_match(lambda t: t["pages"][0]["items"][0].__setitem__("whisper", "가" * 121))
+        expect("whisper 가 120자를 넘으면 짚는다", code == 1 and "whisper" in out, out[-200:])
 
-    code, out = broken_match(lambda t: t["matchChars"][0].__setitem__("gender", "x"))
-    expect("matchChars 의 잘못된 gender 를 짚는다", code == 1 and "gender" in out, out[-200:])
+        code, out = broken_match(lambda t: t["matchChars"][0].__setitem__("gender", "x"))
+        expect("matchChars 의 잘못된 gender 를 짚는다", code == 1 and "gender" in out, out[-200:])
 
-    def not_match(d):
-        t = next(x for x in d["themes"] if x["id"] == "secret_keepsake_match")
-        t.pop("mode", None)
+        def not_match(d):
+            t = next(x for x in d["themes"] if x["id"] == "secret_keepsake_match")
+            t.pop("mode", None)
 
-    d2 = json.loads(json.dumps(real))
-    not_match(d2)
-    code, out = problems_of(d2)
-    expect("match 데이터가 있는데 mode 가 match 가 아니면 짚는다", code == 1 and "mode" in out, out[-200:])
+        d2 = json.loads(json.dumps(real))
+        not_match(d2)
+        code, out = problems_of(d2)
+        expect("match 데이터가 있는데 mode 가 match 가 아니면 짚는다", code == 1 and "mode" in out, out[-200:])
 
-    # 옛 v2.0.12 형식(matchPeople 만 있는 책)도 통과한다 — 하위 호환
-    oldm = json.loads(json.dumps(real))
-    t_old = next(x for x in oldm["themes"] if x["id"] == "secret_keepsake_match")
-    for k in ("matchChars", "matchLinks", "matchCouples", "matchAudio"):
-        t_old.pop(k, None)
-    t_old["matchPeople"] = [
-        {"id": "pearl_ring", "left": {"name": "머리핀의 주인"}, "right": {"name": "반지의 주인"}, "line": "두 사람"}
-    ]
-    t_old["matchPairs"] = [{"id": "pearl_ring", "left": "pearl_pin", "right": "ring_case", "line": "머리핀과 반지"}]
-    code, out = problems_of(oldm)
-    expect("옛 v2.0.12 matchPeople 형식도 그대로 통과한다", code == 0, out[-300:])
+        # 옛 v2.0.12 형식(matchPeople 만 있는 책)도 통과한다 — 하위 호환
+        oldm = json.loads(json.dumps(real))
+        t_old = next(x for x in oldm["themes"] if x["id"] == "secret_keepsake_match")
+        for k in ("matchChars", "matchLinks", "matchCouples", "matchAudio"):
+            t_old.pop(k, None)
+        t_old["matchPeople"] = [
+            {"id": "pearl_ring", "left": {"name": "머리핀의 주인"}, "right": {"name": "반지의 주인"}, "line": "두 사람"}
+        ]
+        t_old["matchPairs"] = [{"id": "pearl_ring", "left": "pearl_pin", "right": "ring_case", "line": "머리핀과 반지"}]
+        code, out = problems_of(oldm)
+        expect("옛 v2.0.12 matchPeople 형식도 그대로 통과한다", code == 0, out[-300:])
 
     # ⑧ v2.0.19 재발 방지 — 모든 편의 소품 대사·힌트·쪽·소개의 성우 음원(f·m)이 실제 mp3 로 있어야 한다.
     def broken_audio(mutate):
