@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T20:17:40+09:00",
+  "updatedAt": "2026-12-20T20:55:14+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -4646,7 +4646,7 @@
       "title": "별빛 서울, 케이팝 성지순례",
       "subtitle": "남산타워와 잠실주경기장, 화면 너머 꿈꾸던 그 무대",
       "accent": "#5b3fa8",
-      "shelf": "⚔️ 케데헌",
+      "shelf": "☕ 트렌드·일상",
       "cover": "themes/kpop_pilgrimage/p1.jpg",
       "coverFocus": [
         50,
@@ -5829,7 +5829,7 @@
       "title": "신의 한 수: 이세돌 vs 알파고 제4국",
       "subtitle": "0대 3의 벼랑 끝, 백 78수가 판을 뒤집은 날",
       "accent": "#1d3b5c",
-      "shelf": "⚫ 바둑",
+      "shelf": "🚀 인류의 도전",
       "cover": "themes/leesedol_alphago/p2.jpg",
       "coverFocus": [
         50,
@@ -10001,10 +10001,8 @@
     "🎤 케이팝 스토리",
     "💌 K-드라마",
     "🎭 뮤지컬",
-    "⚔️ 케데헌",
     "🌿 마음 동화",
     "🌟 꿈과 도전",
-    "⚫ 바둑",
     "💕 연애"
   ]
 }
