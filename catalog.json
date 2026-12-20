@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T05:40:55+09:00",
+  "updatedAt": "2026-12-21T08:13:04+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -9578,7 +9578,7 @@
       "subtitle": "1950년 12월, 눈 내리는 흥남항에서 거제도까지 — 193척의 배와 14,000명의 항해",
       "accent": "#223b5e",
       "shelf": "🏯 역사",
-      "preview": true,
+      "preview": false,
       "cover": "themes/heungnam_evacuation/p1.jpg",
       "coverFocus": [
         50,
