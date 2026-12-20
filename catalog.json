@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T19:09:02+09:00",
+  "updatedAt": "2026-12-20T19:11:47+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -8611,7 +8611,7 @@
       "shelf": "🧠 MBTI 테스트",
       "category": "🧠 MBTI 테스트",
       "mode": "mbti",
-      "preview": true,
+      "preview": false,
       "bgm": "bgm/bgm_mbti_hideout.mp3",
       "cover": "themes/mbti_hideout/p1.jpg",
       "coverFocus": [
