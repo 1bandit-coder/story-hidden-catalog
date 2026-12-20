@@ -25,26 +25,64 @@ FX = ("battle", "move")
 ACCENT = re.compile(r"^#[0-9a-fA-F]{6}$")
 
 
-def check_audio(v, where, problems, notes):
-    """성우 음원 { f, m } — 경로 규칙과 파일 존재를 본다(없으면 앱은 TTS 로 넘어간다)."""
+VOICES = ("f", "m")
+
+
+def is_mp3_bytes(head: bytes) -> bool:
+    """MP3 파일 머리 — ID3 태그 또는 MPEG 오디오 프레임 동기(0xFF 0xEx)."""
+    if head[:3] == b"ID3":
+        return True
+    return len(head) >= 2 and head[0] == 0xFF and (head[1] & 0xE0) == 0xE0
+
+
+def check_audio(v, where, problems, notes, required=False):
+    """성우 음원 { f, m } — 경로 규칙과 파일 존재를 본다(없으면 앱은 TTS 로 넘어간다).
+
+    v2.0.19(재발 방지) — required=True 면 그 자리에 f·m 두 성우 음원이 **반드시** 있어야 한다:
+      · audio/hintAudio 필드가 없거나 한쪽 성우가 빠지면 문제
+      · 파일이 없거나 너무 작거나(1KB 미만) MP3 헤더가 아니면 문제(참고가 아니라 고칠 곳)
+      · 남성(m) 음원이 없으면 앱이 조용히 넘어가고, 여성(f) 음원이 없거나 재생에 실패하면
+        시스템 TTS(기계음)로 떨어지므로 두 성우 모두 실제 파일이 있어야 한다.
+    """
     if v is None:
+        if required:
+            problems.append(f"{where}: 성우 음원이 없습니다 — \"f\"·\"m\" 두 성우의 mp3 가 모두 있어야 합니다(없으면 앱이 TTS/무음으로 떨어진다)")
         return
     if not isinstance(v, dict):
         problems.append(f"{where}: audio 는 {{ \"f\": …, \"m\": … }} 객체여야 합니다")
         return
+    if required:
+        for voice in VOICES:
+            if not v.get(voice):
+                problems.append(f"{where}: {voice} 성우 음원이 빠졌습니다 — 두 성우(f·m) mp3 가 모두 있어야 합니다")
+    seen_paths = {}
     for voice, rel in v.items():
-        if voice not in ("f", "m"):
+        if voice not in VOICES:
             problems.append(f"{where}: audio 의 키는 f/m 만 됩니다 ({voice!r})")
             continue
         rel = str(rel)
         if not AUDIO.match(rel) or rel.startswith("/") or ".." in rel:
             problems.append(f"{where}: {voice} 음원 경로가 잘못되었습니다 ({rel!r})")
             continue
+        if rel in seen_paths:
+            problems.append(f"{where}: {voice} 음원이 {seen_paths[rel]} 성우와 같은 파일입니다 — 성우별로 다른 파일이어야 합니다 ({rel})")
+        seen_paths[rel] = voice
         f = ROOT / rel
         if not f.is_file():
-            notes.append(f"{where}: {voice} 음원 파일이 아직 없습니다 — {rel}")
+            if required:
+                problems.append(f"{where}: {voice} 음원 파일이 없습니다 — {rel}")
+            else:
+                notes.append(f"{where}: {voice} 음원 파일이 아직 없습니다 — {rel}")
         elif f.stat().st_size < 1000:
-            problems.append(f"{where}: {voice} 음원이 너무 작습니다 — {rel}")
+            problems.append(f"{where}: {voice} 음원이 너무 작습니다 — {rel} ({f.stat().st_size}B)")
+        elif f.suffix.lower() == ".mp3":
+            try:
+                with open(f, "rb") as fh:
+                    head = fh.read(4)
+            except OSError:
+                head = b""
+            if not is_mp3_bytes(head):
+                problems.append(f"{where}: {voice} 음원이 MP3 파일이 아닙니다 — {rel}")
 
 
 def check_drag_target(v, where, problems):
@@ -543,17 +581,19 @@ def check(path: pathlib.Path) -> int:
         # 완독 화면 엔딩 영상 — 없으면 앱이 지금처럼 글과 낭독으로 마무리한다.
         check_ending_video(t.get("endingVideo"), where, problems, notes)
 
-        # 책 소개(intro)·엔딩 성우 음원 — 없으면 앱이 TTS 로 읽으므로 '참고'로만 알린다.
-        check_audio(t.get("introAudio"), where + " 소개", problems, notes)
-        check_audio(t.get("endingAudio"), where + " 엔딩", problems, notes)
+        # 책 소개(intro)·엔딩 성우 음원 — 없으면 앱이 TTS 로 읽으므로 두 성우 모두 있어야 한다(v2.0.19).
+        check_audio(t.get("introAudio"), where + " 소개", problems, notes, required=True)
+        check_audio(t.get("endingAudio"), where + " 엔딩", problems, notes, required=True)
 
         # 🔍 CSI 해설(lead)·용의자 오답(wrong) 성우 음원 — v1.0.15.
         case = t.get("case") or {}
         if isinstance(case, dict) and case.get("suspects"):
-            check_audio(case.get("leadAudio"), where + " 사건 해설", problems, notes)
+            check_audio(case.get("leadAudio"), where + " 사건 해설", problems, notes, required=True)
             for s in case.get("suspects") or []:
                 if isinstance(s, dict):
-                    check_audio(s.get("wrongAudio"), where + " 용의자 %s 오답" % s.get("id", "?"), problems, notes)
+                    # 오답 대사가 있는 용의자만 wrongAudio 가 필요하다(정답 용의자는 wrong 이 없다).
+                    check_audio(s.get("wrongAudio"), where + " 용의자 %s 오답" % s.get("id", "?"), problems, notes,
+                                required=bool(str(s.get("wrong", "")).strip()))
 
         pages = t.get("pages") or []
         if not (1 <= len(pages) <= 8):
@@ -574,8 +614,8 @@ def check(path: pathlib.Path) -> int:
             if len(story) > 5 or any(len(str(s)) > 300 for s in story):
                 problems.append(f"{pw}: story 는 5줄·각 300자까지입니다")
             check_clean_bg(p.get("cleanBg"), pw, tid, problems, notes)
-            check_audio(p.get("audio"), pw, problems, notes)
-            check_audio(p.get("congratsAudio"), pw + " 축하 인사", problems, notes)
+            check_audio(p.get("audio"), pw, problems, notes, required=True)
+            check_audio(p.get("congratsAudio"), pw + " 축하 인사", problems, notes, required=True)
             check_timer(p, pw, problems)
             items = p.get("items") or []
             if not (1 <= len(items) <= 6):
@@ -604,8 +644,9 @@ def check(path: pathlib.Path) -> int:
                 r = it.get("r")
                 if not isinstance(r, (int, float)) or not (0.5 <= r <= 20):
                     problems.append(f"{iw}: r 은 0.5~20 이어야 합니다 ({r!r})")
-                check_audio(it.get("audio"), iw, problems, notes)
-                check_audio(it.get("hintAudio"), iw + " 힌트", problems, notes)
+                # 소품 대사·힌트는 빠지면 MBTI/일반 모드에서 TTS(기계음)·무음으로 떨어지므로 필수(v2.0.19).
+                check_audio(it.get("audio"), iw, problems, notes, required=True)
+                check_audio(it.get("hintAudio"), iw + " 힌트", problems, notes, required=True)
                 check_drag_target(it.get("dragTarget"), iw, problems)
                 check_drag_order(it.get("dragOrder"), iw, problems)
                 if it.get("dragOrder") is not None:
