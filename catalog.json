@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T21:57:08+09:00",
+  "updatedAt": "2026-12-20T22:08:25+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -6734,457 +6734,242 @@
       }
     },
     {
-      "id": "solo_heart_signal",
-      "bgm": "bgm/bgm_solo_heart_signal.mp3",
+      "id": "solo_house",
+      "bgm": "bgm/bgm_solo_house.mp3",
       "title": "솔로 하우스: 첫눈에 들킨 속마음",
-      "subtitle": "순정만화로 다시 읽는 겨울 산책 짝짓기 · 소품 연애극 2쪽",
+      "subtitle": "명랑·순정만화로 다시 읽는 한밤중 테라스 오해 풀이 · 소품 연애극 2쪽",
       "accent": "#d15c86",
       "shelf": "💕 연애",
       "preview": true,
-      "mode": "match",
+      "cover": "themes/solo_house/p2.jpg",
       "coverFocus": [
         50,
-        30
+        42
       ],
-      "cover": "themes/solo_heart_signal/cover.jpg",
       "intro": [
-        "겨울 아침, 솔로 하우스의 여덟 사람이 눈 내린 산책길로 나섰어요. 여자 넷 하린·서아·유나·채원, 남자 넷 준서·도윤·태오·시온.",
-        "하린과 준서는 나란히 걷다가 하나의 목도리를 함께 두르고, 핫팩과 보온 물병을 나눠 쥐었지요. 그런데 바로 뒤에서 누군가 다정하게 웃으며 속삭이고 있었어요.",
-        "집으로 돌아온 식탁에는 하트 오므라이스, 커플 머그, 하트 왁스로 봉한 손편지, 그리고 두 장의 약속 티켓이 놓였어요. 누군가 남의 것을 슬쩍 가져가면서 오해가 터지기 시작합니다.",
-        "소품을 찾을 때마다 흘러나오는 속마음 한 줄을 모아, 엇갈리는 화살표 사이에서 진짜 마음이 통한 커플을 찾아내세요."
+        "겨울 햇살이 드는 솔로 하우스 거실. 같은 집에 사는 도윤·서아·지우·하진은 어느새 서로의 눈빛을 살피는 사이가 되었어요. 도윤과 서아는 아무도 모르게 마음을 나누고 있었지요.",
+        "그런데 그날 오후, 지우가 손으로 입을 가린 채 의미심장하게 속삭입니다. '어제 밤에 도윤 씨가 테라스에서 누군가에게 꽃다발을 건네는 걸 봤어요. 서아 씨가 아닌 것 같던데…'",
+        "그 한마디는 하진의 입을 거쳐 서아의 귀에 닿으며 조금씩 다른 이야기로 바뀌었고, 거실의 공기는 순식간에 차가워졌어요. 도윤은 손사래를 치며 설명하려 했지만 말은 목에 걸리고 맙니다.",
+        "그날 밤 11시 반, 약속도 없이 테라스에서 마주 선 두 사람. 거실의 네 가지 소품과 테라스에 남은 네 가지 흔적을 찾아, 넘겨짚은 소문 너머의 진짜 마음을 확인해 주세요."
       ],
-      "ending": "식탁의 오해가 풀리고, 하린과 준서는 하나의 목도리를 함께 두른 채 정원으로 걸어 나왔어요. 서아가 가로챈 약속 티켓은 주인인 채원의 손으로 돌아갔고, 도윤의 미끼 쪽지는 바람에 날려 사라졌지요. 태오와 유나는 나란히 머그를 들고 웃었어요. 뒤에서 속삭이며 흔들던 경쟁자 커플 서아와 도윤은 그렇게 깨졌답니다. 하린과 준서가 서로를 안았을 때, 겨울답지 않게 따뜻한 하트가 두 사람 위로 피어올랐어요.",
+      "ending": "밤 11시 반의 테라스, 도윤이 준비한 건 다른 누군가가 아니라 서아를 위한 작은 기념일이었습니다. 한 달 전 첫눈 날 처음으로 마음을 확인한 두 사람을 위해, 그는 꽃다발을 감추듯 준비하고 테라스를 닦아 두고 유자차 두 잔을 따라 두었던 거지요. 지우가 본 꽃다발도, 하진이 옮기며 어긋난 이야기도 모두 서아를 향한 마음에서 시작된 것이었어요. '남의 말 대신 직접 물어보길 잘했어.' 서아가 웃으며 물으면, 도윤은 빨개진 얼굴로 꽃다발의 산호색 리본을 조심스레 풀어 그녀의 손목에 감아 주었습니다. 랜턴 불빛 아래 두 사람의 그림자가 나란히 겹치고, 테라스 너머 밤하늘에 올해 첫눈이 소복소복 내리기 시작했어요.",
       "pages": [
         {
-          "id": "solo_heart_signal_p1",
-          "title": "아침 산책, 겨울 햇살 길",
-          "image": "themes/solo_heart_signal/p1.jpg",
-          "cleanBg": "themes/solo_heart_signal/p1_bg.jpg",
+          "id": "solo_house_p1",
+          "title": "오후의 거실, 엇갈린 시선과 한 마디",
+          "image": "themes/solo_house/p1.jpg",
           "aspect": [
             1280,
             853
           ],
           "hero": {
-            "name": "하린",
-            "cx": 41,
+            "name": "서아",
+            "cx": 31,
             "cy": 42
           },
           "story": [
-            "눈이 그친 겨울 아침, 여덟 사람은 눈 덮인 공원 산책길로 나섰어요. 하린과 준서는 어느새 나란히, 발걸음을 맞춰 걷고 있었지요.",
-            "하린이 챙겨 온 핫팩을 준서의 손에 쥐여 주고, 두 사람의 목에는 하나의 긴 목도리가 함께 둘러졌어요. 보온 물병도 두 사람 사이를 오가며 김이 모락모락 피어났습니다.",
-            "그런데 한 걸음 뒤에서 서아가 다정하게 웃고 있었어요. 앞에서는 '두 분 정말 어울려요' 하면서, 돌아서자마자 도윤과 눈을 맞추고는 무언가를 속삭였지요.",
-            "장갑 낀 손이 하린의 코트 주머니에 접힌 쪽지를 슬쩍 밀어 넣었어요. 산책길 곳곳에 숨은 네 가지 소품을 찾아, 누구의 마음이 어디를 향하는지 읽어 보세요."
+            "겨울 오후, 솔로 하우스 거실에 따스한 햇살이 쏟아집니다. 소파에 앉은 서아가 핑크 리본 머리핀을 만지작거리며 웃고 있고, 그런 그녀를 바라보던 도윤은 눈이 마주치자 얼른 손사래를 칩니다.",
+            "서아 앞 민트색 머그잔에는 김이 모락모락 피어오르는 유자차. 그 컵은 도윤이 매일 아침 서아 자리에 맞춰 씻어 두는 머그잔이었어요. 하지만 두 사람은 아직 그 마음을 입 밖에 꺼내지 못했지요.",
+            "그때 소파 뒤에 기대 있던 지우가 손으로 입을 가린 채 나지막이 속삭입니다. '어제 밤에 도윤 씨가 테라스에서 꽃다발을 들고 있던데요? 서아 씨가 아닌 다른 사람이었던 것 같은데…'",
+            "티테이블에는 붉은 하트 씰로 봉한 접힌 메모지와 열린 립밤 케이스가 놓여 있고, 사이드 테이블의 탁상 시계는 밤 11시 반을 가리킨 채 째깍째깍. 지우의 한마디는 순식간에 거실을 한 바퀴 돌았습니다.",
+            "소파와 티테이블 곳곳에 숨은 네 가지 소품을 찾아, 엇갈리기 시작한 두 사람의 마음을 읽어 보세요."
           ],
-          "congrats": "네 가지 소품을 모두 찾았어요! 이제 집으로 돌아가 식탁에 둘러앉아요.",
+          "congrats": "네 가지 소품을 모두 찾았어요! 탁상 시계가 가리키는 밤 11시 반이 코앞으로 다가오고 있어요.",
           "items": [
             {
-              "key": "scarf",
-              "name": "커플 목도리",
-              "x": 50.0,
-              "y": 45.0,
-              "r": 8.0,
-              "hint": "두 사람의 목을 이어 주는, 붉고 크림색 체크무늬 목도리 한가운데를 찾아보세요.",
-              "line": "하린이 밤새 한 코씩 짠 커플 목도리예요. 두 사람의 목에 함께 둘러진 건, 준서가 '같이 두르자'며 먼저 끝을 당겨 준 거였죠. 하린의 마음도 이 목도리처럼 준서 쪽으로 감겨 있었어요.",
+              "key": "desk_clock",
+              "name": "탁상 시계",
+              "x": 6.6,
+              "y": 73.5,
+              "r": 4.2,
+              "hint": "왼쪽 아래 작은 사이드 테이블 위, 밤 11시 반을 가리키는 작은 원형 탁상 시계를 찾아보세요.",
+              "line": "도윤이 테라스 약속을 위해 슬쩍 맞춰 둔 탁상 시계예요. 째깍째깍, 거실의 시간은 오늘 밤 11시 반을 향해 가고 있었습니다.",
               "audio": {
-                "f": "themes/solo_heart_signal/audio/f/p1_scarf.mp3",
-                "m": "themes/solo_heart_signal/audio/m/p1_scarf.mp3"
+                "f": "themes/solo_house/audio/f/p1_desk_clock.mp3",
+                "m": "themes/solo_house/audio/m/p1_desk_clock.mp3"
               },
               "hintAudio": {
-                "f": "themes/solo_heart_signal/audio/f/p1_scarf_hint.mp3",
-                "m": "themes/solo_heart_signal/audio/m/p1_scarf_hint.mp3"
+                "f": "themes/solo_house/audio/f/p1_desk_clock_hint.mp3",
+                "m": "themes/solo_house/audio/m/p1_desk_clock_hint.mp3"
               },
-              "icon": "🧣"
+              "icon": "🕰️"
             },
             {
-              "key": "hot_pack",
-              "name": "하트 핫팩",
-              "x": 42.0,
-              "y": 64.2,
-              "r": 5.2,
-              "hint": "하린이 흰 장갑 두 손으로 꼭 쥐고 있는, 하트가 찍힌 분홍색 핫팩을 찾아보세요.",
-              "line": "서아가 '손 시려울 텐데요' 하며 다정하게 내민 핫팩이에요. 받아 든 하린이 바로 준서의 손에도 쥐여 줬지요. 그런데 돌아선 서아의 미소는 어쩐지 조금 서늘해 보였답니다.",
-              "audio": {
-                "f": "themes/solo_heart_signal/audio/f/p1_hot_pack.mp3",
-                "m": "themes/solo_heart_signal/audio/m/p1_hot_pack.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/solo_heart_signal/audio/f/p1_hot_pack_hint.mp3",
-                "m": "themes/solo_heart_signal/audio/m/p1_hot_pack_hint.mp3"
-              },
-              "icon": "♨️"
-            },
-            {
-              "key": "water_bottle",
-              "name": "보온 물병",
-              "x": 63.3,
-              "y": 64.8,
-              "r": 6.3,
-              "hint": "준서가 한 손에 들어 올린, 로즈골드 뚜껑의 투명 보온 물병을 찾아보세요.",
-              "line": "태오가 새벽부터 따뜻한 유자차를 담아 온 보온 물병이에요. 준서가 한 모금 마시고 하린에게 건넸지요. 아무 말 없이 같은 병을 나눠 마신 두 사람이었습니다.",
-              "audio": {
-                "f": "themes/solo_heart_signal/audio/f/p1_water_bottle.mp3",
-                "m": "themes/solo_heart_signal/audio/m/p1_water_bottle.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/solo_heart_signal/audio/f/p1_water_bottle_hint.mp3",
-                "m": "themes/solo_heart_signal/audio/m/p1_water_bottle_hint.mp3"
-              },
-              "icon": "💧"
-            },
-            {
-              "key": "bait_note",
-              "name": "달콤한 미끼 쪽지",
-              "x": 22.9,
-              "y": 84.3,
+              "key": "mint_mug",
+              "name": "민트색 머그잔",
+              "x": 40.2,
+              "y": 78.6,
               "r": 4.4,
-              "hint": "왼쪽 아래, 장갑 낀 손이 하린의 코트 주머니에 밀어 넣는 접힌 쪽지를 찾아보세요.",
-              "line": "도윤이 하린 몰래 코트 주머니에 넣은 미끼 쪽지예요. '준서가 어젯밤 서아와 오래 이야기했다'고 적혀 있었지요. 이 쪽지는 누구의 소품과도 이어지지 않아요. 짝지으려 하면 톡 튕겨 돌아옵니다.",
+              "hint": "티테이블 왼쪽, 김이 모락모락 피어오르는 민트색 머그잔을 찾아보세요.",
+              "line": "서아가 아껴 쓰는 민트색 머그잔이에요. 매일 아침 이 컵에 따뜻한 유자차를 채워 두는 사람은 다름 아닌 도윤이었답니다.",
               "audio": {
-                "f": "themes/solo_heart_signal/audio/f/p1_bait_note.mp3",
-                "m": "themes/solo_heart_signal/audio/m/p1_bait_note.mp3"
+                "f": "themes/solo_house/audio/f/p1_mint_mug.mp3",
+                "m": "themes/solo_house/audio/m/p1_mint_mug.mp3"
               },
               "hintAudio": {
-                "f": "themes/solo_heart_signal/audio/f/p1_bait_note_hint.mp3",
-                "m": "themes/solo_heart_signal/audio/m/p1_bait_note_hint.mp3"
-              },
-              "icon": "📝"
-            }
-          ],
-          "audio": {
-            "f": "themes/solo_heart_signal/audio/f/p1.mp3",
-            "m": "themes/solo_heart_signal/audio/m/p1.mp3"
-          },
-          "congratsAudio": {
-            "f": "themes/solo_heart_signal/audio/f/p1_congrats.mp3",
-            "m": "themes/solo_heart_signal/audio/m/p1_congrats.mp3"
-          }
-        },
-        {
-          "id": "solo_heart_signal_p2",
-          "title": "산책 후 식탁, 오해가 터진 순간",
-          "image": "themes/solo_heart_signal/p2.jpg",
-          "cleanBg": "themes/solo_heart_signal/p2_bg.jpg",
-          "aspect": [
-            1280,
-            853
-          ],
-          "hero": {
-            "name": "하린",
-            "cx": 17,
-            "cy": 40
-          },
-          "story": [
-            "집으로 돌아오자 햇살이 드는 식탁에 브런치가 차려졌어요. 새벽부터 하린이 준비한 하트 오므라이스, 나란히 놓인 두 개의 머그, 하트 왁스로 봉한 손편지까지.",
-            "그런데 식탁 위에는 서아가 슬쩍 손을 뻗어 자기 쪽으로 끌어당긴 약속 티켓 두 장이 놓여 있었어요. '준서 씨가 주신 거예요.' 그 한마디에 하린의 얼굴이 굳었지요.",
-            "준서가 급히 일어서며 설명하려 했지만, 하린은 이미 마음에 금이 간 듯 가슴을 누르고 서 있었어요. 도윤은 그 뒤에 서서 능글맞게 웃기만 하고요.",
-            "식탁 위 네 가지 소품을 찾아, 오해 뒤에 숨은 진짜 주인과 마음을 읽어 보세요."
-          ],
-          "congrats": "식탁 위 네 가지 소품을 모두 찾았어요! 이제 펼침면과 정원 무대에서 짝을 확인해요.",
-          "items": [
-            {
-              "key": "heart_omurice",
-              "name": "하트 오므라이스",
-              "x": 27.9,
-              "y": 57.6,
-              "r": 4.6,
-              "hint": "식탁 왼쪽 흰 접시 위, 케첩으로 하트를 그린 노란 오므라이스를 찾아보세요.",
-              "line": "하린이 새벽부터 준서를 위해 만든 하트 오므라이스예요. 첫 산책이 끝나면 함께 먹으려고, 하트는 언제나처럼 준서 쪽으로 향해 있었어요.",
-              "audio": {
-                "f": "themes/solo_heart_signal/audio/f/p2_heart_omurice.mp3",
-                "m": "themes/solo_heart_signal/audio/m/p2_heart_omurice.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/solo_heart_signal/audio/f/p2_heart_omurice_hint.mp3",
-                "m": "themes/solo_heart_signal/audio/m/p2_heart_omurice_hint.mp3"
-              },
-              "icon": "🍳"
-            },
-            {
-              "key": "couple_mug",
-              "name": "커플 머그",
-              "x": 37.2,
-              "y": 54.2,
-              "r": 4.4,
-              "hint": "식탁 가운데 나란히 놓인, 별이 그려진 분홍 머그와 달이 그려진 하늘색 머그 한 쌍을 찾아보세요.",
-              "line": "준서가 식탁에 나란히 놓은 커플 머그예요. 별 머그는 하린 자리, 달 머그는 준서 자리. 서아가 아무리 손을 뻗어도 이 머그는 한 치도 움직이지 않았답니다.",
-              "audio": {
-                "f": "themes/solo_heart_signal/audio/f/p2_couple_mug.mp3",
-                "m": "themes/solo_heart_signal/audio/m/p2_couple_mug.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/solo_heart_signal/audio/f/p2_couple_mug_hint.mp3",
-                "m": "themes/solo_heart_signal/audio/m/p2_couple_mug_hint.mp3"
+                "f": "themes/solo_house/audio/f/p1_mint_mug_hint.mp3",
+                "m": "themes/solo_house/audio/m/p1_mint_mug_hint.mp3"
               },
               "icon": "☕"
             },
             {
-              "key": "hand_letter",
-              "name": "손편지",
-              "x": 37.8,
-              "y": 59.9,
-              "r": 4.0,
-              "hint": "식탁 앞 레이스 위, 붉은 하트 왁스로 봉한 크림색 봉투를 찾아보세요.",
-              "line": "시온이 밤새 쓴 손편지예요. 봉투 안쪽에 적힌 이름은 하린이 아니라 유나였어요. 시온의 조용한 시선이 늘 머물던 곳은, 머그 두 개를 닦고 있던 유나였답니다.",
+              "key": "folded_note",
+              "name": "접힌 메모지",
+              "x": 53.4,
+              "y": 78.6,
+              "r": 5.2,
+              "hint": "티테이블 한가운데, 붉은 하트 씰로 봉한 접힌 메모지를 찾아보세요.",
+              "line": "도윤이 서아에게 몰래 전하려던 메모지예요. '오늘 밤 11시 반, 테라스에서 꼭.' 지우가 먼저 발견해 호기심에 들춰본 것이 오해의 씨앗이 되었지요.",
               "audio": {
-                "f": "themes/solo_heart_signal/audio/f/p2_hand_letter.mp3",
-                "m": "themes/solo_heart_signal/audio/m/p2_hand_letter.mp3"
+                "f": "themes/solo_house/audio/f/p1_folded_note.mp3",
+                "m": "themes/solo_house/audio/m/p1_folded_note.mp3"
               },
               "hintAudio": {
-                "f": "themes/solo_heart_signal/audio/f/p2_hand_letter_hint.mp3",
-                "m": "themes/solo_heart_signal/audio/m/p2_hand_letter_hint.mp3"
+                "f": "themes/solo_house/audio/f/p1_folded_note_hint.mp3",
+                "m": "themes/solo_house/audio/m/p1_folded_note_hint.mp3"
               },
               "icon": "💌"
             },
             {
-              "key": "date_ticket",
-              "name": "가로챈 약속 티켓",
-              "x": 49.5,
-              "y": 55.7,
-              "r": 3.6,
-              "hint": "식탁 오른쪽, 서아의 손끝에 끌려가고 있는 분홍색과 민트색 티켓 두 장을 찾아보세요.",
-              "line": "채원이 여덟 사람 몫으로 예매해 둔 주말 전시회 약속 티켓이에요. 한 장은 준서 옆자리, 한 장은 하린 몫이었는데 서아의 손끝에 슬쩍 끌려가고 있었지요. 가져가지 말아야 할 소품이었어요.",
+              "key": "lip_balm",
+              "name": "열린 립밤 케이스",
+              "x": 65.4,
+              "y": 78.8,
+              "r": 4.3,
+              "hint": "티테이블 오른쪽, 뚜껑이 활짝 열린 분홍빛 립밤 케이스를 찾아보세요.",
+              "line": "지우의 립밤이에요. 립밤 뚜껑에 비친 서아의 얼굴을 슬쩍 살피며 입을 가린 지우가, 그때 의미심장한 한마디를 속삭였답니다.",
               "audio": {
-                "f": "themes/solo_heart_signal/audio/f/p2_date_ticket.mp3",
-                "m": "themes/solo_heart_signal/audio/m/p2_date_ticket.mp3"
+                "f": "themes/solo_house/audio/f/p1_lip_balm.mp3",
+                "m": "themes/solo_house/audio/m/p1_lip_balm.mp3"
               },
               "hintAudio": {
-                "f": "themes/solo_heart_signal/audio/f/p2_date_ticket_hint.mp3",
-                "m": "themes/solo_heart_signal/audio/m/p2_date_ticket_hint.mp3"
+                "f": "themes/solo_house/audio/f/p1_lip_balm_hint.mp3",
+                "m": "themes/solo_house/audio/m/p1_lip_balm_hint.mp3"
               },
-              "icon": "🎟️"
+              "icon": "💄"
             }
           ],
           "audio": {
-            "f": "themes/solo_heart_signal/audio/f/p2.mp3",
-            "m": "themes/solo_heart_signal/audio/m/p2.mp3"
+            "f": "themes/solo_house/audio/f/p1.mp3",
+            "m": "themes/solo_house/audio/m/p1.mp3"
           },
           "congratsAudio": {
-            "f": "themes/solo_heart_signal/audio/f/p2_congrats.mp3",
-            "m": "themes/solo_heart_signal/audio/m/p2_congrats.mp3"
+            "f": "themes/solo_house/audio/f/p1_congrats.mp3",
+            "m": "themes/solo_house/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "solo_house_p2",
+          "title": "한밤중 테라스, 소문 너머의 진실",
+          "image": "themes/solo_house/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "서아",
+            "cx": 31,
+            "cy": 42
+          },
+          "story": [
+            "밤 11시 반, 별이 총총한 겨울 하늘 아래 솔로 하우스 테라스가 랜턴 불빛으로 노랗게 물듭니다. 서아는 팔짱을 낀 채 눈을 붉히고 서 있고, 도윤은 가슴에 한 손을 얹은 채 조심스레 그녀를 부릅니다.",
+            "테라스 기둥 위에는 도윤이 한 시간 전부터 켜 두고 기다린 랜턴이 놓여 있었어요. 넘어지지 말라고, 오는 길이 어둡지 말라고 발밑을 밝혀 둔 불빛이었지요.",
+            "테이블 위에는 김이 다 식어 버린 찻잔, 그 옆에는 크림빛 장미 꽃다발과 산호색 리본이 놓여 있습니다. 난간에는 눈비에 젖은 의자를 닦아 둔 손수건까지 걸려 있네요.",
+            "서아는 불쑥 물었습니다. '어제 그 꽃다발, 누구 주려고 했어?' 도윤이 천천히 웃으며 답했어요. '한 달 전 첫눈 날, 우리가 처음 약속한 날이잖아. 남의 말 대신 직접 물어봐 줘서 고마워.'",
+            "네 가지 흔적을 모두 찾아, 소문 너머에 숨어 있던 도윤의 진심을 확인해 보세요."
+          ],
+          "congrats": "네 가지 흔적을 모두 찾았어요! 오해는 밤하늘 별처럼 사르르 녹고, 테라스에 두 사람의 웃음이 번집니다.",
+          "items": [
+            {
+              "key": "terrace_lantern",
+              "name": "테라스 랜턴",
+              "x": 13.6,
+              "y": 68.5,
+              "r": 5.5,
+              "hint": "왼쪽 아래 나무 기둥 위, 주황빛으로 환하게 빛나는 테라스 랜턴을 찾아보세요.",
+              "line": "도윤이 한 시간 전부터 켜 두고 기다린 랜턴이에요. 서아가 넘어지지 않도록, 그리고 오는 길이 외롭지 않도록 발밑을 밝혀 두었지요.",
+              "audio": {
+                "f": "themes/solo_house/audio/f/p2_terrace_lantern.mp3",
+                "m": "themes/solo_house/audio/m/p2_terrace_lantern.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/solo_house/audio/f/p2_terrace_lantern_hint.mp3",
+                "m": "themes/solo_house/audio/m/p2_terrace_lantern_hint.mp3"
+              },
+              "icon": "🏮"
+            },
+            {
+              "key": "cold_teacup",
+              "name": "식어버린 찻잔",
+              "x": 46.4,
+              "y": 70.2,
+              "r": 4.0,
+              "hint": "테라스 테이블 위, 김이 다 식어 버린 찻잔을 찾아보세요.",
+              "line": "11시에 도윤이 따라 둔 유자차 두 잔이에요. 서아가 나와 주길 바라며 한참을 혼자 기다리는 동안, 차는 이렇게 식어 버렸답니다.",
+              "audio": {
+                "f": "themes/solo_house/audio/f/p2_cold_teacup.mp3",
+                "m": "themes/solo_house/audio/m/p2_cold_teacup.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/solo_house/audio/f/p2_cold_teacup_hint.mp3",
+                "m": "themes/solo_house/audio/m/p2_cold_teacup_hint.mp3"
+              },
+              "icon": "🍵"
+            },
+            {
+              "key": "bouquet_ribbon",
+              "name": "꽃다발 리본",
+              "x": 56.5,
+              "y": 70.0,
+              "r": 6.5,
+              "hint": "테이블 위 찻잔 옆, 크림빛 장미 꽃다발에 묶인 산호색 리본을 찾아보세요.",
+              "line": "한 달 전 첫눈 날 처음으로 마음을 나눈 기념일을 위해 도윤이 준비한 꽃다발이에요. 지우가 테라스에서 본 건 바로 이 꽃다발—향한 곳은 처음부터 서아 한 사람이었어요.",
+              "audio": {
+                "f": "themes/solo_house/audio/f/p2_bouquet_ribbon.mp3",
+                "m": "themes/solo_house/audio/m/p2_bouquet_ribbon.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/solo_house/audio/f/p2_bouquet_ribbon_hint.mp3",
+                "m": "themes/solo_house/audio/m/p2_bouquet_ribbon_hint.mp3"
+              },
+              "icon": "💐"
+            },
+            {
+              "key": "wet_handkerchief",
+              "name": "젖은 손수건",
+              "x": 86.7,
+              "y": 81.5,
+              "r": 5.0,
+              "hint": "오른쪽 아래 난간에 걸린, 분홍 하트 자수가 놓인 젖은 흰 손수건을 찾아보세요.",
+              "line": "도윤이 눈비에 젖은 테라스 의자와 난간을 닦아 둔 손수건이에요. 서아의 치맛자락이 젖지 않게, 그런 것까지 미리 챙겨 둔 사람이었습니다.",
+              "audio": {
+                "f": "themes/solo_house/audio/f/p2_wet_handkerchief.mp3",
+                "m": "themes/solo_house/audio/m/p2_wet_handkerchief.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/solo_house/audio/f/p2_wet_handkerchief_hint.mp3",
+                "m": "themes/solo_house/audio/m/p2_wet_handkerchief_hint.mp3"
+              },
+              "icon": "🤍"
+            }
+          ],
+          "audio": {
+            "f": "themes/solo_house/audio/f/p2.mp3",
+            "m": "themes/solo_house/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/solo_house/audio/f/p2_congrats.mp3",
+            "m": "themes/solo_house/audio/m/p2_congrats.mp3"
           }
         }
       ],
       "introAudio": {
-        "f": "themes/solo_heart_signal/audio/f/intro.mp3",
-        "m": "themes/solo_heart_signal/audio/m/intro.mp3"
+        "f": "themes/solo_house/audio/f/intro.mp3",
+        "m": "themes/solo_house/audio/m/intro.mp3"
       },
       "endingAudio": {
-        "f": "themes/solo_heart_signal/audio/f/ending.mp3",
-        "m": "themes/solo_heart_signal/audio/m/ending.mp3"
-      },
-      "matchPairs": [
-        {
-          "id": "scarf_mug",
-          "left": "scarf",
-          "right": "couple_mug",
-          "line": "하린의 목도리 → 준서의 커플 머그. 두 사람의 목에 함께 둘러진 목도리처럼, 하린의 마음도 산책길에서부터 준서 쪽으로 감겨 있었어요.",
-          "audio": {
-            "f": "themes/solo_heart_signal/audio/f/m3_scarf_mug.mp3",
-            "m": "themes/solo_heart_signal/audio/m/m3_scarf_mug.mp3"
-          }
-        },
-        {
-          "id": "hotpack_letter",
-          "left": "hot_pack",
-          "right": "hand_letter",
-          "line": "서아의 핫팩 → 시온의 손편지. 앞에서는 준서에게 다정하게 굴던 서아였지만, 핫팩을 건넨 손끝은 시온의 손편지 쪽을 향하고 있었어요.",
-          "audio": {
-            "f": "themes/solo_heart_signal/audio/f/m3_hotpack_letter.mp3",
-            "m": "themes/solo_heart_signal/audio/m/m3_hotpack_letter.mp3"
-          }
-        },
-        {
-          "id": "bottle_omurice",
-          "left": "water_bottle",
-          "right": "heart_omurice",
-          "line": "태오의 보온 물병 → 유나의 하트 오므라이스. 태오가 건넨 유자차처럼, 유나가 만든 오므라이스도 태오 자리 앞에서 유난히 김이 오래 피어올랐어요.",
-          "audio": {
-            "f": "themes/solo_heart_signal/audio/f/m3_bottle_omurice.mp3",
-            "m": "themes/solo_heart_signal/audio/m/m3_bottle_omurice.mp3"
-          }
-        }
-      ],
-      "matchChars": [
-        {
-          "id": "harin",
-          "name": "하린",
-          "item": "scarf",
-          "emoji": "🧣",
-          "role": "커플 목도리의 주인",
-          "sprite": "themes/solo_heart_signal/chars/harin.png",
-          "gender": "f"
-        },
-        {
-          "id": "seoa",
-          "name": "서아",
-          "item": "hot_pack",
-          "emoji": "♨️",
-          "role": "핫팩을 내민 사람",
-          "sprite": "themes/solo_heart_signal/chars/seoa.png",
-          "gender": "f"
-        },
-        {
-          "id": "yuna",
-          "name": "유나",
-          "item": "heart_omurice",
-          "emoji": "🍳",
-          "role": "하트 오므라이스의 주인",
-          "sprite": "themes/solo_heart_signal/chars/yuna.png",
-          "gender": "f"
-        },
-        {
-          "id": "chaewon",
-          "name": "채원",
-          "item": "date_ticket",
-          "emoji": "🎟️",
-          "role": "약속 티켓의 주인",
-          "sprite": "themes/solo_heart_signal/chars/chaewon.png",
-          "gender": "f"
-        },
-        {
-          "id": "junseo",
-          "name": "준서",
-          "item": "couple_mug",
-          "emoji": "☕",
-          "role": "커플 머그의 주인",
-          "sprite": "themes/solo_heart_signal/chars/junseo.png",
-          "gender": "m"
-        },
-        {
-          "id": "doyoon",
-          "name": "도윤",
-          "item": "bait_note",
-          "emoji": "📝",
-          "role": "미끼 쪽지의 주인",
-          "sprite": "themes/solo_heart_signal/chars/doyoon.png",
-          "gender": "m"
-        },
-        {
-          "id": "taeoh",
-          "name": "태오",
-          "item": "water_bottle",
-          "emoji": "💧",
-          "role": "보온 물병의 주인",
-          "sprite": "themes/solo_heart_signal/chars/taeoh.png",
-          "gender": "m"
-        },
-        {
-          "id": "sion",
-          "name": "시온",
-          "item": "hand_letter",
-          "emoji": "💌",
-          "role": "손편지의 주인",
-          "sprite": "themes/solo_heart_signal/chars/sion.png",
-          "gender": "m"
-        }
-      ],
-      "matchLinks": [
-        {
-          "from": "junseo",
-          "item": "scarf",
-          "line": "준서의 커플 머그 → 하린의 목도리. 별 머그를 먼저 꺼내 둔 것도, 산책길에서 목도리 끝을 당겨 준 것도 모두 하린 때문이었어요.",
-          "audio": {
-            "f": "themes/solo_heart_signal/audio/f/m4_junseo.mp3",
-            "m": "themes/solo_heart_signal/audio/m/m4_junseo.mp3"
-          }
-        },
-        {
-          "from": "yuna",
-          "item": "water_bottle",
-          "line": "유나의 하트 오므라이스 → 태오의 보온 물병. 오므라이스를 태오 자리 앞에 놓은 건, 그가 건넨 보온 물병의 온도를 잊지 못해서였어요.",
-          "audio": {
-            "f": "themes/solo_heart_signal/audio/f/m4_yuna.mp3",
-            "m": "themes/solo_heart_signal/audio/m/m4_yuna.mp3"
-          }
-        },
-        {
-          "from": "sion",
-          "item": "heart_omurice",
-          "line": "시온의 손편지 → 유나의 하트 오므라이스. 밤새 손편지를 쓴 건, 머그 두 개를 나란히 닦던 유나의 옆자리를 차지하고 싶어서였어요.",
-          "audio": {
-            "f": "themes/solo_heart_signal/audio/f/m4_sion.mp3",
-            "m": "themes/solo_heart_signal/audio/m/m4_sion.mp3"
-          }
-        },
-        {
-          "from": "doyoon",
-          "item": "hot_pack",
-          "line": "도윤의 미끼 쪽지 → 서아의 핫팩. 도윤은 서아 곁에 서고 싶어서 쪽지를 썼지만, 서아의 손은 이미 다른 곳을 향하고 있었어요.",
-          "audio": {
-            "f": "themes/solo_heart_signal/audio/f/m4_doyoon.mp3",
-            "m": "themes/solo_heart_signal/audio/m/m4_doyoon.mp3"
-          }
-        },
-        {
-          "from": "chaewon",
-          "item": "hand_letter",
-          "line": "채원의 약속 티켓 → 시온의 손편지. 티켓 두 장을 예매한 건, 손편지를 쓰던 시온의 옆자리를 비워 두고 싶어서였어요.",
-          "audio": {
-            "f": "themes/solo_heart_signal/audio/f/m4_chaewon.mp3",
-            "m": "themes/solo_heart_signal/audio/m/m4_chaewon.mp3"
-          }
-        }
-      ],
-      "matchCouples": [
-        {
-          "ids": [
-            "harin",
-            "junseo"
-          ],
-          "line": "하린과 준서 — 목도리와 커플 머그. 산책길에서 시작된 두 사람의 마음은 어느 쪽도 흔들리지 않았어요. 뒤에서 속삭이던 오해는 바람에 날아가고, 두 사람은 나란히 서서 서로를 안았어요.",
-          "audio": {
-            "f": "themes/solo_heart_signal/audio/f/couple_1.mp3",
-            "m": "themes/solo_heart_signal/audio/m/couple_1.mp3"
-          }
-        },
-        {
-          "ids": [
-            "taeoh",
-            "yuna"
-          ],
-          "line": "태오와 유나 — 보온 물병과 하트 오므라이스. 건넨 유자차처럼 따뜻한 마음이 오가는 두 사람이에요. 식탁 위에서도 나란히 앉아 오래오래 웃었답니다.",
-          "audio": {
-            "f": "themes/solo_heart_signal/audio/f/couple_2.mp3",
-            "m": "themes/solo_heart_signal/audio/m/couple_2.mp3"
-          }
-        }
-      ],
-      "matchAudio": {
-        "p3Intro": {
-          "line": "1쪽과 2쪽 펼침면 위에서 소품을 짝지어 보세요. 마음이 통한 소품은 날아가 연결되고, 미끼 쪽지처럼 엇갈린 소품은 톡 튕겨 돌아와요.",
-          "audio": {
-            "f": "themes/solo_heart_signal/audio/f/p3_intro.mp3",
-            "m": "themes/solo_heart_signal/audio/m/p3_intro.mp3"
-          }
-        },
-        "p3Wrong": {
-          "line": "엇갈렸어요! 그 소품은 서로 향하지 않았어요. 특히 도윤의 미끼 쪽지는 누구와도 이어지지 않아요. 튕겨 돌아왔으니 다시 생각해 보세요.",
-          "audio": {
-            "f": "themes/solo_heart_signal/audio/f/p3_wrong.mp3",
-            "m": "themes/solo_heart_signal/audio/m/p3_wrong.mp3"
-          }
-        },
-        "p3Done": {
-          "line": "세 개의 화살표가 놓였어요! 이제 정원 무대에서 종이 인형들의 마음이 향한 곳을 확인해요.",
-          "audio": {
-            "f": "themes/solo_heart_signal/audio/f/p3_done.mp3",
-            "m": "themes/solo_heart_signal/audio/m/p3_done.mp3"
-          }
-        },
-        "p4Intro": {
-          "line": "여자 네 명과 남자 네 명이 정원에 마주 섰어요. 한 사람을 누르고, 마음에 드는 반대편 사람을 누르면 뚜벅뚜벅 걸어가 옆에 서요.",
-          "audio": {
-            "f": "themes/solo_heart_signal/audio/f/p4_intro.mp3",
-            "m": "themes/solo_heart_signal/audio/m/p4_intro.mp3"
-          }
-        },
-        "p4Wrong": {
-          "line": "아쉽지만 두 사람은 서로를 향하지 않았어요. 그 사람의 마음이 누구를 향했는지 다시 떠올려 보세요.",
-          "audio": {
-            "f": "themes/solo_heart_signal/audio/f/p4_wrong.mp3",
-            "m": "themes/solo_heart_signal/audio/m/p4_wrong.mp3"
-          }
-        }
+        "f": "themes/solo_house/audio/f/ending.mp3",
+        "m": "themes/solo_house/audio/m/ending.mp3"
       }
     },
     {
