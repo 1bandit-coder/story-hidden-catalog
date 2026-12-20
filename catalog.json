@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T21:54:38+09:00",
+  "updatedAt": "2026-12-20T21:55:28+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -8391,7 +8391,7 @@
       "subtitle": "안개 낀 언덕길의 말 못 한 첫사랑 · 절벽 위 등대 촛불 아래 뒤늦게 피어난 약속",
       "accent": "#2f5d6b",
       "shelf": "🎬 뮤직비디오",
-      "preview": true,
+      "preview": false,
       "cover": "themes/scarborough_fair/p2.jpg",
       "coverFocus": [
         50,
