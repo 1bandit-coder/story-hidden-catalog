@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T22:29:27+09:00",
+  "updatedAt": "2026-12-20T22:30:07+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -6740,7 +6740,7 @@
       "subtitle": "명랑·순정만화로 다시 읽는 한밤중 테라스 오해 풀이 · 소품 연애극 2쪽",
       "accent": "#d15c86",
       "shelf": "💕 연애",
-      "preview": true,
+      "preview": false,
       "cover": "themes/solo_house/p2.jpg",
       "coverFocus": [
         50,
