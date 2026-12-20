@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T21:56:07+09:00",
+  "updatedAt": "2026-12-20T21:57:08+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -9767,7 +9767,7 @@
       "subtitle": "복숭아꽃·살구꽃 돌담길 · 버들잎 피리 냇가에 숨은 여덟 가지 소품",
       "accent": "#bf4f73",
       "shelf": "🎵 동요",
-      "preview": true,
+      "preview": false,
       "cover": "themes/spring_hometown/p1.jpg",
       "coverFocus": [
         50,
