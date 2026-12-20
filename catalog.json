@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T22:32:56+09:00",
+  "updatedAt": "2026-12-20T22:33:38+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -6979,7 +6979,7 @@
       "subtitle": "쿨한 척 숨긴 마음과 한결같은 진심 직진 · 연애 숨은그림 2쪽",
       "accent": "#a8587a",
       "shelf": "💕 연애",
-      "preview": true,
+      "preview": false,
       "cover": "themes/solo_keepsake/p2.jpg",
       "coverFocus": [
         50,
