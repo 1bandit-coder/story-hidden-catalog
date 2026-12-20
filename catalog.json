@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T19:13:50+09:00",
+  "updatedAt": "2026-12-20T19:39:53+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -9533,7 +9533,7 @@
       "subtitle": "푸른 옹달샘 숲길 · 노을 언덕 도토리 소풍에 숨은 여덟 가지 소품",
       "accent": "#8a4a2a",
       "shelf": "🎵 동요",
-      "preview": true,
+      "preview": false,
       "cover": "themes/mountain_rabbit/p1.jpg",
       "coverFocus": [
         50,
