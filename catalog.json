@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T20:16:10+09:00",
+  "updatedAt": "2026-12-20T20:17:40+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -9304,7 +9304,7 @@
       "subtitle": "별빛 다락 창가 · 은하수 구름 배 위에 숨은 여덟 가지 소품",
       "accent": "#22306b",
       "shelf": "🎵 동요",
-      "preview": false,
+      "preview": true,
       "cover": "themes/twinkle_star/p1.jpg",
       "coverFocus": [
         50,
