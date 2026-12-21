@@ -6,7 +6,7 @@
   "subtitle": "빗속 네온 골목 추격전에서 폭발하는 옥상 탈출까지 — 숨은 8가지 소품을 찾아라!",
   "accent": "#ff2e88",
   "shelf": "✨ 환상 모험",
-  "preview": true,
+  "preview": false,
   "cover": "themes/webtoon_neon_escape/p1.jpg",
   "coverFocus": [
     50,
@@ -196,6 +196,12 @@
           "hintAudio": {
             "f": "themes/webtoon_neon_escape/audio/f/p2_emergency_carabiner_hint.mp3",
             "m": "themes/webtoon_neon_escape/audio/m/p2_emergency_carabiner_hint.mp3"
+          },
+          "dragTarget": {
+            "x": 75.0,
+            "y": 89.4,
+            "r": 6.0,
+            "label": "난간 와이어에 카라비너 걸기"
           }
         }
       ],
@@ -206,7 +212,8 @@
       "congratsAudio": {
         "f": "themes/webtoon_neon_escape/audio/f/p2_congrats.mp3",
         "m": "themes/webtoon_neon_escape/audio/m/p2_congrats.mp3"
-      }
+      },
+      "cleanBg": "themes/webtoon_neon_escape/p2_bg.jpg"
     }
   ],
   "introAudio": {
