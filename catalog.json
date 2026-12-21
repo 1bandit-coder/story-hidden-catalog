@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T20:47:49+09:00",
+  "updatedAt": "2026-12-22T05:12:18+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -1500,9 +1500,9 @@
             {
               "key": "bicycle",
               "name": "자전거",
-              "x": 87.6,
-              "y": 55.0,
-              "r": 7.0,
+              "x": 89.0,
+              "y": 55.1,
+              "r": 6.5,
               "hint": "자전거는 오른쪽 붉은 헛간 벽에 기대어 있어요.",
               "line": "자전거가 헛간에 기대어 있네요.",
               "audio": {
@@ -1522,7 +1522,8 @@
           "congratsAudio": {
             "f": "themes/oz_special/audio/f/p1_congrats.mp3",
             "m": "themes/oz_special/audio/m/p1_congrats.mp3"
-          }
+          },
+          "cleanBg": "themes/oz_special/p1_bg.jpg"
         },
         {
           "id": "oz_special_p2",
@@ -1547,8 +1548,8 @@
               "key": "brick",
               "name": "노란 벽돌",
               "x": 20.3,
-              "y": 84.3,
-              "r": 5.5,
+              "y": 86.1,
+              "r": 4.6,
               "hint": "노란 벽돌 하나가 왼쪽 아래 잔디에 떨어져 있어요.",
               "line": "노란 벽돌 하나가 길 옆에 떨어져 있어요.",
               "audio": {
@@ -1580,9 +1581,9 @@
             {
               "key": "balloon",
               "name": "빨간 풍선",
-              "x": 74.7,
-              "y": 16.0,
-              "r": 3.5,
+              "x": 74.2,
+              "y": 16.8,
+              "r": 3.8,
               "hint": "빨간 풍선은 오른쪽 위 하늘로 올라가고 있어요.",
               "line": "빨간 풍선이 하늘 높이 떠 있어요.",
               "audio": {
@@ -1597,9 +1598,9 @@
             {
               "key": "signpost",
               "name": "이정표",
-              "x": 86.2,
-              "y": 44.8,
-              "r": 9.0,
+              "x": 86.9,
+              "y": 41.5,
+              "r": 13.0,
               "hint": "나무 이정표는 오른쪽 길가에 서 있어요.",
               "line": "이정표가 길을 알려 줘요. 에메랄드 성은 저쪽이에요.",
               "audio": {
@@ -1619,7 +1620,8 @@
           "congratsAudio": {
             "f": "themes/oz_special/audio/f/p2_congrats.mp3",
             "m": "themes/oz_special/audio/m/p2_congrats.mp3"
-          }
+          },
+          "cleanBg": "themes/oz_special/p2_bg.jpg"
         },
         {
           "id": "oz_special_p3",
@@ -1716,7 +1718,8 @@
           "congratsAudio": {
             "f": "themes/oz_special/audio/f/p3_congrats.mp3",
             "m": "themes/oz_special/audio/m/p3_congrats.mp3"
-          }
+          },
+          "cleanBg": "themes/oz_special/p3_bg.jpg"
         },
         {
           "id": "oz_special_p4",
@@ -1757,9 +1760,9 @@
             {
               "key": "oil",
               "name": "기름통",
-              "x": 25.0,
-              "y": 91.1,
-              "r": 7.5,
+              "x": 23.4,
+              "y": 88.8,
+              "r": 8.8,
               "hint": "기름통은 왼쪽 아래, 풀숲에 놓여 있어요.",
               "line": "기름통! 양철 나무꾼의 관절에 기름을 칠해요.",
               "audio": {
@@ -1774,9 +1777,9 @@
             {
               "key": "axe",
               "name": "양철 도끼",
-              "x": 91.5,
-              "y": 50.0,
-              "r": 8.5,
+              "x": 93.2,
+              "y": 46.7,
+              "r": 9.8,
               "hint": "도끼는 오른쪽에 세워져 있어요.",
               "line": "양철 나무꾼의 도끼가 반짝여요.",
               "audio": {
@@ -1813,7 +1816,8 @@
           "congratsAudio": {
             "f": "themes/oz_special/audio/f/p4_congrats.mp3",
             "m": "themes/oz_special/audio/m/p4_congrats.mp3"
-          }
+          },
+          "cleanBg": "themes/oz_special/p4_bg.jpg"
         },
         {
           "id": "oz_special_p5",
@@ -1854,9 +1858,9 @@
             {
               "key": "glasses",
               "name": "초록 안경",
-              "x": 62.9,
-              "y": 56.2,
-              "r": 4.0,
+              "x": 62.6,
+              "y": 54.3,
+              "r": 2.4,
               "hint": "초록 안경은 문지기의 얼굴에 걸려 있어요.",
               "line": "문지기의 초록 안경이 반짝여요.",
               "audio": {
@@ -1888,9 +1892,9 @@
             {
               "key": "flag",
               "name": "에메랄드 깃발",
-              "x": 86.0,
-              "y": 11.0,
-              "r": 8.5,
+              "x": 84.0,
+              "y": 11.3,
+              "r": 9.0,
               "hint": "에메랄드 깃발은 오른쪽 위 높이 펄럭이고 있어요.",
               "line": "에메랄드 깃발이 바람에 펄럭여요.",
               "audio": {
@@ -1910,7 +1914,8 @@
           "congratsAudio": {
             "f": "themes/oz_special/audio/f/p5_congrats.mp3",
             "m": "themes/oz_special/audio/m/p5_congrats.mp3"
-          }
+          },
+          "cleanBg": "themes/oz_special/p5_bg.jpg"
         },
         {
           "id": "oz_special_p6",
@@ -1934,9 +1939,9 @@
             {
               "key": "broom",
               "name": "빗자루",
-              "x": 9.9,
-              "y": 88.6,
-              "r": 8.0,
+              "x": 8.2,
+              "y": 87.8,
+              "r": 11.8,
               "hint": "빗자루는 왼쪽 아래 벽에 기대어 있어요.",
               "line": "마녀의 빗자루가 벽에 기대어 있어요.",
               "audio": {
@@ -1951,9 +1956,9 @@
             {
               "key": "crystal",
               "name": "수정 구슬",
-              "x": 16.8,
-              "y": 66.8,
-              "r": 4.5,
+              "x": 16.2,
+              "y": 65.4,
+              "r": 4.8,
               "hint": "수정 구슬은 왼쪽 아래 탁자 위에서 빛나고 있어요.",
               "line": "수정 구슬 속이 몽환적으로 빛나요.",
               "audio": {
@@ -2007,7 +2012,8 @@
           "congratsAudio": {
             "f": "themes/oz_special/audio/f/p6_congrats.mp3",
             "m": "themes/oz_special/audio/m/p6_congrats.mp3"
-          }
+          },
+          "cleanBg": "themes/oz_special/p6_bg.jpg"
         }
       ],
       "introAudio": {
@@ -2060,9 +2066,9 @@
             {
               "key": "key",
               "name": "황금 열쇠",
-              "x": 5.1,
-              "y": 91.0,
-              "r": 4.5,
+              "x": 4.4,
+              "y": 90.0,
+              "r": 4.2,
               "hint": "황금 열쇠는 왼쪽 아래, 이끼 낀 돌 위에 놓여 있어요.",
               "line": "황금 열쇠! 이걸로 정원 문을 열 수 있겠어요.",
               "audio": {
@@ -2133,7 +2139,8 @@
           "congratsAudio": {
             "f": "themes/alice_special/audio/f/p1_congrats.mp3",
             "m": "themes/alice_special/audio/m/p1_congrats.mp3"
-          }
+          },
+          "cleanBg": "themes/alice_special/p1_bg.jpg"
         },
         {
           "id": "alice_special_p2",
@@ -2230,7 +2237,8 @@
           "congratsAudio": {
             "f": "themes/alice_special/audio/f/p2_congrats.mp3",
             "m": "themes/alice_special/audio/m/p2_congrats.mp3"
-          }
+          },
+          "cleanBg": "themes/alice_special/p2_bg.jpg"
         },
         {
           "id": "alice_special_p3",
@@ -2271,9 +2279,9 @@
             {
               "key": "flamingo2",
               "name": "플라밍고 망치",
-              "x": 42.6,
-              "y": 59.5,
-              "r": 13.0,
+              "x": 46.4,
+              "y": 55.6,
+              "r": 14.0,
               "hint": "플라밍고는 앨리스의 두 손 안에서 목을 길게 뻗고 있어요.",
               "line": "플라밍고 망치를 꽉 잡았어요!",
               "audio": {
@@ -2327,7 +2335,8 @@
           "congratsAudio": {
             "f": "themes/alice_special/audio/f/p3_congrats.mp3",
             "m": "themes/alice_special/audio/m/p3_congrats.mp3"
-          }
+          },
+          "cleanBg": "themes/alice_special/p3_bg.jpg"
         },
         {
           "id": "alice_special_p4",
@@ -2402,9 +2411,9 @@
             {
               "key": "hourglass",
               "name": "모래시계",
-              "x": 70.2,
-              "y": 72.5,
-              "r": 5.5,
+              "x": 70.3,
+              "y": 75.1,
+              "r": 4.4,
               "hint": "모래시계는 오른쪽 의자 위에 놓여 있어요.",
               "line": "모래시계의 모래가 다 떨어지기 전에 차를 마셔요.",
               "audio": {
@@ -2424,7 +2433,8 @@
           "congratsAudio": {
             "f": "themes/alice_special/audio/f/p4_congrats.mp3",
             "m": "themes/alice_special/audio/m/p4_congrats.mp3"
-          }
+          },
+          "cleanBg": "themes/alice_special/p4_bg.jpg"
         }
       ],
       "introAudio": {
@@ -3963,6 +3973,7 @@
     },
     {
       "id": "mbti_four",
+      "bgm": "bgm/bgm_mbti_four.mp3",
       "title": "그림으로 보는 나의 MBTI 테스트",
       "subtitle": "🧠 그림 심리 · 장면 4개 · MBTI 16유형",
       "accent": "#6a4a9c",
@@ -5043,9 +5054,9 @@
             {
               "key": "chili_oil",
               "name": "고추기름 병",
-              "x": 90.5,
-              "y": 40.3,
-              "r": 9.5,
+              "x": 89.1,
+              "y": 49.2,
+              "r": 7.6,
               "dragOrder": 1,
               "dragTarget": {
                 "x": 52.0,
@@ -5068,8 +5079,8 @@
               "key": "garnish_plate",
               "name": "쪽파와 통깨",
               "x": 15.5,
-              "y": 78.0,
-              "r": 12.0,
+              "y": 77.0,
+              "r": 11.6,
               "dragOrder": 2,
               "dragTarget": {
                 "x": 52.0,
@@ -9948,6 +9959,12 @@
               "hintAudio": {
                 "f": "themes/webtoon_neon_escape/audio/f/p2_wire_harness_hint.mp3",
                 "m": "themes/webtoon_neon_escape/audio/m/p2_wire_harness_hint.mp3"
+              },
+              "dragTarget": {
+                "x": 71.0,
+                "y": 94.5,
+                "r": 6.0,
+                "label": "와이어 로프에 하네스 연결하기"
               }
             },
             {
