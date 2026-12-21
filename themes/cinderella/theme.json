@@ -1,0 +1,518 @@
+{
+  "id": "cinderella",
+  "bgm": "bgm/bgm_cinderella.mp3",
+  "title": "신데렐라와 유리 구두",
+  "subtitle": "자정의 종소리와 잃어버린 구두 한 짝",
+  "accent": "#7b2d4e",
+  "shelf": "📖 고전 동화",
+  "coverFocus": [
+    55,
+    70
+  ],
+  "cover": "themes/cinderella/p2.jpg",
+  "intro": [
+    "무도회가 열리는 밤, 마법 할머니의 요술봉 끝에서 별가루가 흩날렸어요.",
+    "유리구두 한 짝이 계단에 남은 그날 밤의 이야기를, 다섯 장의 그림으로 만나 보아요."
+  ],
+  "ending": "신데렐라는 왕자와 손을 잡고 다시 무도회로 돌아갔어요. 유리구두는 그날의 행복을 오래오래 기억했답니다.",
+  "pages": [
+    {
+      "id": "cinderella_p1",
+      "title": "새벽 부엌",
+      "image": "themes/cinderella/p1.jpg",
+      "cleanBg": "themes/cinderella/p1_bg.jpg",
+      "aspect": [
+        1280,
+        853
+      ],
+      "hero": {
+        "name": "신데렐라",
+        "cx": 35.0,
+        "cy": 35.0
+      },
+      "story": [
+        "무도회가 열리는 날, 신데렐라의 부엌은 새벽부터 분주해요.",
+        "오늘 쓸 물건 네 가지가 어디로 갔는지 함께 찾아 주세요."
+      ],
+      "congrats": "네 가지를 다 찾았어요! 이제 아침 준비를 시작할까요?",
+      "items": [
+        {
+          "key": "broom",
+          "name": "빗자루",
+          "x": 16.7,
+          "y": 90.0,
+          "r": 9.0,
+          "hint": "빗자루는 신데렐라 발치, 부엌 바닥 왼쪽에 기대어 있어요.",
+          "line": "빗자루! 이걸로 마당부터 쓸어야겠어요.",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p1_broom.mp3",
+            "m": "themes/cinderella/audio/m/p1_broom.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p1_broom_hint.mp3",
+            "m": "themes/cinderella/audio/m/p1_broom_hint.mp3"
+          }
+        },
+        {
+          "key": "kettle",
+          "name": "주전자",
+          "x": 72.9,
+          "y": 61.7,
+          "r": 7.5,
+          "hint": "놋주전자는 벽난로 불 위, 아궁이 바로 앞에 있어요.",
+          "line": "놋주전자네요. 불 위에 올려 두면 차가 끓겠어요.",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p1_kettle.mp3",
+            "m": "themes/cinderella/audio/m/p1_kettle.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p1_kettle_hint.mp3",
+            "m": "themes/cinderella/audio/m/p1_kettle_hint.mp3"
+          }
+        },
+        {
+          "key": "jar",
+          "name": "유리병",
+          "x": 78.5,
+          "y": 8.5,
+          "r": 5.0,
+          "hint": "초록빛 유리병은 오른쪽 선반 위, 항아리들 사이에 있어요.",
+          "line": "약초를 담아 둔 유리병! 창가에 두었는데 깜빡했어요.",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p1_jar.mp3",
+            "m": "themes/cinderella/audio/m/p1_jar.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p1_jar_hint.mp3",
+            "m": "themes/cinderella/audio/m/p1_jar_hint.mp3"
+          }
+        },
+        {
+          "key": "mouse",
+          "name": "쥐",
+          "x": 92.7,
+          "y": 81.5,
+          "r": 5.5,
+          "hint": "쥐는 오른쪽 아래 바닥, 벽난로 옆 구멍 근처에서 찍찍!",
+          "line": "어? 구석에 쥐가 한 마리! …찍찍이, 방해하지 마세요.",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p1_mouse.mp3",
+            "m": "themes/cinderella/audio/m/p1_mouse.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p1_mouse_hint.mp3",
+            "m": "themes/cinderella/audio/m/p1_mouse_hint.mp3"
+          }
+        }
+      ],
+      "audio": {
+        "f": "themes/cinderella/audio/f/p1.mp3",
+        "m": "themes/cinderella/audio/m/p1.mp3"
+      },
+      "congratsAudio": {
+        "f": "themes/cinderella/audio/f/p1_congrats.mp3",
+        "m": "themes/cinderella/audio/m/p1_congrats.mp3"
+      }
+    },
+    {
+      "id": "cinderella_p2",
+      "title": "호박밭의 마법",
+      "image": "themes/cinderella/p2.jpg",
+      "cleanBg": "themes/cinderella/p2_bg.jpg",
+      "aspect": [
+        1280,
+        853
+      ],
+      "hero": {
+        "name": "신데렐라",
+        "cx": 35.0,
+        "cy": 37.0
+      },
+      "story": [
+        "밤이 깊자 마법 할머니가 마당에 나타났어요.",
+        "할머니의 요술봉 끝에서 별가루가 흩날리고, 호박이 부풀어 올라요."
+      ],
+      "congrats": "마법이 완성됐어요! 이제 무도회에 갈 수 있겠어요.",
+      "items": [
+        {
+          "key": "pumpkin",
+          "name": "호박",
+          "x": 59.5,
+          "y": 74.0,
+          "r": 11.0,
+          "hint": "커다란 호박은 화면 아래 가운데, 덩굴 사이에 놓여 있어요.",
+          "line": "커다란 호박! 마차가 될 준비를 하고 있네요.",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p2_pumpkin.mp3",
+            "m": "themes/cinderella/audio/m/p2_pumpkin.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p2_pumpkin_hint.mp3",
+            "m": "themes/cinderella/audio/m/p2_pumpkin_hint.mp3"
+          }
+        },
+        {
+          "key": "wand",
+          "name": "요술봉",
+          "x": 59.5,
+          "y": 19.0,
+          "r": 6.5,
+          "hint": "요술봉은 마법 할머니의 손끝, 하늘을 가리키고 있어요.",
+          "line": "별이 달린 요술봉이에요. 반짝반짝!",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p2_wand.mp3",
+            "m": "themes/cinderella/audio/m/p2_wand.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p2_wand_hint.mp3",
+            "m": "themes/cinderella/audio/m/p2_wand_hint.mp3"
+          }
+        },
+        {
+          "key": "butterfly",
+          "name": "나비",
+          "x": 16.0,
+          "y": 21.0,
+          "r": 4.5,
+          "hint": "파란 나비는 왼쪽 위, 장미 덩굴에 앉아 있어요.",
+          "line": "파란 나비가 장미 덩굴에 앉아 있어요.",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p2_butterfly.mp3",
+            "m": "themes/cinderella/audio/m/p2_butterfly.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p2_butterfly_hint.mp3",
+            "m": "themes/cinderella/audio/m/p2_butterfly_hint.mp3"
+          }
+        },
+        {
+          "key": "key",
+          "name": "황금 열쇠",
+          "x": 17.0,
+          "y": 86.0,
+          "r": 6.5,
+          "hint": "황금 열쇠는 왼쪽 아래, 돌담 위에 놓여 있어요.",
+          "line": "황금 열쇠가 담벼락에 놓여 있네요. 성문을 열 열쇠일까요?",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p2_key.mp3",
+            "m": "themes/cinderella/audio/m/p2_key.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p2_key_hint.mp3",
+            "m": "themes/cinderella/audio/m/p2_key_hint.mp3"
+          }
+        }
+      ],
+      "audio": {
+        "f": "themes/cinderella/audio/f/p2.mp3",
+        "m": "themes/cinderella/audio/m/p2.mp3"
+      },
+      "congratsAudio": {
+        "f": "themes/cinderella/audio/f/p2_congrats.mp3",
+        "m": "themes/cinderella/audio/m/p2_congrats.mp3"
+      }
+    },
+    {
+      "id": "cinderella_p3",
+      "title": "가면무도회",
+      "image": "themes/cinderella/p3.jpg",
+      "cleanBg": "themes/cinderella/p3_bg.jpg",
+      "aspect": [
+        1280,
+        853
+      ],
+      "hero": {
+        "name": "신데렐라",
+        "cx": 58.5,
+        "cy": 33.0
+      },
+      "story": [
+        "성의 홀에는 촛불이 흔들리고, 은은한 음악이 흘러요.",
+        "가면을 쓴 사람들 사이로 왕자가 다가와요."
+      ],
+      "congrats": "덕분에 멋진 무도회를 즐겼어요. 정말 고마워요!",
+      "items": [
+        {
+          "key": "crown",
+          "name": "왕관",
+          "x": 92.0,
+          "y": 78.5,
+          "r": 6.5,
+          "hint": "왕관은 오른쪽 아래, 붉은 쿠션 위에 반짝이고 있어요.",
+          "line": "왕관이 반짝여요. 왕자의 것이 틀림없어요.",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p3_crown.mp3",
+            "m": "themes/cinderella/audio/m/p3_crown.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p3_crown_hint.mp3",
+            "m": "themes/cinderella/audio/m/p3_crown_hint.mp3"
+          }
+        },
+        {
+          "key": "mask",
+          "name": "가면",
+          "x": 91.0,
+          "y": 59.0,
+          "r": 7.0,
+          "hint": "파란 깃털 가면은 오른쪽 아래 대리석 탁자 위에 있어요.",
+          "line": "깃털 가면이에요. 누구인지 알아볼 수 없겠어요.",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p3_mask.mp3",
+            "m": "themes/cinderella/audio/m/p3_mask.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p3_mask_hint.mp3",
+            "m": "themes/cinderella/audio/m/p3_mask_hint.mp3"
+          }
+        },
+        {
+          "key": "candle",
+          "name": "촛대",
+          "x": 5.5,
+          "y": 57.0,
+          "r": 8.0,
+          "hint": "은촛대는 왼쪽 끝, 기둥 옆에서 불을 밝히고 있어요.",
+          "line": "은촛대가 세 개의 불꽃을 들고 있어요.",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p3_candle.mp3",
+            "m": "themes/cinderella/audio/m/p3_candle.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p3_candle_hint.mp3",
+            "m": "themes/cinderella/audio/m/p3_candle_hint.mp3"
+          }
+        },
+        {
+          "key": "rose",
+          "name": "장미",
+          "x": 39.5,
+          "y": 90.5,
+          "r": 5.0,
+          "hint": "장미 한 송이는 아래 가운데, 대리석 바닥에 떨어져 있어요.",
+          "line": "장미 한 송이! 누가 떨어뜨린 걸까요?",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p3_rose.mp3",
+            "m": "themes/cinderella/audio/m/p3_rose.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p3_rose_hint.mp3",
+            "m": "themes/cinderella/audio/m/p3_rose_hint.mp3"
+          }
+        }
+      ],
+      "audio": {
+        "f": "themes/cinderella/audio/f/p3.mp3",
+        "m": "themes/cinderella/audio/m/p3.mp3"
+      },
+      "congratsAudio": {
+        "f": "themes/cinderella/audio/f/p3_congrats.mp3",
+        "m": "themes/cinderella/audio/m/p3_congrats.mp3"
+      }
+    },
+    {
+      "id": "cinderella_p4",
+      "title": "열두 시 종소리",
+      "image": "themes/cinderella/p4.jpg",
+      "cleanBg": "themes/cinderella/p4_bg.jpg",
+      "aspect": [
+        1280,
+        853
+      ],
+      "hero": {
+        "name": "신데렐라",
+        "cx": 74.0,
+        "cy": 26.0
+      },
+      "story": [
+        "열두 시가 되자 성의 시계가 종을 쳤어요.",
+        "신데렐라는 서둘러 계단을 내려가요. 구두 한 짝이 미끄러지는데…"
+      ],
+      "congrats": "서둘러야 해요! 그래도 덕분에 길이 보여요.",
+      "items": [
+        {
+          "key": "slipper",
+          "name": "유리구두 한 짝",
+          "x": 39.0,
+          "y": 87.5,
+          "r": 5.0,
+          "hint": "유리구두 한 짝은 계단 아래쪽, 돌계단 위에 반짝여요.",
+          "line": "유리구두 한 짝이 계단에 반짝이고 있어요!",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p4_slipper.mp3",
+            "m": "themes/cinderella/audio/m/p4_slipper.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p4_slipper_hint.mp3",
+            "m": "themes/cinderella/audio/m/p4_slipper_hint.mp3"
+          }
+        },
+        {
+          "key": "watch",
+          "name": "회중시계",
+          "x": 12.5,
+          "y": 72.0,
+          "r": 6.0,
+          "hint": "회중시계는 왼쪽 난간 기둥에 사슬로 매달려 있어요.",
+          "line": "회중시계가 매달려 있어요. 벌써 열두 시예요!",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p4_watch.mp3",
+            "m": "themes/cinderella/audio/m/p4_watch.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p4_watch_hint.mp3",
+            "m": "themes/cinderella/audio/m/p4_watch_hint.mp3"
+          }
+        },
+        {
+          "key": "ribbon",
+          "name": "리본",
+          "x": 50.0,
+          "y": 29.0,
+          "r": 9.0,
+          "hint": "파란 리본은 가운데 위쪽, 계단 난간에 흩날리고 있어요.",
+          "line": "파란 리본이 바람에 흩날려요.",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p4_ribbon.mp3",
+            "m": "themes/cinderella/audio/m/p4_ribbon.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p4_ribbon_hint.mp3",
+            "m": "themes/cinderella/audio/m/p4_ribbon_hint.mp3"
+          }
+        },
+        {
+          "key": "lantern",
+          "name": "랜턴",
+          "x": 88.0,
+          "y": 12.0,
+          "r": 7.0,
+          "hint": "랜턴은 오른쪽 위, 벽에 걸린 등불이에요.",
+          "line": "랜턴 불빛이 계단을 비춰 줘요.",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p4_lantern.mp3",
+            "m": "themes/cinderella/audio/m/p4_lantern.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p4_lantern_hint.mp3",
+            "m": "themes/cinderella/audio/m/p4_lantern_hint.mp3"
+          }
+        }
+      ],
+      "audio": {
+        "f": "themes/cinderella/audio/f/p4.mp3",
+        "m": "themes/cinderella/audio/m/p4.mp3"
+      },
+      "congratsAudio": {
+        "f": "themes/cinderella/audio/f/p4_congrats.mp3",
+        "m": "themes/cinderella/audio/m/p4_congrats.mp3"
+      }
+    },
+    {
+      "id": "cinderella_p5",
+      "title": "유리구두의 주인",
+      "image": "themes/cinderella/p5.jpg",
+      "cleanBg": "themes/cinderella/p5_bg.jpg",
+      "aspect": [
+        1280,
+        853
+      ],
+      "hero": {
+        "name": "신데렐라",
+        "cx": 70.0,
+        "cy": 21.0
+      },
+      "story": [
+        "왕자가 유리구두를 들고 집집마다 찾아왔어요.",
+        "쿠션 위의 구두가 신데렐라의 발에 꼭 맞았어요."
+      ],
+      "congrats": "내 구두의 짝을 찾았어요. 이제 다시 함께 춤출 수 있어요!",
+      "items": [
+        {
+          "key": "slipper2",
+          "name": "유리구두 짝",
+          "x": 54.0,
+          "y": 46.0,
+          "r": 4.5,
+          "hint": "구두 한 짝은 왕자가 든 붉은 쿠션 위에 놓여 있어요.",
+          "line": "구두가 쿠션 위에 놓여 있어요. 짝을 찾았네요!",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p5_slipper2.mp3",
+            "m": "themes/cinderella/audio/m/p5_slipper2.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p5_slipper2_hint.mp3",
+            "m": "themes/cinderella/audio/m/p5_slipper2_hint.mp3"
+          }
+        },
+        {
+          "key": "cushion",
+          "name": "벨벳 쿠션",
+          "x": 52.2,
+          "y": 55.3,
+          "r": 7.5,
+          "hint": "벨벳 쿠션은 왕자의 두 손 안에 받쳐져 있어요.",
+          "line": "붉은 벨벳 쿠션! 여기에 구두를 받쳐 들었군요.",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p5_cushion.mp3",
+            "m": "themes/cinderella/audio/m/p5_cushion.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p5_cushion_hint.mp3",
+            "m": "themes/cinderella/audio/m/p5_cushion_hint.mp3"
+          }
+        },
+        {
+          "key": "scroll",
+          "name": "편지 두루마리",
+          "x": 16.2,
+          "y": 82.3,
+          "r": 10.0,
+          "hint": "두루마리 편지는 왼쪽 탁자 위, 꽃병 옆에 있어요.",
+          "line": "두루마리 편지에는 왕자의 초대장이 적혀 있어요.",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p5_scroll.mp3",
+            "m": "themes/cinderella/audio/m/p5_scroll.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p5_scroll_hint.mp3",
+            "m": "themes/cinderella/audio/m/p5_scroll_hint.mp3"
+          }
+        },
+        {
+          "key": "bird",
+          "name": "파랑새",
+          "x": 87.8,
+          "y": 33.8,
+          "r": 5.0,
+          "hint": "파랑새는 오른쪽 창틀에 앉아 있어요.",
+          "line": "창가의 파랑새가 노래로 축하해요.",
+          "audio": {
+            "f": "themes/cinderella/audio/f/p5_bird.mp3",
+            "m": "themes/cinderella/audio/m/p5_bird.mp3"
+          },
+          "hintAudio": {
+            "f": "themes/cinderella/audio/f/p5_bird_hint.mp3",
+            "m": "themes/cinderella/audio/m/p5_bird_hint.mp3"
+          }
+        }
+      ],
+      "audio": {
+        "f": "themes/cinderella/audio/f/p5.mp3",
+        "m": "themes/cinderella/audio/m/p5.mp3"
+      },
+      "congratsAudio": {
+        "f": "themes/cinderella/audio/f/p5_congrats.mp3",
+        "m": "themes/cinderella/audio/m/p5_congrats.mp3"
+      }
+    }
+  ],
+  "introAudio": {
+    "f": "themes/cinderella/audio/f/intro.mp3",
+    "m": "themes/cinderella/audio/m/intro.mp3"
+  },
+  "endingAudio": {
+    "f": "themes/cinderella/audio/f/ending.mp3",
+    "m": "themes/cinderella/audio/m/ending.mp3"
+  }
+}
