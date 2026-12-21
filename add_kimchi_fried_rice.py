@@ -20,8 +20,11 @@ SHELF = "🍳 요리"
 P = pathlib.Path(__file__).resolve().parent / "catalog.json"
 
 
-def item(key, name, x, y, r, hint, line):
-    return {"key": key, "name": name, "x": x, "y": y, "r": r, "hint": hint, "line": line}
+def item(key, name, x, y, r, hint, line, drag=None):
+    d = {"key": key, "name": name, "x": x, "y": y, "r": r, "hint": hint, "line": line}
+    if drag is not None:
+        d["dragTarget"] = drag
+    return d
 
 
 theme = {
@@ -31,7 +34,7 @@ theme = {
     "subtitle": "냉장고 털이 1등 요리 · 묵은지·찬밥·달걀로 지글지글 한 그릇",
     "accent": "#c94a2b",
     "shelf": SHELF,
-    "preview": True,
+    "preview": False,
     "cover": "themes/%s/p2.jpg" % TID,
     "coverFocus": [55, 60],
     "intro": [
@@ -55,12 +58,12 @@ theme = {
             "congrats": "냉장고 털이 준비 완료! 묵은지의 신맛과 찬밥의 고소함이 만날 차례예요. 이제 무쇠 프라이팬을 달굴까요?",
             "items": [
                 item(
-                    "aged_kimchi", "묵은지 한 포기", 33.0, 80.5, 13.0,
+                    "aged_kimchi", "묵은지 한 포기", 30.3, 81.6, 13.0,
                     "왼쪽 아래 흰 접시 위, 깊은 붉은빛으로 절여진 김치 한 포기를 찾아보세요.",
                     "묵은지 한 포기예요. 신맛이 제대로 든 묵은지라야 볶음밥에 감칠맛이 확 살아납니다. 속을 털어 잘게 썰고, 국물 두 숟가락도 꼭 남겨 두세요.",
                 ),
                 item(
-                    "chopped_scallion", "송송 썬 대파", 55.2, 73.0, 8.0,
+                    "chopped_scallion", "송송 썬 대파", 54.1, 76.9, 8.0,
                     "가운데 도마 위, 초록 대파가 동그랗게 썰려 수북한 흰 접시를 찾아보세요.",
                     "대파는 송송 썰어요. 흰 대 밑동은 먼저, 파란 잎은 마지막에 넣으면 향이 훨씬 진합니다.",
                 ),
@@ -70,7 +73,7 @@ theme = {
                     "스팸과 베이컨이에요. 큼직하게 썰어 먼저 노릇하게 구워 두면, 고기 기름에 김치가 볶아져 훨씬 고소합니다.",
                 ),
                 item(
-                    "sesame_oil", "참기름 병", 87.3, 75.5, 8.0,
+                    "sesame_oil", "참기름 병", 88.6, 77.2, 7.5,
                     "오른쪽 가장자리, 빨간 뚜껑에 황금빛 기름이 든 작은 유리병을 찾아보세요.",
                     "참기름 한 큰술이에요. 불을 끄고 마지막에 둘러야 고소한 향이 날아가지 않습니다. 옆에 놓인 통깨도 살짝 비벼 뿌려 주세요.",
                 ),
@@ -80,6 +83,7 @@ theme = {
             "id": TID + "_p2",
             "title": "Step 2 · 지글지글 볶기와 완성",
             "image": "themes/%s/p2.jpg" % TID,
+            "cleanBg": "themes/%s/p2_bg.jpg" % TID,
             "aspect": [1280, 853],
             "story": [
                 "무쇠 프라이팬을 중강불로 달구고 잘게 썬 스팸과 베이컨을 먼저 구워 기름을 냅니다. 노릇해지면 꺼내 두고, 같은 팬에 묵은지를 넣어 수분이 날아갈 때까지 볶아요.",
@@ -105,6 +109,7 @@ theme = {
                     "seaweed_flakes", "김가루", 83.2, 62.5, 7.5,
                     "오른쪽 위 작은 흰 접시, 짙은 초록빛 김가루가 수북한 곳을 찾아보세요.",
                     "김가루는 불을 끈 뒤 듬뿍 뿌려요. 바삭한 김 향이 김치 볶음밥의 담백함을 잡아 줍니다.",
+                    drag={"x": 50.0, "y": 67.5, "r": 11.5, "label": "볶음밥 위에 김가루 뿌리기"},
                 ),
                 item(
                     "sesame_salt", "깨소금", 33.5, 88.0, 7.0,

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T12:53:46+09:00",
+  "updatedAt": "2026-12-21T13:06:08+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -9798,7 +9798,7 @@
       "subtitle": "빗속 네온 골목 추격전에서 폭발하는 옥상 탈출까지 — 숨은 8가지 소품을 찾아라!",
       "accent": "#ff2e88",
       "shelf": "✨ 환상 모험",
-      "preview": true,
+      "preview": false,
       "cover": "themes/webtoon_neon_escape/p1.jpg",
       "coverFocus": [
         50,
@@ -9988,6 +9988,12 @@
               "hintAudio": {
                 "f": "themes/webtoon_neon_escape/audio/f/p2_emergency_carabiner_hint.mp3",
                 "m": "themes/webtoon_neon_escape/audio/m/p2_emergency_carabiner_hint.mp3"
+              },
+              "dragTarget": {
+                "x": 75.0,
+                "y": 89.4,
+                "r": 6.0,
+                "label": "난간 와이어에 카라비너 걸기"
               }
             }
           ],
@@ -9998,7 +10004,8 @@
           "congratsAudio": {
             "f": "themes/webtoon_neon_escape/audio/f/p2_congrats.mp3",
             "m": "themes/webtoon_neon_escape/audio/m/p2_congrats.mp3"
-          }
+          },
+          "cleanBg": "themes/webtoon_neon_escape/p2_bg.jpg"
         }
       ],
       "introAudio": {
@@ -10017,7 +10024,7 @@
       "subtitle": "냉장고 털이 1등 요리 · 묵은지·찬밥·달걀로 지글지글 한 그릇",
       "accent": "#c94a2b",
       "shelf": "🍳 요리",
-      "preview": true,
+      "preview": false,
       "cover": "themes/kimchi_fried_rice/p2.jpg",
       "coverFocus": [
         55,
@@ -10191,6 +10198,12 @@
               "hintAudio": {
                 "f": "themes/kimchi_fried_rice/audio/f/p2_seaweed_flakes_hint.mp3",
                 "m": "themes/kimchi_fried_rice/audio/m/p2_seaweed_flakes_hint.mp3"
+              },
+              "dragTarget": {
+                "x": 50.0,
+                "y": 67.5,
+                "r": 11.5,
+                "label": "볶음밥 위에 김가루 뿌리기"
               }
             },
             {
@@ -10218,7 +10231,8 @@
           "congratsAudio": {
             "f": "themes/kimchi_fried_rice/audio/f/p2_congrats.mp3",
             "m": "themes/kimchi_fried_rice/audio/m/p2_congrats.mp3"
-          }
+          },
+          "cleanBg": "themes/kimchi_fried_rice/p2_bg.jpg"
         }
       ],
       "introAudio": {

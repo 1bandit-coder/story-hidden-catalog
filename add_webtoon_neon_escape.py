@@ -27,8 +27,11 @@ SHELF = "✨ 환상 모험"
 TID = "webtoon_neon_escape"
 
 
-def item(key, name, x, y, r, hint, line):
-    return {"key": key, "name": name, "x": x, "y": y, "r": r, "hint": hint, "line": line}
+def item(key, name, x, y, r, hint, line, drag=None):
+    d = {"key": key, "name": name, "x": x, "y": y, "r": r, "hint": hint, "line": line}
+    if drag is not None:
+        d["dragTarget"] = drag
+    return d
 
 
 THEME = {
@@ -39,7 +42,7 @@ THEME = {
     "subtitle": "빗속 네온 골목 추격전에서 폭발하는 옥상 탈출까지 — 숨은 8가지 소품을 찾아라!",
     "accent": "#ff2e88",
     "shelf": SHELF,
-    "preview": True,
+    "preview": False,
     "cover": "themes/%s/p1.jpg" % TID,
     "coverFocus": [50, 50],
     "intro": [
@@ -89,6 +92,7 @@ THEME = {
             "id": TID + "_p2",
             "title": "제2쪽 · 폭발하는 옥상, 10초의 카운트다운",
             "image": "themes/%s/p2.jpg" % TID,
+            "cleanBg": "themes/%s/p2_bg.jpg" % TID,
             "aspect": [1280, 720],
             "story": [
                 "쉬이익—! 폭우가 휘몰아치는 고층 옥상. 헬리패드 한가운데 선 히어로와 가면의 적이 난간 너머 불타는 폭발을 등지고 마주 선다.",
@@ -117,6 +121,7 @@ THEME = {
                     "emergency_carabiner", "비상 카라비너", 87.8, 82.0, 7.5,
                     "오른쪽 앞 난간의 강철 케이블에 걸린 주황색 카라비너를 찾아보세요.",
                     "철커덩—! 카라비너를 케이블에 걸면 와이어 활강로가 완성된다. 이제 난간을 넘으면 탈출이다!",
+                    drag={"x": 75.0, "y": 89.4, "r": 6.0, "label": "난간 와이어에 카라비너 걸기"},
                 ),
             ],
         },
