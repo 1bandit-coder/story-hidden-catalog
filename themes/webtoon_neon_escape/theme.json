@@ -145,6 +145,12 @@
           "hintAudio": {
             "f": "themes/webtoon_neon_escape/audio/f/p2_wire_harness_hint.mp3",
             "m": "themes/webtoon_neon_escape/audio/m/p2_wire_harness_hint.mp3"
+          },
+          "dragTarget": {
+            "x": 71.0,
+            "y": 94.5,
+            "r": 6.0,
+            "label": "와이어 로프에 하네스 연결하기"
           }
         },
         {
