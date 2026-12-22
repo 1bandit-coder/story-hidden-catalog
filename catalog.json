@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23T08:40:00+09:00",
+  "updatedAt": "2026-12-23T08:45:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -10985,6 +10985,505 @@
       "endingAudio": {
         "f": "themes/riverbank_golden_sand/audio/f/ending.mp3",
         "m": "themes/riverbank_golden_sand/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "silver_moon_cradle",
+      "bgm": "bgm/bgm_silver_moon_cradle.mp3",
+      "title": "은빛 요람",
+      "subtitle": "달이 아이를 품는 밤 · 숨은 소품 스무 가지",
+      "accent": "#4f4396",
+      "shelf": "🎬 뮤직비디오",
+      "preview": true,
+      "cover": "themes/silver_moon_cradle/p1.jpg",
+      "coverFocus": [
+        55,
+        42
+      ],
+      "intro": [
+        "밤하늘에 보름달이 유난히 크게 떠오른 밤이었어요. 안개 낀 언덕 위에서 보랏빛 치마를 입은 여인이 등불을 높이 들고 달에게 소원을 빌었지요. \"달님이시여, 우리에게 작은 빛을 하나 내려 주소서.\" 이렇게 《은빛 요람》의 몽환적인 이야기가 시작된답니다.",
+        "어느 날 밤, 은빛 별가루가 머무는 언덕 오두막 창가에 달빛처럼 맑은 눈을 가진 아기가 태어났어요. 별을 수놓은 이불에 곤히 누워 달빛을 받으며, 아기는 세상에서 가장 포근한 꿈을 꾸고 있었지요.",
+        "아기가 잠들 무렵이면 하늘의 보름달이 살며시 기울어져, 구름 너머 은빛 강을 따라 반딧불이와 종이배와 깃털 사다리가 달을 향해 오르기 시작해요. 모두 달님이 아기에게 보내는 작은 초대로 모여든 것이랍니다.",
+        "네 장면마다 다섯 가지씩, 모두 스무 가지 소품이 숨어 있어요. 은빛 달빛이 일렁이는 밤하늘로, 조용히 함께 걸어가 볼까요?"
+      ],
+      "ending": "보름달이 사르르 초승달로 기울어 커다란 은빛 요람이 되었어요. 아기는 그 안에서 별빛 이불을 덮고 평화롭게 잠이 들었고, 달님은 쏟아지는 별가루로 아기의 꿈길을 곱게 덮어 주었답니다. 언덕 위에서 기도하던 여인도 하얀 부엉이와 함께 미소 지으며 밤하늘을 올려다보았어요. 오늘 밤, 아기의 꿈속에는 영원히 반짝이는 은빛 달빛만이 가득할 거예요. 별이 노래하는 밤이었습니다.",
+      "pages": [
+        {
+          "id": "silver_moon_cradle_p1",
+          "title": "제1쪽 · 달에게 비는 밤",
+          "image": "themes/silver_moon_cradle/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "기도하는 보랏빛 여인",
+            "cx": 29,
+            "cy": 55
+          },
+          "story": [
+            "밤하늘에 유난히 크고 환한 은빛 보름달이 떠올랐어요. 안개가 낀 언덕 위, 보랏빛 치마에 연보라 숄을 두른 여인이 고요히 달을 올려다보고 있답니다.",
+            "여인은 두 손으로 등불을 높이 받쳐 들고, 작은 입술을 모아 달님께 간절한 소원을 빌고 있어요. 등불의 노란 빛이 여인의 뺨과 치맛자락을 따뜻하게 물들였지요.",
+            "마른 나뭇가지에는 달빛처럼 하얀 부엉이가 조용히 앉아 밤의 이야기를 지켜보고, 언덕 왼편에는 작은 돌탑이 소원을 담은 듯 가지런히 쌓여 있어요.",
+            "달빛이 내려앉은 호수는 거울처럼 잔잔하고, 갈대숲 가장자리로는 반딧불이가 하나둘 반짝이며 떠다닙니다.",
+            "풀숲에는 별을 담은 유리병이 은은하게 빛나고, 하늘 높이에서는 투명한 날개의 은빛 나방이 달빛을 타고 춤을 추고 있네요. 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 달빛 나방이 살랑 날개를 흔들자, 하늘의 보름달이 한 결 더 밝아졌어요. 여인의 작은 소원이 별가루가 되어 바람 속으로 실려 갔답니다. 이제 달님이 내려 주는 은빛 길을 따라, 오두막 창가로 가 볼까요?",
+          "items": [
+            {
+              "key": "owl",
+              "name": "은빛 부엉이",
+              "x": 16.3,
+              "y": 19.5,
+              "r": 5.5,
+              "hint": "왼쪽 위 마른 나뭇가지에 조용히 앉아 달빛을 지켜보는 하얀 부엉이를 찾아보세요.",
+              "line": "달빛처럼 하얀 부엉이예요. 부엉이는 밤마다 이 언덕에서 달님께 드리는 소원을 가장 먼저 듣는다고 하지요.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p1_owl.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p1_owl.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p1_owl_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p1_owl_hint.mp3"
+              }
+            },
+            {
+              "key": "lantern",
+              "name": "기도의 등불",
+              "x": 39.7,
+              "y": 38.5,
+              "r": 5.5,
+              "hint": "여인이 두 손으로 높이 받쳐 든 따뜻한 노란 불빛의 등불을 찾아보세요.",
+              "line": "주황빛 등불이 여인의 손끝에서 포근하게 타오릅니다. 이 등불을 높이 들면 달님께 소원이 더 잘 닿는다고 해요.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p1_lantern.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p1_lantern.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p1_lantern_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p1_lantern_hint.mp3"
+              }
+            },
+            {
+              "key": "prayer_stones",
+              "name": "소원 돌탑",
+              "x": 9.3,
+              "y": 82.5,
+              "r": 7.5,
+              "hint": "왼쪽 아래 풀숲 가운데, 작은 돌을 차곡차곡 쌓아 올린 돌탑을 찾아보세요.",
+              "line": "누군가 하나씩 돌을 올려놓은 소원 돌탑이에요. 돌탑만큼 소원이 하나씩 쌓이면 달님이 반드시 들어준다는 전설이 있답니다.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p1_prayer_stones.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p1_prayer_stones.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p1_prayer_stones_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p1_prayer_stones_hint.mp3"
+              }
+            },
+            {
+              "key": "star_bottle",
+              "name": "별빛 유리병",
+              "x": 86.5,
+              "y": 86.5,
+              "r": 7.0,
+              "hint": "오른쪽 아래 풀숲에 은은하게 빛나는, 코르크 마개를 꽂은 유리병을 찾아보세요.",
+              "line": "유리병 안에는 떨어진 별빛이 가득 담겨 있어요. 밤바람에 흔들릴 때마다 작은 별들이 반짝반짝 소리를 내는 것 같아요.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p1_star_bottle.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p1_star_bottle.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p1_star_bottle_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p1_star_bottle_hint.mp3"
+              }
+            },
+            {
+              "key": "silver_moth",
+              "name": "은빛 나방",
+              "x": 83.0,
+              "y": 13.0,
+              "r": 6.0,
+              "hint": "오른쪽 위 보름달 곁, 달빛을 받아 투명하게 빛나는 날개의 나방을 찾아보세요.",
+              "line": "은빛 나방이 달빛을 타고 살랑살랑 날아오릅니다. 나방의 날개가 반짝일 때마다 하늘에 별가루가 한 줌씩 흩날려요.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p1_silver_moth.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p1_silver_moth.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p1_silver_moth_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p1_silver_moth_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/silver_moon_cradle/audio/f/p1.mp3",
+            "m": "themes/silver_moon_cradle/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/silver_moon_cradle/audio/f/p1_congrats.mp3",
+            "m": "themes/silver_moon_cradle/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "silver_moon_cradle_p2",
+          "title": "제2쪽 · 달빛의 아이",
+          "image": "themes/silver_moon_cradle/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "달빛의 아이",
+            "cx": 36,
+            "cy": 55
+          },
+          "story": [
+            "달빛이 잔뜩 내려앉은 언덕 오두막 창가, 별을 수놓은 이불 속에 아기가 곤히 누워 있어요. 아기의 맑은 눈은 달빛처럼 반짝이며 밤하늘을 바라봅니다.",
+            "천장에서는 초승달과 별들이 달린 모빌이 살랑살랑 흔들리고, 문가에는 별무늬 커튼이 밤바람에 부드럽게 물결치고 있네요.",
+            "왼쪽 협탁 위에는 작은 달 모양의 등잔이 노란빛을 내며 방 안을 포근하게 감싸고, 바닥의 동그란 멍석 위에서는 하얀 고양이가 몽글몽글 잠들어 있어요.",
+            "오른쪽 창틀에는 은빛 열쇠 하나가 달빛을 받아 반짝이고, 선반 위 유리병들에는 별가루가 소복하게 담겨 있답니다.",
+            "창문 너머로 보름달이 언덕을 비추고, 아기의 이불에는 금빛 별과 초승달이 반짝여요. 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 아기가 방긋 웃자 창문 밖 보름달이 환하게 빛나며 방 안으로 은빛 별가루를 흘려보냈어요. 이불이 반짝반짝 빛나는 순간, 아기는 꿈속에서 하늘로 이어지는 은빛 강을 보았답니다.",
+          "items": [
+            {
+              "key": "moon_mobile",
+              "name": "초승달 모빌",
+              "x": 32.0,
+              "y": 26.0,
+              "r": 8.0,
+              "hint": "천장 아래, 초승달과 작은 별들이 줄에 매달려 흔들리는 모빌을 찾아보세요.",
+              "line": "손으로 만든 초승달 모빌이에요. 밤바람이 불면 별들이 사르르 흔들리며 아기에게 자장가를 불러 준답니다.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p2_moon_mobile.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p2_moon_mobile.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p2_moon_mobile_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p2_moon_mobile_hint.mp3"
+              }
+            },
+            {
+              "key": "moon_lamp",
+              "name": "달빛 등잔",
+              "x": 9.8,
+              "y": 50.5,
+              "r": 5.5,
+              "hint": "왼쪽 협탁 위, 동그란 유리 안에 달이 들어앉은 따뜻한 등잔을 찾아보세요.",
+              "line": "작은 달이 들어앉은 등잔이에요. 불을 끄면 달빛이 아기 베개맡에 은은한 동그라미를 남긴답니다.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p2_moon_lamp.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p2_moon_lamp.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p2_moon_lamp_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p2_moon_lamp_hint.mp3"
+              }
+            },
+            {
+              "key": "star_blanket",
+              "name": "별빛 이불",
+              "x": 43.0,
+              "y": 71.0,
+              "r": 10.5,
+              "hint": "아기의 몸을 포근하게 덮은, 금빛 별과 초승달이 수놓아진 이불을 찾아보세요.",
+              "line": "할머니가 한 땀 한 땀 별을 수놓아 만든 이불이에요. 이불을 덮으면 아기는 별가루처럼 포근한 꿈을 꾼답니다.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p2_star_blanket.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p2_star_blanket.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p2_star_blanket_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p2_star_blanket_hint.mp3"
+              }
+            },
+            {
+              "key": "white_cat",
+              "name": "하얀 고양이",
+              "x": 24.5,
+              "y": 90.5,
+              "r": 9.0,
+              "hint": "왼쪽 아래 동그란 멍석 위, 몸을 동글게 말고 잠든 하얀 고양이를 찾아보세요.",
+              "line": "하얀 고양이는 아기의 꿈을 지키는 수호 동물이에요. 아기가 뒤척일 때마다 살며시 다가가 곁을 지켜 준답니다.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p2_white_cat.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p2_white_cat.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p2_white_cat_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p2_white_cat_hint.mp3"
+              }
+            },
+            {
+              "key": "silver_key",
+              "name": "은빛 열쇠",
+              "x": 85.0,
+              "y": 71.5,
+              "r": 6.0,
+              "hint": "오른쪽 창틀 위, 달빛을 받아 반짝이는 은빛 열쇠를 찾아보세요.",
+              "line": "초승달 모양 손잡이가 달린 은빛 열쇠예요. 이 열쇠로 창문을 열면 달빛으로 이어진 길이 열린다고 해요.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p2_silver_key.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p2_silver_key.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p2_silver_key_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p2_silver_key_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/silver_moon_cradle/audio/f/p2.mp3",
+            "m": "themes/silver_moon_cradle/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/silver_moon_cradle/audio/f/p2_congrats.mp3",
+            "m": "themes/silver_moon_cradle/audio/m/p2_congrats.mp3"
+          }
+        },
+        {
+          "id": "silver_moon_cradle_p3",
+          "title": "제3쪽 · 구름 너머 은빛 강",
+          "image": "themes/silver_moon_cradle/p3.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "깃털 사다리를 오르는 아이",
+            "cx": 35,
+            "cy": 62
+          },
+          "story": [
+            "잠든 아기의 꿈속인가 봐요. 구름이 바다처럼 펼쳐진 밤하늘 위로, 은빛 빛줄기가 흐르는 강이 달을 향해 굽이굽이 이어져 있어요.",
+            "하얀 잠옷을 입은 꼬마가 커다란 깃털로 엮은 사다리를 한 칸 한 칸 조심조심 올라가고, 사다리 끝에는 둥근 보름달이 환하게 기다리고 있네요.",
+            "은빛 강 위에는 촛불을 켠 종이배가 둥둥 떠가고, 구름 물결 사이로는 비늘을 반짝이는 은빛 물고기가 물보라를 일으키며 폴짝 뛰어오릅니다.",
+            "왼쪽 위 밤하늘에는 구름으로 된 커다란 고래가 별빛을 뿜으며 유유히 헤엄치고, 오른쪽 아래 구름 사이에는 반딧불이 가득 든 유리 항아리가 놓여 있지요.",
+            "반짝이는 별가루와 반딧불이가 길을 밝혀요. 구름 너머 은빛 강에 숨은 다섯 가지 소품을 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 꼬마가 사다리 꼭대기에 올라 손을 내밀자, 보름달이 사르르 몸을 기울이며 꼬마를 맞이했어요. 구름 고래는 길게 울음소리를 내고, 은빛 물고기는 꼬리로 달빛 물보라를 그렸답니다.",
+          "items": [
+            {
+              "key": "cloud_whale",
+              "name": "구름 고래",
+              "x": 21.0,
+              "y": 24.5,
+              "r": 13.0,
+              "hint": "왼쪽 위 별이 총총한 하늘, 구름으로 이루어진 커다란 고래를 찾아보세요.",
+              "line": "구름과 별빛으로 태어난 고래예요. 밤마다 하늘을 유유히 헤엄치며 잠든 아기들의 꿈을 등에 실어 간답니다.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p3_cloud_whale.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p3_cloud_whale.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p3_cloud_whale_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p3_cloud_whale_hint.mp3"
+              }
+            },
+            {
+              "key": "feather_ladder",
+              "name": "깃털 사다리",
+              "x": 41.0,
+              "y": 56.0,
+              "r": 14.0,
+              "hint": "화면 가운데, 꼬마가 올라가고 있는 하얀 깃털 사다리를 찾아보세요.",
+              "line": "하늘을 나는 새들이 한 깃씩 떨어뜨린 깃털을 은빛 리본으로 이어 만든 사다리예요. 밟을 때마다 폭신폭신 구름처럼 가볍답니다.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p3_feather_ladder.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p3_feather_ladder.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p3_feather_ladder_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p3_feather_ladder_hint.mp3"
+              }
+            },
+            {
+              "key": "paper_boat",
+              "name": "종이배",
+              "x": 16.0,
+              "y": 81.5,
+              "r": 7.5,
+              "hint": "왼쪽 아래 은빛 강물 위, 촛불을 켠 채 떠 있는 하얀 종이배를 찾아보세요.",
+              "line": "누군가 접어서 달빛 강에 띄워 보낸 종이배예요. 촛불이 꺼지지 않는 한 배는 달이 있는 곳까지 흘러간답니다.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p3_paper_boat.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p3_paper_boat.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p3_paper_boat_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p3_paper_boat_hint.mp3"
+              }
+            },
+            {
+              "key": "firefly_jar",
+              "name": "반딧불 항아리",
+              "x": 85.0,
+              "y": 82.0,
+              "r": 8.0,
+              "hint": "오른쪽 아래 구름 사이, 반딧불이가 가득 담긴 유리 항아리를 찾아보세요.",
+              "line": "항아리 안에는 반딧불이가 수십 마리나 들어 있어요. 뚜껑을 살짝 열면 반짝이는 불빛들이 사다리 주변으로 날아올라 길을 밝혀 줍니다.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p3_firefly_jar.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p3_firefly_jar.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p3_firefly_jar_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p3_firefly_jar_hint.mp3"
+              }
+            },
+            {
+              "key": "silver_fish",
+              "name": "은빛 물고기",
+              "x": 80.0,
+              "y": 44.5,
+              "r": 8.0,
+              "hint": "오른쪽 가운데, 은빛 강에서 물보라를 일으키며 뛰어오르는 물고기를 찾아보세요.",
+              "line": "은빛 비늘이 달빛을 받아 번쩍이는 물고기예요. 꼬리로 물보라를 일으키면 그 물방울들이 그대로 별이 되어 하늘로 흩어집니다.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p3_silver_fish.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p3_silver_fish.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p3_silver_fish_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p3_silver_fish_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/silver_moon_cradle/audio/f/p3.mp3",
+            "m": "themes/silver_moon_cradle/audio/m/p3.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/silver_moon_cradle/audio/f/p3_congrats.mp3",
+            "m": "themes/silver_moon_cradle/audio/m/p3_congrats.mp3"
+          }
+        },
+        {
+          "id": "silver_moon_cradle_p4",
+          "title": "제4쪽 · 초승달 요람",
+          "image": "themes/silver_moon_cradle/p4.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "요람에 잠든 아이",
+            "cx": 66,
+            "cy": 45
+          },
+          "story": [
+            "밤이 깊어지자 하늘의 커다란 보름달이 사르르 몸을 기울여, 부드러운 초승달 모양의 은빛 요람이 되었어요. 별줄에 매달린 요람이 살랑살랑 흔들립니다.",
+            "아기는 별무늬 베개에 머리를 대고 별빛 이불을 덮은 채, 세상에서 가장 평화로운 얼굴로 잠들어 있어요.",
+            "요람 위쪽에는 은빛 풍경이 달그락거리고, 아래쪽 끝에는 작은 종이 달린 딸랑이가 달려 있어 밤바람마다 맑은 소리를 냅니다.",
+            "요람 아래로는 은빛 별가루가 폭포처럼 쏟아져 내려 구름바다를 반짝이게 하고, 왼쪽 하늘에는 커다란 소원 별이 환하게 빛나고 있어요.",
+            "멀리 언덕 위에서는 보랏빛 여인과 하얀 부엉이가 조용히 올려다보고 있네요. 은빛 요람에 숨은 다섯 가지 소품을 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 은빛 요람이 한 번 더 부드럽게 흔들리자, 쏟아지는 별가루가 아기 이불 위에 소복하게 내려앉았어요. 언덕 위의 여인과 부엉이도 환하게 웃으며, 아기의 꿈같은 밤을 지켜보았답니다.",
+          "items": [
+            {
+              "key": "wish_star",
+              "name": "소원 별",
+              "x": 21.5,
+              "y": 20.0,
+              "r": 8.0,
+              "hint": "왼쪽 위 밤하늘, 여덟 갈래로 눈부시게 빛나는 커다란 별을 찾아보세요.",
+              "line": "여인이 달님께 빌었던 소원이 별이 되었어요. 이 별을 보고 소원을 빌면 아기의 꿈속으로 반짝이는 선물이 내려온답니다.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p4_wish_star.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p4_wish_star.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p4_wish_star_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p4_wish_star_hint.mp3"
+              }
+            },
+            {
+              "key": "lullaby_chime",
+              "name": "자장가 풍경",
+              "x": 63.5,
+              "y": 21.0,
+              "r": 8.0,
+              "hint": "요람 위쪽에 달린 은빛 풍경, 여러 개의 쇠대와 별이 매달려 흔들리는 소품을 찾아보세요.",
+              "line": "달빛을 받아 반짝이는 자장가 풍경이에요. 밤바람이 스칠 때마다 띵가랑 맑은 소리로 아기에게 자장가를 불러 준답니다.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p4_lullaby_chime.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p4_lullaby_chime.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p4_lullaby_chime_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p4_lullaby_chime_hint.mp3"
+              }
+            },
+            {
+              "key": "star_pillow",
+              "name": "별무늬 베개",
+              "x": 74.5,
+              "y": 41.5,
+              "r": 7.0,
+              "hint": "아기의 머리 아래, 금빛 별이 수놓아진 폭신한 베개를 찾아보세요.",
+              "line": "구름 솜을 가득 넣은 베개예요. 금빛 별이 수놓아진 자리에 머리를 대면 달님의 꿈나라로 가는 문이 열린다고 해요.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p4_star_pillow.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p4_star_pillow.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p4_star_pillow_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p4_star_pillow_hint.mp3"
+              }
+            },
+            {
+              "key": "silver_rattle",
+              "name": "은빛 딸랑이",
+              "x": 43.5,
+              "y": 59.5,
+              "r": 7.0,
+              "hint": "요람 왼쪽 끝, 작은 은빛 종 세 개가 달린 딸랑이를 찾아보세요.",
+              "line": "요람 끝에 매달린 은빛 딸랑이예요. 사르르 흔들 때마다 작은 종들이 딸랑딸랑 울며 아기의 꿈길을 밝혀 준답니다.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p4_silver_rattle.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p4_silver_rattle.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p4_silver_rattle_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p4_silver_rattle_hint.mp3"
+              }
+            },
+            {
+              "key": "stardust_fall",
+              "name": "별가루 폭포",
+              "x": 62.0,
+              "y": 83.0,
+              "r": 11.5,
+              "hint": "요람 아래로 폭포처럼 쏟아지는 은빛 별가루를 찾아보세요.",
+              "line": "요람에서 흘러내린 별가루가 구름바다까지 폭포처럼 쏟아져요. 별가루에 닿은 구름은 모두 몽글몽글 반짝이는 꿈으로 변한답니다.",
+              "audio": {
+                "f": "themes/silver_moon_cradle/audio/f/p4_stardust_fall.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p4_stardust_fall.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/silver_moon_cradle/audio/f/p4_stardust_fall_hint.mp3",
+                "m": "themes/silver_moon_cradle/audio/m/p4_stardust_fall_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/silver_moon_cradle/audio/f/p4.mp3",
+            "m": "themes/silver_moon_cradle/audio/m/p4.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/silver_moon_cradle/audio/f/p4_congrats.mp3",
+            "m": "themes/silver_moon_cradle/audio/m/p4_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/silver_moon_cradle/audio/f/intro.mp3",
+        "m": "themes/silver_moon_cradle/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/silver_moon_cradle/audio/f/ending.mp3",
+        "m": "themes/silver_moon_cradle/audio/m/ending.mp3"
       }
     }
   ],
