@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-22T05:12:18+09:00",
+  "updatedAt": "2026-12-22T09:45:50+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -9820,7 +9820,7 @@
       "subtitle": "빗속 네온 골목 추격전에서 폭발하는 옥상 탈출까지 — 숨은 8가지 소품을 찾아라!",
       "accent": "#ff2e88",
       "shelf": "✨ 환상 모험",
-      "preview": true,
+      "preview": false,
       "cover": "themes/webtoon_neon_escape/p1.jpg",
       "coverFocus": [
         50,
