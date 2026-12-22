@@ -30,7 +30,7 @@ theme = {
     "subtitle": "칠 년 만에 다시 마주 앉은 두 사람 · 첫눈 내린 삼청동 독립 책방",
     "accent": "#b06a3e",
     "shelf": SHELF,
-    "preview": True,
+    "preview": False,
     "cover": "themes/%s/p2.jpg" % TID,
     "coverFocus": [50, 48],
     "intro": [
@@ -117,7 +117,7 @@ def main():
     themes = [t for t in data["themes"] if t.get("id") != TID]
     themes.append(theme)
     data["themes"] = themes
-    data["updatedAt"] = "2026-12-22T10:00:00+09:00"
+    data["updatedAt"] = "2026-12-22T18:41:06+09:00"
     P.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("themes=%d, added %s (shelf %s)" % (len(themes), TID, SHELF))
 
