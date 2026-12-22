@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-22T10:00:00+09:00",
+  "updatedAt": "2026-12-22T18:41:06+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -10279,7 +10279,7 @@
       "subtitle": "칠 년 만에 다시 마주 앉은 두 사람 · 첫눈 내린 삼청동 독립 책방",
       "accent": "#b06a3e",
       "shelf": "💌 K-드라마",
-      "preview": true,
+      "preview": false,
       "cover": "themes/samcheong_bookshop_reunion/p2.jpg",
       "coverFocus": [
         50,
