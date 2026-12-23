@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23T11:30:00+09:00",
+  "updatedAt": "2026-12-23T11:40:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -11983,6 +11983,505 @@
       "endingAudio": {
         "f": "themes/chopin_nocturne_op9_no2/audio/f/ending.mp3",
         "m": "themes/chopin_nocturne_op9_no2/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "bach_air_on_g_string",
+      "bgm": "bgm/bgm_bach_air_on_g_string.mp3",
+      "title": "G선상의 아리아: 새벽의 황금빛 정원",
+      "subtitle": "바흐 관현악 모음곡 3번 · 숨은 소품 스무 가지",
+      "accent": "#a97a2e",
+      "shelf": "🎼 클래식",
+      "preview": true,
+      "cover": "themes/bach_air_on_g_string/p1.jpg",
+      "coverFocus": [
+        50,
+        45
+      ],
+      "intro": [
+        "1730년 봄, 라이프치히의 작은 성당. 열여섯 살 오르간 제자 미라가 새벽 기도를 마치고 악보 보관함을 정리하다가, 먼지 쌓인 양피지 한 장을 발견했어요. 가장자리에 흐릿하게 적힌 것은 바흐 선생의 《관현악 모음곡 3번》 가운데 'Air'라는 느린 악장이었지요.",
+        "미라가 오르간으로 그 첫 음을 눌러 보자, 높은 스테인드글라스 창으로 황금빛 아침 햇살이 쏟아져 내렸어요. 선율은 돌기둥 사이를 감돌며 성당 문을 열고, 바깥의 장미 정원으로, 악보가 쌓인 방으로, 해 질 녘 강변 테라스로 조용히 이어졌답니다.",
+        "그 여정의 네 장면에는 미라의 손길이 머문 작은 물건들이 다섯 가지씩 숨어 있어요. 빛나는 창과 묵주, 장미와 분수대, 깃펜과 모래시계, 그리고 노을을 닮은 소품들이지요.",
+        "모두 스무 가지 소품이 숨은 《G선상의 아리아: 새벽의 황금빛 정원》으로, 잔잔한 선율을 따라 함께 걸어가 볼까요?"
+      ],
+      "ending": "마지막 음은 여린 라장조 화음으로 오래오래 울리다가, 강 위로 번지는 노을처럼 사르르 사그라들었어요. 미라는 붓을 내려놓고 저녁 하늘을 바라보았지요. 한 장의 낡은 악보에서 시작된 선율은 성당의 새벽과 장미 정원의 아침, 악보의 방과 강변의 노을을 한 바퀴 돌아 다시 처음 자리로 돌아왔답니다. 내일 새벽 오르간에 불이 켜지면, 그 황금빛 아리아는 또다시 조용히 시작될 거예요.",
+      "pages": [
+        {
+          "id": "bach_air_on_g_string_p1",
+          "title": "제1쪽 · 새벽의 성당 회랑",
+          "image": "themes/bach_air_on_g_string/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "새벽의 성당 회랑",
+            "cx": 48,
+            "cy": 55
+          },
+          "story": [
+            "새벽빛이 막 들기 시작한 성당의 회랑이에요. 높다란 아치형 스테인드글라스 창마다 붉고 푸른 유리 조각이 빛을 받아 불꽃처럼 반짝입니다.",
+            "황금빛 아침 햇살이 돌기둥 사이로 길게 쏟아지며 바닥의 돌을 하나하나 따뜻하게 깨우고 있어요. 공기 속에는 작은 먼지들이 별가루처럼 떠다닙니다.",
+            "오른쪽 기둥에 기대어 세워진 바이올린 위로, 촛불 세 개가 나란히 타오르는 놋쇠 촛대의 불빛이 번져 있네요.",
+            "왼쪽 돌 난간에는 누군가 떠나고 남긴 갈색 묵주가 길게 늘어져 있고, 그 옆으로는 흰 백합을 심은 돌 화분이 고요히 앉아 있습니다.",
+            "첫 햇살이 유리를 통과하는 순간, 회랑 전체가 은은한 종소리 같은 울림으로 채워져요. 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 미라가 활을 얹자 바이올린이 맑은 첫 음을 노래했어요. 스테인드글라스 창을 통과한 햇살이 무지개 조각으로 흩어지며, 선율은 회랑 끝 열린 문 너머 장미 정원으로 사뿐히 걸어 나갔답니다.",
+          "items": [
+            {
+              "key": "stained_glass",
+              "name": "스테인드글라스 창",
+              "x": 50.0,
+              "y": 11.0,
+              "r": 5.0,
+              "hint": "화면 위쪽 한가운데, 아침 햇살이 가장 먼저 스며드는 꽃무늬 유리창을 찾아보세요.",
+              "line": "빨강·파랑·금빛 유리 조각이 꽃처럼 맞물린 창이에요. 첫 햇살이 닿을 때마다 바닥에 작은 무지개를 그려 놓는답니다.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p1_stained_glass.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p1_stained_glass.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p1_stained_glass_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p1_stained_glass_hint.mp3"
+              }
+            },
+            {
+              "key": "rosary",
+              "name": "묵주",
+              "x": 21.0,
+              "y": 80.0,
+              "r": 8.0,
+              "hint": "왼쪽 아래 돌 난간 위, 갈색 구슬이 길게 늘어져 십자가까지 이어진 묵주를 찾아보세요.",
+              "line": "오래된 나무 구슬 묵주예요. 새벽 기도를 마친 누군가가 난간 위에 소중히 올려두고 간 것 같아요.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p1_rosary.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p1_rosary.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p1_rosary_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p1_rosary_hint.mp3"
+              }
+            },
+            {
+              "key": "white_lily",
+              "name": "백합 화분",
+              "x": 31.5,
+              "y": 54.0,
+              "r": 5.5,
+              "hint": "돌 난간 위, 하얀 꽃잎을 활짝 피운 백합이 심긴 돌 화분을 찾아보세요.",
+              "line": "돌 화분에 심긴 흰 백합이에요. 새벽 공기만으로도 은은한 향기를 품고 있는 듯해요.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p1_white_lily.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p1_white_lily.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p1_white_lily_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p1_white_lily_hint.mp3"
+              }
+            },
+            {
+              "key": "violin",
+              "name": "바이올린",
+              "x": 52.5,
+              "y": 72.0,
+              "r": 8.0,
+              "hint": "가운데 쪽 돌기둥에 기대어 활과 함께 세워진, 갈색 바이올린을 찾아보세요.",
+              "line": "누군가 새벽 연습을 마치고 기둥에 기대 세워 둔 바이올린이에요. 현 위로 아침 햇살이 가느다랗게 앉아 있네요.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p1_violin.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p1_violin.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p1_violin_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p1_violin_hint.mp3"
+              }
+            },
+            {
+              "key": "candelabra",
+              "name": "놋쇠 촛대",
+              "x": 60.0,
+              "y": 56.0,
+              "r": 4.0,
+              "hint": "바이올린 오른쪽 작은 돌 탁자 위, 촛불 세 개가 나란히 켜진 놋쇠 촛대를 찾아보세요.",
+              "line": "촛불이 아직 꺼지지 않은 놋쇠 촛대예요. 아침 빛과 촛불이 부딪히며 부드러운 금빛을 만들어 냅니다.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p1_candelabra.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p1_candelabra.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p1_candelabra_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p1_candelabra_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/bach_air_on_g_string/audio/f/p1.mp3",
+            "m": "themes/bach_air_on_g_string/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/bach_air_on_g_string/audio/f/p1_congrats.mp3",
+            "m": "themes/bach_air_on_g_string/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "bach_air_on_g_string_p2",
+          "title": "제2쪽 · 황금빛 장미 정원",
+          "image": "themes/bach_air_on_g_string/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "황금빛 장미 정원",
+            "cx": 55,
+            "cy": 50
+          },
+          "story": [
+            "선율을 따라 회랑 문을 나서니, 아침 햇살이 가득한 장미 정원이 펼쳐졌어요. 돌 아치 위로 초록 덩굴과 흰 장미가 폭포처럼 흘러내립니다.",
+            "정원 한가운데 세 층 대리석 분수대가 은빛 물줄기를 쏟아내고, 물방울마다 무지개가 작게 부서져 내려요.",
+            "왼쪽 철제 탁자 위에는 꽃무늬 찻주전자와 찻잔이 놓여 있고, 흰 장미들 사이로 노란 나비 한 마리가 살랑살랑 날아다닙니다.",
+            "멀리 안쪽에는 덩굴에 덮인 돌 아치문이 있어요. 그 문 너머로도 하얀 장미밭이 끝없이 이어지고 있네요.",
+            "분수대 물소리가 바흐의 선율과 같은 높낮이로 속삭입니다. 정원에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 찻주전자에 따뜻한 차가 찰랑이고, 나비가 흰 장미 위에 살포시 내려앉았어요. 분수대 물줄기가 한 번 크게 뿜어지자, 선율은 정원 너머 오르간이 있는 방으로 흘러 들어갔답니다.",
+          "items": [
+            {
+              "key": "stone_arch",
+              "name": "정원 아치문",
+              "x": 30.0,
+              "y": 37.0,
+              "r": 6.5,
+              "hint": "화면 왼쪽 가운데, 초록 덩굴 틈으로 멀리 보이는 돌 아치문을 찾아보세요.",
+              "line": "정원 안쪽으로 난 오래된 돌 아치문이에요. 이 문을 지나면 또 다른 장미밭이 이어진답니다.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p2_stone_arch.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p2_stone_arch.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p2_stone_arch_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p2_stone_arch_hint.mp3"
+              }
+            },
+            {
+              "key": "garden_teapot",
+              "name": "찻주전자",
+              "x": 18.5,
+              "y": 63.5,
+              "r": 4.0,
+              "hint": "왼쪽 아래 초록 철제 탁자 위, 꽃무늬가 그려진 찻주전자를 찾아보세요.",
+              "line": "분홍 꽃무늬가 곱게 새겨진 도자기 찻주전자예요. 정원사가 아침 차를 한 잔 따르려고 내려놓은 것 같아요.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p2_garden_teapot.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p2_garden_teapot.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p2_garden_teapot_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p2_garden_teapot_hint.mp3"
+              }
+            },
+            {
+              "key": "marble_fountain",
+              "name": "대리석 분수대",
+              "x": 71.0,
+              "y": 46.0,
+              "r": 13.0,
+              "hint": "화면 오른쪽 가운데, 물줄기가 사방으로 쏟아지는 커다란 대리석 분수대를 찾아보세요.",
+              "line": "세 층으로 물이 흘러내리는 대리석 분수대예요. 물소리가 바흐의 선율처럼 잔잔하게 이어진답니다.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p2_marble_fountain.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p2_marble_fountain.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p2_marble_fountain_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p2_marble_fountain_hint.mp3"
+              }
+            },
+            {
+              "key": "butterfly",
+              "name": "나비",
+              "x": 91.5,
+              "y": 67.5,
+              "r": 3.5,
+              "hint": "분수대 오른쪽 아래, 주황빛 날개를 활짝 편 작은 나비를 찾아보세요.",
+              "line": "연주를 따라온 듯 노랗고 주황빛인 나비예요. 장미 향이 진한 곳에 머물러 날갯짓을 멈추지 않네요.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p2_butterfly.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p2_butterfly.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p2_butterfly_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p2_butterfly_hint.mp3"
+              }
+            },
+            {
+              "key": "white_rose",
+              "name": "이슬 맺힌 흰 장미",
+              "x": 10.2,
+              "y": 88.3,
+              "r": 3.4,
+              "hint": "왼쪽 아래 모서리, 담쟁이 잎 사이로 피어난 흰 장미 한 송이를 찾아보세요.",
+              "line": "아침 이슬을 머금은 흰 장미예요. 꽃잎 끝에 맺힌 물방울마다 햇살이 작은 별처럼 반짝입니다.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p2_white_rose.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p2_white_rose.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p2_white_rose_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p2_white_rose_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/bach_air_on_g_string/audio/f/p2.mp3",
+            "m": "themes/bach_air_on_g_string/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/bach_air_on_g_string/audio/f/p2_congrats.mp3",
+            "m": "themes/bach_air_on_g_string/audio/m/p2_congrats.mp3"
+          }
+        },
+        {
+          "id": "bach_air_on_g_string_p3",
+          "title": "제3쪽 · 오르간과 악보의 방",
+          "image": "themes/bach_air_on_g_string/p3.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "오르간과 악보의 방",
+            "cx": 62,
+            "cy": 50
+          },
+          "story": [
+            "정원에서 흘러든 선율이 되돌아온 곳은 성당 뒤편의 작은 음악실이에요. 벽 한쪽을 가득 채운 파이프 오르간의 은빛 관들이 아침 햇살을 받아 길게 빛납니다.",
+            "큰 창은 활짝 열려 있고, 창턱에는 하얀 비둘기 한 마리가 앉아 방 안을 호기심 가득 바라보고 있네요.",
+            "오래된 바로크식 책상 위에는 펼쳐진 악보책과 양피지들이 놓여 있고, 잉크병에는 하얀 깃펜이 꽂혀 있어요.",
+            "그 옆의 놋쇠 모래시계에서는 노란 모래가 가늘게 떨어지고, 책장에는 오래된 가죽 표지 책들이 가지런히 꽂혀 있습니다.",
+            "미라가 깃펜을 들어 오선지에 음표를 옮겨 적기 시작해요. 방 안에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 깃펜 끝에서 마지막 음표가 완성되자 오르간의 은빛 관들이 낮게 울렸어요. 하얀 비둘기가 창밖으로 날아오르고, 모래시계의 모래가 다 떨어지기 전에 선율은 노을 지는 강가로 미끄러져 갔답니다.",
+          "items": [
+            {
+              "key": "white_dove",
+              "name": "하얀 비둘기",
+              "x": 21.5,
+              "y": 59.0,
+              "r": 4.5,
+              "hint": "왼쪽 위 창문턱에 앉아 방 안을 바라보는 하얀 비둘기를 찾아보세요.",
+              "line": "열린 창틀에 앉은 하얀 비둘기예요. 오르간 소리가 울릴 때마다 고개를 갸웃하며 노래를 듣는답니다.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p3_white_dove.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p3_white_dove.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p3_white_dove_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p3_white_dove_hint.mp3"
+              }
+            },
+            {
+              "key": "pipe_organ",
+              "name": "파이프 오르간",
+              "x": 70.0,
+              "y": 33.0,
+              "r": 15.5,
+              "hint": "화면 오른쪽 위, 금빛 장식과 은빛 관이 빼곡한 커다란 파이프 오르간을 찾아보세요.",
+              "line": "성당의 소리를 지탱하는 파이프 오르간이에요. 은빛 관들이 겹겹이 서서 깊고 둥근 화음을 만들어 냅니다.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p3_pipe_organ.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p3_pipe_organ.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p3_pipe_organ_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p3_pipe_organ_hint.mp3"
+              }
+            },
+            {
+              "key": "quill_pen",
+              "name": "깃펜",
+              "x": 80.3,
+              "y": 60.5,
+              "r": 3.3,
+              "hint": "오른쪽 아래 책상 위, 잉크병에 꽂힌 하얀 깃펜을 찾아보세요.",
+              "line": "잉크병에 꽂힌 하얀 깃펜이에요. 미라가 밤새 이 펜으로 오선지 위에 음표를 옮겨 적었지요.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p3_quill_pen.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p3_quill_pen.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p3_quill_pen_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p3_quill_pen_hint.mp3"
+              }
+            },
+            {
+              "key": "hourglass",
+              "name": "모래시계",
+              "x": 84.0,
+              "y": 70.3,
+              "r": 4.0,
+              "hint": "깃펜 바로 오른쪽, 놋쇠 틀 안에서 모래가 가늘게 떨어지는 모래시계를 찾아보세요.",
+              "line": "노란 모래가 소리 없이 떨어지는 놋쇠 모래시계예요. 연습 시간을 재던 이가 잊고 나간 모양입니다.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p3_hourglass.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p3_hourglass.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p3_hourglass_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p3_hourglass_hint.mp3"
+              }
+            },
+            {
+              "key": "parchment_score",
+              "name": "펼쳐진 악보",
+              "x": 67.5,
+              "y": 77.5,
+              "r": 8.0,
+              "hint": "책상 한가운데, 음표가 빼곡히 적힌 펼쳐진 악보책을 찾아보세요.",
+              "line": "양피지 위에 음표가 빼곡한 악보예요. 오른쪽 페이지 맨 끝에 새벽에 마저 적은 멜로디가 반쯤 남아 있답니다.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p3_parchment_score.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p3_parchment_score.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p3_parchment_score_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p3_parchment_score_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/bach_air_on_g_string/audio/f/p3.mp3",
+            "m": "themes/bach_air_on_g_string/audio/m/p3.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/bach_air_on_g_string/audio/f/p3_congrats.mp3",
+            "m": "themes/bach_air_on_g_string/audio/m/p3_congrats.mp3"
+          }
+        },
+        {
+          "id": "bach_air_on_g_string_p4",
+          "title": "제4쪽 · 노을이 머무는 강변 테라스",
+          "image": "themes/bach_air_on_g_string/p4.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "노을이 머무는 강변 테라스",
+            "cx": 55,
+            "cy": 55
+          },
+          "story": [
+            "어느새 해가 서쪽으로 기울어, 강 위로 따뜻한 금빛 노을이 길게 번지고 있어요. 나무로 된 강변 테라스에는 노을빛이 한가득 내려앉았습니다.",
+            "울타리 난간에는 작은 유리 랜턴들이 매달려 촛불을 켜고, 그 옆으로 갈색 첼로가 조용히 기대어 서 있네요.",
+            "테라스 한가운데 놓인 작은 원탁 위에서는 찻주전자가 모락모락 김이를 피우고, 등나무 의자에는 푹신한 방석이 놓여 있어요.",
+            "강 건너편에는 오래된 아치 돌다리가 노을을 가로지르고, 가까운 물 위에는 나룻배 한 척이 잔잔히 흔들리고 있습니다.",
+            "하루의 마지막 선율이 강바람을 타고 흘러갑니다. 테라스에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 첼로의 줄이 노을빛에 반짝이며 마지막 음을 길게 울렸어요. 랜턴 불빛이 하나둘 커지고, 나룻배가 금빛 물결을 따라 천천히 미끄러지듯, 아리아는 여린 라장조 화음으로 포근하게 마무리되었답니다.",
+          "items": [
+            {
+              "key": "cello",
+              "name": "첼로",
+              "x": 22.5,
+              "y": 63.0,
+              "r": 10.5,
+              "hint": "왼쪽 아래 나무 난간에 기대어 세워진 갈색 첼로를 찾아보세요.",
+              "line": "양지바른 테라스 난간에 기대어 있는 첼로예요. 활을 올리지 않아도 줄 위로 노을빛이 길게 노래하네요.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p4_cello.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p4_cello.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p4_cello_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p4_cello_hint.mp3"
+              }
+            },
+            {
+              "key": "terrace_teapot",
+              "name": "찻주전자",
+              "x": 49.5,
+              "y": 66.0,
+              "r": 3.5,
+              "hint": "테라스 가운데 작은 원탁 위, 김이 모락모락 피어오르는 찻주전자를 찾아보세요.",
+              "line": "둥근 원탁 위의 도자기 찻주전자예요. 노을이 비칠 때마다 따뜻한 차 향이 테라스 가득 번진답니다.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p4_terrace_teapot.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p4_terrace_teapot.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p4_terrace_teapot_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p4_terrace_teapot_hint.mp3"
+              }
+            },
+            {
+              "key": "fence_lantern",
+              "name": "울타리 랜턴",
+              "x": 60.5,
+              "y": 78.5,
+              "r": 4.0,
+              "hint": "오른쪽 아래 나무 울타리에 매달려 촛불이 켜진 유리 랜턴을 찾아보세요.",
+              "line": "나무 울타리에 매달린 유리 랜턴이에요. 해가 지면 하나둘 불이 켜져 강변 길을 은은하게 밝혀 줍니다.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p4_fence_lantern.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p4_fence_lantern.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p4_fence_lantern_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p4_fence_lantern_hint.mp3"
+              }
+            },
+            {
+              "key": "stone_bridge",
+              "name": "아치 돌다리",
+              "x": 73.0,
+              "y": 36.0,
+              "r": 10.5,
+              "hint": "화면 위쪽 가운데, 노을 아래 강 건너편에 놓인 아치형 돌다리를 찾아보세요.",
+              "line": "강 건너편에 걸린 오래된 아치 돌다리예요. 저녁 햇살을 가득 머금어 다리 전체가 금빛으로 물들었답니다.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p4_stone_bridge.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p4_stone_bridge.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p4_stone_bridge_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p4_stone_bridge_hint.mp3"
+              }
+            },
+            {
+              "key": "wooden_boat",
+              "name": "나룻배",
+              "x": 89.5,
+              "y": 57.5,
+              "r": 6.5,
+              "hint": "화면 오른쪽, 강물 위에 조용히 떠 있는 작은 나룻배를 찾아보세요.",
+              "line": "노를 얹은 채 잔잔한 강물에 떠 있는 나룻배예요. 노을이 물결을 따라 천천히 흘러갑니다.",
+              "audio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p4_wooden_boat.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p4_wooden_boat.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/bach_air_on_g_string/audio/f/p4_wooden_boat_hint.mp3",
+                "m": "themes/bach_air_on_g_string/audio/m/p4_wooden_boat_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/bach_air_on_g_string/audio/f/p4.mp3",
+            "m": "themes/bach_air_on_g_string/audio/m/p4.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/bach_air_on_g_string/audio/f/p4_congrats.mp3",
+            "m": "themes/bach_air_on_g_string/audio/m/p4_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/bach_air_on_g_string/audio/f/intro.mp3",
+        "m": "themes/bach_air_on_g_string/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/bach_air_on_g_string/audio/f/ending.mp3",
+        "m": "themes/bach_air_on_g_string/audio/m/ending.mp3"
       }
     }
   ],
