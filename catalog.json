@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23T11:40:00+09:00",
+  "updatedAt": "2026-12-23T12:10:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -12482,6 +12482,501 @@
       "endingAudio": {
         "f": "themes/bach_air_on_g_string/audio/f/ending.mp3",
         "m": "themes/bach_air_on_g_string/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "offenbach_jacquelines_tears",
+      "bgm": "bgm/bgm_offenbach_jacquelines_tears.mp3",
+      "title": "자클린의 눈물: 비 개인 밤의 첼로",
+      "subtitle": "오펜바흐 Op. 76 No. 2 · 숨은 소품 스무 가지",
+      "accent": "#4a5a8a",
+      "shelf": "🎼 클래식",
+      "preview": true,
+      "cover": "themes/offenbach_jacquelines_tears/p1.jpg",
+      "coverFocus": [
+        50,
+        48
+      ],
+      "intro": [
+        "1880년 가을, 런던의 작은 음악실. 첼로를 배우는 소녀 엘렌은 연습을 마치고 창밖의 빗소리를 듣고 있었어요. 스탠드 불빛 아래 놓인 낡은 악보에는 누군가의 연필 글씨로 '자클린의 눈물'이라 적혀 있었지요.",
+        "그것은 파리에서 첼리스트로 이름을 떨쳤던 오펜바흐가 어느 봄날 남긴 느린 곡이었어요. 엘렌이 활을 올려 첫 음을 켜자, 곡 속에 숨어 있던 네 장면이 빗방울처럼 하나씩 피어났답니다.",
+        "비 내리는 음악실과 빗방울 맺힌 유리창, 달빛만 남은 콘서트홀 무대, 그리고 비가 그친 새벽의 정원까지. 그 네 장면에는 엘렌의 손끝이 머문 소품들이 다섯 가지씩 숨어 있어요.",
+        "스무 가지 소품을 찾으며 《자클린의 눈물: 비 개인 밤의 첼로》의 선율을 조용히 따라가 볼까요?"
+      ],
+      "ending": "마지막 음은 젖은 풀잎에 맺힌 물방울처럼 맑은 다단조 화음으로 오래 울리다가, 새벽 햇살에 스르르 사라졌어요. 엘렌은 활을 내려놓고 창밖을 바라보았지요. 빗소리에서 시작된 선율은 음악실과 유리창, 달빛 무대와 새벽 정원을 한 바퀴 돌아 다시 첫 음 자리로 돌아왔답니다. 그리고 비가 또 내리는 밤이면, 그 눈물 같은 노래는 다시 조용히 시작될 거예요.",
+      "pages": [
+        {
+          "id": "offenbach_jacquelines_tears_p1",
+          "title": "제1쪽 · 비 내리는 런던의 음악실",
+          "image": "themes/offenbach_jacquelines_tears/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "비 내리는 런던의 음악실",
+            "cx": 50,
+            "cy": 50
+          },
+          "story": [
+            "깊은 밤의 런던, 음악실 창밖으로 가느다란 빗줄기가 하염없이 내리고 있어요. 창 너머로 흐릿한 가스등 불빛이 번져, 유리 위에 매달린 물방울마다 작은 별이 되어 반짝입니다.",
+            "방 안에는 놋쇠 스탠드 조명이 따뜻한 주황빛을 드리우고, 책꽂이에는 오래된 악보와 가죽 표지 책들이 가지런히 꽂혀 있어요.",
+            "벽에 기대어 세워진 자개빛 갈색 첼로는 연습을 마친 주인을 기다리는 듯 고요하고, 그 옆 탁자 위에는 펼친 악보와 따뜻한 찻잔이 놓여 있네요.",
+            "빗소리와 스탠드 불빛이 어우러진 이 방에서, 엘렌이 첫 음을 준비합니다. 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 엘렌이 활을 얹자 첼로의 가장 낮은 줄이 깊고 따뜻한 첫 음을 냈어요. 뒤이어 낮은 음 하나가 유리창 위를 미끄러지더니, 선율은 빗방울을 따라 창밖으로 사뿐히 흘러나갔답니다.",
+          "items": [
+            {
+              "key": "rain_window",
+              "name": "빗줄기 창문",
+              "x": 33.5,
+              "y": 30.0,
+              "r": 10.0,
+              "hint": "왼쪽 위, 비에 젖은 유리창 너머로 흐릿한 가스등이 번지는 창문을 찾아보세요.",
+              "line": "가느다란 빗줄기가 끝없이 흐르는 창이에요. 유리에 맺힌 물방울 너머로 거리의 가스등이 흐릿한 구슬처럼 빛나고 있지요.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p1_rain_window.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p1_rain_window.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p1_rain_window_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p1_rain_window_hint.mp3"
+              }
+            },
+            {
+              "key": "brass_lamp",
+              "name": "스탠드 조명",
+              "x": 77.5,
+              "y": 45.0,
+              "r": 7.0,
+              "hint": "오른쪽 위 책꽂이 앞, 갓 안쪽에서 따뜻한 불빛을 퍼뜨리는 놋쇠 스탠드 조명을 찾아보세요.",
+              "line": "놋쇠 갓 안으로 주황빛이 가득 담긴 스탠드 조명이에요. 빗소리 나는 밤마다 이 불빛만 켜 두면 방 안이 포근해진답니다.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p1_brass_lamp.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p1_brass_lamp.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p1_brass_lamp_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p1_brass_lamp_hint.mp3"
+              }
+            },
+            {
+              "key": "cello",
+              "name": "첼로",
+              "x": 20.5,
+              "y": 55.0,
+              "r": 10.5,
+              "hint": "왼쪽 벽에 기대어 활과 함께 세워진, 갈색빛 윤기가 흐르는 큰 첼로를 찾아보세요.",
+              "line": "벽에 기대어 조용히 잠든 갈색 첼로예요. 나무 몸통에 스탠드 불빛이 닿아, 현 하나하나가 금실처럼 반짝이네요.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p1_cello.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p1_cello.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p1_cello_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p1_cello_hint.mp3"
+              }
+            },
+            {
+              "key": "old_score",
+              "name": "오래된 악보",
+              "x": 66.5,
+              "y": 71.0,
+              "r": 10.5,
+              "hint": "탁자 한가운데, 노란빛 음표가 빼곡히 적힌 펼쳐진 악보를 찾아보세요.",
+              "line": "누렇게 바랜 종이 위에 음표가 가득한 악보예요. 첫 장 여백에 '자클린의 눈물'이라는 작은 글씨가 남아 있답니다.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p1_old_score.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p1_old_score.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p1_old_score_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p1_old_score_hint.mp3"
+              }
+            },
+            {
+              "key": "teacup",
+              "name": "찻잔",
+              "x": 89.5,
+              "y": 72.5,
+              "r": 4.2,
+              "hint": "탁자 오른쪽 끝, 하얀 김이 모락모락 피어오르는 찻잔을 찾아보세요.",
+              "line": "금빛 가장자리가 곱게 둘러진 찻잔이에요. 식기 전에 한 모금 마시고 다시 활을 잡으려던 모양이지요.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p1_teacup.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p1_teacup.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p1_teacup_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p1_teacup_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/offenbach_jacquelines_tears/audio/f/p1.mp3",
+            "m": "themes/offenbach_jacquelines_tears/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/offenbach_jacquelines_tears/audio/f/p1_congrats.mp3",
+            "m": "themes/offenbach_jacquelines_tears/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "offenbach_jacquelines_tears_p2",
+          "title": "제2쪽 · 빗방울 맺힌 유리창",
+          "image": "themes/offenbach_jacquelines_tears/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "빗방울 맺힌 유리창",
+            "cx": 45,
+            "cy": 40
+          },
+          "story": [
+            "선율을 따라 창가로 다가가니, 유리창 가득 빗방울이 맺혀 있어요. 푸른 밤안개 속 런던의 지붕들이 물에 번진 그림처럼 흐릿하게 보입니다.",
+            "창 너머로 오래된 가로등 하나가 노란 불빛을 비추고 있어요. 빗방울 하나하나에 그 불빛이 부딪혀 작은 호박빛으로 부서지네요.",
+            "젖은 창턱에는 금빛 회중시계가 체인을 길게 늘어뜨린 채 놓여 있고, 그 옆으로 누군가가 접어 둔 하얀 손수건이 가지런히 놓여 있습니다.",
+            "작은 유리잔에는 보라색 제비꽃이 고개를 숙여 피어 있네요. 빗방울과 꽃잎 사이에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 제비꽃 향이 창가에 퍼지고, 회중시계의 바늘이 째깍거리며 조용히 시간을 알렸지요. 가로등 불빛이 빗방울 위로 길게 번지더니, 선율은 창을 밀고 나가 달빛 아래 콘서트홀로 흘러갔답니다.",
+          "items": [
+            {
+              "key": "raindrops",
+              "name": "빗방울 맺힌 유리창",
+              "x": 32.0,
+              "y": 27.0,
+              "r": 13.0,
+              "hint": "화면 왼쪽 위, 빗방울이 촘촘히 맺혀 푸른 빛을 내는 유리창 한가운데를 찾아보세요.",
+              "line": "끝없이 빗방울이 맺히는 유리창이에요. 물방울마다 굴절된 밤 풍경이 작은 수정 구슬처럼 흔들리고 있답니다.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p2_raindrops.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p2_raindrops.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p2_raindrops_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p2_raindrops_hint.mp3"
+              }
+            },
+            {
+              "key": "street_lamp",
+              "name": "런던 가로등",
+              "x": 63.0,
+              "y": 33.0,
+              "r": 9.0,
+              "hint": "화면 오른쪽 가운데, 푸른 안개 속에서 노란 불빛을 밝히는 오래된 가로등을 찾아보세요.",
+              "line": "구리빛 등잔이 초록빛으로 눌은 런던의 가로등이에요. 빗속에서도 꺼지지 않고 노란 불꽃을 지키고 있지요.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p2_street_lamp.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p2_street_lamp.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p2_street_lamp_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p2_street_lamp_hint.mp3"
+              }
+            },
+            {
+              "key": "pocket_watch",
+              "name": "회중시계",
+              "x": 33.5,
+              "y": 79.0,
+              "r": 5.5,
+              "hint": "왼쪽 아래 창턱, 금빛 체인이 길게 이어진 작은 회중시계를 찾아보세요.",
+              "line": "자그마한 금빛 회중시계예요. 링컨셔 출신의 소녀가 런던으로 올 때 아버지가 선물한 것이라 한답니다.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p2_pocket_watch.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p2_pocket_watch.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p2_pocket_watch_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p2_pocket_watch_hint.mp3"
+              }
+            },
+            {
+              "key": "handkerchief",
+              "name": "하얀 손수건",
+              "x": 61.0,
+              "y": 80.5,
+              "r": 9.5,
+              "hint": "창턱 한가운데, 바람에 살짝 흐트러진 하얀 손수건을 찾아보세요.",
+              "line": "자수가 놓인 하얀 손수건이에요. 창밖의 빗방울로 흐린 유리를 닦으려고 꺼내 둔 것 같아요.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p2_handkerchief.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p2_handkerchief.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p2_handkerchief_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p2_handkerchief_hint.mp3"
+              }
+            },
+            {
+              "key": "violets",
+              "name": "보라 제비꽃",
+              "x": 79.5,
+              "y": 56.0,
+              "r": 8.0,
+              "hint": "오른쪽 창턱, 작은 유리잔에 꽂혀 고개를 숙인 보라색 제비꽃을 찾아보세요.",
+              "line": "작은 유리잔에 꽂힌 보라 제비꽃이에요. 빗기운 밤 공기 속에서도 은은한 향기를 조용히 품고 있네요.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p2_violets.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p2_violets.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p2_violets_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p2_violets_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/offenbach_jacquelines_tears/audio/f/p2.mp3",
+            "m": "themes/offenbach_jacquelines_tears/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/offenbach_jacquelines_tears/audio/f/p2_congrats.mp3",
+            "m": "themes/offenbach_jacquelines_tears/audio/m/p2_congrats.mp3"
+          }
+        },
+        {
+          "id": "offenbach_jacquelines_tears_p3",
+          "title": "제3쪽 · 달빛 비치는 콘서트홀 무대",
+          "image": "themes/offenbach_jacquelines_tears/p3.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "달빛 비치는 콘서트홀 무대",
+            "cx": 50,
+            "cy": 58
+          },
+          "story": [
+            "선율이 도착한 곳은 텅 빈 콘서트홀이었어요. 객석의 붉은 벨벳 의자들이 하나둘 어둠 속에 잠겨 있고, 높다란 천장 아래로 달빛 같은 한 줄기 스포트라이트가 쏟아집니다.",
+            "무대 위에는 붉은 벨벳 팔걸이의자 하나가 놓여 있고, 그 옆에 따뜻한 갈색 첼로가 기대어 서 있어요. 첼로 위로는 가느다란 활이 살며시 얹혀 있습니다.",
+            "의자 앞에는 누군가가 남기고 간 장미 한 다발이 떨어져 있어요. 붉고 연분홍 꽃잎 위로 흰 빛가루가 별처럼 내려앉고 있네요.",
+            "관객은 없지만 무대는 어느 때보다 고요히 빛나고 있습니다. 이 무대에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 스포트라이트가 한 번 반짝하자 텅 빈 객석 어딘가에서 조용한 박수가 울렸지요. 장미 향이 달빛을 타고 무대를 한 바퀴 돈 뒤, 선율은 새벽이 오는 정원으로 사라져 갔답니다.",
+          "items": [
+            {
+              "key": "spotlight",
+              "name": "스포트라이트",
+              "x": 35.5,
+              "y": 15.0,
+              "r": 9.0,
+              "hint": "화면 위쪽 왼편, 어둠을 가르고 무대 위로 쏟아지는 한 줄기 빛을 찾아보세요.",
+              "line": "하늘 높이에서 무대 위로 쏟아지는 스포트라이트예요. 빛줄기 속을 떠다니는 작은 먼지들이 별가루처럼 반짝입니다.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p3_spotlight.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p3_spotlight.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p3_spotlight_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p3_spotlight_hint.mp3"
+              }
+            },
+            {
+              "key": "velvet_chair",
+              "name": "붉은 벨벳 의자",
+              "x": 43.3,
+              "y": 61.0,
+              "r": 6.0,
+              "hint": "무대 한가운데, 달빛을 머금은 붉은 벨벳 팔걸이의자를 찾아보세요.",
+              "line": "금빛 나무 틀에 붉은 벨벳을 입힌 의자예요. 완주한 연주가가 잠시 앉아 쉬어 가라고 무대에 놓아 둔 것 같아요.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p3_velvet_chair.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p3_velvet_chair.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p3_velvet_chair_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p3_velvet_chair_hint.mp3"
+              }
+            },
+            {
+              "key": "cello",
+              "name": "첼로",
+              "x": 54.2,
+              "y": 70.8,
+              "r": 6.0,
+              "hint": "의자 바로 오른쪽, 나무 빛깔 몸통을 달빛에 비추며 서 있는 첼로를 찾아보세요.",
+              "line": "무대 위의 주인공인 갈색 첼로예요. 스포트라이트를 받아 윤기 나는 나무 몸통이 꿀빛으로 빛나고 있네요.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p3_cello.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p3_cello.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p3_cello_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p3_cello_hint.mp3"
+              }
+            },
+            {
+              "key": "bow",
+              "name": "활",
+              "x": 63.2,
+              "y": 65.2,
+              "r": 3.6,
+              "hint": "첼로 위쪽, 가늘고 긴 나무 막대가 비스듬히 걸쳐진 활을 찾아보세요.",
+              "line": "현 위에 살며시 얹힌 첼로 활이에요. 아직 한 음도 켜지 않았는데도 현이 조용히 떨리고 있는 듯해요.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p3_bow.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p3_bow.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p3_bow_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p3_bow_hint.mp3"
+              }
+            },
+            {
+              "key": "roses",
+              "name": "장미 한 다발",
+              "x": 37.5,
+              "y": 82.0,
+              "r": 7.0,
+              "hint": "무대 아래 왼편, 리본과 함께 묶인 붉은 장미 한 다발을 찾아보세요.",
+              "line": "분홍 리본으로 묶인 장미 다발이에요. 앙코르의 박수를 기다리다 잠시 무대에 내려놓은 꽃다발 같아요.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p3_roses.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p3_roses.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p3_roses_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p3_roses_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/offenbach_jacquelines_tears/audio/f/p3.mp3",
+            "m": "themes/offenbach_jacquelines_tears/audio/m/p3.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/offenbach_jacquelines_tears/audio/f/p3_congrats.mp3",
+            "m": "themes/offenbach_jacquelines_tears/audio/m/p3_congrats.mp3"
+          }
+        },
+        {
+          "id": "offenbach_jacquelines_tears_p4",
+          "title": "제4쪽 · 비 개인 새벽의 정원",
+          "image": "themes/offenbach_jacquelines_tears/p4.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "비 개인 새벽의 정원",
+            "cx": 55,
+            "cy": 50
+          },
+          "story": [
+            "어느새 비가 그치고, 구름 사이로 은빛 새벽 햇살이 한 줄기 내려앉습니다. 젖은 돌길을 따라가니 장미와 라벤더가 피어난 조용한 정원이 펼쳐졌어요.",
+            "정원 끝에는 돌기둥 사이로 철제 대문이 활짝 열려 있고, 그 너머로 안개에 덮인 푸른 들판이 아침 빛 속에 반짝이네요.",
+            "연못 위로는 이슬방울이 한 방울 톡 떨어져 동그란 물결을 그리고, 그 옆으로 하얀 백조 한 마리가 미끄러지듯 고요히 떠 있습니다.",
+            "잎끝에 매달린 빗방울도 반짝반짝 빛나네요. 비 개인 새벽 정원에 숨은 마지막 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 마지막 물방울이 연못에 떨어져 잔잔히 퍼지자, 하얀 백조가 날개를 활짝 펴고 부리를 하늘로 들었어요. 열린 대문 너머로 은빛 아침이 쏟아지며, 자클린의 눈물은 맑은 다단조의 여운으로 포근하게 마무리되었답니다.",
+          "items": [
+            {
+              "key": "silver_dawn",
+              "name": "은빛 새벽 하늘",
+              "x": 58.0,
+              "y": 16.0,
+              "r": 8.5,
+              "hint": "화면 위쪽 한가운데, 구름 사이로 은빛 빛살이 쏟아지는 하늘을 찾아보세요.",
+              "line": "비를 머금은 구름 사이로 쏟아지는 은빛 새벽 하늘이에요. 분홍빛 기운이 감도는 빛살이 정원을 부드럽게 깨우고 있답니다.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p4_silver_dawn.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p4_silver_dawn.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p4_silver_dawn_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p4_silver_dawn_hint.mp3"
+              }
+            },
+            {
+              "key": "rain_branch",
+              "name": "이슬 맺힌 나뭇가지",
+              "x": 18.0,
+              "y": 23.0,
+              "r": 9.5,
+              "hint": "왼쪽 위 모서리, 빗방울이 대롱대롱 매달린 초록 나뭇가지를 찾아보세요.",
+              "line": "비를 머금어 짙푸른 나뭇가지예요. 잎끝마다 맑은 물방울이 매달려 새벽 빛을 작은 거울처럼 비추고 있어요.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p4_rain_branch.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p4_rain_branch.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p4_rain_branch_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p4_rain_branch_hint.mp3"
+              }
+            },
+            {
+              "key": "garden_gate",
+              "name": "열린 대문",
+              "x": 63.5,
+              "y": 40.0,
+              "r": 7.5,
+              "hint": "화면 위쪽 가운데, 돌기둥 사이로 활짝 열린 철제 대문을 찾아보세요.",
+              "line": "돌기둥과 사슬 장식이 멋스러운 철제 대문이에요. 활짝 열린 문 너머로 젖은 돌길과 안개 낀 들판이 이어져 있답니다.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p4_garden_gate.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p4_garden_gate.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p4_garden_gate_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p4_garden_gate_hint.mp3"
+              }
+            },
+            {
+              "key": "white_swan",
+              "name": "하얀 백조",
+              "x": 38.0,
+              "y": 77.0,
+              "r": 7.5,
+              "hint": "연못 가운데, 물결 위에 미끄러지듯 떠 있는 하얀 백조를 찾아보세요.",
+              "line": "물수제비 뜨듯 조용히 연못 위를 미끄러지는 하얀 백조예요. 부리 끝에 깃든 새벽 빛이 맑은 주황빛으로 반짝입니다.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p4_white_swan.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p4_white_swan.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p4_white_swan_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p4_white_swan_hint.mp3"
+              }
+            },
+            {
+              "key": "water_drop",
+              "name": "연못의 물방울",
+              "x": 14.5,
+              "y": 84.0,
+              "r": 6.0,
+              "hint": "왼쪽 아래 연못 위, 이슬방울이 톡 떨어져 동그란 물결을 그리는 자리를 찾아보세요.",
+              "line": "잎끝에서 떨어진 물방울이 연못에 닿는 순간이에요. 동그란 물결이 사방으로 퍼지며 잔잔한 소리를 냈답니다.",
+              "audio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p4_water_drop.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p4_water_drop.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/offenbach_jacquelines_tears/audio/f/p4_water_drop_hint.mp3",
+                "m": "themes/offenbach_jacquelines_tears/audio/m/p4_water_drop_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/offenbach_jacquelines_tears/audio/f/p4.mp3",
+            "m": "themes/offenbach_jacquelines_tears/audio/m/p4.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/offenbach_jacquelines_tears/audio/f/p4_congrats.mp3",
+            "m": "themes/offenbach_jacquelines_tears/audio/m/p4_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/offenbach_jacquelines_tears/audio/f/intro.mp3",
+        "m": "themes/offenbach_jacquelines_tears/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/offenbach_jacquelines_tears/audio/f/ending.mp3",
+        "m": "themes/offenbach_jacquelines_tears/audio/m/ending.mp3"
       }
     }
   ],
