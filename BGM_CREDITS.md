@@ -1,0 +1,106 @@
+# 스찾 — BGM 음원 출처 대장 (44편 전수)
+
+- 기준일: 2026-12-23
+- 카탈로그: `work/story-hidden-catalog/catalog.json` (updatedAt `2026-12-23T15:14:34+09:00`)
+- Google Sheets: **스찾 음원 출처** — https://docs.google.com/spreadsheets/d/1rLuHr_jaILLxQ8C0mPhpUFSHzy_ltBPC7_okpAor4Xc/edit
+- 이 파일은 시트 「전체 44편 음원 출처」·「요약 · 라이선스 기준」의 저장소 백업입니다. BGM·catalog.json은 변경하지 않았습니다.
+
+## 요약
+
+| 방식 | 편수 | 비고 |
+|---|---:|---|
+| 자체 창작 · AI 음악도구 | 32 | 2026-12-14~22 · music CLI 프롬프트 생성 (외부 원곡·기성 음원 미사용) |
+| 자체 창작 · 오하 합성 | 3 | mbti_four · heungnam_evacuation · riverbank_golden_sand (파이썬 수식 합성 100% 창작) |
+| 원곡 악보 · 오하 합성 | 8 | PD 원곡 멜로디를 파이썬 오하로 편곡 |
+| PD 실연 녹음 | 1 | bach_air_on_g_string · USAF Band Air Force Strings (2000) |
+| **합계** | **44** | 공개 40 · 검수대기(preview:true) 4 |
+
+- 상업 이용: O 43편 / 확인필요 1편(오펜바흐 《자클린의 눈물》 — 아래 주의 참고)
+- 편집·루프: 전 44편 O
+- 표기 의무: 전 44편 없음
+
+## 44편 음원 출처
+
+| # | 테마 ID | 책장 | 책 제목 | 공개 | BGM 파일 | 길이(초) | 크기(KB) | 방식 | 원곡 · 작곡가 (작고연도) | 연주자 / 편곡 | 출처 · 증빙 URL | 라이선스 | 상업·편집·표기 | 검증 상태 · 비고 | 최종 커밋 |
+|---|---|---|---|---|---|---:|---:|---|---|---|---|---|---|---|---|
+| 1 | cinderella | 📖 고전 동화 | 신데렐라와 유리 구두 | 공개 | bgm_cinderella.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-14 작품별 BGM 6종(49f6ca1) → 2026-12-16 스테레오 192kbps 재인코딩(9e7910c) · 60.00초 · -19.7 LUFS | `9e7910c` |
+| 2 | alice | 📖 고전 동화 | 이상한 나라의 앨리스 | 공개 | bgm_fantasy.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | bgm_fantasy.mp3 공유 4편(alice·peterpan·oz_special·alice_special) · 49f6ca1 → 9e7910c · 60.00초 | `9e7910c` |
+| 3 | littleprince | 📖 고전 동화 | 어린 왕자 | 공개 | bgm_littleprince.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-14 작품별 BGM 6종(49f6ca1) → 2026-12-16 스테레오 192kbps(c5b6cdc) · 60.00초 | `c5b6cdc` |
+| 4 | sherlock | 🕵️ 추리·미스터리 | 셜록 홈즈 — 베이커가의 비밀 서재 | 공개 | bgm_sherlock.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-14 작품별 BGM 6종(49f6ca1) → 2026-12-16 스테레오 192kbps(c5b6cdc) · 60.00초 | `c5b6cdc` |
+| 5 | peterpan | ✨ 환상 모험 | 피터 팬 — 네버랜드로의 비행 | 공개 | bgm_fantasy.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | bgm_fantasy.mp3 공유 4편 · 49f6ca1 → 9e7910c · 60.00초 | `9e7910c` |
+| 6 | oz_special | ✨ 환상 모험 | 오즈의 마법사: 에메랄드 성 대모험 | 공개 | bgm_fantasy.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | bgm_fantasy.mp3 공유 4편 · 49f6ca1 → 9e7910c · 60.00초 | `9e7910c` |
+| 7 | alice_special | ✨ 환상 모험 | 이상한 나라의 앨리스: 여왕의 정원까지 | 공개 | bgm_fantasy.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | bgm_fantasy.mp3 공유 4편 · 49f6ca1 → 9e7910c · 60.00초 | `9e7910c` |
+| 8 | kpop | 🎤 케이팝 스토리 | K-POP 스타 탄생 | 공개 | bgm_kpop.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-14 작품별 BGM 6종(49f6ca1) → 2026-12-16 스테레오 192kbps(c5b6cdc) · 60.00초 | `c5b6cdc` |
+| 9 | first_song | 🎤 케이팝 스토리 | 방구석을 나온 소녀의 첫 노래 | 공개 | bgm_first_song.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-14 신규 테마(7feb806) → 2026-12-16 스테레오 192kbps(9e7910c) · 60.00초 | `9e7910c` |
+| 10 | rumi_childhood | 🎤 케이팝 스토리 | 보라의 어린 시절 | 공개 | bgm_bora.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 《보라의 어린 시절》 · 2026-12-14 작품별 BGM 6종(49f6ca1) → 9e7910c · 60.00초 | `9e7910c` |
+| 11 | museum_crown | 🔍 CSI 추리 | 심야 미술관의 사라진 왕관 | 공개 | bgm_conan_mystery.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-15 코난풍 업그레이드로 BGM 교체(b919811) → 9e7910c · 60.00초 | `9e7910c` |
+| 12 | first_snow_namsan | 💌 K-드라마 | 첫눈 내리는 남산의 약속 | 공개 | bgm_first_snow_namsan.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-15 신규(326a6c0) → 9e7910c · 60.00초 | `9e7910c` |
+| 13 | mbti_four | 🧠 MBTI 테스트 | 그림으로 보는 나의 MBTI 테스트 | 공개 | bgm_mbti_four.mp3 | 59.94 | 1406 | 자체 창작 · 오하 합성 | 원곡 없음 — 100% 창작 (C장조 4/4 ♩=80 · 20마디) | 자체 오하 합성 (마림바+펠트피아노+칼림바+패드) · tmp/make_mbti_four_bgm.py | — (외부 악보 미사용) | 자체 창작 (오하 합성 · 100% 오리지널) | O / O / 없음 | 2026-12-22 BGM 추가(0d8f34c) · 59.94초 · -15.0 LUFS | `0d8f34c` |
+| 14 | gwanghwamun_santa | ☕ 트렌드·일상 | 시간이 멈춘 산타마을 | 공개 | bgm_gwanghwamun_santa.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-16 신규(8243550) → 56332bb 선명한 스테레오 192kbps · 60.00초 | `56332bb` |
+| 15 | kpop_pilgrimage | ☕ 트렌드·일상 | 별빛 서울, 케이팝 성지순례 | 공개 | bgm_kpop_pilgrimage.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-16 신규(5e2220a) → c5b6cdc · 60.00초 | `c5b6cdc` |
+| 16 | chili_shrimp | 🍳 요리 | 원팬 칠리새우 황금 레시피 | 공개 | bgm_chili_shrimp.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-16 신규(8b0e25d) → 9e7910c · 60.00초 | `9e7910c` |
+| 17 | curtain_call | 🎭 뮤지컬 | 커튼콜의 기적: 달빛 무대의 주연 | 공개 | bgm_curtain_call.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-16 뮤지컬 2편(017fd3b) → 9e7910c · 60.00초 | `9e7910c` |
+| 18 | opera_mask | 🎭 뮤지컬 | 오페라 하우스의 가면: 샹들리에의 비밀 | 공개 | bgm_opera_mask.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-16 뮤지컬 2편(017fd3b) → c5b6cdc · 60.00초 | `c5b6cdc` |
+| 19 | mv_rainy_stage | 🎬 뮤직비디오 | 비 오는 밤의 앙코르: 무대 위 마지막 노래 | 공개 | bgm_mv_rainy_stage.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 보컬 포함 오리지널 곡(앱 내 유일 보컬 BGM) · 2026-12-16 361b78f → 2c04732 복구(스테레오 192kbps) · 60.00초 | `2c04732` |
+| 20 | leesedol_alphago | 🚀 인류의 도전 | 신의 한 수: 이세돌 vs 알파고 제4국 | 공개 | bgm_leesedol_alphago.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-16 신규(a134bd1) → c5b6cdc · 60.00초 | `c5b6cdc` |
+| 21 | apollo_13 | 🚀 인류의 도전 | 아폴로 13호: 기적의 귀환 다큐 | 공개 | bgm_apollo_13.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-17 신규(e88de2f) · 다큐멘터리 오케스트라 · 60.00초 · -19.7 LUFS | `e88de2f` |
+| 22 | hansando_battle | 🏯 역사 | 한산도 대첩: 학익진의 결전 | 공개 | bgm_hansando_battle.mp3 | 60.00 | 1408 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-16 신규(2d9ef13) → c5b6cdc · 국악/오케스트라 해전 · 60.00초 | `c5b6cdc` |
+| 23 | gyeongbok_moon_seal | 🕵️ 추리·미스터리 | 경복궁 달빛 야행: 사라진 옥새 | 공개 | bgm_gyeongbok_moon_seal.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-18 신규(1b662c3) · 60.00초 모노 96kbps · -19.5 LUFS | `1b662c3` |
+| 24 | byeoljubujeon_secret | 🇰🇷 한국 전래 | 별주부전: 용궁 비밀 작전 | 공개 | bgm_byeoljubujeon_secret.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-19 신규(f96e001) · 60.00초 모노 96kbps · -19.5 LUFS | `f96e001` |
+| 25 | solo_house | 💕 연애 | 솔로 하우스: 첫눈에 들킨 속마음 | 공개 | bgm_solo_house.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-18 《솔로 하우스》 BGM(7bc5382) → 테마 개편 때 파일명 승계(243f18d) · 60.00초 모노 96kbps | `243f18d` |
+| 26 | solo_keepsake | 💕 연애 | 비밀의 애장품: 그림자 뒤의 짝 | 공개 | bgm_solo_keepsake.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-18 《비밀의 애장품》 BGM(1f17777) → 테마 개편 때 파일명 승계(2aa990d) · 60.00초 모노 96kbps | `2aa990d` |
+| 27 | nutcracker | 📖 고전 동화 | 호두까기 인형: 자정의 장난감 왕국 | 공개 | bgm_nutcracker.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-20 신규(72f059d) · 차이콥스키 원곡 미사용 오리지널 · 60.00초 모노 96kbps | `72f059d` |
+| 28 | snow_night_train | 🔍 CSI 추리 | 눈보라 야간열차 심야 객실의 비밀 | 공개 | bgm_snow_night_train.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-20 신규(2fbeb0e) · 60.00초 모노 96kbps | `2fbeb0e` |
+| 29 | scarborough_fair | 🎬 뮤직비디오 | 스카보로 페어: 네 가지 허브의 약속 | 공개 | bgm_scarborough_fair.mp3 | 60.00 | 704 | 원곡 악보 · 오하 합성 | 〈Scarborough Fair〉 — 영국 전통 민요 (작곡자 미상 · 17~18세기 · PD) | 자체 오하 편곡 (펠트피아노+하프) | 전통 민요 멜로디 직접 편곡(악보 미사용) · https://en.wikipedia.org/wiki/Scarborough_Fair | PD 원곡 + 자체 오하 합성 | O / O / 없음 | 2026-12-20 오하 최종본(3f34ed7) · 60.00초 모노 96kbps · -15.0 LUFS · 이전 AI 생성본 교체 | `3f34ed7` |
+| 30 | mbti_hideout | 🧠 MBTI 테스트 | 비 오는 주말 아지트로 보는 나의 MBTI 테스트 | 공개 | bgm_mbti_hideout.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-20 신규(bfe10ff) · 60.00초 모노 96kbps | `bfe10ff` |
+| 31 | hong_gildong | 🇰🇷 한국 전래 | 홍길동전: 활빈당의 비밀 작전 | 공개 | bgm_hong_gildong.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-20 신규(fcf9193) · 60.00초 모노 96kbps | `fcf9193` |
+| 32 | twinkle_star | 🎵 동요 | 반짝반짝 작은 별: 밤하늘 별자리 여행 | 공개 | bgm_twinkle_star.mp3 | 59.94 | 703 | 원곡 악보 · 오하 합성 | 〈반짝반짝 작은 별〉 — 프랑스 민요 〈Ah! vous dirai-je, maman〉(1761년경) · 영어 가사 Jane Taylor(1806) · PD | 자체 오하 편곡 (펠트피아노+윈드차임) | 전통 동요 멜로디 직접 편곡(악보 미사용) · https://en.wikipedia.org/wiki/Twinkle,_Twinkle,_Little_Star | PD 원곡 + 자체 오하 합성 | O / O / 없음 | 2026-12-20 오하 최종본(6e340a4) · 59.94초 모노 96kbps · -15.0 LUFS · 이전 AI 생성본 교체 | `6e340a4` |
+| 33 | spring_hometown | 🎵 동요 | 고향의 봄: 복숭아꽃 핀 시골 동네 | 공개 | bgm_spring_hometown.mp3 | 59.94 | 703 | 원곡 악보 · 오하 합성 | 〈고향의 봄〉 — 작곡 홍난파(1898~1941 작고 · PD) / 작사 이원수(1911~1981) 가사는 미사용 | 자체 오하 편곡 (펠트피아노+하프+윈드차임) | 전통 동요 멜로디 직접 편곡(악보 미사용) · https://ko.wikipedia.org/wiki/고향의_봄 | PD 원곡 멜로디 + 자체 오하 합성 (가사 미사용) | O / O / 없음 | 2026-12-20 오하 최종본(aaff372) · 59.94초 모노 96kbps · -15.0 LUFS · 작사 이원수(1981 작고) 가사 미사용 · 이전 AI 생성본 교체 | `aaff372` |
+| 34 | lullaby_moon | 🎵 동요 | 달빛 자장가: 은구슬 꿈길 | 공개 | bgm_lullaby_moon.mp3 | 63.94 | 750 | 원곡 악보 · 오하 합성 | 〈잘자라 우리 아가 (Schlafe, mein Prinzchen, schlaf ein)〉 — 베른하르트 플리스(Bernhard Flies · 18세기) · 흔히 '모차르트 자장가 K.350'으로 불림 · PD | 자체 오하 v2 (펠트피아노+하프) | https://en.wikipedia.org/wiki/Schlafe,_mein_Prinzchen,_schlaf_ein | PD 원곡 + 자체 오하 합성 (한국어 가사 미사용) | O / O / 없음 | 2026-12-20 신규(fabc490) → 2026-12-21 v2 원곡 멜로디·화성 정확히(c69faad) · 63.94초 모노 96kbps · -15.0 LUFS · 후반 10마디는 창작 변주 | `c69faad` |
+| 35 | heungnam_evacuation | 🏯 역사 | 흥남부두 철수 작전: 크리스마스의 기적 | 공개 | bgm_heungnam_evacuation.mp3 | 59.94 | 1406 | 자체 창작 · 오하 합성 | 원곡 없음 — 100% 창작 (Dm · 16마디 ♩=64) | 자체 오하 합성 v2 (펠트피아노+하프+스트링 패드+먼 배 종) · tmp/make_heungnam_bgm_v2.py | — (외부 악보 미사용) | 자체 창작 (오하 합성 · 100% 오리지널) | O / O / 없음 | 2026-12-21 신규(9d8463f) → 2026-12-22 v2 교체(0d8f34c: 배음 확장·화성 충돌 수정) · 59.94초 · -15.0 LUFS | `0d8f34c` |
+| 36 | webtoon_neon_escape | ✨ 환상 모험 | 네온 루프탑: 10초의 탈출 | 공개 | bgm_webtoon_neon_escape.mp3 | 60.14 | 706 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-21 신규(41450c0) · 액션 일렉트로닉 신스 · 60.14초 · -15.0 LUFS | `41450c0` |
+| 37 | kimchi_fried_rice | 🍳 요리 | 묵은지 김치볶음밥: 지글지글 한 그릇 | 공개 | bgm_kimchi_fried_rice.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-21 신규(372eb8a) · 60.00초 모노 96kbps · -15.0 LUFS | `372eb8a` |
+| 38 | samcheong_bookshop_reunion | 💌 K-드라마 | 눈 내리는 밤, 삼청동 책방의 재회 | 공개 | bgm_samcheong_bookshop_reunion.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-22 신규(bf0d443) · 60.00초 모노 96kbps · -19.5 LUFS | `bf0d443` |
+| 39 | riverbank_golden_sand | 🎵 동요 | 엄마야 누나야 강변 살자 | 공개 | bgm_riverbank_golden_sand.mp3 | 63.94 | 750 | 자체 창작 · 오하 합성 | 원곡 없음 — 100% 창작 (〈엄마야 누나야〉 안성현 원곡 선율·화성 미사용 / 김소월 시 1922 PD 제목만 차용) | 자체 오하 합성 (펠트피아노+하프+윈드차임+물결) · tmp/make_riverbank_oha.py | — (외부 악보 미사용) | 자체 창작 (오하 합성 · 100% 오리지널) | O / O / 없음 | 2026-12-23 신규(0ebf8a3) · 63.94초 · -15.0 LUFS · 안성현 원곡(2076년까지 보호) 미사용 확인 | `0ebf8a3` |
+| 40 | silver_moon_cradle | 🎼 클래식 | 은빛 요람 | 공개 | bgm_silver_moon_cradle.mp3 | 79.64 | 934 | 원곡 악보 · 오하 합성 | 베토벤 《월광 소나타》 1악장 Op.27 No.2 — Ludwig van Beethoven(1770~1827) · PD | 자체 오하 편곡 (펠트피아노+하프) | KernScores sonata14-1.krn (Humdrum) · tmp/moonlight/make_moonlight_oha_loopfix.py | PD 원곡 + 자체 오하 합성 | O / O / 없음 | 2026-12-23 월광 1악장 편곡(c598a1e) → 루프 이음새 수정(2798e86) · 79.64초 모노 96kbps · -15.1 LUFS · 최초 창작본은 대체됨 | `2798e86` |
+| 41 | chopin_nocturne_op9_no2 | 🎼 클래식 | 녹턴: 촛불 켜진 파리의 밤 | 검수대기 (preview:true) | bgm_chopin_nocturne_op9_no2.mp3 | 138.80 | 1627 | 원곡 악보 · 오하 합성 | 쇼팽 《녹턴 2번 Op.9 No.2 내림마장조》 — Frédéric Chopin(1810~1849) · 1832년 작곡 · PD | 자체 오하 편곡 (펠트피아노+하프 · m.1~24 변주+코다) · tmp/chopin/make_chopin_oha_var.py | KernScores 'humdrum-chopin-first-editions'(009-1-KI-002.krn · 009-1b-Sm-002.krn) + Mutopia LilyPond 교차검산 | PD 원곡 + 자체 오하 합성 | O / O / 없음 | 2026-12-23 v2 장식음·트릴 변주(08671b7) · 138.80초 모노 96kbps · -15.0 LUFS · 초판 악보 3종 교차검산 · 검수대기 | `08671b7` |
+| 42 | bach_air_on_g_string | 🎼 클래식 | G선상의 아리아: 새벽의 황금빛 정원 | 검수대기 (preview:true) | bgm_bach_air_on_g_string.mp3 | 169.52 | 1987 | PD 실연 녹음 | 바흐 《관현악 모음곡 3번 라장조 BWV 1068》 II. Air (G선상의 아리아) — Johann Sebastian Bach(1685~1750) · 1730년대 · PD | United States Air Force Band, Air Force Strings (2000 《Collage》 BOL-0006 · 지휘 First Lt. Keith H. Bland · 아코디언 편곡 William Popp) | https://commons.wikimedia.org/wiki/File:Air_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3 | PD (PD-old-auto-expired + PD-USGov-Military-Air Force) | O / O / 없음 | 2026-12-23 실연 교체(ef36eef) · 169.52초 모노 96kbps 심리스 루프 · -15.0 LUFS · 편성에 아코디언 1대 포함 · 증빙 tmp/bach_pd/SOURCE_LICENSE.md · 검수대기 | `ef36eef` |
+| 43 | offenbach_jacquelines_tears | 🎼 클래식 | 자클린의 눈물: 비 개인 밤의 첼로 | 검수대기 (preview:true) | bgm_offenbach_jacquelines_tears.mp3 | 128.19 | 1503 | 원곡 악보 · 오하 합성 | 오펜바흐 《자클린의 눈물 (Les larmes de Jacqueline) Op.76 No.2》 — Jacques Offenbach(1819~1880) · 1853 · 곡 자체는 PD | 자체 오하 편곡 (첼로풍 합성+펠트피아노/하프) · tmp/offenbach/make_offenbach_oha.py | 8notes 공개 MIDI les_larmes_vlc.mid · https://www.8notes.com/scores/30745.asp | PD 작곡 + 자체 오하 합성 (편곡 권리 확인 필요) | 확인필요 / O / 없음 | 곡 자체는 PD. 시중 첼로 녹음은 Thomas-Mifune 편곡 저작권 존속 — 2026-12-23 PD 실연 탐색 0건(하모니카 CC BY 4.0만) → 합성본 유지 · 128.19초 모노 96kbps · -15.1 LUFS · 8notes MIDI 편곡 라이선스 확인 필요 · 검수대기 | `1eb06ee` |
+| 44 | satie_gymnopedie_no1 | 🎼 클래식 | 짐노페디: 비 오는 새벽의 작은 책방 | 검수대기 (preview:true) | bgm_satie_gymnopedie_no1.mp3 | 211.12 | 2475 | 원곡 악보 · 오하 합성 | 에릭 사티 《짐노페디 1번 (Gymnopédie No. 1)》 — Erik Satie(1866~1925) · 1888 · PD | 자체 오하 편곡 (펠트피아노+저역 공명·잔향) · tmp/satie/make_satie_oha.py | Mutopia Project gymnopedie_1.mid/.ly (Evin Robertson · Dover Edition · CC0/PD) · https://www.mutopiaproject.org/ftp/SatieE/gymnopedie_1/ | PD 원곡 + 자체 오하 합성 | O / O / 없음 | 2026-12-23 신규(c8798f7) · 78마디(반복 해제) · 211.12초 모노 96kbps · -15.1 LUFS · 검수대기 | `c8798f7` |
+
+## 라이선스 기준 (판정 규칙)
+
+- **자체 창작 · AI 음악도구**: 프롬프트로 새로 생성한 트랙. 외부 원곡·기성 음원 미사용. 상업 O · 편집·루프 O · 표기 없음. (도구 약관 원문 미보관 → 필요 시 약관 확인 권장)
+- **자체 창작 · 오하 합성**: 파이썬 수식 합성 100% 오리지널 (멜로디·화성 독자 창작). 상업 O · 편집·루프 O · 표기 없음.
+- **원곡 악보 · 오하 합성**: 작고 70년 경과(PD) 원곡을 자체 편곡·합성. 가사는 쓰지 않음. 상업 O · 편집·루프 O · 표기 없음.
+- **PD 실연 녹음**: 미국 정부 PD(17 U.S.C. §105) 등 퍼블릭 도메인 실연 녹음. 상업 O · 편집·루프 O · 표기 없음 (증빙 원문 보관).
+- **확인필요**: 원곡은 PD여도 편곡·녹음·편집물 권리가 존속할 수 있어 권리 원문 확인 전엔 확인필요로 둠.
+
+## 주의 · 확인 필요 1건
+
+| 테마 | 사유 | 대응 |
+|---|---|---|
+| `offenbach_jacquelines_tears` | 곡 자체는 PD(오펜바흐 1880 작고)이지만 시중 첼로 버전 다수가 **Werner Thomas-Mifune(1941~) 편곡**(저작권 존속). 8notes 공개 MIDI도 편곡 라이선스 확인 필요 | 2026-12-23 PD/CC0 실연 탐색 0건(하모니카 CC BY 4.0만) → 현재 자체 오하 합성본 유지 · 검수대기 중. 편곡 라이선스 확인 또는 PD 실연 확보 시 교체 |
+
+## Google Play · 유튜브 Content ID 대응 체크리스트
+
+1. **올리기 전** — 시트 「전체 44편 음원 출처」 I열 `방식`과 N열 `상업 이용`이 O인지 확인. 새 테마 BGM도 올릴 때 이 대장에 한 줄 추가.
+2. **문제(Content ID 청구·신고) 발생 → 즉시 1분 비공개** — `work/story-hidden-catalog/catalog.json`의 해당 테마에 `"preview": true` 추가 → `git commit` → `git push origin main`. 앱 재심사 없이 다음 실행부터 잠금 (스찾은 원격 카탈로그 구조).
+3. **또는 1분 BGM 교체** — `bgm/bgm_<id>.mp3` 파일 교체 → `git commit` → `git push origin main` (jsDelivr CDN 캐시 퍼지 필요 시 purge). 예: 바흐 실연 교체 `ef36eef`.
+4. **소명 근거 보관 위치** — `tmp/bach_pd/SOURCE_LICENSE.md` (바흐 실연 원문·라이선스) · `tmp/offenbach_pd/SEARCH_REPORT.md` (오펜바흐 권리·탐색) · `work/story-hidden-catalog/BGM_CREDITS.md` (이 파일) · Google Sheets **스찾 음원 출처**.
+5. **유튜브 쇼츠·영상** — Content ID는 자동 스캔 → PD 실연도 오탐 가능. 소명 시 Wikimedia Commons 원문 URL(시트 L열) 제출.
+6. **Google Play** — 자동 오디오 파형 스캔 없음. 원작자·음반사 신고 접수 시 위 2·3번 절차로 대응.
+
+## 증빙 · 근거 파일
+
+- `tmp/bach_pd/SOURCE_LICENSE.md` — 바흐 《G선상의 아리아》 USAF 실연 원음·라이선스 증빙
+- `tmp/bach_pd/verify_out.txt` — 실연 교체 검증 로그
+- `tmp/offenbach_pd/SEARCH_REPORT.md` — 오펜바흐 《자클린의 눈물》 권리 현황·실연 탐색 결과
+- `tmp/moonlight/make_moonlight_oha_loopfix.py` — 베토벤 월광 1악장 오하 (KernScores sonata14-1.krn)
+- `tmp/chopin/make_chopin_oha_var.py` — 쇼팽 녹턴 2번 오하 (KernScores 초판 + Mutopia 교차검산)
+- `tmp/satie/make_satie_oha.py` — 사티 짐노페디 1번 오하 (Mutopia CC0/PD)
+- `tmp/offenbach/make_offenbach_oha.py` — 오펜바흐 자클린의 눈물 오하 (8notes MIDI)
+- `tmp/make_mbti_four_bgm.py` · `tmp/make_heungnam_bgm_v2.py` · `tmp/make_riverbank_oha.py` — 창작 오하
+- `tmp/make_lullaby_oha_v2.py` · `tmp/make_spring_oha_piano_chime.py` · `tmp/make_twinkle_oha.py` — 동요 오하
+- `tmp/bach_pd/` · `tmp/chopin/` · `tmp/satie/` · `tmp/offenbach/` · `tmp/moonlight/` — 제작·검증 스크립트
+
