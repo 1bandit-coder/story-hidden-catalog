@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23T08:45:00+09:00",
+  "updatedAt": "2026-12-23T09:43:56+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -10495,7 +10495,7 @@
       "subtitle": "금모래빛 강가에서 별빛 강물까지 · 숨은 소품 스무 가지",
       "accent": "#c0862e",
       "shelf": "🎵 동요",
-      "preview": true,
+      "preview": false,
       "cover": "themes/riverbank_golden_sand/p1.jpg",
       "coverFocus": [
         50,
