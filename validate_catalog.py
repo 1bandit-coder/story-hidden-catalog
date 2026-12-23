@@ -23,6 +23,8 @@ IMPACTS = ("cannon",)
 # v2.0.5 — 드래그 착지 연출 구분자. battle=포격 불꽃, move=포격 없이 별가루·물결 착지.
 FX = ("battle", "move")
 ACCENT = re.compile(r"^#[0-9a-fA-F]{6}$")
+# 카탈로그 테마 상한 — 앱 ThemeCatalog.MAX_THEMES 와 같은 값(2026-12-23: 40 → 100).
+MAX_THEMES = 100
 
 
 VOICES = ("f", "m")
@@ -539,8 +541,8 @@ def check(path: pathlib.Path) -> int:
     if not isinstance(themes, list) or not themes:
         problems.append("themes 배열이 비어 있습니다")
         themes = []
-    if len(themes) > 40:
-        problems.append(f"테마가 40편을 넘습니다 ({len(themes)})")
+    if len(themes) > MAX_THEMES:
+        problems.append(f"테마가 {MAX_THEMES}편을 넘습니다 ({len(themes)})")
 
     seen_themes = set()
     total_items = 0
