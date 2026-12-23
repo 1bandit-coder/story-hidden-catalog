@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23T10:53:55+09:00",
+  "updatedAt": "2026-12-23T11:30:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -11484,6 +11484,505 @@
       "endingAudio": {
         "f": "themes/silver_moon_cradle/audio/f/ending.mp3",
         "m": "themes/silver_moon_cradle/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "chopin_nocturne_op9_no2",
+      "bgm": "bgm/bgm_chopin_nocturne_op9_no2.mp3",
+      "title": "녹턴: 촛불 켜진 파리의 밤",
+      "subtitle": "쇼팽 녹턴 2번 · 숨은 소품 스무 가지",
+      "accent": "#8a5e3b",
+      "shelf": "🎼 클래식",
+      "preview": true,
+      "cover": "themes/chopin_nocturne_op9_no2/p1.jpg",
+      "coverFocus": [
+        49,
+        45
+      ],
+      "intro": [
+        "19세기 파리의 어느 저녁, 촛불이 잔뜩 켜진 살롱에서 젊은 피아니스트 엘렌이 그랜드 피아노 앞에 앉았어요. 그녀가 첫 음을 누르자 창밖의 가을비가 그치고, 도시 전체가 숨을 죽인 듯 조용해졌지요. 이렇게 쇼팽의 《녹턴 2번》을 따라가는 《녹턴: 촛불 켜진 파리의 밤》이 시작된답니다.",
+        "노래처럼 흐르는 선율을 타고, 우리는 비 그친 몽마르트르의 발코니로, 달빛이 일렁이는 센 강변으로, 그리고 새벽빛이 스며드는 작은 아틀리에로 조용히 걸어갑니다.",
+        "네 장면에는 피아니스트의 손길이 머문 작은 물건들이 다섯 가지씩 숨어 있어요. 촛대와 악보, 찻잔과 종이배, 그리고 파리의 밤을 닮은 소품들이지요.",
+        "모두 스무 가지 소품이 숨은 촛불 켜진 파리의 밤으로, 조용히 함께 걸어가 볼까요?"
+      ],
+      "ending": "새벽빛이 창가에 내려앉을 무렵, 마지막 음은 여린 내림마장조 화음으로 사그라들었어요. 엘렌은 건반에서 손을 내려놓고 창밖의 파리를 가만히 바라보았지요. 촛불은 꺼져 갔지만 방 안에는 장미 향기와 오선지 위의 멜로디가 아직 잔잔히 남아 있었답니다. 밤새 파리를 감싸던 녹턴은 이렇게 포근한 숨결로 끝났어요. 그리고 다음 밤, 다시 촛불이 켜지면 그 멜로디는 처음 자리로 조용히 돌아온답니다.",
+      "pages": [
+        {
+          "id": "chopin_nocturne_op9_no2_p1",
+          "title": "제1쪽 · 촛불 켜진 살롱",
+          "image": "themes/chopin_nocturne_op9_no2/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "피아니스트 엘렌",
+            "cx": 48,
+            "cy": 55
+          },
+          "story": [
+            "19세기 파리의 어느 저녁, 높은 창마다 붉은 벨벳 커튼이 내려진 살롱에 촛불이 하나둘 켜졌어요. 윤이 나는 호두나무 그랜드 피아노 앞에 초록빛 드레스를 입은 엘렌이 고요히 앉아 있습니다.",
+            "천장에서는 수정 샹들리에의 촛불들이 별처럼 반짝이고, 피아노 곁의 황금 촛대에도 촛불이 다섯 송이나 타오르고 있네요.",
+            "파르케 바닥에 촛불 빛이 번지고, 벽난로의 불길과 금빛 거울이 방 안을 두 배로 포근하게 밝혀 줍니다.",
+            "피아노 위에는 검은 잉크로 꾹꾹 눌러쓴 악보가 펼쳐져 있고, 작은 원탁에는 김이 사르르 피어오르는 도자기 찻잔이 놓여 있어요.",
+            "엘렌이 첫 음을 누르는 순간, 살롱의 촛불이 한 번 일제히 흔들렸어요. 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 엘렌의 손끝에서 첫 선율이 흘러나오자, 촛불들이 따라 노래하듯 반짝였어요. 곡조는 열린 창문을 타고 파리의 저녁 하늘로 조용히 날아갔답니다.",
+          "items": [
+            {
+              "key": "chandelier",
+              "name": "수정 샹들리에",
+              "x": 50.0,
+              "y": 10.5,
+              "r": 10.5,
+              "hint": "천장 한가운데, 촛불이 별처럼 반짝이며 매달려 있는 커다란 샹들리에를 찾아보세요.",
+              "line": "수정이 촛불 빛을 받아 눈부시게 빛나는 샹들리에예요. 촛불이 흔들릴 때마다 작은 무지개가 방 안 가득 흩어져요.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p1_chandelier.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p1_chandelier.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p1_chandelier_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p1_chandelier_hint.mp3"
+              }
+            },
+            {
+              "key": "velvet_curtain",
+              "name": "벨벳 커튼",
+              "x": 4.8,
+              "y": 30.0,
+              "r": 10.0,
+              "hint": "왼쪽 커다란 창을 길게 감싸고 있는, 짙은 붉은빛 벨벳 커튼을 찾아보세요.",
+              "line": "무거운 벨벳으로 지은 커튼이에요. 바람이 스칠 때면 파도처럼 천천히 물결친답니다.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p1_velvet_curtain.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p1_velvet_curtain.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p1_velvet_curtain_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p1_velvet_curtain_hint.mp3"
+              }
+            },
+            {
+              "key": "candelabra",
+              "name": "황금 촛대",
+              "x": 56.0,
+              "y": 36.5,
+              "r": 5.5,
+              "hint": "피아노 왼쪽 기둥 곁, 촛불 다섯 개가 나란히 타오르는 황금 촛대를 찾아보세요.",
+              "line": "손님이 오면 가장 먼저 불을 밝히던 황금 촛대예요. 촛농이 흐른 자리마다 작은 이야기가 잠들어 있어요.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p1_candelabra.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p1_candelabra.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p1_candelabra_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p1_candelabra_hint.mp3"
+              }
+            },
+            {
+              "key": "teacup",
+              "name": "도자기 찻잔",
+              "x": 39.8,
+              "y": 60.5,
+              "r": 3.5,
+              "hint": "피아노 옆 작은 원탁 위, 꽃무늬가 그려진 따뜻한 찻잔을 찾아보세요.",
+              "line": "새하얀 도자기에 장미무늬가 곱게 그려진 찻잔이에요. 엘렌은 연주를 쉴 때마다 이 잔에 붉은 홍차를 따랐답니다.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p1_teacup.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p1_teacup.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p1_teacup_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p1_teacup_hint.mp3"
+              }
+            },
+            {
+              "key": "piano_score",
+              "name": "펼쳐진 악보",
+              "x": 64.5,
+              "y": 48.5,
+              "r": 5.5,
+              "hint": "그랜드 피아노 위 받침대에 펼쳐진, 오선지 가득 음표가 놓인 악보를 찾아보세요.",
+              "line": "쇼팽의 《녹턴》이 한 음 한 음 적힌 악보예요. 오른쪽 아래 모서리가 손끝에 닳아 살짝 접혀 있답니다.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p1_piano_score.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p1_piano_score.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p1_piano_score_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p1_piano_score_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/chopin_nocturne_op9_no2/audio/f/p1.mp3",
+            "m": "themes/chopin_nocturne_op9_no2/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/chopin_nocturne_op9_no2/audio/f/p1_congrats.mp3",
+            "m": "themes/chopin_nocturne_op9_no2/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "chopin_nocturne_op9_no2_p2",
+          "title": "제2쪽 · 비 그친 몽마르트르 발코니",
+          "image": "themes/chopin_nocturne_op9_no2/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "비 그친 파리의 골목",
+            "cx": 55,
+            "cy": 55
+          },
+          "story": [
+            "곡조를 따라 걸어 나오니, 가을비가 막 그친 몽마르트르의 좁은 골목이에요. 젖은 조약돌 길 위로 가스등의 노란 불빛이 길게 번져 있습니다.",
+            "검은 철제 난간이 둘러진 발코니에는 등나무 의자와 작은 원탁이 놓여 있고, 난간 위에는 검은 고양이 한 마리가 앉아 비에 젖은 파리를 내려다보고 있네요.",
+            "원탁 위에는 김이 오르는 도자기 찻잔과, 빗방울에 살짝 젖은 악보가 바람결에 펄럭이고 있어요.",
+            "발코니 문가에는 검은 우산이 바짝 접혀 기대 서 있고, 골목 어귀의 가스등은 구름 사이로 달빛이 새기를 기다리는 듯 빛나고 있습니다.",
+            "빗물이 고인 조약돌마다 불빛이 반짝반짝 숨어 있어요. 발코니에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 검은 고양이가 꼬리를 살짝 흔들자, 골목 저편에서 은은한 노랫소리가 들려왔어요. 비가 씻고 간 파리의 밤이 유난히 맑고 향기롭답니다.",
+          "items": [
+            {
+              "key": "black_cat",
+              "name": "검은 고양이",
+              "x": 40.5,
+              "y": 48.5,
+              "r": 6.5,
+              "hint": "발코니의 검은 철제 난간 위, 파리를 내려다보며 앉아 있는 검은 고양이를 찾아보세요.",
+              "line": "동네 사람들이 '녹턴'이라 부르는 검은 고양이예요. 노랫소리가 들리면 어느새 창가에 나타나 꼬리를 흔든답니다.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p2_black_cat.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p2_black_cat.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p2_black_cat_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p2_black_cat_hint.mp3"
+              }
+            },
+            {
+              "key": "umbrella",
+              "name": "접힌 검은 우산",
+              "x": 21.5,
+              "y": 70.0,
+              "r": 8.5,
+              "hint": "왼쪽 발코니 문가에 바짝 접혀 기대 서 있는 검은 우산을 찾아보세요.",
+              "line": "굽은 손잡이가 달린 검은 우산이에요. 비가 그치면 추적추적 물방울을 떨구며 누구를 기다리듯 서 있지요.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p2_umbrella.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p2_umbrella.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p2_umbrella_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p2_umbrella_hint.mp3"
+              }
+            },
+            {
+              "key": "balcony_teacup",
+              "name": "도자기 찻잔",
+              "x": 37.9,
+              "y": 68.2,
+              "r": 2.5,
+              "hint": "발코니 원탁 위, 받침 접시와 함께 놓인 꽃무늬 찻잔을 찾아보세요.",
+              "line": "원탁 위의 찻잔에는 아직 온기가 남아 있어요. 주인이 잠깐 자리를 비운 사이 빗방울이 한 방울 떨어졌답니다.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p2_balcony_teacup.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p2_balcony_teacup.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p2_balcony_teacup_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p2_balcony_teacup_hint.mp3"
+              }
+            },
+            {
+              "key": "wet_sheet_music",
+              "name": "젖은 악보",
+              "x": 45.5,
+              "y": 69.5,
+              "r": 4.5,
+              "hint": "원탁 위 찻잔 바로 곁에 바람에 펄럭이는, 살짝 젖은 악보를 찾아보세요.",
+              "line": "빗방울에 가장자리가 살짝 물결친 악보예요. 노란 가스등 불빛이 종이 위 음표를 따뜻하게 비춰 주고 있어요.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p2_wet_sheet_music.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p2_wet_sheet_music.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p2_wet_sheet_music_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p2_wet_sheet_music_hint.mp3"
+              }
+            },
+            {
+              "key": "gas_lamp",
+              "name": "가스등",
+              "x": 83.3,
+              "y": 55.0,
+              "r": 5.5,
+              "hint": "오른쪽 아래 골목 어귀, 노란 불빛을 밝히고 서 있는 가스등을 찾아보세요.",
+              "line": "파리의 밤을 지키는 오래된 가스등이에요. 불빛 아래로 모여드는 나방들만큼은 세월이 가도 변함이 없답니다.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p2_gas_lamp.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p2_gas_lamp.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p2_gas_lamp_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p2_gas_lamp_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/chopin_nocturne_op9_no2/audio/f/p2.mp3",
+            "m": "themes/chopin_nocturne_op9_no2/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/chopin_nocturne_op9_no2/audio/f/p2_congrats.mp3",
+            "m": "themes/chopin_nocturne_op9_no2/audio/m/p2_congrats.mp3"
+          }
+        },
+        {
+          "id": "chopin_nocturne_op9_no2_p3",
+          "title": "제3쪽 · 센 강의 달빛 산책",
+          "image": "themes/chopin_nocturne_op9_no2/p3.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "달빛 아래 센 강",
+            "cx": 35,
+            "cy": 45
+          },
+          "story": [
+            "밤이 깊어지자 발걸음은 달빛이 가득한 센 강변으로 이어졌어요. 하늘 높이 보름달이 떠 있고, 아치형 돌다리 위로 작은 등불들이 줄지어 반짝입니다.",
+            "강물 위로 달빛이 길게 흔들리며, 다리 아치 아래로도 은빛 물결이 살랑살랑 번져 나가고 있어요.",
+            "돌난간 곁에는 가스등이 노란 불빛을 내고, 긴 외투를 입은 사람이 우산을 든 채 천천히 강변 길을 걷고 있네요.",
+            "오른쪽 늦은 밤 서점의 창가는 아직 불이 켜져 있고, 작은 원탁 위에 펼쳐 놓은 책 한 권이 달빛을 머금은 듯 빛납니다.",
+            "잔잔한 물결 위에는 접어 놓은 종이배 한 척이 둥둥 떠 있어요. 센 강에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 바람이 한 줄기 불자, 물 위 달빛이 일렁이며 종이배가 천천히 강 가운데로 미끄러졌어요. 달빛 아래 파리는 오래된 노래를 속삭이듯 고요했답니다.",
+          "items": [
+            {
+              "key": "stone_bridge",
+              "name": "아치형 돌다리",
+              "x": 30.0,
+              "y": 50.0,
+              "r": 11.5,
+              "hint": "강 건너편에 길게 놓인, 아치가 여러 개인 오래된 돌다리를 찾아보세요.",
+              "line": "수백 년 동안 센 강을 건너온 돌다리예요. 돌 틈마다 밤의 습기와 파리의 옛이야기가 스며 있답니다.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p3_stone_bridge.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p3_stone_bridge.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p3_stone_bridge_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p3_stone_bridge_hint.mp3"
+              }
+            },
+            {
+              "key": "moonlight_reflection",
+              "name": "물 위 달빛",
+              "x": 21.0,
+              "y": 75.0,
+              "r": 7.0,
+              "hint": "다리 아래 왼쪽 강물 위, 달빛이 금빛으로 부서지며 일렁이는 곳을 찾아보세요.",
+              "line": "하늘의 달이 강물에 발을 담그고 있는 자리예요. 물결이 스칠 때마다 달빛이 조각조각 반짝이며 흩어집니다.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p3_moonlight_reflection.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p3_moonlight_reflection.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p3_moonlight_reflection_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p3_moonlight_reflection_hint.mp3"
+              }
+            },
+            {
+              "key": "street_lamp",
+              "name": "가로등",
+              "x": 58.0,
+              "y": 23.0,
+              "r": 6.0,
+              "hint": "화면 가운데 위쪽, 달빛보다 환하게 노란 불빛을 내는 가스등을 찾아보세요.",
+              "line": "강변 길을 밝히는 높은 가로등이에요. 불빛 언저리로 은은한 안개가 둥글게 모여 있어요.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p3_street_lamp.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p3_street_lamp.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p3_street_lamp_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p3_street_lamp_hint.mp3"
+              }
+            },
+            {
+              "key": "open_book",
+              "name": "서점 창가의 펼친 책",
+              "x": 84.8,
+              "y": 64.5,
+              "r": 5.5,
+              "hint": "오른쪽 아래 불 켜진 서점 앞, 작은 원탁 위에 펼쳐 놓은 책을 찾아보세요.",
+              "line": "서점 주인이 퇴근 전에 한 권만 남겨 둔 책이에요. 가스등 불빛 아래 첫 페이지가 살짝 넘겨져 있답니다.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p3_open_book.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p3_open_book.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p3_open_book_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p3_open_book_hint.mp3"
+              }
+            },
+            {
+              "key": "paper_boat",
+              "name": "종이배",
+              "x": 36.0,
+              "y": 82.5,
+              "r": 4.5,
+              "hint": "아래쪽 왼편 강물 위, 힘차게 접힌 종이배 한 척을 찾아보세요.",
+              "line": "누군가 편지지로 접어 띄운 하얀 종이배예요. 출렁이는 물결을 타고 달빛이 있는 먼 곳으로 천천히 흘러간답니다.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p3_paper_boat.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p3_paper_boat.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p3_paper_boat_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p3_paper_boat_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/chopin_nocturne_op9_no2/audio/f/p3.mp3",
+            "m": "themes/chopin_nocturne_op9_no2/audio/m/p3.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/chopin_nocturne_op9_no2/audio/f/p3_congrats.mp3",
+            "m": "themes/chopin_nocturne_op9_no2/audio/m/p3_congrats.mp3"
+          }
+        },
+        {
+          "id": "chopin_nocturne_op9_no2_p4",
+          "title": "제4쪽 · 새벽빛 아틀리에",
+          "image": "themes/chopin_nocturne_op9_no2/p4.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "새벽빛 스며드는 아틀리에",
+            "cx": 45,
+            "cy": 55
+          },
+          "story": [
+            "어느새 파리의 동쪽 하늘에 장밋빛 새벽이 열렸어요. 다락방 아틀리에의 커다란 창문이 활짝 열리고, 레이스 커튼이 아침 바람에 사르르 흔들립니다.",
+            "창턱에는 유리 화병에 꽂힌 분홍 장미 한 송이가 새벽빛을 머금고, 작은 새 한 마리가 창틀에 앉아 노래를 기다리고 있네요.",
+            "탁자 위에는 밤새 타고 남은 꺼져 가는 촛불과, 검은 잉크병 곁에 펼쳐진 오선지가 놓여 있어요.",
+            "분홍빛 벨벳 의자에는 바이올린이 기대어 있고, 방 한쪽 이젤에는 아직 덜 마른 캔버스가 놓여 있습니다.",
+            "밤의 녹턴은 어느새 포근한 새벽빛으로 바뀌었어요. 아틀리에에 숨은 마지막 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 창가의 새가 맑은 목소리로 노래하자, 장미 꽃잎에 맺힌 이슬이 반짝 떨어졌어요. 꺼져 가던 촛불은 마지막 연기 한 줄기로 밤의 노래에 작별을 고했답니다.",
+          "items": [
+            {
+              "key": "rose",
+              "name": "창가의 장미",
+              "x": 23.0,
+              "y": 59.5,
+              "r": 6.0,
+              "hint": "왼쪽 창턱 유리 화병에 꽂힌, 새벽빛을 머금은 분홍 장미를 찾아보세요.",
+              "line": "한 송이만 고요히 꽂아 둔 분홍 장미예요. 연주가 끝난 밤마다 누군가 몰래 바꿔 놓는 꽃이랍니다.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p4_rose.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p4_rose.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p4_rose_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p4_rose_hint.mp3"
+              }
+            },
+            {
+              "key": "candle_stub",
+              "name": "꺼져 가는 촛불",
+              "x": 28.0,
+              "y": 75.5,
+              "r": 4.5,
+              "hint": "탁자 위 작은 촛대에 놓인, 연기를 가느다랗게 피우는 짧은 촛불을 찾아보세요.",
+              "line": "밤새 곁을 지킨 촛불이 마지막 숨을 내쉬는 중이에요. 가느다란 연기 줄기가 아침 햇살에 은빛으로 빛난답니다.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p4_candle_stub.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p4_candle_stub.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p4_candle_stub_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p4_candle_stub_hint.mp3"
+              }
+            },
+            {
+              "key": "manuscript",
+              "name": "펼쳐진 오선지",
+              "x": 41.0,
+              "y": 77.0,
+              "r": 8.0,
+              "hint": "탁자 가운데, 잉크병 곁에 펼쳐진 모서리가 바람에 살짝 말린 오선지를 찾아보세요.",
+              "line": "밤새 옮겨 적은 《녹턴》의 마지막 마디가 놓인 오선지예요. 오른쪽 아래에 새벽빛이 닿아 종이가 살짝 미지근해졌습니다.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p4_manuscript.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p4_manuscript.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p4_manuscript_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p4_manuscript_hint.mp3"
+              }
+            },
+            {
+              "key": "songbird",
+              "name": "창가의 새",
+              "x": 35.5,
+              "y": 59.5,
+              "r": 4.5,
+              "hint": "열린 창틀에 앉아 고개를 갸웃하며 안을 들여다보는 작은 새를 찾아보세요.",
+              "line": "아침이면 가장 먼저 창가에 앉는 갈색 어린 새예요. 엘렌이 건반을 누르면 따라 노래하듯 고개를 흔들곤 한답니다.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p4_songbird.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p4_songbird.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p4_songbird_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p4_songbird_hint.mp3"
+              }
+            },
+            {
+              "key": "violin",
+              "name": "바이올린",
+              "x": 67.5,
+              "y": 75.5,
+              "r": 14.0,
+              "hint": "분홍빛 벨벳 의자에 기대어 놓인, 윤이 나는 바이올린을 찾아보세요.",
+              "line": "언젠가 피아노와 함께 이중주를 연주하자며 누가 맡겨 둔 바이올린이에요. 줄 위에 새벽빛이 길게 앉아 있답니다.",
+              "audio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p4_violin.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p4_violin.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/chopin_nocturne_op9_no2/audio/f/p4_violin_hint.mp3",
+                "m": "themes/chopin_nocturne_op9_no2/audio/m/p4_violin_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/chopin_nocturne_op9_no2/audio/f/p4.mp3",
+            "m": "themes/chopin_nocturne_op9_no2/audio/m/p4.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/chopin_nocturne_op9_no2/audio/f/p4_congrats.mp3",
+            "m": "themes/chopin_nocturne_op9_no2/audio/m/p4_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/chopin_nocturne_op9_no2/audio/f/intro.mp3",
+        "m": "themes/chopin_nocturne_op9_no2/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/chopin_nocturne_op9_no2/audio/f/ending.mp3",
+        "m": "themes/chopin_nocturne_op9_no2/audio/m/ending.mp3"
       }
     }
   ],
