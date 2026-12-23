@@ -23,8 +23,8 @@ IMPACTS = ("cannon",)
 # v2.0.5 — 드래그 착지 연출 구분자. battle=포격 불꽃, move=포격 없이 별가루·물결 착지.
 FX = ("battle", "move")
 ACCENT = re.compile(r"^#[0-9a-fA-F]{6}$")
-# 카탈로그 테마 상한 — 앱 ThemeCatalog.MAX_THEMES 와 같은 값(2026-12-23: 40 → 100).
-MAX_THEMES = 100
+# 카탈로그 테마 상한 — 앱 ThemeCatalog.MAX_THEMES 와 같은 값(2026-12-23: 40 → 100 → 9999).
+MAX_THEMES = 9999
 
 
 VOICES = ("f", "m")
