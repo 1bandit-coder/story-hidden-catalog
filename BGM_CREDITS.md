@@ -1,25 +1,25 @@
-# 스찾 — BGM 음원 출처 대장 (44편 전수)
+# 스찾 — BGM 음원 출처 대장 (45편 전수)
 
-- 기준일: 2026-12-23
-- 카탈로그: `work/story-hidden-catalog/catalog.json` (updatedAt `2026-12-23T15:14:34+09:00`)
+- 기준일: 2026-12-24
+- 카탈로그: `work/story-hidden-catalog/catalog.json` (updatedAt `2026-12-24T10:20:00+09:00`)
 - Google Sheets: **스찾 음원 출처** — https://docs.google.com/spreadsheets/d/1rLuHr_jaILLxQ8C0mPhpUFSHzy_ltBPC7_okpAor4Xc/edit
-- 이 파일은 시트 「전체 44편 음원 출처」·「요약 · 라이선스 기준」의 저장소 백업입니다. BGM·catalog.json은 변경하지 않았습니다.
+- 이 파일은 시트 「전체 45편 음원 출처」·「요약 · 라이선스 기준」의 저장소 백업입니다. BGM·catalog.json은 변경하지 않았습니다.
 
 ## 요약
 
 | 방식 | 편수 | 비고 |
 |---|---:|---|
-| 자체 창작 · AI 음악도구 | 32 | 2026-12-14~22 · music CLI 프롬프트 생성 (외부 원곡·기성 음원 미사용) |
+| 자체 창작 · AI 음악도구 | 33 | 2026-12-14~24 · music CLI 프롬프트 생성 (외부 원곡·기성 음원 미사용) |
 | 자체 창작 · 오하 합성 | 3 | mbti_four · heungnam_evacuation · riverbank_golden_sand (파이썬 수식 합성 100% 창작) |
 | 원곡 악보 · 오하 합성 | 8 | PD 원곡 멜로디를 파이썬 오하로 편곡 |
 | PD 실연 녹음 | 1 | bach_air_on_g_string · USAF Band Air Force Strings (2000) |
-| **합계** | **44** | 공개 40 · 검수대기(preview:true) 4 |
+| **합계** | **45** | 공개 40 · 검수대기(preview:true) 5 |
 
-- 상업 이용: O 43편 / 확인필요 1편(오펜바흐 《자클린의 눈물》 — 아래 주의 참고)
-- 편집·루프: 전 44편 O
-- 표기 의무: 전 44편 없음
+- 상업 이용: O 44편 / 확인필요 1편(오펜바흐 《자클린의 눈물》 — 아래 주의 참고)
+- 편집·루프: 전 45편 O
+- 표기 의무: 전 45편 없음
 
-## 44편 음원 출처
+## 45편 음원 출처
 
 | # | 테마 ID | 책장 | 책 제목 | 공개 | BGM 파일 | 길이(초) | 크기(KB) | 방식 | 원곡 · 작곡가 (작고연도) | 연주자 / 편곡 | 출처 · 증빙 URL | 라이선스 | 상업·편집·표기 | 검증 상태 · 비고 | 최종 커밋 |
 |---|---|---|---|---|---|---:|---:|---|---|---|---|---|---|---|---|
@@ -67,6 +67,7 @@
 | 42 | bach_air_on_g_string | 🎼 클래식 | G선상의 아리아: 새벽의 황금빛 정원 | 검수대기 (preview:true) | bgm_bach_air_on_g_string.mp3 | 169.52 | 1987 | PD 실연 녹음 | 바흐 《관현악 모음곡 3번 라장조 BWV 1068》 II. Air (G선상의 아리아) — Johann Sebastian Bach(1685~1750) · 1730년대 · PD | United States Air Force Band, Air Force Strings (2000 《Collage》 BOL-0006 · 지휘 First Lt. Keith H. Bland · 아코디언 편곡 William Popp) | https://commons.wikimedia.org/wiki/File:Air_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3 | PD (PD-old-auto-expired + PD-USGov-Military-Air Force) | O / O / 없음 | 2026-12-23 실연 교체(ef36eef) · 169.52초 모노 96kbps 심리스 루프 · -15.0 LUFS · 편성에 아코디언 1대 포함 · 증빙 tmp/bach_pd/SOURCE_LICENSE.md · 검수대기 | `ef36eef` |
 | 43 | offenbach_jacquelines_tears | 🎼 클래식 | 자클린의 눈물: 비 개인 밤의 첼로 | 검수대기 (preview:true) | bgm_offenbach_jacquelines_tears.mp3 | 128.19 | 1503 | 원곡 악보 · 오하 합성 | 오펜바흐 《자클린의 눈물 (Les larmes de Jacqueline) Op.76 No.2》 — Jacques Offenbach(1819~1880) · 1853 · 곡 자체는 PD | 자체 오하 편곡 (첼로풍 합성+펠트피아노/하프) · tmp/offenbach/make_offenbach_oha.py | 8notes 공개 MIDI les_larmes_vlc.mid · https://www.8notes.com/scores/30745.asp | PD 작곡 + 자체 오하 합성 (편곡 권리 확인 필요) | 확인필요 / O / 없음 | 곡 자체는 PD. 시중 첼로 녹음은 Thomas-Mifune 편곡 저작권 존속 — 2026-12-23 PD 실연 탐색 0건(하모니카 CC BY 4.0만) → 합성본 유지 · 128.19초 모노 96kbps · -15.1 LUFS · 8notes MIDI 편곡 라이선스 확인 필요 · 검수대기 | `1eb06ee` |
 | 44 | satie_gymnopedie_no1 | 🎼 클래식 | 짐노페디: 비 오는 새벽의 작은 책방 | 검수대기 (preview:true) | bgm_satie_gymnopedie_no1.mp3 | 211.12 | 2475 | 원곡 악보 · 오하 합성 | 에릭 사티 《짐노페디 1번 (Gymnopédie No. 1)》 — Erik Satie(1866~1925) · 1888 · PD | 자체 오하 편곡 (펠트피아노+저역 공명·잔향) · tmp/satie/make_satie_oha.py | Mutopia Project gymnopedie_1.mid/.ly (Evin Robertson · Dover Edition · CC0/PD) · https://www.mutopiaproject.org/ftp/SatieE/gymnopedie_1/ | PD 원곡 + 자체 오하 합성 | O / O / 없음 | 2026-12-23 신규(c8798f7) · 78마디(반복 해제) · 211.12초 모노 96kbps · -15.1 LUFS · 검수대기 | `c8798f7` |
+| 45 | christmas_eve_clocktower_mystery | 🕵️ 추리·미스터리 | 크리스마스 이브, 시계탑의 사라진 열쇠 | 검수대기 (preview:true) | bgm_christmas_eve_clocktower_mystery.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-24 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -3.7 dBFS · 오르골/첼레스타/피치카토 스트링 왈츠 · 검수대기 | `본 커밋` |
 
 ## 라이선스 기준 (판정 규칙)
 
@@ -84,7 +85,7 @@
 
 ## Google Play · 유튜브 Content ID 대응 체크리스트
 
-1. **올리기 전** — 시트 「전체 44편 음원 출처」 I열 `방식`과 N열 `상업 이용`이 O인지 확인. 새 테마 BGM도 올릴 때 이 대장에 한 줄 추가.
+1. **올리기 전** — 시트 「전체 45편 음원 출처」 I열 `방식`과 N열 `상업 이용`이 O인지 확인. 새 테마 BGM도 올릴 때 이 대장에 한 줄 추가.
 2. **문제(Content ID 청구·신고) 발생 → 즉시 1분 비공개** — `work/story-hidden-catalog/catalog.json`의 해당 테마에 `"preview": true` 추가 → `git commit` → `git push origin main`. 앱 재심사 없이 다음 실행부터 잠금 (스찾은 원격 카탈로그 구조).
 3. **또는 1분 BGM 교체** — `bgm/bgm_<id>.mp3` 파일 교체 → `git commit` → `git push origin main` (jsDelivr CDN 캐시 퍼지 필요 시 purge). 예: 바흐 실연 교체 `ef36eef`.
 4. **소명 근거 보관 위치** — `tmp/bach_pd/SOURCE_LICENSE.md` (바흐 실연 원문·라이선스) · `tmp/offenbach_pd/SEARCH_REPORT.md` (오펜바흐 권리·탐색) · `work/story-hidden-catalog/BGM_CREDITS.md` (이 파일) · Google Sheets **스찾 음원 출처**.

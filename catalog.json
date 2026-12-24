@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23T15:14:34+09:00",
+  "updatedAt": "2026-12-24T10:20:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -13472,6 +13472,501 @@
       "endingAudio": {
         "f": "themes/satie_gymnopedie_no1/audio/f/ending.mp3",
         "m": "themes/satie_gymnopedie_no1/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "christmas_eve_clocktower_mystery",
+      "bgm": "bgm/bgm_christmas_eve_clocktower_mystery.mp3",
+      "title": "크리스마스 이브, 시계탑의 사라진 열쇠",
+      "subtitle": "추리·미스터리 3호 · 자정의 시계탑 · 숨은 소품 스무 가지",
+      "accent": "#b0762f",
+      "shelf": "🕵️ 추리·미스터리",
+      "preview": true,
+      "cover": "themes/christmas_eve_clocktower_mystery/p1.jpg",
+      "coverFocus": [
+        50,
+        42
+      ],
+      "intro": [
+        "12월 24일 저녁, 눈이 소복소복 내리는 작은 마을 광장. 크리스마스 조명이 하나둘 켜질 무렵, 광장 한가운데 우뚝 선 고풍스러운 시계탑의 시계가 스르르 멈춰 버렸어요. 시계바늘은 11시 55분에서 더는 움직이지 않았지요.",
+        "마을 사람들은 해마다 시계탑 종이 열두 번 울리면 크리스마스가 온다고 믿었어요. 그런데 자정의 종을 울리는 황금 열쇠가 감쪽같이 사라진 거예요. 시계공 견습생 루카는 놋쇠 돋보기를 목에 걸고 사건을 풀기로 했답니다.",
+        "루카는 눈 덮인 광장의 시계탑 로비에서 첫 단서를 발견하고, 톱니바퀴가 멈춘 기계실과 촛불 켜진 시계장인의 다락방, 그리고 자정을 앞둔 눈꽃 지붕 종탑으로 차례로 올라가요.",
+        "네 장면에는 루카가 찾아야 할 단서와 소품들이 다섯 가지씩 숨어 있어요. 스무 가지 소품을 찾으며 《크리스마스 이브, 시계탑의 사라진 열쇠》의 비밀을 함께 풀어 볼까요?"
+      ],
+      "ending": "루카가 황금 열쇠를 시계탑의 열쇠 구멍에 넣고 힘껏 돌리자, 멈춰 있던 톱니바퀴가 다시 노래를 부르기 시작했어요. 청동 종이 우렁차게 열두 번 울리고, 광장의 크리스마스 조명이 한꺼번에 환하게 켜졌답니다. 반짝이는 것에 홀린 까치가 둥지에 몰래 가져갔던 열쇠는 이렇게 제자리를 찾았어요. 루카는 까치에게 풀모이를 한 줌 쥐어 주고 웃으며 인사했지요. 자정의 종소리와 함께, 마을에 가장 따뜻한 크리스마스 이브가 찾아왔답니다.",
+      "pages": [
+        {
+          "id": "christmas_eve_clocktower_mystery_p1",
+          "title": "제1쪽 · 눈 내리는 광장의 시계탑 로비",
+          "image": "themes/christmas_eve_clocktower_mystery/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "눈 내리는 광장의 시계탑 로비",
+            "cx": 45,
+            "cy": 45
+          },
+          "story": [
+            "12월 24일 저녁, 눈이 소복소복 내리는 마을 광장에 크리스마스 조명이 하나둘 켜지기 시작했어요. 광장 한가운데 선 고풍스러운 시계탑은 돌담 위로 하얀 눈을 소복이 이고 있네요.",
+            "하지만 시계탑의 커다란 시계판은 11시 55분에서 멈춰 있고, 자정의 종을 울릴 황금 열쇠는 감쪽같이 사라졌어요. 시계공 견습생 루카는 등불을 들고 시계탑 문 앞에 섰습니다.",
+            "아치형 나무문 옆 벽에는 겨우살이 화환에 빨간 리본이 곱게 매달려 있고, 오른쪽 나무 게시판에는 붉은 리본으로 봉한 수상한 쪽지가 꽂혀 있어요. 광장 왼쪽에는 눈사람이 등불을 들고 서 있네요.",
+            "루카는 쪽지를 살며시 뜯어 보고나서 시계탑 안으로 들어가기로 했어요. 눈 내리는 광장의 시계탑 로비에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 쪽지에는 '톱니가 멈춘 곳에서 다음 단서를 찾아라. 깃털이 길을 알려 줄 것이다'라고 적혀 있었어요. 루카가 등불을 높이 들자, 시계탑 문틈으로 바람 한 줄기가 불어와 톱니바퀴 냄새를 실어 왔답니다. 이제 기계실로 올라가 볼까요?",
+          "items": [
+            {
+              "key": "clock_face",
+              "name": "멈춘 시계판",
+              "x": 40.6,
+              "y": 26.0,
+              "r": 8.5,
+              "hint": "시계탑 위쪽 가운데, 바늘이 11시 55분에 멈춘 커다란 둥근 시계판을 찾아보세요.",
+              "line": "놋쇠 테두리의 커다란 시계판이에요. 자정을 다섯 분 앞두고 바늘이 굳어 버려, 종이 울릴 때를 기다리고 있답니다.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p1_clock_face.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p1_clock_face.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p1_clock_face_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p1_clock_face_hint.mp3"
+              }
+            },
+            {
+              "key": "holly_wreath",
+              "name": "겨우살이 화환",
+              "x": 52.5,
+              "y": 56.0,
+              "r": 3.8,
+              "hint": "시계탑 나무문 오른쪽 돌벽, 빨간 리본이 달린 초록 화환을 찾아보세요.",
+              "line": "겨우살이와 빨간 열매로 엮은 화환이에요. 가운데에는 윤기 나는 붉은 나비 리본이 곱게 매여 있네요.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p1_holly_wreath.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p1_holly_wreath.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p1_holly_wreath_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p1_holly_wreath_hint.mp3"
+              }
+            },
+            {
+              "key": "tower_door",
+              "name": "시계탑 나무문",
+              "x": 41.0,
+              "y": 66.0,
+              "r": 8.0,
+              "hint": "시계탑 아래쪽 가운데, 아치형 돌문틀 안의 짙은 갈색 나무문을 찾아보세요.",
+              "line": "쇠고리 손잡이가 달린 아치형 참나무 문이에요. 오래된 나무결 사이로 시계 기름 냄새가 은은하게 배어 있답니다.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p1_tower_door.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p1_tower_door.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p1_tower_door_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p1_tower_door_hint.mp3"
+              }
+            },
+            {
+              "key": "clue_note",
+              "name": "붉은 리본 쪽지",
+              "x": 72.5,
+              "y": 66.5,
+              "r": 2.8,
+              "hint": "오른쪽 나무 게시판 위, 붉은 봉인이 찍힌 하얀 쪽지를 찾아보세요.",
+              "line": "붉은 리본으로 봉한 하얀 쪽지예요. 루카가 뜯어 보니 다음 단서가 적혀 있었답니다.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p1_clue_note.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p1_clue_note.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p1_clue_note_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p1_clue_note_hint.mp3"
+              }
+            },
+            {
+              "key": "snowman",
+              "name": "등불 눈사람",
+              "x": 18.5,
+              "y": 79.0,
+              "r": 8.0,
+              "hint": "화면 왼쪽 아래, 털모자를 쓴 채 등불을 든 눈사람을 찾아보세요.",
+              "line": "당근 코와 털목도리를 단 눈사람이에요. 장식용 등불을 들고 광장을 환하게 비춰 주고 있답니다.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p1_snowman.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p1_snowman.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p1_snowman_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p1_snowman_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/christmas_eve_clocktower_mystery/audio/f/p1.mp3",
+            "m": "themes/christmas_eve_clocktower_mystery/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/christmas_eve_clocktower_mystery/audio/f/p1_congrats.mp3",
+            "m": "themes/christmas_eve_clocktower_mystery/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "christmas_eve_clocktower_mystery_p2",
+          "title": "제2쪽 · 톱니바퀴가 멈춘 시계탑 기계실",
+          "image": "themes/christmas_eve_clocktower_mystery/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "톱니바퀴가 멈춘 시계탑 기계실",
+            "cx": 50,
+            "cy": 48
+          },
+          "story": [
+            "나선 계단을 따라 올라가니, 시계탑 안쪽의 기계실이 모습을 드러냈어요. 높은 아치 창으로 푸른 달빛이 비껴들고, 방 안 가득 놋쇠 톱니바퀴들이 무거운 침묵을 머금은 채 멈춰 있네요.",
+            "가운데의 커다란 톱니바퀴는 이를 악문 채 굳어 있고, 왼쪽에 매달린 진자도 시계추처럼 흔들리지 않고 멈춰 섰어요. 루카가 등불을 들어 자세히 살펴보니, 기름기가 마른 톱니 사이에 누군가 다녀간 흔적이 보였습니다.",
+            "작업대 위에는 모래시계와 놋쇠 기름병이 나란히 놓여 있고, 어수선한 바닥에는 검고 흰 깃털 한 깃이 떨어져 있어요. 창가 바닥에는 작은 고양이 한 마리도 호기심 가득 앉아 있네요.",
+            "루카는 바닥의 깃털을 집어 들고 눈을 반짝였어요. 톱니바퀴가 멈춘 시계탑 기계실에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 루카가 기름병을 들어 멈춘 톱니에 한 방울 떨어뜨리자, 작은 기어 하나가 '드르륵' 하고 한 칸 돌았어요. 깃털은 까치의 것이 틀림없어 보였지요. 루카는 깃털을 챙겨 위층 다락방으로 발걸음을 옮겼답니다.",
+          "items": [
+            {
+              "key": "pendulum",
+              "name": "멈춘 진자",
+              "x": 19.9,
+              "y": 44.5,
+              "r": 5.8,
+              "hint": "왼쪽 위, 천장에서 매달려 꼼짝도 하지 않는 놋쇠 원형 진자를 찾아보세요.",
+              "line": "황금빛 원판이 달린 커다란 시계 진자예요. 좌우로 흔들려야 할 진자가 그 자리에 얼어붙어 있네요.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p2_pendulum.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p2_pendulum.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p2_pendulum_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p2_pendulum_hint.mp3"
+              }
+            },
+            {
+              "key": "big_gear",
+              "name": "거대한 톱니바퀴",
+              "x": 46.9,
+              "y": 64.5,
+              "r": 11.0,
+              "hint": "화면 가운데, 이빨이 촘촘한 가장 큰 놋쇠 톱니바퀴를 찾아보세요.",
+              "line": "사람 키만 한 커다란 놋쇠 톱니바퀴예요. 한때 시계탑의 모든 바늘을 움직이던 힘센 심장이었답니다.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p2_big_gear.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p2_big_gear.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p2_big_gear_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p2_big_gear_hint.mp3"
+              }
+            },
+            {
+              "key": "hourglass",
+              "name": "모래시계",
+              "x": 87.0,
+              "y": 68.0,
+              "r": 3.4,
+              "hint": "오른쪽 아래 작업대 위, 노란 모래가 반쯤 떨어진 유리 모래시계를 찾아보세요.",
+              "line": "나무 받침에 올라앉은 유리 모래시계예요. 위에서 아래로 가늘게 흐르던 모래도 시계와 함께 멈춰 버렸네요.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p2_hourglass.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p2_hourglass.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p2_hourglass_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p2_hourglass_hint.mp3"
+              }
+            },
+            {
+              "key": "oil_can",
+              "name": "놋쇠 기름병",
+              "x": 74.0,
+              "y": 72.5,
+              "r": 4.0,
+              "hint": "작업대 위 모래시계 왼쪽, 길쭉한 주둥이가 달린 놋쇠 기름병을 찾아보세요.",
+              "line": "꼬리처럼 긴 주둥이가 달린 놋쇠 기름병이에요. 톱니에 기름을 한 방울 떨어뜨리면 멈춘 시계가 다시 움직인답니다.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p2_oil_can.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p2_oil_can.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p2_oil_can_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p2_oil_can_hint.mp3"
+              }
+            },
+            {
+              "key": "magpie_feather",
+              "name": "까치 깃털",
+              "x": 39.5,
+              "y": 88.5,
+              "r": 4.0,
+              "hint": "화면 아래쪽 바닥, 놋쇠 빛 사이로 떨어진 검고 흰 깃털을 찾아보세요.",
+              "line": "검은 날개에 하얀 끝이 선명한 까치 깃털이에요. 반짝이는 것을 좋아하는 까치가 여기까지 다녀간 모양이지요.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p2_magpie_feather.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p2_magpie_feather.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p2_magpie_feather_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p2_magpie_feather_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/christmas_eve_clocktower_mystery/audio/f/p2.mp3",
+            "m": "themes/christmas_eve_clocktower_mystery/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/christmas_eve_clocktower_mystery/audio/f/p2_congrats.mp3",
+            "m": "themes/christmas_eve_clocktower_mystery/audio/m/p2_congrats.mp3"
+          }
+        },
+        {
+          "id": "christmas_eve_clocktower_mystery_p3",
+          "title": "제3쪽 · 촛불 켜진 시계장인의 다락방",
+          "image": "themes/christmas_eve_clocktower_mystery/p3.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "촛불 켜진 시계장인의 다락방",
+            "cx": 50,
+            "cy": 48
+          },
+          "story": [
+            "기계실 위 다락방으로 올라가니, 촛불 하나가 나무 서까래 사이를 은은하게 비추고 있었어요. 둥근 창밖으로는 눈 내리는 마을 지붕과 반짝이는 불빛들이 한눈에 내려다보입니다.",
+            "큰 나무 책상 위에는 낡은 수첩이 활짝 펼쳐져 있고, 종이 위에는 시계탑과 까치가 그려진 그림이 연필로 적혀 있네요. 촛대 옆에는 깃펜이 꽂힌 잉크병이 나란히 놓여 있어요.",
+            "책상 오른쪽에는 뚜껑이 열린 놋쇠 나침반이 놓여 있고, 오른쪽 벽에는 비밀 지도가 압정으로 고정되어 있어요. 왼쪽 책꽂이 위에는 커다란 눈의 태엽 부엉이도 단정히 앉아 있습니다.",
+            "루카는 촛불을 끌어당겨 수첩과 지도를 한참 들여다보았어요. 촛불 켜진 시계장인의 다락방에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 수첩의 마지막 장에는 '까치는 반짝이는 것을 좋아하니, 종탑 둥지를 살펴보라'는 할아버지의 메모가 적혀 있었어요. 지도에도 종탑 위쪽에 작은 별 표시가 그려져 있네요. 루카는 촛불을 불어 끄고 종탑으로 향했답니다.",
+          "items": [
+            {
+              "key": "clockwork_owl",
+              "name": "태엽 부엉이",
+              "x": 18.8,
+              "y": 25.0,
+              "r": 4.8,
+              "hint": "왼쪽 위 책꽂이 위, 둥근 유리눈을 반짝이는 놋쇠 부엉이를 찾아보세요.",
+              "line": "태엽을 감으면 고개를 갸웃하는 놋쇠 부엉이예요. 밤을 지키는 시계공의 오랜 친구랍니다.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p3_clockwork_owl.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p3_clockwork_owl.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p3_clockwork_owl_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p3_clockwork_owl_hint.mp3"
+              }
+            },
+            {
+              "key": "candlestick",
+              "name": "놋쇠 촛대",
+              "x": 30.1,
+              "y": 66.5,
+              "r": 5.5,
+              "hint": "책상 왼쪽, 노란 불꽃이 타오르는 높은 촛대를 찾아보세요.",
+              "line": "녹아 내린 촛농이 굳은 촛대예요. 다락방을 포근한 노란빛으로 데워 주고 있네요.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p3_candlestick.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p3_candlestick.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p3_candlestick_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p3_candlestick_hint.mp3"
+              }
+            },
+            {
+              "key": "old_notebook",
+              "name": "낡은 수첩",
+              "x": 47.5,
+              "y": 75.0,
+              "r": 9.0,
+              "hint": "책상 가운데, 연필로 그림이 그려진 채 펼쳐진 낡은 수첩을 찾아보세요.",
+              "line": "표지가 너덜너덜해진 낡은 수첩이에요. 페이지마다 시계탑과 까치, 그리고 할아버지의 단서가 적혀 있답니다.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p3_old_notebook.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p3_old_notebook.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p3_old_notebook_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p3_old_notebook_hint.mp3"
+              }
+            },
+            {
+              "key": "brass_compass",
+              "name": "놋쇠 나침반",
+              "x": 77.3,
+              "y": 76.0,
+              "r": 3.8,
+              "hint": "책상 오른쪽, 뚜껑이 열려 별 모양 바늘이 보이는 나침반을 찾아보세요.",
+              "line": "뚜껑이 달린 놋쇠 나침반이에요. 바늘이 가리키는 쪽은 바로 시계탑 꼭대기랍니다.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p3_brass_compass.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p3_brass_compass.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p3_brass_compass_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p3_brass_compass_hint.mp3"
+              }
+            },
+            {
+              "key": "secret_map",
+              "name": "비밀 지도",
+              "x": 90.5,
+              "y": 43.5,
+              "r": 7.3,
+              "hint": "오른쪽 벽에 압정으로 고정된, 가장자리가 누렇게 바랜 지도를 찾아보세요.",
+              "line": "마을 산과 골목, 시계탑이 그려진 비밀 지도예요. 종탑 자리에 작은 별 표시가 살며시 그려져 있네요.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p3_secret_map.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p3_secret_map.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p3_secret_map_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p3_secret_map_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/christmas_eve_clocktower_mystery/audio/f/p3.mp3",
+            "m": "themes/christmas_eve_clocktower_mystery/audio/m/p3.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/christmas_eve_clocktower_mystery/audio/f/p3_congrats.mp3",
+            "m": "themes/christmas_eve_clocktower_mystery/audio/m/p3_congrats.mp3"
+          }
+        },
+        {
+          "id": "christmas_eve_clocktower_mystery_p4",
+          "title": "제4쪽 · 자정을 앞둔 눈꽃 지붕 종탑",
+          "image": "themes/christmas_eve_clocktower_mystery/p4.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "자정을 앞둔 눈꽃 지붕 종탑",
+            "cx": 50,
+            "cy": 45
+          },
+          "story": [
+            "마지막 계단을 올라서자, 눈꽃이 소복이 쌓인 종탑 위가 시원하게 트여 있어요. 머리 위로는 거대한 청동 종이 매달려 있고, 맞은편 나무 들보에는 까치가 모아 온 반짝이는 물건들이 둥지 안에 가득하네요.",
+            "루카가 등불을 들어 둥지를 비추자, 반짝반짝 빛나는 장식들 사이로 사라졌던 황금 열쇠가 고개를 내밀었어요. 까치는 제법 미안한 눈빛으로 난간 위에 앉아 꼬리를 살랑였지요.",
+            "지붕 꼭대기에서는 황금 수탉 풍향계가 눈 내리는 자정 하늘을 가리키고 있고, 아래 광장에는 크리스마스 조명이 별처럼 반짝입니다. 시계탑의 시계바늘은 아직 11시 55분을 가리키고 있네요.",
+            "이제 황금 열쇠를 꽂아 자정의 종을 울릴 일만 남았어요. 자정을 앞둔 눈꽃 지붕 종탑에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 루카가 황금 열쇠를 손에 쥐고 시계탑의 열쇠 구멍에 넣어 힘껏 돌리자, 청동 종이 '뎅— 뎅—' 하고 열두 번 울려 퍼졌어요. 멈춰 있던 시계바늘이 힘차게 자정을 가리키고, 광장의 조명이 한꺼번에 환하게 빛났답니다. 메리 크리스마스 이브!",
+          "items": [
+            {
+              "key": "bronze_bell",
+              "name": "청동 종",
+              "x": 35.0,
+              "y": 24.5,
+              "r": 12.0,
+              "hint": "화면 위쪽 왼편, 눈을 살짝 인 청동빛 큰 종을 찾아보세요.",
+              "line": "시계탑의 자정을 알리는 청동 종이에요. 열두 번 울리면 마을에 크리스마스가 찾아온다고 전해진답니다.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p4_bronze_bell.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p4_bronze_bell.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p4_bronze_bell_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p4_bronze_bell_hint.mp3"
+              }
+            },
+            {
+              "key": "magpie_nest",
+              "name": "까치 둥지",
+              "x": 58.2,
+              "y": 22.5,
+              "r": 7.2,
+              "hint": "청동 종 오른쪽 나무 들보 위, 반짝이는 물건들이 가득한 나뭇가지 둥지를 찾아보세요.",
+              "line": "까치가 정성껏 엮은 둥지예요. 은빛 숟가락과 구슬, 그리고 사라졌던 황금 열쇠가 반짝이고 있네요.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p4_magpie_nest.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p4_magpie_nest.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p4_magpie_nest_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p4_magpie_nest_hint.mp3"
+              }
+            },
+            {
+              "key": "golden_key",
+              "name": "황금 열쇠",
+              "x": 53.9,
+              "y": 47.0,
+              "r": 2.6,
+              "hint": "루카가 높이 든 손끝, 반짝이는 금빛 열쇠를 찾아보세요.",
+              "line": "드디어 찾은 황금 열쇠예요! 손끝에서 별가루처럼 반짝이며 자정의 종을 기다리고 있답니다.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p4_golden_key.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p4_golden_key.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p4_golden_key_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p4_golden_key_hint.mp3"
+              }
+            },
+            {
+              "key": "magpie",
+              "name": "까치",
+              "x": 69.0,
+              "y": 58.5,
+              "r": 5.2,
+              "hint": "오른쪽 난간 위, 고개를 갸웃하며 앉아 있는 검고 흰 새를 찾아보세요.",
+              "line": "반짝이는 것을 좋아하는 장난꾸러기 까치예요. 루카를 보고 미안한 듯 꼬리를 살랑살랑 흔들고 있네요.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p4_magpie.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p4_magpie.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p4_magpie_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p4_magpie_hint.mp3"
+              }
+            },
+            {
+              "key": "weathervane",
+              "name": "황금 풍향계",
+              "x": 87.5,
+              "y": 13.0,
+              "r": 4.8,
+              "hint": "오른쪽 위 지붕 끝, 황금빛 수탉 모양 풍향계를 찾아보세요.",
+              "line": "지붕 꼭대기의 황금 수탉 풍향계예요. 눈바람이 불 때마다 빙글빙글 돌며 마을의 풍향을 알려 준답니다.",
+              "audio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p4_weathervane.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p4_weathervane.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/christmas_eve_clocktower_mystery/audio/f/p4_weathervane_hint.mp3",
+                "m": "themes/christmas_eve_clocktower_mystery/audio/m/p4_weathervane_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/christmas_eve_clocktower_mystery/audio/f/p4.mp3",
+            "m": "themes/christmas_eve_clocktower_mystery/audio/m/p4.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/christmas_eve_clocktower_mystery/audio/f/p4_congrats.mp3",
+            "m": "themes/christmas_eve_clocktower_mystery/audio/m/p4_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/christmas_eve_clocktower_mystery/audio/f/intro.mp3",
+        "m": "themes/christmas_eve_clocktower_mystery/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/christmas_eve_clocktower_mystery/audio/f/ending.mp3",
+        "m": "themes/christmas_eve_clocktower_mystery/audio/m/ending.mp3"
       }
     }
   ],
