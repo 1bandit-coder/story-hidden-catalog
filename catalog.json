@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T14:41:25+09:00",
+  "updatedAt": "2026-12-25T14:43:47+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -12986,7 +12986,7 @@
       "subtitle": "에릭 사티 짐노페디 1번 · 숨은 소품 스무 가지",
       "accent": "#5f7d8c",
       "shelf": "🎼 클래식",
-      "preview": true,
+      "preview": false,
       "cover": "themes/satie_gymnopedie_no1/p1.jpg",
       "coverFocus": [
         50,
