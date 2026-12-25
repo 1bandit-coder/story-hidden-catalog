@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-24T10:20:00+09:00",
+  "updatedAt": "2026-12-25T10:15:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -13967,6 +13967,501 @@
       "endingAudio": {
         "f": "themes/christmas_eve_clocktower_mystery/audio/f/ending.mp3",
         "m": "themes/christmas_eve_clocktower_mystery/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "red_mailbox_winter_morning",
+      "bgm": "bgm/bgm_red_mailbox_winter_morning.mp3",
+      "title": "눈 오는 아침, 언덕 위 빨간 우체통",
+      "subtitle": "마음 동화 1호 · 언덕 위 빨간 우체통 · 숨은 소품 스무 가지",
+      "accent": "#b8503f",
+      "shelf": "🌿 마음 동화",
+      "preview": true,
+      "cover": "themes/red_mailbox_winter_morning/p1.jpg",
+      "coverFocus": [
+        60,
+        32
+      ],
+      "intro": [
+        "12월 25일 크리스마스 아침, 눈이 소복소복 내린 조용한 마을 언덕에 낡은 빨간 우체통이 하나 서 있어요. 오래전부터 마을 사람들의 소소한 마음을 대신 전해 온, 동그란 지붕의 귀여운 우체통이랍니다.",
+        "추운 겨울이면 누군가는 손수 뜬 목도리를, 누군가는 따뜻한 차 한 잔을, 누군가는 말하지 못했던 고마움을 작은 편지에 담아 이 우체통에 넣곤 했어요. 그런데 올해는 눈이 너무 많이 내려 우체통 문이 살짝 얼어붙고 말았지요.",
+        "하늘색 패딩 코트에 크림색 털모자를 쓴 소녀 보늬는 할머니의 부탁을 받아 편지 바구니를 들고 언덕길을 오릅니다. 얼어붙은 우체통을 열어 보니, 안에는 이웃들이 넣어 둔 작은 편지들이 소복소복 쌓여 있었어요.",
+        "보늬는 할머니의 뜨개질 공방에 들러 따뜻한 차 한 잔을 나누고, 해 질 녘 마을 광장의 모닥불 곁에서 별빛 아래 답장을 전하기로 했어요. 네 장면에 숨은 소품 스무 가지를 찾으며, 올 크리스마스 가장 따뜻한 마음을 함께 전해 볼까요?"
+      ],
+      "ending": "겨울 저녁, 마을 광장의 모닥불 곁에서 보늬는 별빛 답장을 한 장 한 장 이웃들에게 건넸어요. 손수 뜬 목도리와 김이 모락모락 나는 코코아처럼, 얼어붙었던 우체통 안에는 다시 따뜻한 마음들이 가득 쌓였답니다. 빨간 우체통은 이렇게 오늘도 언덕 위에서 조용히 누군가의 진심을 기다리고 있어요. 눈 오는 크리스마스 아침, 작은 편지 하나가 마을 전체를 환하게 데운 특별한 하루였답니다.",
+      "pages": [
+        {
+          "id": "red_mailbox_winter_morning_p1",
+          "title": "제1쪽 · 눈 오는 아침, 언덕 위 빨간 우체통",
+          "image": "themes/red_mailbox_winter_morning/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "눈 내리는 언덕 위 빨간 우체통",
+            "cx": 60,
+            "cy": 38
+          },
+          "story": [
+            "12월 25일 아침, 마을 언덕에 하얀 눈이 소복소복 내렸어요. 눈 덮인 오솔길을 따라 올라가면, 동그란 지붕에 눈을 소복이 인 빨간 우체통이 가지런히 서 있답니다.",
+            "하늘색 패딩 코트와 크림색 털모자를 쓴 보늬는 할머니가 맡긴 편지 바구니를 두 손으로 꼭 들고 언덕길을 오르고 있어요. 바구니 안에는 봉투에 고이 접은 편지들이 가득하네요.",
+            "길가에는 눈을 인 옛날 가로등이 따뜻한 노란 불빛을 밝히고 있고, 오른쪽 소나무 가지에는 커다란 솔방울이 매달려 있어요. 울타리 기둥 위에는 겨울 참새 한 마리가 추위에 몸을 동그랗게 부풀리고 앉아 있지요.",
+            "보늬는 우체통 앞에 서서 바구니 속 편지를 꺼내 볼 준비를 합니다. 눈 오는 아침 언덕 위 풍경에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 보늬가 우체통 문을 살며시 여니, 안에는 이웃들이 넣어 둔 작은 편지들이 소복소복 쌓여 있었어요. 맨 위 편지에는 '이 편지를 받는 분께, 오늘 하루를 따뜻하게 보내세요'라는 다정한 한 줄이 적혀 있답니다. 이제 우체통 속 편지들을 하나씩 살펴볼까요?",
+          "items": [
+            {
+              "key": "red_mailbox",
+              "name": "빨간 우체통",
+              "x": 65.3,
+              "y": 26.5,
+              "r": 8.6,
+              "hint": "언덕 위 오른쪽, 동그란 지붕에 눈을 이고 있는 빨간 우체통을 찾아보세요.",
+              "line": "오래된 빨간 우체통이에요. 작은 놋쇠 문이 달려 있고, 지붕 위에는 하얀 눈이 소복이 앉아 있답니다.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p1_red_mailbox.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p1_red_mailbox.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p1_red_mailbox_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p1_red_mailbox_hint.mp3"
+              }
+            },
+            {
+              "key": "street_lamp",
+              "name": "눈 내린 가로등",
+              "x": 14.8,
+              "y": 38.5,
+              "r": 5.2,
+              "hint": "언덕길 왼쪽, 눈을 인 채 노란 불빛을 밝히는 옛날 가로등을 찾아보세요.",
+              "line": "검은 철제 가로등이에요. 유리 등 안에 노란 불빛이 은은하게 피어나 눈길을 따뜻하게 비춰 준답니다.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p1_street_lamp.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p1_street_lamp.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p1_street_lamp_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p1_street_lamp_hint.mp3"
+              }
+            },
+            {
+              "key": "letter_basket",
+              "name": "편지 바구니",
+              "x": 39.0,
+              "y": 73.0,
+              "r": 5.3,
+              "hint": "보늬가 두 손으로 들고 있는, 편지가 가득 담긴 고리 버들 바구니를 찾아보세요.",
+              "line": "손바느질한 고리 버들 바구니예요. 리본으로 묶은 편지들이 가지런히 담겨 있네요.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p1_letter_basket.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p1_letter_basket.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p1_letter_basket_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p1_letter_basket_hint.mp3"
+              }
+            },
+            {
+              "key": "pinecone",
+              "name": "솔방울",
+              "x": 88.2,
+              "y": 26.2,
+              "r": 3.3,
+              "hint": "오른쪽 소나무 가지에 매달린, 갈색 솔방울을 찾아보세요.",
+              "line": "소나무 가지에 매달린 커다란 솔방울이에요. 겉에는 눈송이가 살짝 얹혀 있답니다.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p1_pinecone.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p1_pinecone.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p1_pinecone_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p1_pinecone_hint.mp3"
+              }
+            },
+            {
+              "key": "winter_sparrow",
+              "name": "겨울 참새",
+              "x": 75.6,
+              "y": 71.3,
+              "r": 6.4,
+              "hint": "오른쪽 아래 울타리 기둥 위, 몸을 동그랗게 부풀린 작은 새를 찾아보세요.",
+              "line": "울타리 기둥 위에 앉은 겨울 참새예요. 추위에 몸을 동그랗게 부풀리고 언덕길을 내려다보고 있네요.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p1_winter_sparrow.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p1_winter_sparrow.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p1_winter_sparrow_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p1_winter_sparrow_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/red_mailbox_winter_morning/audio/f/p1.mp3",
+            "m": "themes/red_mailbox_winter_morning/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/red_mailbox_winter_morning/audio/f/p1_congrats.mp3",
+            "m": "themes/red_mailbox_winter_morning/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "red_mailbox_winter_morning_p2",
+          "title": "제2쪽 · 우체통 안의 작은 편지들과 마을 지붕",
+          "image": "themes/red_mailbox_winter_morning/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "열린 우체통과 겨울 마을 지붕",
+            "cx": 45,
+            "cy": 45
+          },
+          "story": [
+            "보늬가 우체통 문을 여니, 안쪽에 작은 편지들이 가지런히 쌓여 있었어요. 보늬는 그중 한 묶음을 두 손에 조심스럽게 들어 올렸습니다.",
+            "우체통 뒤로는 눈 덮인 마을 지붕들이 옹기종기 모여 있어요. 가운데 집은 눈이 두툼하게 쌓인 지붕 아래로 노란 불빛을 환히 밝히고 있네요.",
+            "그 집 굴뚝에서는 연기가 모락모락 피어올라 하늘로 길게 흩어지고, 오른쪽 지붕 위에는 주황빛 고양이 한 마리가 얌전히 앉아 있어요.",
+            "보늬는 편지 묶음에 적힌 이름들을 하나씩 읽어 보기로 했어요. 우체통 안의 작은 편지들과 마을 지붕에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 편지들은 모두 마을 이웃들이 정성껏 쓴 작은 마음들이었어요. '뜨개 할머니께', '광장 지기 아저씨께' 하고 받는 사람 이름이 또박또박 적혀 있네요. 보늬는 편지 묶음을 바구니에 담고, 첫 번째 편지가 기다리는 뜨개질 공방으로 발걸음을 옮겼답니다.",
+          "items": [
+            {
+              "key": "opened_mailbox",
+              "name": "열린 우체통",
+              "x": 19.3,
+              "y": 53.5,
+              "r": 9.8,
+              "hint": "왼쪽, 뚜껑이 활짝 열린 빨간 우체통을 찾아보세요.",
+              "line": "문이 활짝 열린 빨간 우체통이에요. 안쪽에는 작은 편지들이 차곡차곡 쌓여 있답니다.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p2_opened_mailbox.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p2_opened_mailbox.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p2_opened_mailbox_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p2_opened_mailbox_hint.mp3"
+              }
+            },
+            {
+              "key": "letter_bundle",
+              "name": "편지 다발",
+              "x": 36.0,
+              "y": 56.5,
+              "r": 4.2,
+              "hint": "보늬가 두 손으로 들어 올린, 실로 묶인 편지 다발을 찾아보세요.",
+              "line": "가느다란 실로 단단히 묶은 편지 다발이에요. 봉투마다 정성스러운 마음이 담겨 있네요.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p2_letter_bundle.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p2_letter_bundle.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p2_letter_bundle_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p2_letter_bundle_hint.mp3"
+              }
+            },
+            {
+              "key": "smoke_plume",
+              "name": "굴뚝 연기",
+              "x": 70.8,
+              "y": 32.0,
+              "r": 5.2,
+              "hint": "가운데 집 지붕 위, 하늘로 길게 피어오르는 연기를 찾아보세요.",
+              "line": "굴뚝에서 모락모락 피어오르는 연기예요. 집 안에서 누군가 따뜻한 차를 끓이고 있나 봐요.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p2_smoke_plume.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p2_smoke_plume.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p2_smoke_plume_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p2_smoke_plume_hint.mp3"
+              }
+            },
+            {
+              "key": "snow_cottage",
+              "name": "눈 덮인 지붕 집",
+              "x": 65.6,
+              "y": 57.5,
+              "r": 10.5,
+              "hint": "화면 가운데, 눈이 두툼하게 쌓인 지붕 아래 노란 창문이 반짝이는 집을 찾아보세요.",
+              "line": "눈을 잔뜩 인 지붕과 노란 불빛 창문이 정다운 집이에요. 굴뚝 위로 연기가 부드럽게 피어오르고 있답니다.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p2_snow_cottage.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p2_snow_cottage.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p2_snow_cottage_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p2_snow_cottage_hint.mp3"
+              }
+            },
+            {
+              "key": "roof_cat",
+              "name": "지붕 위 고양이",
+              "x": 88.0,
+              "y": 55.0,
+              "r": 5.0,
+              "hint": "오른쪽 눈 덮인 지붕 위, 얌전히 앉아 있는 주황빛 고양이를 찾아보세요.",
+              "line": "눈 덮인 지붕 위에 앉은 주황빛 고양이예요. 꼬리를 동그랗게 감고 마을을 내려다보고 있네요.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p2_roof_cat.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p2_roof_cat.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p2_roof_cat_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p2_roof_cat_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/red_mailbox_winter_morning/audio/f/p2.mp3",
+            "m": "themes/red_mailbox_winter_morning/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/red_mailbox_winter_morning/audio/f/p2_congrats.mp3",
+            "m": "themes/red_mailbox_winter_morning/audio/m/p2_congrats.mp3"
+          }
+        },
+        {
+          "id": "red_mailbox_winter_morning_p3",
+          "title": "제3쪽 · 할머니의 뜨개질 공방 창가",
+          "image": "themes/red_mailbox_winter_morning/p3.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "할머니의 뜨개질 공방 창가",
+            "cx": 50,
+            "cy": 45
+          },
+          "story": [
+            "보늬가 첫 번째 편지를 들고 찾아간 곳은 언덕 아래 할머니의 뜨개질 공방이었어요. 창가에 앉은 할머니가 둥근 안경을 고쳐 쓰고 노란 목도리를 뜨고 계셨지요.",
+            "공방 안에는 부드러운 털실 뭉치와 포근한 스웨터들이 가득해요. 할머니는 청록색 털실을 길게 늘어뜨린 채 뜨개바늘을 바쁘게 움직이십니다.",
+            "작은 나무 의자 위에는 김이 모락모락 나는 차 한 잔이 놓여 있고, 벽에는 손수 뜬 장갑 한 켤레가 나풀나풀 걸려 있어요. 창가 오른쪽에는 초록 잎이 싱그러운 화분도 있답니다.",
+            "할머니는 편지를 읽고 환하게 웃으시며, 뜨던 목도리를 보늬 어깨에 살며시 둘러 주셨어요. 뜨개질 공방 창가에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 편지를 읽은 할머니는 눈시울을 붉히며 보늬에게 답장을 한 장 써 주셨어요. '올 겨울 가장 따뜻한 목도리를 너에게 선물하마.' 귀퉁이에 별 모양 봉인을 찍은 답장을 챙겨, 보늬는 해 질 녘 마을 광장으로 달려갔답니다.",
+          "items": [
+            {
+              "key": "yarn_ball",
+              "name": "청록 털실 뭉치",
+              "x": 20.5,
+              "y": 57.2,
+              "r": 4.3,
+              "hint": "왼쪽 작은 나무 탁자 위, 청록색 털실 뭉치를 찾아보세요.",
+              "line": "보드라운 청록색 털실 뭉치예요. 실 한 가닥이 할머니의 뜨개바늘로 길게 이어져 있답니다.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p3_yarn_ball.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p3_yarn_ball.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p3_yarn_ball_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p3_yarn_ball_hint.mp3"
+              }
+            },
+            {
+              "key": "knitting_scarf",
+              "name": "뜨개질 목도리",
+              "x": 51.0,
+              "y": 59.5,
+              "r": 8.5,
+              "hint": "할머니의 손끝, 뜨개바늘에 걸린 노란 목도리를 찾아보세요.",
+              "line": "노란 목도리를 한 코 한 코 정성껏 뜨고 있어요. 촘촘한 무늬마다 할머니의 사랑이 담겨 있네요.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p3_knitting_scarf.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p3_knitting_scarf.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p3_knitting_scarf_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p3_knitting_scarf_hint.mp3"
+              }
+            },
+            {
+              "key": "teacup",
+              "name": "따뜻한 차 한 잔",
+              "x": 30.3,
+              "y": 78.6,
+              "r": 4.3,
+              "hint": "왼쪽 아래 작은 의자 위, 김이 모락모락 나는 찻잔을 찾아보세요.",
+              "line": "하얀 잔에 담긴 따뜻한 차예요. 김이 모락모락 피어올라 공방 안을 포근하게 데워 준답니다.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p3_teacup.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p3_teacup.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p3_teacup_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p3_teacup_hint.mp3"
+              }
+            },
+            {
+              "key": "wall_mittens",
+              "name": "벽에 걸린 장갑",
+              "x": 81.5,
+              "y": 28.5,
+              "r": 7.0,
+              "hint": "오른쪽 벽에 나란히 걸려 있는 장갑 한 켤레를 찾아보세요.",
+              "line": "손수 뜬 크림색 장갑 한 켤레예요. 털실 고리로 벽에 곱게 걸려 있답니다.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p3_wall_mittens.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p3_wall_mittens.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p3_wall_mittens_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p3_wall_mittens_hint.mp3"
+              }
+            },
+            {
+              "key": "window_plant",
+              "name": "창가 화분",
+              "x": 93.5,
+              "y": 50.5,
+              "r": 6.4,
+              "hint": "창문 오른쪽 끝, 초록 잎이 무성한 화분을 찾아보세요.",
+              "line": "붉은 흙 화분에 심긴 싱그러운 초록 식물이에요. 창밖 눈 내리는 풍경과 참 잘 어울린답니다.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p3_window_plant.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p3_window_plant.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p3_window_plant_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p3_window_plant_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/red_mailbox_winter_morning/audio/f/p3.mp3",
+            "m": "themes/red_mailbox_winter_morning/audio/m/p3.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/red_mailbox_winter_morning/audio/f/p3_congrats.mp3",
+            "m": "themes/red_mailbox_winter_morning/audio/m/p3_congrats.mp3"
+          }
+        },
+        {
+          "id": "red_mailbox_winter_morning_p4",
+          "title": "제4쪽 · 별빛 아래 광장의 모닥불과 답장",
+          "image": "themes/red_mailbox_winter_morning/p4.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "별빛 아래 광장의 모닥불",
+            "cx": 50,
+            "cy": 50
+          },
+          "story": [
+            "해가 지고 마을 광장에 별이 하나둘 반짝이기 시작했어요. 광장 한가운데 놓인 커다란 화로에서는 장작불이 활활 타올라 주변을 주황빛으로 물들이고 있네요.",
+            "이웃들이 저마다 따뜻한 옷을 입고 모닥불 곁에 둘러앉아 웃음꽃을 피우고 있어요. 보늬는 요리조리 사람들 사이를 지나 나무 벤치로 걸어갑니다.",
+            "벤치 위에는 별 모양 봉인을 찍은 답장 편지가 놓여 있고, 왼쪽 가로등 꼭대기에는 별 모양 등불이 환하게 빛나고 있어요. 모닥불 옆 작은 화덕 위에는 김이 나는 코코아 주전자가 올라가 있고, 오른쪽에는 전구 줄로 반짝이는 집이 우뚝 서 있지요.",
+            "보늬는 답장 편지를 한 장 한 장 이웃들에게 나눠 줄 준비를 합니다. 별빛 아래 광장의 따뜻한 풍경에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 보늬가 벤치 위 답장 편지를 들자, 이웃들이 하나둘 모여들었어요. 뜨개 할머니의 목도리처럼 포근한 답장을 받아 든 이들은 모두 환하게 웃었지요. 모닥불이 타닥타닥 소리를 내고, 별빛 아래 광장은 올 겨울 가장 따뜻한 웃음으로 가득 찼답니다.",
+          "items": [
+            {
+              "key": "star_lantern",
+              "name": "별 모양 등불",
+              "x": 21.0,
+              "y": 22.8,
+              "r": 5.2,
+              "hint": "왼쪽 가로등 기둥에 매달린, 크게 빛나는 별 모양 등불을 찾아보세요.",
+              "line": "가로등 기둥에 매달린 별 모양 등불이에요. 노란 빛이 동그랗게 번져 광장을 환하게 비춰 준답니다.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p4_star_lantern.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p4_star_lantern.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p4_star_lantern_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p4_star_lantern_hint.mp3"
+              }
+            },
+            {
+              "key": "cocoa_kettle",
+              "name": "코코아 주전자",
+              "x": 31.0,
+              "y": 74.0,
+              "r": 6.2,
+              "hint": "모닥불 왼쪽 작은 화덕 위, 김이 나는 구리 주전자를 찾아보세요.",
+              "line": "구리빛 주전자에 따뜻한 코코아가 끓고 있어요. 주둥이로 하얀 김이 모락모락 피어오르네요.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p4_cocoa_kettle.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p4_cocoa_kettle.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p4_cocoa_kettle_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p4_cocoa_kettle_hint.mp3"
+              }
+            },
+            {
+              "key": "bonfire",
+              "name": "따뜻한 모닥불",
+              "x": 49.5,
+              "y": 67.0,
+              "r": 12.0,
+              "hint": "광장 한가운데, 커다란 화로에서 활활 타오르는 모닥불을 찾아보세요.",
+              "line": "둥근 화로 안에서 장작불이 활활 타오르고 있어요. 주황빛 불꽃이 모두의 볼을 발갛게 비춰 준답니다.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p4_bonfire.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p4_bonfire.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p4_bonfire_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p4_bonfire_hint.mp3"
+              }
+            },
+            {
+              "key": "reply_letter",
+              "name": "답장 편지",
+              "x": 69.6,
+              "y": 75.8,
+              "r": 4.4,
+              "hint": "오른쪽 나무 벤치 위, 별 모양 붉은 봉인이 찍힌 편지를 찾아보세요.",
+              "line": "벤치 위에 놓인 크림색 답장 편지예요. 봉투 한가운데에 붉은 별 모양 봉인이 선명하게 찍혀 있네요.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p4_reply_letter.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p4_reply_letter.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p4_reply_letter_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p4_reply_letter_hint.mp3"
+              }
+            },
+            {
+              "key": "lit_house",
+              "name": "불빛 켜진 집",
+              "x": 77.0,
+              "y": 31.5,
+              "r": 11.5,
+              "hint": "오른쪽 위, 전구 줄로 반짝이는 눈 덮인 집을 찾아보세요.",
+              "line": "전구 줄과 별 장식으로 반짝이는 집이에요. 눈을 인 지붕 아래 창문마다 따뜻한 불빛이 새어 나온답니다.",
+              "audio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p4_lit_house.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p4_lit_house.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/red_mailbox_winter_morning/audio/f/p4_lit_house_hint.mp3",
+                "m": "themes/red_mailbox_winter_morning/audio/m/p4_lit_house_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/red_mailbox_winter_morning/audio/f/p4.mp3",
+            "m": "themes/red_mailbox_winter_morning/audio/m/p4.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/red_mailbox_winter_morning/audio/f/p4_congrats.mp3",
+            "m": "themes/red_mailbox_winter_morning/audio/m/p4_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/red_mailbox_winter_morning/audio/f/intro.mp3",
+        "m": "themes/red_mailbox_winter_morning/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/red_mailbox_winter_morning/audio/f/ending.mp3",
+        "m": "themes/red_mailbox_winter_morning/audio/m/ending.mp3"
       }
     }
   ],
