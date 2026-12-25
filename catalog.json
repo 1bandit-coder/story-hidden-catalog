@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T14:33:19+09:00",
+  "updatedAt": "2026-12-25T14:33:27+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -13481,7 +13481,7 @@
       "subtitle": "추리·미스터리 3호 · 자정의 시계탑 · 숨은 소품 스무 가지",
       "accent": "#b0762f",
       "shelf": "🕵️ 추리·미스터리",
-      "preview": true,
+      "preview": false,
       "cover": "themes/christmas_eve_clocktower_mystery/p1.jpg",
       "coverFocus": [
         50,
