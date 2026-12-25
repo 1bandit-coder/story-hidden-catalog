@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T14:48:36+09:00",
+  "updatedAt": "2026-12-25T14:48:55+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -13976,7 +13976,7 @@
       "subtitle": "마음 동화 1호 · 언덕 위 빨간 우체통 · 숨은 소품 스무 가지",
       "accent": "#b8503f",
       "shelf": "🌿 마음 동화",
-      "preview": true,
+      "preview": false,
       "cover": "themes/red_mailbox_winter_morning/p1.jpg",
       "coverFocus": [
         60,
