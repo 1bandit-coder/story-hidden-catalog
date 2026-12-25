@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T14:35:56+09:00",
+  "updatedAt": "2026-12-25T14:36:16+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -11992,7 +11992,7 @@
       "subtitle": "바흐 관현악 모음곡 3번 · 숨은 소품 스무 가지",
       "accent": "#a97a2e",
       "shelf": "🎼 클래식",
-      "preview": true,
+      "preview": false,
       "cover": "themes/bach_air_on_g_string/p1.jpg",
       "coverFocus": [
         50,
