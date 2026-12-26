@@ -1,25 +1,25 @@
-# 스찾 — BGM 음원 출처 대장 (46편 전수)
+# 스찾 — BGM 음원 출처 대장 (47편 전수)
 
-- 기준일: 2026-12-25
-- 카탈로그: `work/story-hidden-catalog/catalog.json` (updatedAt `2026-12-25T10:15:00+09:00`)
+- 기준일: 2026-12-26
+- 카탈로그: `work/story-hidden-catalog/catalog.json` (updatedAt `2026-12-26T10:15:00+09:00`)
 - Google Sheets: **스찾 음원 출처** — https://docs.google.com/spreadsheets/d/1rLuHr_jaILLxQ8C0mPhpUFSHzy_ltBPC7_okpAor4Xc/edit
-- 이 파일은 시트 「전체 46편 음원 출처」·「요약 · 라이선스 기준」의 저장소 백업입니다. BGM·catalog.json은 변경하지 않았습니다.
+- 이 파일은 시트 「전체 47편 음원 출처」·「요약 · 라이선스 기준」의 저장소 백업입니다. BGM·catalog.json은 변경하지 않았습니다.
 
 ## 요약
 
 | 방식 | 편수 | 비고 |
 |---|---:|---|
-| 자체 창작 · AI 음악도구 | 34 | 2026-12-14~25 · music CLI 프롬프트 생성 (외부 원곡·기성 음원 미사용) |
+| 자체 창작 · AI 음악도구 | 35 | 2026-12-14~26 · music CLI 프롬프트 생성 (외부 원곡·기성 음원 미사용) |
 | 자체 창작 · 오하 합성 | 3 | mbti_four · heungnam_evacuation · riverbank_golden_sand (파이썬 수식 합성 100% 창작) |
 | 원곡 악보 · 오하 합성 | 8 | PD 원곡 멜로디를 파이썬 오하로 편곡 |
 | PD 실연 녹음 | 1 | bach_air_on_g_string · USAF Band Air Force Strings (2000) |
-| **합계** | **46** | 공개 40 · 검수대기(preview:true) 6 |
+| **합계** | **47** | 공개 45 · 검수대기(preview:true) 2 |
 
-- 상업 이용: O 45편 / 확인필요 1편(오펜바흐 《자클린의 눈물》 — 아래 주의 참고)
-- 편집·루프: 전 46편 O
-- 표기 의무: 전 46편 없음
+- 상업 이용: O 46편 / 확인필요 1편(오펜바흐 《자클린의 눈물》 — 아래 주의 참고)
+- 편집·루프: 전 47편 O
+- 표기 의무: 전 47편 없음
 
-## 46편 음원 출처
+## 47편 음원 출처
 
 | # | 테마 ID | 책장 | 책 제목 | 공개 | BGM 파일 | 길이(초) | 크기(KB) | 방식 | 원곡 · 작곡가 (작고연도) | 연주자 / 편곡 | 출처 · 증빙 URL | 라이선스 | 상업·편집·표기 | 검증 상태 · 비고 | 최종 커밋 |
 |---|---|---|---|---|---|---:|---:|---|---|---|---|---|---|---|---|
@@ -69,6 +69,7 @@
 | 44 | satie_gymnopedie_no1 | 🎼 클래식 | 짐노페디: 비 오는 새벽의 작은 책방 | 검수대기 (preview:true) | bgm_satie_gymnopedie_no1.mp3 | 211.12 | 2475 | 원곡 악보 · 오하 합성 | 에릭 사티 《짐노페디 1번 (Gymnopédie No. 1)》 — Erik Satie(1866~1925) · 1888 · PD | 자체 오하 편곡 (펠트피아노+저역 공명·잔향) · tmp/satie/make_satie_oha.py | Mutopia Project gymnopedie_1.mid/.ly (Evin Robertson · Dover Edition · CC0/PD) · https://www.mutopiaproject.org/ftp/SatieE/gymnopedie_1/ | PD 원곡 + 자체 오하 합성 | O / O / 없음 | 2026-12-23 신규(c8798f7) · 78마디(반복 해제) · 211.12초 모노 96kbps · -15.1 LUFS · 검수대기 | `c8798f7` |
 | 45 | christmas_eve_clocktower_mystery | 🕵️ 추리·미스터리 | 크리스마스 이브, 시계탑의 사라진 열쇠 | 검수대기 (preview:true) | bgm_christmas_eve_clocktower_mystery.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-24 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -3.7 dBFS · 오르골/첼레스타/피치카토 스트링 왈츠 · 검수대기 | `본 커밋` |
 | 46 | red_mailbox_winter_morning | 🌿 마음 동화 | 눈 오는 아침, 언덕 위 빨간 우체통 | 검수대기 (preview:true) | bgm_red_mailbox_winter_morning.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-25 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -2.7 dBFS · 펠트 피아노·어쿠스틱 기타·오르골 스파클·스트링 자장가 · 검수대기 | `본 커밋` |
+| 47 | bungeoppang_winter_lantern | 🌿 마음 동화 | 할머니의 붕어빵 수레와 작은 등불 | 검수대기 (preview:true) | bgm_bungeoppang_winter_lantern.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-26 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -1.7 dBFS · 펠트 피아노·오르골·첼로·어쿠스틱 기타 겨울 저녁 자장가 · 검수대기 | `본 커밋` |
 
 ## 라이선스 기준 (판정 규칙)
 
@@ -86,7 +87,7 @@
 
 ## Google Play · 유튜브 Content ID 대응 체크리스트
 
-1. **올리기 전** — 시트 「전체 46편 음원 출처」 I열 `방식`과 N열 `상업 이용`이 O인지 확인. 새 테마 BGM도 올릴 때 이 대장에 한 줄 추가.
+1. **올리기 전** — 시트 「전체 47편 음원 출처」 I열 `방식`과 N열 `상업 이용`이 O인지 확인. 새 테마 BGM도 올릴 때 이 대장에 한 줄 추가.
 2. **문제(Content ID 청구·신고) 발생 → 즉시 1분 비공개** — `work/story-hidden-catalog/catalog.json`의 해당 테마에 `"preview": true` 추가 → `git commit` → `git push origin main`. 앱 재심사 없이 다음 실행부터 잠금 (스찾은 원격 카탈로그 구조).
 3. **또는 1분 BGM 교체** — `bgm/bgm_<id>.mp3` 파일 교체 → `git commit` → `git push origin main` (jsDelivr CDN 캐시 퍼지 필요 시 purge). 예: 바흐 실연 교체 `ef36eef`.
 4. **소명 근거 보관 위치** — `tmp/bach_pd/SOURCE_LICENSE.md` (바흐 실연 원문·라이선스) · `tmp/offenbach_pd/SEARCH_REPORT.md` (오펜바흐 권리·탐색) · `work/story-hidden-catalog/BGM_CREDITS.md` (이 파일) · Google Sheets **스찾 음원 출처**.
