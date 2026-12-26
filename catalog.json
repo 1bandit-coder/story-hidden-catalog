@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T10:51:48+09:00",
+  "updatedAt": "2026-12-26T10:55:53+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -14471,7 +14471,7 @@
       "subtitle": "마음 동화 2호 · 붕어빵 수레와 작은 등불 · 숨은 소품 스무 가지",
       "accent": "#c07a2a",
       "shelf": "🌿 마음 동화",
-      "preview": true,
+      "preview": false,
       "cover": "themes/bungeoppang_winter_lantern/p1.jpg",
       "coverFocus": [
         35,
