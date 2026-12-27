@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T00:45:46+09:00",
+  "updatedAt": "2026-12-28T00:51:34+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -15504,7 +15504,7 @@
       "subtitle": "초5 자연수의 혼합 계산 · 숨은 소품 스무 가지",
       "accent": "#e07a3f",
       "shelf": "📐 수포극복",
-      "preview": true,
+      "preview": false,
       "cover": "themes/supoja_02_mixed_calculation/p1.jpg",
       "coverFocus": [
         50,
