@@ -1,25 +1,25 @@
-# 스찾 — BGM 음원 출처 대장 (49편 전수)
+# 스찾 — BGM 음원 출처 대장 (50편 전수)
 
-- 기준일: 2026-12-27
-- 카탈로그: `work/story-hidden-catalog/catalog.json` (updatedAt `2026-12-27T22:32:11+09:00`)
+- 기준일: 2026-12-28
+- 카탈로그: `work/story-hidden-catalog/catalog.json` (updatedAt `2026-12-28T07:17:09+09:00`)
 - Google Sheets: **스찾 음원 출처** — https://docs.google.com/spreadsheets/d/1rLuHr_jaILLxQ8C0mPhpUFSHzy_ltBPC7_okpAor4Xc/edit
-- 이 파일은 시트 「전체 49편 음원 출처」·「요약 · 라이선스 기준」의 저장소 백업입니다. 2026-12-27 하린, 비 그친 뒤의 첫 노래(미공개 preview:true, `harin_dawn_song`) 편입에 맞춰 49편으로 갱신했습니다.
+- 이 파일은 시트 「전체 50편 음원 출처」·「요약 · 라이선스 기준」의 저장소 백업입니다. 2026-12-28 《달빛 우체국》 v7(미공개 preview:true, `moonlight_postoffice`) 편입에 맞춰 50편으로 갱신했고, 2026-12-28 스찾 관리자 앱 배포로 공개 전환된 46~49행의 공개 상태와 49행 harin 책장 이동(🎬 뮤직비디오)을 카탈로그 실제 상태에 맞춰 바로잡았습니다.
 
 ## 요약
 
 | 방식 | 편수 | 비고 |
 |---|---:|---|
-| 자체 창작 · AI 음악도구 | 38 | 2026-12-14~27 · music CLI 프롬프트 생성 (외부 원곡·기성 음원 미사용) |
+| 자체 창작 · AI 음악도구 | 39 | 2026-12-14~28 · music CLI 프롬프트 생성 (외부 원곡·기성 음원 미사용) |
 | 자체 창작 · 오하 합성 | 3 | mbti_four · heungnam_evacuation · riverbank_golden_sand (파이썬 수식 합성 100% 창작) |
 | 원곡 악보 · 오하 합성 | 7 | PD 원곡 멜로디를 파이썬 오하로 편곡 |
 | PD 실연 녹음 | 1 | bach_air_on_g_string · USAF Band Air Force Strings (2000) |
-| **합계** | **49** | 공개 45 · 검수대기(preview:true) 4 |
+| **합계** | **50** | 공개 49 · 검수대기(preview:true) 1 |
 
-- 상업 이용: O 49편 / 확인필요 0편
-- 편집·루프: 전 49편 O
-- 표기 의무: 전 49편 없음
+- 상업 이용: O 50편 / 확인필요 0편
+- 편집·루프: 전 50편 O
+- 표기 의무: 전 50편 없음
 
-## 49편 음원 출처
+## 50편 음원 출처
 
 | # | 테마 ID | 책장 | 책 제목 | 공개 | BGM 파일 | 길이(초) | 크기(KB) | 방식 | 원곡 · 작곡가 (작고연도) | 연주자 / 편곡 | 출처 · 증빙 URL | 라이선스 | 상업·편집·표기 | 검증 상태 · 비고 | 최종 커밋 |
 |---|---|---|---|---|---|---:|---:|---|---|---|---|---|---|---|---|
@@ -68,13 +68,14 @@
 | 43 | christmas_eve_clocktower_mystery | 🕵️ 추리·미스터리 | 크리스마스 이브, 시계탑의 사라진 열쇠 | 공개 | bgm_christmas_eve_clocktower_mystery.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-24 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -3.7 dBFS · 오르골/첼레스타/피치카토 스트링 왈츠 | `본 커밋` |
 | 44 | red_mailbox_winter_morning | 🌿 마음 동화 | 눈 오는 아침, 언덕 위 빨간 우체통 | 공개 | bgm_red_mailbox_winter_morning.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-25 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -2.7 dBFS · 펠트 피아노·어쿠스틱 기타·오르골 스파클·스트링 자장가 | `본 커밋` |
 | 45 | bungeoppang_winter_lantern | 🌿 마음 동화 | 할머니의 붕어빵 수레와 작은 등불 | 공개 | bgm_bungeoppang_winter_lantern.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-26 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -1.7 dBFS · 펠트 피아노·오르골·첼로·어쿠스틱 기타 겨울 저녁 자장가 | `본 커밋` |
-| 46 | dawn_bakery_first_croissant | 🌟 꿈과 도전 | 새벽 네 시의 작은 제과점 | 검수대기 (preview:true) | bgm_dawn_bakery_first_croissant.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-27 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -2.2 dBFS · LRA 8.0 LU · 펠트 피아노·어쿠스틱 기타·첼로 새벽 제과점 연주곡 · 검수대기 | `본 커밋` |
-| 47 | supoja_01_division_fraction | 📐 수포극복 | 똑같이 나눈다는 건 어려운 일 | 검수대기 (preview:true) | bgm_supoja_01_division_fraction.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-27 신규(ba14ecc → 문구 정리 3d626bb) · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -3.3 dBFS · LRA 2.5 LU · 마림바·피치카토 스트링·펠트 피아노 수포극복 1호 연주곡 · 검수대기 | `c2a45c4` |
-| 48 | supoja_02_mixed_calculation | 📐 수포극복 | 묶음 먼저, 주문 대소동 | 검수대기 (preview:true) | bgm_supoja_02_mixed_calculation.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-27 신규(5ba82d0 · 뮤즈 v2) · 60.00초 모노 44.1kHz 96kbps · -20.5 LUFS · TP -6.7 dBFS · LRA 1.1 LU · 4성부 화음 반주(수포극복 2호, 초5 자연수의 혼합 계산) · 검수대기 | `5ba82d0` |
-| 49 | harin_dawn_song | 🎵 하린 | 하린, 비 그친 뒤의 첫 노래 | 검수대기 (preview:true) | bgm_harin_dawn_song.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-27 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -1.15 dBFS · LRA 8.0 LU · 어쿠스틱 핑거스타일 기타·펠트 피아노 하린 새벽 연주곡(뮤즈 파이썬 합성 BGM 교체) · 검수대기 | `본 커밋` |
+| 46 | dawn_bakery_first_croissant | 🌟 꿈과 도전 | 새벽 네 시의 작은 제과점 | 공개 | bgm_dawn_bakery_first_croissant.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-27 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -2.2 dBFS · LRA 8.0 LU · 펠트 피아노·어쿠스틱 기타·첼로 새벽 제과점 연주곡 · 2026-12-28 관리자 앱 배포(공개) | `본 커밋` |
+| 47 | supoja_01_division_fraction | 📐 수포극복 | 똑같이 나눈다는 건 어려운 일 | 공개 | bgm_supoja_01_division_fraction.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-27 신규(ba14ecc → 문구 정리 3d626bb) · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -3.3 dBFS · LRA 2.5 LU · 마림바·피치카토 스트링·펠트 피아노 수포극복 1호 연주곡 · 2026-12-28 관리자 앱 배포(공개) | `c2a45c4` |
+| 48 | supoja_02_mixed_calculation | 📐 수포극복 | 묶음 먼저, 주문 대소동 | 공개 | bgm_supoja_02_mixed_calculation.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-27 신규(5ba82d0 · 뮤즈 v2) · 60.00초 모노 44.1kHz 96kbps · -20.5 LUFS · TP -6.7 dBFS · LRA 1.1 LU · 4성부 화음 반주(수포극복 2호, 초5 자연수의 혼합 계산) · 2026-12-28 관리자 앱 배포(공개) | `5ba82d0` |
+| 49 | harin_dawn_song | 🎬 뮤직비디오 | 하린, 비 그친 뒤의 첫 노래 | 공개 | bgm_harin_dawn_song.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-27 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -1.15 dBFS · LRA 8.0 LU · 어쿠스틱 핑거스타일 기타·펠트 피아노 하린 새벽 연주곡(뮤즈 파이썬 합성 BGM 교체) · 2026-12-28 관리자 앱 배포(공개) | `본 커밋` |
+| 50 | moonlight_postoffice | 🌙 창작 동화 | 달빛 우체국 | 검수대기 (preview:true) | bgm_moonlight_postoffice.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-28 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -1.19 dBFS · LRA 10.9 LU · 펠트 피아노·하프·오르골·스트링 패드 달빛 우체국 밤길 연주곡(뮤즈 v7 파이썬 합성 BGM 교체) · p4 bed 핀 보정(73.0, 60.0) · 이름 예시 가명 처리 · 성우 84개 · 검수대기 | `본 커밋` |
 
 
-> ※ 기존 불일치(보고만): 46행 `dawn_bakery_first_croissant` 는 시트·대장상 「검수대기 (preview:true)」로 적혀 있으나 `catalog.json` 에는 preview 미지정(공개) 상태입니다. 원래 행은 그대로 두었습니다.
+> ※ 2026-12-28 스찾 관리자 앱 배포로 46~49행(`dawn_bakery_first_croissant`·`supoja_01_division_fraction`·`supoja_02_mixed_calculation`·`harin_dawn_song`)이 `catalog.json` 에서 모두 `preview: false`(공개)로 바뀌어, 이번 갱신에서 공개 상태를 「공개」로 바로잡았습니다(이전 46행 불일치 해소). 49행 `harin_dawn_song` 책장은 커밋 `e657e6d` 에서 🎬 뮤직비디오로 옮겨졌습니다. 현재 검수대기(preview:true)는 50행 `moonlight_postoffice` 하나입니다.
 
 ## 라이선스 기준 (판정 규칙)
 
@@ -90,7 +91,7 @@
 
 ## Google Play · 유튜브 Content ID 대응 체크리스트
 
-1. **올리기 전** — 시트 「전체 49편 음원 출처」 I열 `방식`과 N열 `상업 이용`이 O인지 확인. 새 테마 BGM도 올릴 때 이 대장에 한 줄 추가.
+1. **올리기 전** — 시트 「전체 50편 음원 출처」 I열 `방식`과 N열 `상업 이용`이 O인지 확인. 새 테마 BGM도 올릴 때 이 대장에 한 줄 추가.
 2. **문제(Content ID 청구·신고) 발생 → 즉시 1분 비공개** — `work/story-hidden-catalog/catalog.json`의 해당 테마에 `"preview": true` 추가 → `git commit` → `git push origin main`. 앱 재심사 없이 다음 실행부터 잠금 (스찾은 원격 카탈로그 구조).
 3. **또는 1분 BGM 교체** — `bgm/bgm_<id>.mp3` 파일 교체 → `git commit` → `git push origin main` (jsDelivr CDN 캐시 퍼지 필요 시 purge). 예: 바흐 실연 교체 `ef36eef`.
 4. **소명 근거 보관 위치** — `tmp/bach_pd/SOURCE_LICENSE.md` (바흐 실연 원문·라이선스) · `tmp/offenbach_pd/SEARCH_REPORT.md` (오펜바흐 권리·탐색) · `work/story-hidden-catalog/BGM_CREDITS.md` (이 파일) · Google Sheets **스찾 음원 출처**.
