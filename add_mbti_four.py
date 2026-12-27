@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""《그림으로 보는 나의 MBTI 테스트》(mbti_four) — 미리보기(preview) 책으로 카탈로그에 추가.
+"""《그림으로 보는 나의 성향 테스트》(mbti_four) — 미리보기(preview) 책으로 카탈로그에 추가.
 
     python3 add_mbti_four.py
 
@@ -40,11 +40,11 @@ def page(n, title, story, congrats, items):
 
 theme = {
     "id": TID,
-    "title": "그림으로 보는 나의 MBTI 테스트",
-    "subtitle": "🧠 그림 심리 · 장면 4개 · MBTI 16유형",
+    "title": "그림으로 보는 나의 성향 테스트",
+    "subtitle": "🧠 그림 심리 · 장면 4개 · 16가지 성향",
     "accent": "#6a4a9c",
-    "shelf": "🧠 MBTI 테스트",
-    "category": "🧠 MBTI 테스트",
+    "shelf": "🧠 성향 테스트",
+    "category": "🧠 성향 테스트",
     "mode": "mbti",
     "preview": True,
     "coverFocus": [50, 45],
@@ -52,7 +52,7 @@ theme = {
     "intro": [
         "네 장면의 그림 속을 천천히 걸어 보세요.",
         "장면마다 ‘가장 먼저 눈이 가는 물건’ 하나를 고르면, 그 선택이 네 글자로 모여요.",
-        "네 번의 선택이 끝나면 나의 MBTI 16유형 카드가 완성돼요.",
+        "네 번의 선택이 끝나면 나의 16가지 성향 카드가 완성돼요.",
     ],
     "ending": "네 장면의 선택으로 나의 유형 카드를 완성했어요. 친구와 바꿔 보면 더 재미있어요!",
     "pages": [

@@ -646,7 +646,7 @@ def check(path: pathlib.Path) -> int:
                 r = it.get("r")
                 if not isinstance(r, (int, float)) or not (0.5 <= r <= 20):
                     problems.append(f"{iw}: r 은 0.5~20 이어야 합니다 ({r!r})")
-                # 소품 대사·힌트는 빠지면 MBTI/일반 모드에서 TTS(기계음)·무음으로 떨어지므로 필수(v2.0.19).
+                # 소품 대사·힌트는 빠지면 성향(mbti)/일반 모드에서 TTS(기계음)·무음으로 떨어지므로 필수(v2.0.19).
                 check_audio(it.get("audio"), iw, problems, notes, required=True)
                 check_audio(it.get("hintAudio"), iw + " 힌트", problems, notes, required=True)
                 check_drag_target(it.get("dragTarget"), iw, problems)

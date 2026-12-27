@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""《비 오는 주말 아지트로 보는 나의 MBTI 테스트》 미공개(preview) MBTI 테마를 catalog.json 에 넣는다.
+"""《비 오는 주말 아지트로 보는 나의 성향 테스트》 미공개(preview) 성향(16가지) 테마를 catalog.json 에 넣는다.
 
 [헌법] 캐구(캐릭터·구도 변경) — 기존 mbti_four(광장·다락방·사무소·현관)와 겹치지 않는
 100% 창작 콘셉트의 오리지널 삽화 4장으로 4쪽 16유형 완전 판정을 구성한다.
@@ -10,14 +10,14 @@
          themes/mbti_hideout/p3.jpg (비 갠 오후, 옥상 정원)        — T/F
          themes/mbti_hideout/p4.jpg (비 그친 밤, 베란다 차실)       — J/P
   BGM  : bgm/bgm_mbti_hideout.mp3 (60초·모노·96kbps·-19.5 LUFS)
-  책장 : 🧠 MBTI 테스트 (2호)
+  책장 : 🧠 성향 테스트 (2호)
 """
 import datetime
 import json
 import pathlib
 
 TID = "mbti_hideout"
-SHELF = "🧠 MBTI 테스트"
+SHELF = "🧠 성향 테스트"
 P = pathlib.Path(__file__).resolve().parent / "catalog.json"
 KST = datetime.timezone(datetime.timedelta(hours=9))
 
@@ -46,8 +46,8 @@ def page(n, title, story, congrats, items, hx=50, hy=12):
 
 theme = {
     "id": TID,
-    "title": "비 오는 주말 아지트로 보는 나의 MBTI 테스트",
-    "subtitle": "🧠 그림 심리 · 장면 4개 · MBTI 16유형",
+    "title": "비 오는 주말 아지트로 보는 나의 성향 테스트",
+    "subtitle": "🧠 그림 심리 · 장면 4개 · 16가지 성향",
     "accent": "#3f6f8f",
     "shelf": SHELF,
     "category": SHELF,
@@ -60,7 +60,7 @@ theme = {
         "비가 추적추적 내리는 주말, 우리만의 아지트에 도착했어요.",
         "빗방울 맺힌 거실과 다락 서재, 비 갠 옥상 정원과 달빛 드는 베란다 차실—네 장면을 천천히 둘러보세요.",
         "장면마다 ‘가장 먼저 눈이 가는 물건’ 하나를 고르면, 그 선택이 네 글자로 모여요.",
-        "네 번의 선택으로 오늘의 나를 닮은 MBTI 16유형 카드를 확인해요.",
+        "네 번의 선택으로 오늘의 나를 닮은 16가지 성향 카드를 확인해요.",
     ],
     "ending": "네 장면의 선택으로 나의 유형 카드를 완성했어요. 친구와 바꿔 보면 더 재미있어요!",
     "pages": [
@@ -140,7 +140,7 @@ theme = {
                 "낮은 나무 탁자 위에는 모래시계와 주전자가, 오른쪽 낮은 선반에는 하얀 찻잎 통이 놓여 있어요.",
                 "마지막 장면이에요. 가장 먼저 눈이 가는 물건 하나를 골라 주세요.",
             ],
-            "네 장면의 선택이 끝났어요! 이제 나의 MBTI 유형 카드를 열어 볼까요?",
+            "네 장면의 선택이 끝났어요! 이제 나의 성향 유형 카드를 열어 볼까요?",
             [
                 item("sandglass", "모래시계", "⏳", "J", 42.0, 63.2, 4.3,
                      "낮은 탁자 왼쪽, 나무 틀에 든 모래시계를 찾아보세요.",

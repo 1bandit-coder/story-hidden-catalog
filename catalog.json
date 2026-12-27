@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T19:25:22+09:00",
+  "updatedAt": "2026-12-27T19:36:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -1198,10 +1198,10 @@
         42
       ],
       "intro": [
-        "달빛이 스며든 런던의 아이들 방, 창문 너머로 초록 옷을 입은 소년과 반짝이는 요정이 날아왔어요.",
+        "달빛이 스며든 런던의 아이들 방, 창문 너머로 남색 조끼를 입은 소년과 반짝이는 요정이 날아왔어요.",
         "네버랜드의 푸른 바다까지, 두 장의 그림 속에 숨어 있는 여덟 가지 소품을 찾아보아요."
       ],
-      "ending": "팅커벨의 요정 가루가 반짝이며 흩어졌어요. 오늘 밤 꿈속에서도 네버랜드의 바람이 불어올 거예요.",
+      "ending": "작은 빛의 요정이 뿌린 가루가 반짝이며 흩어졌어요. 오늘 밤 꿈속에서도 네버랜드의 바람이 불어올 거예요.",
       "pages": [
         {
           "id": "peterpan_p1",
@@ -3184,236 +3184,14 @@
       }
     },
     {
-      "id": "rumi_childhood",
-      "bgm": "bgm/bgm_bora.mp3",
-      "title": "보라의 어린 시절",
-      "subtitle": "한옥 마당에서 시작된 첫 노래",
-      "accent": "#7b3fa0",
-      "shelf": "🎤 케이팝 스토리",
-      "coverFocus": [
-        50,
-        42
-      ],
-      "intro": [
-        "해 질 무렵 한옥 마당에서, 그리고 별이 쏟아지는 서울 옥상에서.",
-        "보랏빛 땋은 머리의 꼬마 보라가 할머니와 함께 노래를 연습해요. 두 장의 그림 속에 숨은 여덟 가지 보물을 찾아 주세요."
-      ],
-      "ending": "보라는 오늘도 노래를 불렀어요. 마당의 빗자루 마이크부터 달빛 옥상의 첫 무대까지, 그 작은 목소리가 훗날 큰 빛이 될 줄은 아직 아무도 몰랐답니다.",
-      "pages": [
-        {
-          "id": "rumi_childhood_p1",
-          "title": "마당의 첫 노래",
-          "image": "themes/rumi_childhood/p1.jpg",
-          "aspect": [
-            1280,
-            853
-          ],
-          "hero": {
-            "name": "보라",
-            "cx": 44,
-            "cy": 50
-          },
-          "story": [
-            "해 질 무렵, 보랏빛 땋은 머리의 보라는 할머니의 한옥 마당에서 빗자루를 마이크 삼아 노래를 불러요.",
-            "마루에 앉은 할머니가 환하게 웃으며 박수를 쳐 주셨어요. \"보라야, 오늘 마당에 숨은 보물 네 가지를 찾아볼까?\""
-          ],
-          "congrats": "네 가지 보물을 모두 찾았어요! 이제 밤하늘 아래 옥상으로 올라가 볼까요?",
-          "items": [
-            {
-              "key": "norigae",
-              "name": "노리개",
-              "x": 10.6,
-              "y": 40.8,
-              "r": 7.0,
-              "hint": "왼쪽 빨랫줄에 대롱대롱 매달린 오색 노리개를 찾아보세요.",
-              "line": "노리개! 할머니가 결혼할 때 달았던 거래요.",
-              "audio": {
-                "f": "themes/rumi_childhood/audio/f/p1_norigae.mp3",
-                "m": "themes/rumi_childhood/audio/m/p1_norigae.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/rumi_childhood/audio/f/p1_norigae_hint.mp3",
-                "m": "themes/rumi_childhood/audio/m/p1_norigae_hint.mp3"
-              }
-            },
-            {
-              "key": "bujeok",
-              "name": "부적",
-              "x": 93.3,
-              "y": 7.2,
-              "r": 3.8,
-              "hint": "오른쪽 기와지붕 위, 노란 부적이 살짝 내려다보고 있어요.",
-              "line": "이건 도깨비를 쫓는 부적이래요. 하나도 무섭지 않아요!",
-              "audio": {
-                "f": "themes/rumi_childhood/audio/f/p1_bujeok.mp3",
-                "m": "themes/rumi_childhood/audio/m/p1_bujeok.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/rumi_childhood/audio/f/p1_bujeok_hint.mp3",
-                "m": "themes/rumi_childhood/audio/m/p1_bujeok_hint.mp3"
-              }
-            },
-            {
-              "key": "mic",
-              "name": "마이크",
-              "x": 15.7,
-              "y": 83.8,
-              "r": 6.5,
-              "hint": "왼쪽 아래 낮은 나무 평상 위에 놓인 은빛 마이크를 찾아보세요.",
-              "line": "진짜 마이크다! 빗자루 대신 이걸로 노래해 볼래요.",
-              "audio": {
-                "f": "themes/rumi_childhood/audio/f/p1_mic.mp3",
-                "m": "themes/rumi_childhood/audio/m/p1_mic.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/rumi_childhood/audio/f/p1_mic_hint.mp3",
-                "m": "themes/rumi_childhood/audio/m/p1_mic_hint.mp3"
-              }
-            },
-            {
-              "key": "kettle",
-              "name": "놋 주전자",
-              "x": 87.7,
-              "y": 80.2,
-              "r": 6.5,
-              "hint": "오른쪽 아래 돌상 위, 김이 모락모락 나는 놋 주전자를 찾아보세요.",
-              "line": "따뜻한 차 한 잔 마시고 목을 풀어야겠어요.",
-              "audio": {
-                "f": "themes/rumi_childhood/audio/f/p1_kettle.mp3",
-                "m": "themes/rumi_childhood/audio/m/p1_kettle.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/rumi_childhood/audio/f/p1_kettle_hint.mp3",
-                "m": "themes/rumi_childhood/audio/m/p1_kettle_hint.mp3"
-              }
-            }
-          ],
-          "audio": {
-            "f": "themes/rumi_childhood/audio/f/p1.mp3",
-            "m": "themes/rumi_childhood/audio/m/p1.mp3"
-          },
-          "congratsAudio": {
-            "f": "themes/rumi_childhood/audio/f/p1_congrats.mp3",
-            "m": "themes/rumi_childhood/audio/m/p1_congrats.mp3"
-          }
-        },
-        {
-          "id": "rumi_childhood_p2",
-          "title": "달빛 옥상",
-          "image": "themes/rumi_childhood/p2.jpg",
-          "aspect": [
-            1280,
-            853
-          ],
-          "hero": {
-            "name": "보라",
-            "cx": 50,
-            "cy": 48
-          },
-          "story": [
-            "밤이 되자 서울 야경이 내려다보이는 옥상에 올랐어요. 할머니가 손가락으로 하늘의 달을 가리키셨어요.",
-            "보라는 두려움 대신 노래를 골랐어요. 맑은 목소리가 도시의 불빛 위로 퍼져 나갔어요."
-          ],
-          "congrats": "보라의 노래가 밤하늘 가득 울렸어요. 어린 시절의 첫 무대가 시작됐어요!",
-          "items": [
-            {
-              "key": "lightstick",
-              "name": "응원봉",
-              "x": 91.5,
-              "y": 65.1,
-              "r": 5.5,
-              "hint": "오른쪽 난간에 기대 있는, 분홍빛으로 빛나는 응원봉을 찾아보세요.",
-              "line": "응원봉이 반짝여요. 누군가 나를 응원해 주는 것 같아요.",
-              "audio": {
-                "f": "themes/rumi_childhood/audio/f/p2_lightstick.mp3",
-                "m": "themes/rumi_childhood/audio/m/p2_lightstick.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/rumi_childhood/audio/f/p2_lightstick_hint.mp3",
-                "m": "themes/rumi_childhood/audio/m/p2_lightstick_hint.mp3"
-              }
-            },
-            {
-              "key": "sheet",
-              "name": "별빛 악보",
-              "x": 17.0,
-              "y": 78.5,
-              "r": 7.5,
-              "hint": "왼쪽 아래 기와 위, 별 모양으로 빛나는 악보를 찾아보세요.",
-              "line": "별빛 악보! 오늘 부를 노래가 여기 다 적혀 있어요.",
-              "audio": {
-                "f": "themes/rumi_childhood/audio/f/p2_sheet.mp3",
-                "m": "themes/rumi_childhood/audio/m/p2_sheet.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/rumi_childhood/audio/f/p2_sheet_hint.mp3",
-                "m": "themes/rumi_childhood/audio/m/p2_sheet_hint.mp3"
-              }
-            },
-            {
-              "key": "daenggi",
-              "name": "한복 댕기",
-              "x": 81.1,
-              "y": 80.9,
-              "r": 6.0,
-              "hint": "할머니가 앉은 목의자 위, 붉고 금빛 나는 댕기를 찾아보세요.",
-              "line": "이 댕기, 머리에 묶으면 진짜 가수 같겠죠?",
-              "audio": {
-                "f": "themes/rumi_childhood/audio/f/p2_daenggi.mp3",
-                "m": "themes/rumi_childhood/audio/m/p2_daenggi.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/rumi_childhood/audio/f/p2_daenggi_hint.mp3",
-                "m": "themes/rumi_childhood/audio/m/p2_daenggi_hint.mp3"
-              }
-            },
-            {
-              "key": "moon",
-              "name": "달 장신구",
-              "x": 17.1,
-              "y": 24.3,
-              "r": 3.5,
-              "hint": "왼쪽 초롱 뒤에 매달린 금빛 초승달 장신구를 찾아보세요.",
-              "line": "달 모양 장신구가 반짝! 달님이 내 노래를 듣고 있나 봐요.",
-              "audio": {
-                "f": "themes/rumi_childhood/audio/f/p2_moon.mp3",
-                "m": "themes/rumi_childhood/audio/m/p2_moon.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/rumi_childhood/audio/f/p2_moon_hint.mp3",
-                "m": "themes/rumi_childhood/audio/m/p2_moon_hint.mp3"
-              }
-            }
-          ],
-          "audio": {
-            "f": "themes/rumi_childhood/audio/f/p2.mp3",
-            "m": "themes/rumi_childhood/audio/m/p2.mp3"
-          },
-          "congratsAudio": {
-            "f": "themes/rumi_childhood/audio/f/p2_congrats.mp3",
-            "m": "themes/rumi_childhood/audio/m/p2_congrats.mp3"
-          }
-        }
-      ],
-      "status": "active",
-      "introAudio": {
-        "f": "themes/rumi_childhood/audio/f/intro.mp3",
-        "m": "themes/rumi_childhood/audio/m/intro.mp3"
-      },
-      "endingAudio": {
-        "f": "themes/rumi_childhood/audio/f/ending.mp3",
-        "m": "themes/rumi_childhood/audio/m/ending.mp3"
-      }
-    },
-    {
       "id": "museum_crown",
       "title": "심야 미술관의 사라진 왕관",
-      "subtitle": "🔍 CSI 추리 · 단서 9개 · 용의자 3명",
+      "subtitle": "🔍 과학수사 추리 · 단서 9개 · 용의자 3명",
       "accent": "#2b3a5e",
-      "shelf": "🔍 CSI 추리",
-      "category": "🔍 CSI 추리",
+      "shelf": "🔍 과학수사 추리",
+      "category": "🔍 과학수사 추리",
       "mode": "csi",
-      "bgm": "bgm/bgm_conan_mystery.mp3",
+      "bgm": "bgm/bgm_museum_mystery.mp3",
       "cover": "themes/museum_crown/cover.jpg",
       "coverFocus": [
         50,
@@ -3974,11 +3752,11 @@
     {
       "id": "mbti_four",
       "bgm": "bgm/bgm_mbti_four.mp3",
-      "title": "그림으로 보는 나의 MBTI 테스트",
-      "subtitle": "🧠 그림 심리 · 장면 4개 · MBTI 16유형",
+      "title": "그림으로 보는 나의 성향 테스트",
+      "subtitle": "🧠 그림 심리 · 장면 4개 · 16가지 성향",
       "accent": "#6a4a9c",
-      "shelf": "🧠 MBTI 테스트",
-      "category": "🧠 MBTI 테스트",
+      "shelf": "🧠 성향 테스트",
+      "category": "🧠 성향 테스트",
       "mode": "mbti",
       "preview": false,
       "coverFocus": [
@@ -3989,7 +3767,7 @@
       "intro": [
         "네 장면의 그림 속을 천천히 걸어 보세요.",
         "장면마다 ‘가장 먼저 눈이 가는 물건’ 하나를 고르면, 그 선택이 네 글자로 모여요.",
-        "네 번의 선택이 끝나면 나의 MBTI 16유형 카드가 완성돼요."
+        "네 번의 선택이 끝나면 나의 16가지 성향 카드가 완성돼요."
       ],
       "ending": "네 장면의 선택으로 나의 유형 카드를 완성했어요. 친구와 바꿔 보면 더 재미있어요!",
       "pages": [
@@ -5844,240 +5622,6 @@
       }
     },
     {
-      "id": "leesedol_alphago",
-      "bgm": "bgm/bgm_leesedol_alphago.mp3",
-      "title": "신의 한 수: 이세돌 vs 알파고 제4국",
-      "subtitle": "0대 3의 벼랑 끝, 백 78수가 판을 뒤집은 날",
-      "accent": "#1d3b5c",
-      "shelf": "🚀 인류의 도전",
-      "cover": "themes/leesedol_alphago/p2.jpg",
-      "coverFocus": [
-        50,
-        45
-      ],
-      "intro": [
-        "2016년 3월 13일 오후 1시, 서울 광화문 포시즌스 호텔. 구글 딥마인드 챌린지 매치 5번기 제4국, 이세돌 9단이 백을 잡고 알파고와 마주 앉았습니다.",
-        "1·2·3국을 내리 내주며 0대 3. 인류의 대표로 나선 사내에게 남은 것은 벼랑 끝 한 판, 그리고 자존심뿐이었습니다.",
-        "제한 시간 두 시간을 다 쓰고 초읽기에 몰린 순간, 중앙 흑 한 칸 사이로 백 78수가 미끄러져 들어갑니다. 훗날 구리 9단이 '신의 한 수'라 부른 그 수입니다.",
-        "대국장의 소품 여덟 가지를 찾으며 180수까지 이어진 그날의 공기를 따라가 보세요."
-      ],
-      "ending": "180수, 알파고가 돌을 던졌습니다. 화면에는 'AlphaGo resigns'가 떴고 해설장은 한동안 말을 잃었습니다. 0대 3의 벼랑 끝에서 사람이 한 판을 되찾은 날 — 백 78수는 기계의 계산에 없던, 사람만이 둘 수 있는 한 수로 남았습니다.",
-      "pages": [
-        {
-          "id": "leesedol_alphago_p1",
-          "title": "제1쪽 · 0대 3, 벼랑 끝의 대국장",
-          "image": "themes/leesedol_alphago/p1.jpg",
-          "aspect": [
-            1280,
-            853
-          ],
-          "hero": {
-            "name": "이세돌 9단",
-            "cx": 47,
-            "cy": 40
-          },
-          "story": [
-            "이세돌 9단은 백, 알파고는 흑. 앞선 세 판을 모두 내주며 0대 3, 남은 것은 자존심을 건 한 판뿐이었습니다.",
-            "장내에는 카메라 셔터 소리와 관중의 숨소리만 흐릅니다. 대국석 곁에는 두 사람의 초시계, 기보를 적는 기록지, 물잔, 그리고 손때 묻은 부채가 놓여 있습니다.",
-            "벼랑 끝의 집중을 지탱한 소품 네 가지를 찾아보세요."
-          ],
-          "congrats": "첫 쪽 클리어! 대국장의 공기를 다 읽으셨습니다. 이제 바둑판 위로 시선을 옮겨, 78수가 놓일 자리를 찾아볼까요?",
-          "items": [
-            {
-              "key": "game_clock",
-              "name": "대국용 초시계",
-              "x": 82.9,
-              "y": 64.3,
-              "r": 6.0,
-              "hint": "오른쪽, 문자판 두 개가 나란히 붙은 놋쇠 초시계를 찾아보세요.",
-              "line": "한 사람에게 두 시간, 다 쓰면 초읽기. 이날 이세돌 9단은 오후 3시 57분에 제한 시간을 모두 쓰고, 1분 초읽기에 몰린 채 78수를 찾아냈습니다.",
-              "audio": {
-                "f": "themes/leesedol_alphago/audio/f/p1_game_clock.mp3",
-                "m": "themes/leesedol_alphago/audio/m/p1_game_clock.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/leesedol_alphago/audio/f/p1_game_clock_hint.mp3",
-                "m": "themes/leesedol_alphago/audio/m/p1_game_clock_hint.mp3"
-              }
-            },
-            {
-              "key": "record_sheet",
-              "name": "기보 기록지와 펜",
-              "x": 77.5,
-              "y": 82.1,
-              "r": 7.0,
-              "hint": "아래쪽, 하얀 종이가 겹겹이 쌓이고 그 위에 검은 펜이 놓인 곳을 찾아보세요.",
-              "line": "기록원이 한 수 한 수를 적는 종이입니다. 이날 78번째 줄에 적힌 그 한 수가 대국의 방향을 통째로 바꿔 놓았습니다.",
-              "audio": {
-                "f": "themes/leesedol_alphago/audio/f/p1_record_sheet.mp3",
-                "m": "themes/leesedol_alphago/audio/m/p1_record_sheet.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/leesedol_alphago/audio/f/p1_record_sheet_hint.mp3",
-                "m": "themes/leesedol_alphago/audio/m/p1_record_sheet_hint.mp3"
-              }
-            },
-            {
-              "key": "water_glass",
-              "name": "식은 물잔",
-              "x": 69.6,
-              "y": 72.4,
-              "r": 4.9,
-              "hint": "초시계 왼쪽, 물이 반쯤 남은 맑은 유리잔을 찾아보세요.",
-              "line": "물은 목을 축이려고 두는 게 아닙니다. 한 수를 고민하는 동안 손이 갈 곳이 필요하니까요. 잔에 남은 물의 높이가 그날의 긴장을 그대로 보여 줍니다.",
-              "audio": {
-                "f": "themes/leesedol_alphago/audio/f/p1_water_glass.mp3",
-                "m": "themes/leesedol_alphago/audio/m/p1_water_glass.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/leesedol_alphago/audio/f/p1_water_glass_hint.mp3",
-                "m": "themes/leesedol_alphago/audio/m/p1_water_glass_hint.mp3"
-              }
-            },
-            {
-              "key": "fan",
-              "name": "부채",
-              "x": 63.7,
-              "y": 94.3,
-              "r": 7.0,
-              "hint": "맨 아래 왼쪽, 나무 살이 넓게 펼쳐진 부채를 찾아보세요.",
-              "line": "바둑판 앞의 부채는 생각의 리듬을 만드는 도구입니다. 접었다 펴는 소리, 손목을 한 번 젓는 사이에 다음 수가 정해집니다.",
-              "audio": {
-                "f": "themes/leesedol_alphago/audio/f/p1_fan.mp3",
-                "m": "themes/leesedol_alphago/audio/m/p1_fan.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/leesedol_alphago/audio/f/p1_fan_hint.mp3",
-                "m": "themes/leesedol_alphago/audio/m/p1_fan_hint.mp3"
-              }
-            }
-          ],
-          "audio": {
-            "f": "themes/leesedol_alphago/audio/f/p1.mp3",
-            "m": "themes/leesedol_alphago/audio/m/p1.mp3"
-          },
-          "congratsAudio": {
-            "f": "themes/leesedol_alphago/audio/f/p1_congrats.mp3",
-            "m": "themes/leesedol_alphago/audio/m/p1_congrats.mp3"
-          }
-        },
-        {
-          "id": "leesedol_alphago_p2",
-          "title": "제2쪽 · 백 78수, 신의 한 수",
-          "image": "themes/leesedol_alphago/p2.jpg",
-          "cleanBg": "themes/leesedol_alphago/p2_bg.jpg",
-          "aspect": [
-            1280,
-            853
-          ],
-          "story": [
-            "중반, 중앙으로 흑의 두터운 세력이 자라납니다. 딥마인드 쪽은 이 무렵 알파고의 승률을 70퍼센트로 계산하고 있었습니다.",
-            "알파고의 중앙 집을 삭감하러 들어간 이세돌 9단은 백 70수로 특공대를 보냅니다. 그러나 흑이 제대로만 받아내면 그대로 지는 그림이었습니다.",
-            "그때, 흑 한 칸 사이를 비집고 백 78수가 미끄러져 들어갑니다. 정석도 기보도 아닌 수 — 해설석의 프로기사들도 이 수를 읽지 못했습니다.",
-            "알파고는 79수에 실수를 하고도 87수에서야 알아챕니다. 승률은 70퍼센트에서 50퍼센트 아래로 곤두박질쳤습니다.",
-            "바둑판 위에서 백 78수 돌을 찾아, 아직 비어 있는 그 자리로 끌어다 놓아 보세요."
-          ],
-          "congrats": "탁! 바로 그 자리입니다. 78수가 놓이자 알파고는 79수부터 이상한 수를 연달아 두었고, 180수 만에 'AlphaGo resigns'를 띄웠습니다.",
-          "timerSeconds": 60,
-          "timerLabel": "마지막 1분 초읽기",
-          "items": [
-            {
-              "key": "match_clock",
-              "name": "대국장 초시계",
-              "x": 88.0,
-              "y": 17.6,
-              "r": 10.0,
-              "hint": "오른쪽 위 모서리, 두 문자판이 나란히 붙은 놋쇠 시계를 찾아보세요.",
-              "line": "초읽기에 몰린 쪽은 1분 안에 수를 정해 눌러야 합니다. 이날 남은 시간은 초 단위로 쪼개졌고, 그 압박 속에서 78수가 나왔습니다.",
-              "audio": {
-                "f": "themes/leesedol_alphago/audio/f/p2_match_clock.mp3",
-                "m": "themes/leesedol_alphago/audio/m/p2_match_clock.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/leesedol_alphago/audio/f/p2_match_clock_hint.mp3",
-                "m": "themes/leesedol_alphago/audio/m/p2_match_clock_hint.mp3"
-              }
-            },
-            {
-              "key": "score_sheet",
-              "name": "기보 기록지와 펜",
-              "x": 9.4,
-              "y": 76.4,
-              "r": 12.0,
-              "hint": "왼쪽 아래, 격자 종이 위로 검은 펜이 길게 누워 있는 곳을 찾아보세요.",
-              "line": "78수 옆에는 빨간 동그라미가 그려졌습니다. 중앙과 우변을 바꿔치기한 뒤 나온 이 한 수가 훗날 '신의 한 수'로 불립니다.",
-              "audio": {
-                "f": "themes/leesedol_alphago/audio/f/p2_score_sheet.mp3",
-                "m": "themes/leesedol_alphago/audio/m/p2_score_sheet.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/leesedol_alphago/audio/f/p2_score_sheet_hint.mp3",
-                "m": "themes/leesedol_alphago/audio/m/p2_score_sheet_hint.mp3"
-              }
-            },
-            {
-              "key": "stone_bowl",
-              "name": "백돌 바구니",
-              "x": 88.0,
-              "y": 83.5,
-              "r": 10.5,
-              "hint": "오른쪽 아래, 파란 유약 바구니에 흰 돌이 수북이 담긴 곳을 찾아보세요.",
-              "line": "뚜껑을 열면 흰 돌이 조용히 쌓여 있습니다. 180수를 결정지은 78수도 이 흰 돌 한 알에서 시작됐습니다.",
-              "audio": {
-                "f": "themes/leesedol_alphago/audio/f/p2_stone_bowl.mp3",
-                "m": "themes/leesedol_alphago/audio/m/p2_stone_bowl.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/leesedol_alphago/audio/f/p2_stone_bowl_hint.mp3",
-                "m": "themes/leesedol_alphago/audio/m/p2_stone_bowl_hint.mp3"
-              }
-            },
-            {
-              "key": "white_78",
-              "name": "백 78수 돌",
-              "x": 80.5,
-              "y": 53.0,
-              "r": 3.6,
-              "dragOrder": 1,
-              "dragTarget": {
-                "x": 51.1,
-                "y": 45.5,
-                "r": 5.0,
-                "label": "78수 자리에 착수하기"
-              },
-              "hint": "바둑판 오른쪽 가장자리, 줄에서 벗어나 혼자 놓여 있는 흰 돌 하나를 찾아보세요.",
-              "line": "이 한 알이 승부를 뒤집습니다. 흑 한 칸 사이, 아무도 읽지 못한 자리로 밀어 넣는 순간 알파고의 승률 계산이 무너지기 시작했습니다.",
-              "audio": {
-                "f": "themes/leesedol_alphago/audio/f/p2_white_78.mp3",
-                "m": "themes/leesedol_alphago/audio/m/p2_white_78.mp3"
-              },
-              "hintAudio": {
-                "f": "themes/leesedol_alphago/audio/f/p2_white_78_hint.mp3",
-                "m": "themes/leesedol_alphago/audio/m/p2_white_78_hint.mp3"
-              }
-            }
-          ],
-          "audio": {
-            "f": "themes/leesedol_alphago/audio/f/p2.mp3",
-            "m": "themes/leesedol_alphago/audio/m/p2.mp3"
-          },
-          "congratsAudio": {
-            "f": "themes/leesedol_alphago/audio/f/p2_congrats.mp3",
-            "m": "themes/leesedol_alphago/audio/m/p2_congrats.mp3"
-          }
-        }
-      ],
-      "introAudio": {
-        "f": "themes/leesedol_alphago/audio/f/intro.mp3",
-        "m": "themes/leesedol_alphago/audio/m/intro.mp3"
-      },
-      "endingAudio": {
-        "f": "themes/leesedol_alphago/audio/f/ending.mp3",
-        "m": "themes/leesedol_alphago/audio/m/ending.mp3"
-      },
-      "preview": false
-    },
-    {
       "id": "apollo_13",
       "bgm": "bgm/bgm_apollo_13.mp3",
       "title": "아폴로 13호: 기적의 귀환 다큐",
@@ -7694,10 +7238,10 @@
     {
       "id": "snow_night_train",
       "title": "눈보라 야간열차 심야 객실의 비밀",
-      "subtitle": "🔍 CSI 추리 · 단서 8개 · 용의자 3명",
+      "subtitle": "🔍 과학수사 추리 · 단서 8개 · 용의자 3명",
       "accent": "#1f3a5f",
-      "shelf": "🔍 CSI 추리",
-      "category": "🔍 CSI 추리",
+      "shelf": "🔍 과학수사 추리",
+      "category": "🔍 과학수사 추리",
       "mode": "csi",
       "preview": false,
       "bgm": "bgm/bgm_snow_night_train.mp3",
@@ -8212,11 +7756,11 @@
     },
     {
       "id": "mbti_hideout",
-      "title": "비 오는 주말 아지트로 보는 나의 MBTI 테스트",
-      "subtitle": "🧠 그림 심리 · 장면 4개 · MBTI 16유형",
+      "title": "비 오는 주말 아지트로 보는 나의 성향 테스트",
+      "subtitle": "🧠 그림 심리 · 장면 4개 · 16가지 성향",
       "accent": "#3f6f8f",
-      "shelf": "🧠 MBTI 테스트",
-      "category": "🧠 MBTI 테스트",
+      "shelf": "🧠 성향 테스트",
+      "category": "🧠 성향 테스트",
       "mode": "mbti",
       "preview": false,
       "bgm": "bgm/bgm_mbti_hideout.mp3",
@@ -8229,7 +7773,7 @@
         "비가 추적추적 내리는 주말, 우리만의 아지트에 도착했어요.",
         "빗방울 맺힌 거실과 다락 서재, 비 갠 옥상 정원과 달빛 드는 베란다 차실—네 장면을 천천히 둘러보세요.",
         "장면마다 ‘가장 먼저 눈이 가는 물건’ 하나를 고르면, 그 선택이 네 글자로 모여요.",
-        "네 번의 선택으로 오늘의 나를 닮은 MBTI 16유형 카드를 확인해요."
+        "네 번의 선택으로 오늘의 나를 닮은 16가지 성향 카드를 확인해요."
       ],
       "ending": "네 장면의 선택으로 나의 유형 카드를 완성했어요. 친구와 바꿔 보면 더 재미있어요!",
       "pages": [
@@ -8575,7 +8119,7 @@
             "낮은 나무 탁자 위에는 모래시계와 주전자가, 오른쪽 낮은 선반에는 하얀 찻잎 통이 놓여 있어요.",
             "마지막 장면이에요. 가장 먼저 눈이 가는 물건 하나를 골라 주세요."
           ],
-          "congrats": "네 장면의 선택이 끝났어요! 이제 나의 MBTI 유형 카드를 열어 볼까요?",
+          "congrats": "네 장면의 선택이 끝났어요! 이제 나의 성향 유형 카드를 열어 볼까요?",
           "items": [
             {
               "key": "sandglass",
@@ -15961,8 +15505,8 @@
     "📐 수포극복",
     "🎼 클래식",
     "🇰🇷 한국 전래",
-    "🧠 MBTI 테스트",
-    "🔍 CSI 추리",
+    "🧠 성향 테스트",
+    "🔍 과학수사 추리",
     "☕ 트렌드·일상",
     "🍳 요리",
     "🚀 인류의 도전",
@@ -15972,7 +15516,6 @@
     "🎤 케이팝 스토리",
     "💌 K-드라마",
     "🎭 뮤지컬",
-    "⚔️ 케데헌",
     "🌿 마음 동화",
     "🌟 꿈과 도전",
     "⚫ 바둑",

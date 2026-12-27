@@ -23,7 +23,7 @@ THEME = {
     "title": "별빛 서울, 케이팝 성지순례",
     "subtitle": "남산타워와 잠실주경기장, 화면 너머 꿈꾸던 그 무대",
     "accent": "#5b3fa8",
-    "shelf": "케데헌",
+    "shelf": "☕ 트렌드·일상",
     "preview": True,
     "cover": "themes/kpop_pilgrimage/p1.jpg",
     "coverFocus": [50, 45],

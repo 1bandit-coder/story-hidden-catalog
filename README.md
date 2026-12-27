@@ -157,7 +157,7 @@ python3 make_audio.py --write-catalog # catalog.json 의 audio 필드를 규칙�
 {
   "id": "museum_crown",
   "mode": "csi",
-  "category": "🔍 CSI 추리",       // 책장 위 장르 탭 이름(shelf 보다 우선)
+  "category": "🔍 과학수사 추리",       // 책장 위 장르 탭 이름(shelf 보다 우선)
   "case": {                          // mode:"csi" 일 때만
     "suspects": [ { "id": "dohyun", "name": "박도현", "role": "전시 기획자 · 46",
                     "av": "data:image/svg+xml,…",   // 초상 그림(선택)
@@ -227,7 +227,7 @@ python3 make_audio.py --write-catalog # catalog.json 의 audio 필드를 규칙�
   차분만으로 소품만 정확히 떼어낼 수 있다.
 - 앱은 `cleanBg` 가 있으면 1순위로 쓰고, 없으면 예전처럼 주변 픽셀 보간으로 지운다(하위 호환).
 - `python3 validate_catalog.py` 가 경로·파일 존재를 보고, 드래그 소품이 있는데 `cleanBg` 가 없으면 '참고'로 알린다.
-- 지금 7쪽: 원팬 칠리새우 1·2쪽, 한산도 대첩 2쪽, 커튼콜 2쪽, 오페라의 유령 2쪽, 비 오는 밤의 앙코르 2쪽, 이세돌 vs 알파고 2쪽.
+- 지금 6쪽: 원팬 칠리새우 1·2쪽, 한산도 대첩 2쪽, 커튼콜 2쪽, 오페라의 유령 2쪽, 비 오는 밤의 앙코르 2쪽.
 
 ## 새 이야기 올리기 (하루 1편)
 

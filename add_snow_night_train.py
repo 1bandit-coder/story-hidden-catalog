@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""《눈보라 야간열차 심야 객실의 비밀》 미공개(preview) CSI 추리 테마를 catalog.json 에 넣는다.
+"""《눈보라 야간열차 심야 객실의 비밀》 미공개(preview) 과학수사 추리 테마를 catalog.json 에 넣는다.
 
 [헌법] 캐구(캐릭터·구도 변경) — 영화·드라마·소설의 캐릭터, 인물 외형, 대표 구도를
 쓰지 않고 100% 오리지널 캐릭터·구도로 창작한 삽화를 쓴다.
@@ -9,13 +9,13 @@
          themes/snow_night_train/p2.jpg (특실 침대칸 · 알리바이와 결정적 증거)
   초상 : themes/snow_night_train/suspect_{doyun,haram,taeho}.jpg
   BGM  : bgm/bgm_snow_night_train.mp3 (60초·모노·96kbps·-19.5 LUFS)
-  책장 : 🔍 CSI 추리 (2호)
+  책장 : 🔍 과학수사 추리 (2호)
 """
 import json
 import pathlib
 
 TID = "snow_night_train"
-SHELF = "🔍 CSI 추리"
+SHELF = "🔍 과학수사 추리"
 BASE = "https://raw.githubusercontent.com/1bandit-coder/story-hidden-catalog/main/themes/%s/" % TID
 P = pathlib.Path(__file__).resolve().parent / "catalog.json"
 
@@ -31,7 +31,7 @@ def item(key, name, icon, x, y, r, hint, line):
 theme = {
     "id": TID,
     "title": "눈보라 야간열차 심야 객실의 비밀",
-    "subtitle": "🔍 CSI 추리 · 단서 8개 · 용의자 3명",
+    "subtitle": "🔍 과학수사 추리 · 단서 8개 · 용의자 3명",
     "accent": "#1f3a5f",
     "shelf": SHELF,
     "category": SHELF,
