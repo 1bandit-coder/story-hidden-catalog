@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T22:32:11+09:00",
+  "updatedAt": "2026-12-28T00:45:46+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -15005,7 +15005,7 @@
       "subtitle": "초3 나눗셈과 분수 첫 만남 · 숨은 소품 스무 가지",
       "accent": "#4a8fc4",
       "shelf": "📐 수포극복",
-      "preview": true,
+      "preview": false,
       "cover": "themes/supoja_01_division_fraction/p1.jpg",
       "coverFocus": [
         40,
