@@ -1,25 +1,25 @@
-# 스찾 — BGM 음원 출처 대장 (47편 전수)
+# 스찾 — BGM 음원 출처 대장 (48편 전수)
 
-- 기준일: 2026-12-26
-- 카탈로그: `work/story-hidden-catalog/catalog.json` (updatedAt `2026-12-26T10:28:26+09:00`)
+- 기준일: 2026-12-27
+- 카탈로그: `work/story-hidden-catalog/catalog.json` (updatedAt `2026-12-27T10:20:00+09:00`)
 - Google Sheets: **스찾 음원 출처** — https://docs.google.com/spreadsheets/d/1rLuHr_jaILLxQ8C0mPhpUFSHzy_ltBPC7_okpAor4Xc/edit
-- 이 파일은 시트 「전체 47편 음원 출처」·「요약 · 라이선스 기준」의 저장소 백업입니다. 2026-12-26 《비 개인 밤의 첼로》 제목 정리·자체 창작 BGM 교체에 맞춰 BGM·catalog.json과 함께 갱신했습니다.
+- 이 파일은 시트 「전체 48편 음원 출처」·「요약 · 라이선스 기준」의 저장소 백업입니다. 2026-12-27 🌟 꿈과 도전 1호 《새벽 네 시의 작은 제과점》 추가에 맞춰 BGM·catalog.json과 함께 갱신했습니다.
 
 ## 요약
 
 | 방식 | 편수 | 비고 |
 |---|---:|---|
-| 자체 창작 · AI 음악도구 | 36 | 2026-12-14~26 · music CLI 프롬프트 생성 (외부 원곡·기성 음원 미사용) |
+| 자체 창작 · AI 음악도구 | 37 | 2026-12-14~27 · music CLI 프롬프트 생성 (외부 원곡·기성 음원 미사용) |
 | 자체 창작 · 오하 합성 | 3 | mbti_four · heungnam_evacuation · riverbank_golden_sand (파이썬 수식 합성 100% 창작) |
 | 원곡 악보 · 오하 합성 | 7 | PD 원곡 멜로디를 파이썬 오하로 편곡 |
 | PD 실연 녹음 | 1 | bach_air_on_g_string · USAF Band Air Force Strings (2000) |
-| **합계** | **47** | 공개 45 · 검수대기(preview:true) 2 |
+| **합계** | **48** | 공개 47 · 검수대기(preview:true) 1 |
 
-- 상업 이용: O 47편 / 확인필요 0편
-- 편집·루프: 전 47편 O
-- 표기 의무: 전 47편 없음
+- 상업 이용: O 48편 / 확인필요 0편
+- 편집·루프: 전 48편 O
+- 표기 의무: 전 48편 없음
 
-## 47편 음원 출처
+## 48편 음원 출처
 
 | # | 테마 ID | 책장 | 책 제목 | 공개 | BGM 파일 | 길이(초) | 크기(KB) | 방식 | 원곡 · 작곡가 (작고연도) | 연주자 / 편곡 | 출처 · 증빙 URL | 라이선스 | 상업·편집·표기 | 검증 상태 · 비고 | 최종 커밋 |
 |---|---|---|---|---|---|---:|---:|---|---|---|---|---|---|---|---|
@@ -63,13 +63,14 @@
 | 38 | samcheong_bookshop_reunion | 💌 K-드라마 | 눈 내리는 밤, 삼청동 책방의 재회 | 공개 | bgm_samcheong_bookshop_reunion.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-22 신규(bf0d443) · 60.00초 모노 96kbps · -19.5 LUFS | `bf0d443` |
 | 39 | riverbank_golden_sand | 🎵 동요 | 엄마야 누나야 강변 살자 | 공개 | bgm_riverbank_golden_sand.mp3 | 63.94 | 750 | 자체 창작 · 오하 합성 | 원곡 없음 — 100% 창작 (〈엄마야 누나야〉 안성현 원곡 선율·화성 미사용 / 김소월 시 1922 PD 제목만 차용) | 자체 오하 합성 (펠트피아노+하프+윈드차임+물결) · tmp/make_riverbank_oha.py | — (외부 악보 미사용) | 자체 창작 (오하 합성 · 100% 오리지널) | O / O / 없음 | 2026-12-23 신규(0ebf8a3) · 63.94초 · -15.0 LUFS · 안성현 원곡(2076년까지 보호) 미사용 확인 | `0ebf8a3` |
 | 40 | silver_moon_cradle | 🎼 클래식 | 은빛 요람 | 공개 | bgm_silver_moon_cradle.mp3 | 79.64 | 934 | 원곡 악보 · 오하 합성 | 베토벤 《월광 소나타》 1악장 Op.27 No.2 — Ludwig van Beethoven(1770~1827) · PD | 자체 오하 편곡 (펠트피아노+하프) | KernScores sonata14-1.krn (Humdrum) · tmp/moonlight/make_moonlight_oha_loopfix.py | PD 원곡 + 자체 오하 합성 | O / O / 없음 | 2026-12-23 월광 1악장 편곡(c598a1e) → 루프 이음새 수정(2798e86) · 79.64초 모노 96kbps · -15.1 LUFS · 최초 창작본은 대체됨 | `2798e86` |
-| 41 | chopin_nocturne_op9_no2 | 🎼 클래식 | 녹턴: 촛불 켜진 파리의 밤 | 검수대기 (preview:true) | bgm_chopin_nocturne_op9_no2.mp3 | 138.80 | 1627 | 원곡 악보 · 오하 합성 | 쇼팽 《녹턴 2번 Op.9 No.2 내림마장조》 — Frédéric Chopin(1810~1849) · 1832년 작곡 · PD | 자체 오하 편곡 (펠트피아노+하프 · m.1~24 변주+코다) · tmp/chopin/make_chopin_oha_var.py | KernScores 'humdrum-chopin-first-editions'(009-1-KI-002.krn · 009-1b-Sm-002.krn) + Mutopia LilyPond 교차검산 | PD 원곡 + 자체 오하 합성 | O / O / 없음 | 2026-12-23 v2 장식음·트릴 변주(08671b7) · 138.80초 모노 96kbps · -15.0 LUFS · 초판 악보 3종 교차검산 · 검수대기 | `08671b7` |
-| 42 | bach_air_on_g_string | 🎼 클래식 | G선상의 아리아: 새벽의 황금빛 정원 | 검수대기 (preview:true) | bgm_bach_air_on_g_string.mp3 | 169.52 | 1987 | PD 실연 녹음 | 바흐 《관현악 모음곡 3번 라장조 BWV 1068》 II. Air (G선상의 아리아) — Johann Sebastian Bach(1685~1750) · 1730년대 · PD | United States Air Force Band, Air Force Strings (2000 《Collage》 BOL-0006 · 지휘 First Lt. Keith H. Bland · 아코디언 편곡 William Popp) | https://commons.wikimedia.org/wiki/File:Air_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3 | PD (PD-old-auto-expired + PD-USGov-Military-Air Force) | O / O / 없음 | 2026-12-23 실연 교체(ef36eef) · 169.52초 모노 96kbps 심리스 루프 · -15.0 LUFS · 편성에 아코디언 1대 포함 · 증빙 tmp/bach_pd/SOURCE_LICENSE.md · 검수대기 | `ef36eef` |
-| 43 | offenbach_jacquelines_tears | 🎼 클래식 | 비 개인 밤의 첼로 | 검수대기 (preview:true) | bgm_offenbach_jacquelines_tears.mp3 | 59.03 | 692 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | 자체 창작(AI 음악도구 — 진짜 첼로+펠트 피아노) · music CLI | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-26 제목 정리(자클린의 눈물·오펜바흐 제외) 및 자체 창작 첼로 BGM 교체 · 8notes MIDI 폐기 · 59.03초 스테레오 44.1kHz 96kbps · -16.5 LUFS · TP -3.2 dBFS · 검수대기 | `본 커밋` |
-| 44 | satie_gymnopedie_no1 | 🎼 클래식 | 짐노페디: 비 오는 새벽의 작은 책방 | 검수대기 (preview:true) | bgm_satie_gymnopedie_no1.mp3 | 211.12 | 2475 | 원곡 악보 · 오하 합성 | 에릭 사티 《짐노페디 1번 (Gymnopédie No. 1)》 — Erik Satie(1866~1925) · 1888 · PD | 자체 오하 편곡 (펠트피아노+저역 공명·잔향) · tmp/satie/make_satie_oha.py | Mutopia Project gymnopedie_1.mid/.ly (Evin Robertson · Dover Edition · CC0/PD) · https://www.mutopiaproject.org/ftp/SatieE/gymnopedie_1/ | PD 원곡 + 자체 오하 합성 | O / O / 없음 | 2026-12-23 신규(c8798f7) · 78마디(반복 해제) · 211.12초 모노 96kbps · -15.1 LUFS · 검수대기 | `c8798f7` |
-| 45 | christmas_eve_clocktower_mystery | 🕵️ 추리·미스터리 | 크리스마스 이브, 시계탑의 사라진 열쇠 | 검수대기 (preview:true) | bgm_christmas_eve_clocktower_mystery.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-24 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -3.7 dBFS · 오르골/첼레스타/피치카토 스트링 왈츠 · 검수대기 | `본 커밋` |
-| 46 | red_mailbox_winter_morning | 🌿 마음 동화 | 눈 오는 아침, 언덕 위 빨간 우체통 | 검수대기 (preview:true) | bgm_red_mailbox_winter_morning.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-25 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -2.7 dBFS · 펠트 피아노·어쿠스틱 기타·오르골 스파클·스트링 자장가 · 검수대기 | `본 커밋` |
-| 47 | bungeoppang_winter_lantern | 🌿 마음 동화 | 할머니의 붕어빵 수레와 작은 등불 | 검수대기 (preview:true) | bgm_bungeoppang_winter_lantern.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-26 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -1.7 dBFS · 펠트 피아노·오르골·첼로·어쿠스틱 기타 겨울 저녁 자장가 · 검수대기 | `본 커밋` |
+| 41 | chopin_nocturne_op9_no2 | 🎼 클래식 | 녹턴: 촛불 켜진 파리의 밤 | 공개 | bgm_chopin_nocturne_op9_no2.mp3 | 138.80 | 1627 | 원곡 악보 · 오하 합성 | 쇼팽 《녹턴 2번 Op.9 No.2 내림마장조》 — Frédéric Chopin(1810~1849) · 1832년 작곡 · PD | 자체 오하 편곡 (펠트피아노+하프 · m.1~24 변주+코다) · tmp/chopin/make_chopin_oha_var.py | KernScores 'humdrum-chopin-first-editions'(009-1-KI-002.krn · 009-1b-Sm-002.krn) + Mutopia LilyPond 교차검산 | PD 원곡 + 자체 오하 합성 | O / O / 없음 | 2026-12-23 v2 장식음·트릴 변주(08671b7) · 138.80초 모노 96kbps · -15.0 LUFS · 초판 악보 3종 교차검산 | `08671b7` |
+| 42 | bach_air_on_g_string | 🎼 클래식 | G선상의 아리아: 새벽의 황금빛 정원 | 공개 | bgm_bach_air_on_g_string.mp3 | 169.52 | 1987 | PD 실연 녹음 | 바흐 《관현악 모음곡 3번 라장조 BWV 1068》 II. Air (G선상의 아리아) — Johann Sebastian Bach(1685~1750) · 1730년대 · PD | United States Air Force Band, Air Force Strings (2000 《Collage》 BOL-0006 · 지휘 First Lt. Keith H. Bland · 아코디언 편곡 William Popp) | https://commons.wikimedia.org/wiki/File:Air_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3 | PD (PD-old-auto-expired + PD-USGov-Military-Air Force) | O / O / 없음 | 2026-12-23 실연 교체(ef36eef) · 169.52초 모노 96kbps 심리스 루프 · -15.0 LUFS · 편성에 아코디언 1대 포함 · 증빙 tmp/bach_pd/SOURCE_LICENSE.md | `ef36eef` |
+| 43 | offenbach_jacquelines_tears | 🎼 클래식 | 비 개인 밤의 첼로 | 공개 | bgm_offenbach_jacquelines_tears.mp3 | 59.03 | 692 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | 자체 창작(AI 음악도구 — 진짜 첼로+펠트 피아노) · music CLI | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-26 제목 정리(자클린의 눈물·오펜바흐 제외) 및 자체 창작 첼로 BGM 교체 · 8notes MIDI 폐기 · 59.03초 스테레오 44.1kHz 96kbps · -16.5 LUFS · TP -3.2 dBFS | `본 커밋` |
+| 44 | satie_gymnopedie_no1 | 🎼 클래식 | 짐노페디: 비 오는 새벽의 작은 책방 | 공개 | bgm_satie_gymnopedie_no1.mp3 | 211.12 | 2475 | 원곡 악보 · 오하 합성 | 에릭 사티 《짐노페디 1번 (Gymnopédie No. 1)》 — Erik Satie(1866~1925) · 1888 · PD | 자체 오하 편곡 (펠트피아노+저역 공명·잔향) · tmp/satie/make_satie_oha.py | Mutopia Project gymnopedie_1.mid/.ly (Evin Robertson · Dover Edition · CC0/PD) · https://www.mutopiaproject.org/ftp/SatieE/gymnopedie_1/ | PD 원곡 + 자체 오하 합성 | O / O / 없음 | 2026-12-23 신규(c8798f7) · 78마디(반복 해제) · 211.12초 모노 96kbps · -15.1 LUFS | `c8798f7` |
+| 45 | christmas_eve_clocktower_mystery | 🕵️ 추리·미스터리 | 크리스마스 이브, 시계탑의 사라진 열쇠 | 공개 | bgm_christmas_eve_clocktower_mystery.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-24 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -3.7 dBFS · 오르골/첼레스타/피치카토 스트링 왈츠 | `본 커밋` |
+| 46 | red_mailbox_winter_morning | 🌿 마음 동화 | 눈 오는 아침, 언덕 위 빨간 우체통 | 공개 | bgm_red_mailbox_winter_morning.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-25 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -2.7 dBFS · 펠트 피아노·어쿠스틱 기타·오르골 스파클·스트링 자장가 | `본 커밋` |
+| 47 | bungeoppang_winter_lantern | 🌿 마음 동화 | 할머니의 붕어빵 수레와 작은 등불 | 공개 | bgm_bungeoppang_winter_lantern.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-26 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -1.7 dBFS · 펠트 피아노·오르골·첼로·어쿠스틱 기타 겨울 저녁 자장가 | `본 커밋` |
+| 48 | dawn_bakery_first_croissant | 🌟 꿈과 도전 | 새벽 네 시의 작은 제과점 | 검수대기 (preview:true) | bgm_dawn_bakery_first_croissant.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-27 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -1.2 dBFS · 펠트 피아노·어쿠스틱 기타·첼로 새벽 제과점 연주곡 · 검수대기 | `본 커밋` |
 
 ## 라이선스 기준 (판정 규칙)
 
@@ -85,7 +86,7 @@
 
 ## Google Play · 유튜브 Content ID 대응 체크리스트
 
-1. **올리기 전** — 시트 「전체 47편 음원 출처」 I열 `방식`과 N열 `상업 이용`이 O인지 확인. 새 테마 BGM도 올릴 때 이 대장에 한 줄 추가.
+1. **올리기 전** — 시트 「전체 48편 음원 출처」 I열 `방식`과 N열 `상업 이용`이 O인지 확인. 새 테마 BGM도 올릴 때 이 대장에 한 줄 추가.
 2. **문제(Content ID 청구·신고) 발생 → 즉시 1분 비공개** — `work/story-hidden-catalog/catalog.json`의 해당 테마에 `"preview": true` 추가 → `git commit` → `git push origin main`. 앱 재심사 없이 다음 실행부터 잠금 (스찾은 원격 카탈로그 구조).
 3. **또는 1분 BGM 교체** — `bgm/bgm_<id>.mp3` 파일 교체 → `git commit` → `git push origin main` (jsDelivr CDN 캐시 퍼지 필요 시 purge). 예: 바흐 실연 교체 `ef36eef`.
 4. **소명 근거 보관 위치** — `tmp/bach_pd/SOURCE_LICENSE.md` (바흐 실연 원문·라이선스) · `tmp/offenbach_pd/SEARCH_REPORT.md` (오펜바흐 권리·탐색) · `work/story-hidden-catalog/BGM_CREDITS.md` (이 파일) · Google Sheets **스찾 음원 출처**.

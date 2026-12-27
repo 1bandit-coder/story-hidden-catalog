@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T10:56:27+09:00",
+  "updatedAt": "2026-12-27T10:20:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -14957,6 +14957,501 @@
       "endingAudio": {
         "f": "themes/bungeoppang_winter_lantern/audio/f/ending.mp3",
         "m": "themes/bungeoppang_winter_lantern/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "dawn_bakery_first_croissant",
+      "bgm": "bgm/bgm_dawn_bakery_first_croissant.mp3",
+      "title": "새벽 네 시의 작은 제과점",
+      "subtitle": "수백 번의 실패 끝에 부풀어 오른 첫 번째 크루아상 · 숨은 소품 스무 가지",
+      "accent": "#d98a3d",
+      "shelf": "🌟 꿈과 도전",
+      "preview": true,
+      "cover": "themes/dawn_bakery_first_croissant/p1.jpg",
+      "coverFocus": [
+        30,
+        45
+      ],
+      "intro": [
+        "새벽 네 시, 아직 깜깜한 골목 끝에 작은 제과점의 셔터가 드르륵 반쯤 열렸어요. 문 앞에는 묵직한 밀가루 포대와 나무 빵 삽이 놓여 있고, 노란 가로등 불빛이 조용히 내려앉습니다.",
+        "서른이 넘어 제빵사의 꿈을 다시 잡은 늦깎이 청년 하준은 셔츠 소매를 걷어 올리고, 밀가루 묻은 손으로 앞치마 끈을 단단히 여밉니다. 오늘은 백 번째 크루아상 반죽을 접는 날이에요.",
+        "골목 끝 작은 제과점을 사십 년째 지켜 온 달수 할아버지는 둥근 안경 너머로 흐뭇하게 웃으며 하준을 지켜봅니다. 지난밤 또 납작해진 반죽과 낡은 레시피 노트가 작업대 한쪽에 나란히 놓여 있지요.",
+        "어둠이 걷히고 해가 뜬 아침 일곱 시, 두 사람의 작은 제과점에 드디어 첫 손님이 종소리와 함께 들어옵니다. 네 장면에 숨은 소품 스무 가지를 찾으며, 포기하지 않고 부풀어 오른 꿈의 냄새를 함께 맡아 볼까요?"
+      ],
+      "ending": "해가 뜬 아침 일곱 시, 갓 구운 크루아상의 버터 향이 골목 가득 퍼졌어요. 셔터가 활짝 열린 작은 제과점의 문 위에서 황동 종이 딸랑 울리고, 주황색 목도리를 두른 첫 손님이 따뜻한 머그잔을 두 손으로 감싸 쥔 채 활짝 웃으며 걸어 들어왔지요. 달수 할아버지는 하준의 어깨를 두드리며 말했어요. '백 번째 반죽이 드디어 날개를 폈구나.' 하준은 고소한 바게트 바구니 옆에 갈색 종이봉투를 가지런히 세우고, 진열대 위 해바라기 꽃병처럼 환하게 웃었답니다. 수백 번 납작해졌던 반죽이 마침내 첫 크루아상으로 부풀어 오른 것처럼, 하준의 새 아침도 그렇게 시작되었어요.",
+      "pages": [
+        {
+          "id": "dawn_bakery_first_croissant_p1",
+          "title": "제1쪽 · 새벽 네 시, 아직 어두운 골목의 작은 제과점",
+          "image": "themes/dawn_bakery_first_croissant/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "노란 가로등 아래 반쯤 열린 작은 제과점",
+            "cx": 28,
+            "cy": 42
+          },
+          "story": [
+            "새벽 네 시, 골목은 아직 짙은 남색 어둠에 잠겨 있어요. 그런데 골목 안쪽 작은 제과점만은 벌써 노란 불빛을 켜고 문을 열 준비를 시작했습니다.",
+            "민트색 셔터가 드르륵 반쯤 열리고, 안쪽에서 흘러나온 따뜻한 빛이 골목 바닥을 노랗게 물들여요. 가로등 아래로 하얀 김이 모락모락 피어오릅니다.",
+            "하준은 셔츠 소매를 걷어 올리고 밀가루 묻은 손으로 앞치마를 고쳐 맵니다. 문가에는 밀가루 포대가 가지런히 기대어 있고, 벽에는 긴 자루의 나무 빵 삽이 세워져 있네요.",
+            "접이식 작업대 위에는 커다란 스테인리스 볼이 반짝이고, 문 앞 상자에는 우유병이 나란히 서 있어요. 새벽 골목의 제과점에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 하준은 스테인리스 볼에 밀가루를 담고, 노란 가로등 불빛 아래서 깊게 숨을 내쉬었어요. '오늘은 꼭 부풀 거야.' 문 안쪽에서 달수 할아버지가 작업등을 켜며 부드럽게 손짓했답니다. 이제 따뜻한 제과점 안으로 들어가 반죽을 시작해 볼까요?",
+          "items": [
+            {
+              "key": "flour_sack",
+              "name": "밀가루 포대",
+              "x": 10.5,
+              "y": 86.5,
+              "r": 10.0,
+              "hint": "제과점 문 왼쪽 계단 아래, 나란히 쌓이고 기대어 선 하얀 밀가루 포대들을 찾아보세요.",
+              "line": "하얀 밀가루 포대들이 가지런히 쌓여 있어요. 포대를 열면 고소한 밀가루 향이 폴폴 날아올 것 같아요.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p1_flour_sack.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p1_flour_sack.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p1_flour_sack_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p1_flour_sack_hint.mp3"
+              }
+            },
+            {
+              "key": "half_shutter",
+              "name": "반쯤 열린 셔터",
+              "x": 27.3,
+              "y": 40.5,
+              "r": 11.8,
+              "hint": "제과점 정문 위쪽, 민트색 줄무늬로 기웃기웃 반쯤 열려 있는 셔터를 찾아보세요.",
+              "line": "민트색 셔터가 반쯤 열려 있어요. 안쪽의 따뜻한 빛이 셔터 틈으로 새어 나와 골목을 밝힌답니다.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p1_half_shutter.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p1_half_shutter.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p1_half_shutter_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p1_half_shutter_hint.mp3"
+              }
+            },
+            {
+              "key": "yellow_streetlamp",
+              "name": "노란 가로등",
+              "x": 63.8,
+              "y": 10.3,
+              "r": 3.0,
+              "hint": "골목 위쪽 전봇대에서 꺾어 내려온, 포근한 노란 불빛을 비추는 가로등을 찾아보세요.",
+              "line": "골목을 환하게 비추는 노란 가로등이에요. 아직 어두운 새벽, 제과점 문 앞을 포근하게 데워 주네요.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p1_yellow_streetlamp.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p1_yellow_streetlamp.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p1_yellow_streetlamp_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p1_yellow_streetlamp_hint.mp3"
+              }
+            },
+            {
+              "key": "wooden_peel",
+              "name": "나무 빵 삽",
+              "x": 44.5,
+              "y": 51.5,
+              "r": 5.5,
+              "hint": "제과점 벽면에 기대어 세워진, 둥근 삽날이 달린 긴 나무 빵 삽을 찾아보세요.",
+              "line": "나무로 깎은 긴 빵 삽이에요. 오븐에서 빵을 꺼낼 때 쓰는, 제빵사의 든든한 도구랍니다.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p1_wooden_peel.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p1_wooden_peel.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p1_wooden_peel_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p1_wooden_peel_hint.mp3"
+              }
+            },
+            {
+              "key": "mixing_bowl",
+              "name": "스테인리스 볼",
+              "x": 52.0,
+              "y": 63.9,
+              "r": 3.3,
+              "hint": "접이식 작업대 위에 놓인, 커다랗고 반짝이는 스테인리스 볼을 찾아보세요.",
+              "line": "작업대 위에 놓인 커다란 스테인리스 볼이에요. 반죽을 붓고 저을 때면 찰랑찰랑 소리가 난답니다.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p1_mixing_bowl.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p1_mixing_bowl.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p1_mixing_bowl_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p1_mixing_bowl_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/dawn_bakery_first_croissant/audio/f/p1.mp3",
+            "m": "themes/dawn_bakery_first_croissant/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/dawn_bakery_first_croissant/audio/f/p1_congrats.mp3",
+            "m": "themes/dawn_bakery_first_croissant/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "dawn_bakery_first_croissant_p2",
+          "title": "제2쪽 · 버터를 접는 시간",
+          "image": "themes/dawn_bakery_first_croissant/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "묵직한 나무 작업대에서 반죽을 접는 두 사람",
+            "cx": 48,
+            "cy": 45
+          },
+          "story": [
+            "제과점 안쪽, 묵직한 나무 작업대 위에서 하준이 반죽을 밀고 있어요. 백 번째 도전인 만큼 손끝이 어느 때보다 조심스럽습니다.",
+            "나무 밀대로 반죽을 넓게 밀어 편 다음, 노란 버터 덩어리를 올리고 겹겹이 접어요. 한 겹, 두 겹, 수백 겹의 결이 만들어집니다.",
+            "작업대 한쪽에는 지난밤 또 납작해진 반죽이 철판 위에 얌전히 놓여 있고, 그 옆에는 밀가루가 묻은 레시피 노트가 펼쳐져 있네요.",
+            "달수 할아버지는 둥근 안경 너머로 흐뭇하게 지켜보며, 반죽 스크레이퍼 옆에 두 손을 짚고 고개를 끄덕였어요. 버터를 접는 작업대에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 하준은 반죽을 조심스럽게 접어 마지막 겹을 덮었어요. '이번엔 결이 제대로 살아났어.' 달수 할아버지는 레시피 노트의 한 줄을 가리키며 빙긋 웃었답니다. 이제 오븐 앞에서 반죽이 부풀어 오르기를 함께 기다려 볼까요?",
+          "items": [
+            {
+              "key": "rolling_pin",
+              "name": "나무 밀대",
+              "x": 40.0,
+              "y": 73.5,
+              "r": 6.5,
+              "hint": "하준이 두 손으로 쥐고 반죽을 밀고 있는, 긴 나무 밀대를 찾아보세요.",
+              "line": "매끈한 나무 밀대예요. 이걸로 반죽을 밀면 버터가 얇고 고르게 펴진답니다.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p2_rolling_pin.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p2_rolling_pin.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p2_rolling_pin_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p2_rolling_pin_hint.mp3"
+              }
+            },
+            {
+              "key": "butter_block",
+              "name": "버터 덩어리",
+              "x": 62.4,
+              "y": 69.8,
+              "r": 3.4,
+              "hint": "작업대 오른쪽, 유산지 위에 가지런히 놓인 노란 버터 덩어리를 찾아보세요.",
+              "line": "유산지 위에 놓인 노란 버터 덩어리예요. 크루아상의 고소한 결을 만들어 주는 주인공이랍니다.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p2_butter_block.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p2_butter_block.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p2_butter_block_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p2_butter_block_hint.mp3"
+              }
+            },
+            {
+              "key": "recipe_notebook",
+              "name": "레시피 노트",
+              "x": 63.0,
+              "y": 86.5,
+              "r": 7.0,
+              "hint": "작업대 앞쪽에 펼쳐진, 밀가루가 살짝 묻은 너덜너덜한 노트를 찾아보세요.",
+              "line": "손때가 묻은 레시피 노트예요. 달수 할아버지가 사십 년 동안 적어 온 비법이 빼곡하답니다.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p2_recipe_notebook.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p2_recipe_notebook.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p2_recipe_notebook_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p2_recipe_notebook_hint.mp3"
+              }
+            },
+            {
+              "key": "flat_dough",
+              "name": "납작한 반죽",
+              "x": 25.8,
+              "y": 85.8,
+              "r": 4.2,
+              "hint": "작업대 왼쪽 철판 위, 부풀지 못하고 얌전히 납작해진 반죽을 찾아보세요.",
+              "line": "지난 도전에서 부풀지 못하고 납작해진 반죽이에요. 하준이 버리지 않고 다시 보관해 둔 걸요.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p2_flat_dough.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p2_flat_dough.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p2_flat_dough_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p2_flat_dough_hint.mp3"
+              }
+            },
+            {
+              "key": "dough_scraper",
+              "name": "반죽 스크레이퍼",
+              "x": 43.0,
+              "y": 91.0,
+              "r": 5.0,
+              "hint": "작업대 앞쪽 가장자리에 놓인, 반짝이는 금속 스크레이퍼를 찾아보세요.",
+              "line": "반죽을 떼어 내고 작업대를 긁어내는 스테인리스 스크레이퍼예요. 손에 딱 맞는 제빵사의 필수품이지요.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p2_dough_scraper.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p2_dough_scraper.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p2_dough_scraper_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p2_dough_scraper_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/dawn_bakery_first_croissant/audio/f/p2.mp3",
+            "m": "themes/dawn_bakery_first_croissant/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/dawn_bakery_first_croissant/audio/f/p2_congrats.mp3",
+            "m": "themes/dawn_bakery_first_croissant/audio/m/p2_congrats.mp3"
+          }
+        },
+        {
+          "id": "dawn_bakery_first_croissant_p3",
+          "title": "제3쪽 · 오븐 앞의 기다림",
+          "image": "themes/dawn_bakery_first_croissant/p3.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "오븐 유리 너머 부풀어 오르는 황금빛 크루아상",
+            "cx": 40,
+            "cy": 55
+          },
+          "story": [
+            "반죽을 넣은 오븐이 은은한 주황빛으로 달아오르기 시작했어요. 창밖 하늘은 아직 푸른 새벽빛이 감돌고 있습니다.",
+            "하준은 오븐 앞에 쪼그려 앉아 유리창 너머를 뚫어지게 바라봐요. 철판 위 크루아상들이 조금씩 부풀어 황금빛으로 물들어 가고 있었지요.",
+            "달수 할아버지는 하준의 어깨에 손을 얹고 함께 들여다봐요. 벽에 걸린 장갑과 오븐 위 타이머가 조용히 그 시간을 지켜봅니다.",
+            "창가 화분의 초록 잎에도 푸른 새벽빛이 내려앉았어요. 오븐 앞의 기다림에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 타이머가 딩 동 울리고, 하준은 오븐 장갑을 끼고 유리문을 활짝 열었어요. 퍼져 나온 황금빛 크루아상의 버터 향에 두 사람의 얼굴이 환하게 피어났답니다. '드디어 부풀었어요!' 이제 해가 뜬 아침 일곱 시, 문을 열어 볼까요?",
+          "items": [
+            {
+              "key": "oven_mitt",
+              "name": "오븐 장갑",
+              "x": 5.2,
+              "y": 41.0,
+              "r": 6.5,
+              "hint": "왼쪽 벽 고리에 걸린, 붉고 푸른 체크무늬 오븐 장갑을 찾아보세요.",
+              "line": "체크무늬 오븐 장갑이에요. 뜨거운 철판을 꺼낼 때 두 손을 안전하게 지켜 준답니다.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p3_oven_mitt.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p3_oven_mitt.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p3_oven_mitt_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p3_oven_mitt_hint.mp3"
+              }
+            },
+            {
+              "key": "baking_tray",
+              "name": "오븐 트레이",
+              "x": 22.0,
+              "y": 24.5,
+              "r": 8.0,
+              "hint": "오븐 위 벽돌 선반에 올려진, 크루아상이 수북한 금속 트레이를 찾아보세요.",
+              "line": "첫 번째로 구워 낸 크루아상들이 수북한 오븐 트레이예요. 벌써 노릇노릇 맛있어 보이네요.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p3_baking_tray.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p3_baking_tray.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p3_baking_tray_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p3_baking_tray_hint.mp3"
+              }
+            },
+            {
+              "key": "kitchen_timer",
+              "name": "주방 타이머",
+              "x": 40.3,
+              "y": 23.5,
+              "r": 3.6,
+              "hint": "오븐 위 오른쪽에 놓인, 동그란 원형 주방 타이머를 찾아보세요.",
+              "line": "오븐 위에 올려진 동그란 주방 타이머예요. 바늘이 한 칸씩 움직이며 구워질 시간을 알려 준답니다.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p3_kitchen_timer.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p3_kitchen_timer.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p3_kitchen_timer_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p3_kitchen_timer_hint.mp3"
+              }
+            },
+            {
+              "key": "golden_croissant",
+              "name": "황금빛 크루아상",
+              "x": 31.0,
+              "y": 64.0,
+              "r": 5.6,
+              "hint": "오븐 유리창 안쪽, 결이 살아 부풀어 오른 커다란 크루아상을 찾아보세요.",
+              "line": "오븐 안에서 노릇하게 부풀어 오른 황금빛 크루아상이에요. 결마다 버터 향이 가득 배어 있답니다.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p3_golden_croissant.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p3_golden_croissant.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p3_golden_croissant_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p3_golden_croissant_hint.mp3"
+              }
+            },
+            {
+              "key": "windowsill_herb",
+              "name": "창가 허브 화분",
+              "x": 90.5,
+              "y": 58.5,
+              "r": 7.0,
+              "hint": "오른쪽 창틀 위, 초록 잎이 싱그러운 작은 토분 화분을 찾아보세요.",
+              "line": "창가에 놓인 작은 허브 화분이에요. 새벽 공기를 머금은 잎사귀가 싱그럽게 빛난답니다.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p3_windowsill_herb.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p3_windowsill_herb.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p3_windowsill_herb_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p3_windowsill_herb_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/dawn_bakery_first_croissant/audio/f/p3.mp3",
+            "m": "themes/dawn_bakery_first_croissant/audio/m/p3.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/dawn_bakery_first_croissant/audio/f/p3_congrats.mp3",
+            "m": "themes/dawn_bakery_first_croissant/audio/m/p3_congrats.mp3"
+          }
+        },
+        {
+          "id": "dawn_bakery_first_croissant_p4",
+          "title": "제4쪽 · 일곱 시, 첫 손님의 종소리",
+          "image": "themes/dawn_bakery_first_croissant/p4.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "아침 햇살 속 첫 손님을 맞이하는 제과점",
+            "cx": 48,
+            "cy": 48
+          },
+          "story": [
+            "드디어 해가 떠올랐어요. 아침 햇살이 제과점 유리창을 가로질러 진열대 위 갓 구운 빵들을 황금빛으로 물들입니다.",
+            "하준과 달수 할아버지는 크루아상과 바게트를 진열대와 카운터에 정성스럽게 올려놓고 있어요. 카운터에는 바게트 바구니와 갈색 종이봉투, 해바라기 꽃병이 나란히 놓였네요.",
+            "그때 문 위의 황동 종이 딸랑 울려요. 주황색 목도리를 두른 첫 손님이 따뜻한 머그잔을 손에 쥔 채 환하게 웃으며 문을 열고 걸어 들어옵니다.",
+            "두 사람도 환하게 웃으며 첫 손님을 맞이했어요. 일곱 시, 첫 손님의 종소리에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다섯 가지 소품을 모두 찾았어요! 첫 손님은 갈색 종이봉투에 담긴 갓 구운 크루아상을 받아 들고 환하게 웃었어요. '이 골목에서 이 냄새가 나는 날을 얼마나 기다렸는지 몰라요.' 하준은 해바라기 꽃병 옆에 선 달수 할아버지와 마주 보며 활짝 웃었답니다. 수백 번의 실패 끝에 부풀어 오른 첫 크루아상, 그리고 작은 제과점의 따뜻한 첫 아침이었어요.",
+          "items": [
+            {
+              "key": "door_bell",
+              "name": "출입문 종",
+              "x": 24.2,
+              "y": 15.6,
+              "r": 3.3,
+              "hint": "출입문 바로 위 천장에 매달려 딸랑 울리는 노란 황동 종을 찾아보세요.",
+              "line": "문이 열릴 때마다 딸랑딸랑 반갑게 울리는 황동 종이에요. 오늘 아침 첫 손님이 왔다는 신호랍니다.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p4_door_bell.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p4_door_bell.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p4_door_bell_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p4_door_bell_hint.mp3"
+              }
+            },
+            {
+              "key": "baguette_basket",
+              "name": "바게트 바구니",
+              "x": 49.8,
+              "y": 68.0,
+              "r": 6.8,
+              "hint": "카운터 위, 바삭한 바게트가 가득 꽂힌 짚 바구니를 찾아보세요.",
+              "line": "갓 구운 바게트가 수북이 담긴 짚 바구니예요. 겉은 바삭하고 속은 촉촉한 빵 냄새가 솔솔 나네요.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p4_baguette_basket.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p4_baguette_basket.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p4_baguette_basket_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p4_baguette_basket_hint.mp3"
+              }
+            },
+            {
+              "key": "paper_bag",
+              "name": "갈색 종이봉투",
+              "x": 60.5,
+              "y": 74.0,
+              "r": 4.4,
+              "hint": "카운터 위 바구니 옆, 크루아상이 고개를 내민 갈색 종이봉투를 찾아보세요.",
+              "line": "고소한 크루아상이 살짝 고개를 내민 갈색 종이봉투예요. 첫 손님께 드릴 빵을 담아 두었답니다.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p4_paper_bag.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p4_paper_bag.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p4_paper_bag_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p4_paper_bag_hint.mp3"
+              }
+            },
+            {
+              "key": "sunflower_vase",
+              "name": "해바라기 꽃병",
+              "x": 53.0,
+              "y": 48.5,
+              "r": 5.6,
+              "hint": "카운터 뒤쪽, 노란 해바라기가 활짝 핀 도자기 꽃병을 찾아보세요.",
+              "line": "노란 해바라기가 활짝 핀 꽃병이에요. 아침 햇살처럼 환한 기분을 만들어 주네요.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p4_sunflower_vase.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p4_sunflower_vase.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p4_sunflower_vase_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p4_sunflower_vase_hint.mp3"
+              }
+            },
+            {
+              "key": "warm_mug",
+              "name": "따뜻한 머그잔",
+              "x": 27.2,
+              "y": 54.0,
+              "r": 2.8,
+              "hint": "첫 손님인 여성이 두 손으로 감싸 들고 있는 하얀 머그잔을 찾아보세요.",
+              "line": "김이 모락모락 피어오르는 하얀 머그잔이에요. 첫 손님이 두 손으로 따뜻하게 감싸 쥐고 있네요.",
+              "audio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p4_warm_mug.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p4_warm_mug.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/dawn_bakery_first_croissant/audio/f/p4_warm_mug_hint.mp3",
+                "m": "themes/dawn_bakery_first_croissant/audio/m/p4_warm_mug_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/dawn_bakery_first_croissant/audio/f/p4.mp3",
+            "m": "themes/dawn_bakery_first_croissant/audio/m/p4.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/dawn_bakery_first_croissant/audio/f/p4_congrats.mp3",
+            "m": "themes/dawn_bakery_first_croissant/audio/m/p4_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/dawn_bakery_first_croissant/audio/f/intro.mp3",
+        "m": "themes/dawn_bakery_first_croissant/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/dawn_bakery_first_croissant/audio/f/ending.mp3",
+        "m": "themes/dawn_bakery_first_croissant/audio/m/ending.mp3"
       }
     }
   ],
