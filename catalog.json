@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T19:36:00+09:00",
+  "updatedAt": "2026-12-27T20:41:03+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -15495,6 +15495,500 @@
       "endingAudio": {
         "f": "themes/supoja_01_division_fraction/audio/f/ending.mp3",
         "m": "themes/supoja_01_division_fraction/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "supoja_02_mixed_calculation",
+      "bgm": "bgm/bgm_supoja_02_mixed_calculation.mp3",
+      "title": "묶음 먼저, 주문 대소동",
+      "subtitle": "초5 자연수의 혼합 계산 · 숨은 소품 스무 가지",
+      "accent": "#e07a3f",
+      "shelf": "📐 수포극복",
+      "preview": true,
+      "cover": "themes/supoja_02_mixed_calculation/p1.jpg",
+      "coverFocus": [
+        50,
+        60
+      ],
+      "intro": [
+        "분식집 카운터에 사과주스 두 잔과, 만두 네 개씩 담긴 쟁반 세 개가 놓였어요. 지호는 앞에서부터 셈하다가 그만 주문을 폭주시키고 말았지요.",
+        "소미와 민석 삼촌은 말했어요. 묶인 것은 먼저 묶고, 곱셈과 나눗셈은 덧셈과 뺄셈보다 먼저 한다고요.",
+        "오늘은 괄호, 곱셈·나눗셈, 덧셈·뺄셈 순서를 생활 속 묶음 이야기로 깨달아 볼까요?"
+      ],
+      "ending": "쿠키 다섯 개씩 네 접시, 모두 스무 개를 맛있게 다 먹은 세 사람은 힘차게 손뼉을 마주쳤어요. '묶음 먼저, 곱셈·나눗셈 먼저, 그다음 덧셈·뺄셈!' 지호가 외쳤지요. 삼촌은 빈 접시를 가리키며 웃었어요. '다음엔 크기가 다른 조각을 같은 크기로 맞추는 통분을 해 볼까?' 수포극복 3호에서 만나요!",
+      "pages": [
+        {
+          "id": "supoja_02_mixed_calculation_p1",
+          "title": "제1쪽 · 앞에서부터 셈하면 폭주",
+          "image": "themes/supoja_02_mixed_calculation/p1.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "제1쪽 · 앞에서부터 셈하면 폭주",
+            "cx": 50,
+            "cy": 60
+          },
+          "story": [
+            "카운터 왼쪽에 사과주스 두 잔이 놓였어요. 그 옆에는 만두 네 개씩 담긴 쟁반이 세 개 나란히 있었지요.",
+            "지호가 앞에서부터 셈했어요. '두 잔에 쟁반 세 개를 더하면 다섯, 거기에 네 개를 곱하면 스무 개!'",
+            "소미가 고개를 저었어요. 쟁반 세 개는 각각 만두 네 개짜리 묶음이니, 곱셈을 먼저 해야 해요. 만두는 세 곱하기 네, 열두 개. 거기에 주스 두 잔을 더하면 모두 열네 개랍니다.",
+            "앞에서부터 무조건 셈하면 스무 개로 폭주해요. 곱셈 묶음을 먼저 셈하는 것이 약속이에요. 카운터에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다 찾았어요! 지호는 쟁반 세 개를 가리키며 말했어요. '묶음은 먼저!' 이제 세트 묶음을 리본으로 묶어 볼까요?",
+          "items": [
+            {
+              "key": "juice",
+              "name": "사과주스 두 잔",
+              "x": 14,
+              "y": 78,
+              "r": 6,
+              "hint": "카운터 왼쪽 노란 주스 두 잔을 찾아보세요.",
+              "line": "주스 두 잔이에요. 덧셈은 곱셈 뒤에 해요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p1_juice.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p1_juice.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p1_juice_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p1_juice_hint.mp3"
+              }
+            },
+            {
+              "key": "dumpling_tray",
+              "name": "만두 쟁반",
+              "x": 53,
+              "y": 82,
+              "r": 7,
+              "hint": "가운데 만두 네 개가 담긴 쟁반을 찾아보세요.",
+              "line": "한 쟁반에 만두 네 개, 세 쟁반이면 열두 개예요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p1_dumpling_tray.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p1_dumpling_tray.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p1_dumpling_tray_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p1_dumpling_tray_hint.mp3"
+              }
+            },
+            {
+              "key": "cat",
+              "name": "자는 고양이",
+              "x": 5,
+              "y": 48,
+              "r": 5,
+              "hint": "왼쪽 의자에서 자는 고양이를 찾아보세요.",
+              "line": "고양이가 낮잠을 자고 있어요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p1_cat.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p1_cat.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p1_cat_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p1_cat_hint.mp3"
+              }
+            },
+            {
+              "key": "clock",
+              "name": "벽시계",
+              "x": 32,
+              "y": 7,
+              "r": 4,
+              "hint": "벽 위 둥근 시계를 찾아보세요.",
+              "line": "주문 시간이 다가오고 있어요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p1_clock.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p1_clock.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p1_clock_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p1_clock_hint.mp3"
+              }
+            },
+            {
+              "key": "steamer",
+              "name": "찜기",
+              "x": 47,
+              "y": 30,
+              "r": 6,
+              "hint": "뒤쪽 대나무 찜기를 찾아보세요.",
+              "line": "만두가 쪄지는 찜기예요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p1_steamer.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p1_steamer.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p1_steamer_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p1_steamer_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/supoja_02_mixed_calculation/audio/f/p1.mp3",
+            "m": "themes/supoja_02_mixed_calculation/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/supoja_02_mixed_calculation/audio/f/p1_congrats.mp3",
+            "m": "themes/supoja_02_mixed_calculation/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "supoja_02_mixed_calculation_p2",
+          "title": "제2쪽 · 괄호는 리본 묶음",
+          "image": "themes/supoja_02_mixed_calculation/p2.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "제2쪽 · 괄호는 리본 묶음",
+            "cx": 50,
+            "cy": 60
+          },
+          "story": [
+            "이번엔 세트 도시락이에요. 한 세트에는 김밥 두 조각과 튀김 두 덩이가 들어 있어요.",
+            "소미가 세트마다 분홍 리본을 묶었어요. 리본으로 묶인 한 세트는 두 조각 더하기 두 덩이, 모두 네 개예요.",
+            "그런 세트가 세 개 있으니 네 개 곱하기 세 세트, 모두 열두 개랍니다. 괄호 안을 먼저 셈하는 건 리본 묶음을 먼저 세는 것과 같아요.",
+            "괄호가 있으면 괄호 안부터! 식탁에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다 찾았어요! 리본 묶음 세 세트, 열두 개가 정확히 맞았어요. 이제 빵집으로 가 볼까요?",
+          "items": [
+            {
+              "key": "set_tray",
+              "name": "세트 도시락",
+              "x": 28,
+              "y": 77,
+              "r": 8,
+              "hint": "왼쪽 김밥과 튀김이 담긴 세트 쟁반을 찾아보세요.",
+              "line": "김밥 두 조각과 튀김 두 덩이, 한 세트 네 개예요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p2_set_tray.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p2_set_tray.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p2_set_tray_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p2_set_tray_hint.mp3"
+              }
+            },
+            {
+              "key": "scissors",
+              "name": "가위",
+              "x": 85,
+              "y": 95,
+              "r": 3,
+              "hint": "오른쪽 아래 가위를 찾아보세요.",
+              "line": "리본을 자르는 가위예요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p2_scissors.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p2_scissors.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p2_scissors_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p2_scissors_hint.mp3"
+              }
+            },
+            {
+              "key": "ribbon",
+              "name": "분홍 리본 뭉치",
+              "x": 91,
+              "y": 82,
+              "r": 3.5,
+              "hint": "오른쪽 분홍 리본 뭉치를 찾아보세요.",
+              "line": "괄호처럼 묶어 주는 리본이에요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p2_ribbon.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p2_ribbon.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p2_ribbon_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p2_ribbon_hint.mp3"
+              }
+            },
+            {
+              "key": "cat_picture",
+              "name": "고양이 그림",
+              "x": 56,
+              "y": 8,
+              "r": 5,
+              "hint": "벽의 자는 고양이 그림을 찾아보세요.",
+              "line": "고양이 그림이 걸려 있어요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p2_cat_picture.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p2_cat_picture.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p2_cat_picture_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p2_cat_picture_hint.mp3"
+              }
+            },
+            {
+              "key": "house_picture",
+              "name": "집 그림",
+              "x": 78,
+              "y": 10,
+              "r": 4,
+              "hint": "벽의 작은 집 그림을 찾아보세요.",
+              "line": "빨간 지붕 집 그림이에요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p2_house_picture.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p2_house_picture.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p2_house_picture_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p2_house_picture_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/supoja_02_mixed_calculation/audio/f/p2.mp3",
+            "m": "themes/supoja_02_mixed_calculation/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/supoja_02_mixed_calculation/audio/f/p2_congrats.mp3",
+            "m": "themes/supoja_02_mixed_calculation/audio/m/p2_congrats.mp3"
+          }
+        },
+        {
+          "id": "supoja_02_mixed_calculation_p3",
+          "title": "제3쪽 · 곱셈 먼저, 덧셈 나중",
+          "image": "themes/supoja_02_mixed_calculation/p3.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "제3쪽 · 곱셈 먼저, 덧셈 나중",
+            "cx": 50,
+            "cy": 60
+          },
+          "story": [
+            "빵집 식탁에 빵 네 개씩 담긴 접시가 네 개 놓였어요. 그 옆에는 우유 두 병이 있었지요.",
+            "지호가 물었어요. '네 접시에 우유 두 병을 더하고 빵 네 개를 곱하면 스물네 개?' 소미가 웃으며 고개를 저었어요.",
+            "빵은 네 개씩 네 접시니 곱셈 먼저, 열여섯 개예요. 거기에 우유 두 병을 더하면 모두 열여덟 개랍니다.",
+            "곱셈과 나눗셈은 덧셈과 뺄셈보다 먼저 해요. 식탁에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다 찾았어요! 빵 열여섯 개와 우유 두 병, 열여덟 개가 맞았어요. 마지막 쿠키 접시를 만나러 가요!",
+          "items": [
+            {
+              "key": "milk",
+              "name": "우유병",
+              "x": 34,
+              "y": 66,
+              "r": 5,
+              "hint": "가운데 왼쪽 우유병을 찾아보세요.",
+              "line": "우유 두 병 중 하나예요. 덧셈은 나중에 해요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p3_milk.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p3_milk.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p3_milk_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p3_milk_hint.mp3"
+              }
+            },
+            {
+              "key": "bread_plate",
+              "name": "빵 접시",
+              "x": 77,
+              "y": 78,
+              "r": 7,
+              "hint": "오른쪽 빵 네 개가 담긴 접시를 찾아보세요.",
+              "line": "한 접시에 빵 네 개, 네 접시면 열여섯 개예요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p3_bread_plate.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p3_bread_plate.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p3_bread_plate_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p3_bread_plate_hint.mp3"
+              }
+            },
+            {
+              "key": "cat2",
+              "name": "자는 고양이",
+              "x": 4,
+              "y": 48,
+              "r": 4,
+              "hint": "왼쪽에서 자는 고양이를 찾아보세요.",
+              "line": "고양이가 졸고 있어요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p3_cat2.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p3_cat2.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p3_cat2_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p3_cat2_hint.mp3"
+              }
+            },
+            {
+              "key": "daisy",
+              "name": "데이지 꽃병",
+              "x": 6,
+              "y": 81,
+              "r": 5,
+              "hint": "왼쪽 아래 데이지 꽃병을 찾아보세요.",
+              "line": "하얀 데이지가 피었어요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p3_daisy.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p3_daisy.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p3_daisy_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p3_daisy_hint.mp3"
+              }
+            },
+            {
+              "key": "lamp",
+              "name": "천장 등",
+              "x": 72,
+              "y": 4,
+              "r": 5,
+              "hint": "위쪽 둥근 천장 등을 찾아보세요.",
+              "line": "따뜻한 불빛이 켜졌어요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p3_lamp.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p3_lamp.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p3_lamp_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p3_lamp_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/supoja_02_mixed_calculation/audio/f/p3.mp3",
+            "m": "themes/supoja_02_mixed_calculation/audio/m/p3.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/supoja_02_mixed_calculation/audio/f/p3_congrats.mp3",
+            "m": "themes/supoja_02_mixed_calculation/audio/m/p3_congrats.mp3"
+          }
+        },
+        {
+          "id": "supoja_02_mixed_calculation_p4",
+          "title": "제4쪽 · 스무 개를 다 먹고 통분 예고",
+          "image": "themes/supoja_02_mixed_calculation/p4.jpg",
+          "aspect": [
+            1280,
+            853
+          ],
+          "hero": {
+            "name": "제4쪽 · 스무 개를 다 먹고 통분 예고",
+            "cx": 50,
+            "cy": 60
+          },
+          "story": [
+            "마지막은 쿠키예요. 한 접시에 쿠키 두 개와 세 개를 합쳐 다섯 개씩 담았어요.",
+            "괄호 안 두 개 더하기 세 개를 먼저 셈하면 한 접시에 다섯 개, 그런 접시가 네 개니 다섯 곱하기 네, 모두 스무 개예요.",
+            "세 사람은 쿠키 스무 개를 맛있게 다 먹고, 가운데 빈 접시를 보며 웃었어요.",
+            "삼촌이 말했어요. '다음엔 크기가 다른 조각을 같은 크기로 맞추는 통분을 해 볼까?' 식탁에 숨은 소품 다섯 가지를 찾아 주세요."
+          ],
+          "congrats": "다 찾았어요! 쿠키 스무 개를 맛있게 다 먹었어요. 다음 편 초5 통분에서 만나요!",
+          "items": [
+            {
+              "key": "empty_plate",
+              "name": "빈 접시",
+              "x": 46,
+              "y": 90,
+              "r": 6,
+              "hint": "가운데 아래 빈 접시를 찾아보세요.",
+              "line": "다 먹고 남은 빈 접시예요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p4_empty_plate.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p4_empty_plate.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p4_empty_plate_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p4_empty_plate_hint.mp3"
+              }
+            },
+            {
+              "key": "cookie_plate",
+              "name": "쿠키 접시",
+              "x": 27,
+              "y": 85,
+              "r": 7,
+              "hint": "왼쪽 쿠키 다섯 개가 담긴 접시를 찾아보세요.",
+              "line": "한 접시에 다섯 개, 네 접시면 스무 개예요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p4_cookie_plate.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p4_cookie_plate.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p4_cookie_plate_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p4_cookie_plate_hint.mp3"
+              }
+            },
+            {
+              "key": "cat_figure",
+              "name": "고양이 인형",
+              "x": 9,
+              "y": 31,
+              "r": 4,
+              "hint": "선반 위 하얀 고양이 인형을 찾아보세요.",
+              "line": "고양이 인형이 지켜보고 있어요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p4_cat_figure.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p4_cat_figure.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p4_cat_figure_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p4_cat_figure_hint.mp3"
+              }
+            },
+            {
+              "key": "moon",
+              "name": "초승달",
+              "x": 82,
+              "y": 6,
+              "r": 3,
+              "hint": "창밖 하늘의 초승달을 찾아보세요.",
+              "line": "저녁 하늘에 초승달이 떴어요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p4_moon.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p4_moon.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p4_moon_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p4_moon_hint.mp3"
+              }
+            },
+            {
+              "key": "blue_drink",
+              "name": "파란 음료",
+              "x": 80,
+              "y": 73,
+              "r": 5,
+              "hint": "오른쪽 파란 음료 잔을 찾아보세요.",
+              "line": "시원한 파란 음료예요.",
+              "audio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p4_blue_drink.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p4_blue_drink.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/supoja_02_mixed_calculation/audio/f/p4_blue_drink_hint.mp3",
+                "m": "themes/supoja_02_mixed_calculation/audio/m/p4_blue_drink_hint.mp3"
+              }
+            }
+          ],
+          "audio": {
+            "f": "themes/supoja_02_mixed_calculation/audio/f/p4.mp3",
+            "m": "themes/supoja_02_mixed_calculation/audio/m/p4.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/supoja_02_mixed_calculation/audio/f/p4_congrats.mp3",
+            "m": "themes/supoja_02_mixed_calculation/audio/m/p4_congrats.mp3"
+          }
+        }
+      ],
+      "introAudio": {
+        "f": "themes/supoja_02_mixed_calculation/audio/f/intro.mp3",
+        "m": "themes/supoja_02_mixed_calculation/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/supoja_02_mixed_calculation/audio/f/ending.mp3",
+        "m": "themes/supoja_02_mixed_calculation/audio/m/ending.mp3"
       }
     }
   ],
