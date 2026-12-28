@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-29T06:59:11+09:00",
+  "updatedAt": "2026-12-29T08:22:52+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -16515,6 +16515,85 @@
           "오늘도 많이 애썼어. 내일의 내가."
         ]
       },
+      "animation": {
+        "principle": "쪽마다 터치 딱 하나, 애니메이션은 감정선을 돕는 수준으로 절제한다. 과한 효과·연속 터치·게임 같은 연출 금지. 정적 이미지를 해치지 않으며, 아무것도 누르지 않고 넘겨도 이야기는 그대로다.",
+        "reducedMotion": "기기 '움직임 줄이기' 설정 시 자동 정지, 데모에는 애니메이션 끄기 버튼 포함",
+        "pages": [
+          {
+            "page": 1,
+            "ambient": {
+              "type": "letter_halo",
+              "x": 66.8,
+              "y": 78.0,
+              "desc": "봉투 둘레 옅은 빛이 천천히 호흡하듯 밝아졌다 어두워진다. 드래그를 재촉하지 않는 정도."
+            },
+            "touch": {
+              "type": "drag",
+              "from": [
+                66.8,
+                78.0
+              ],
+              "to": [
+                17.2,
+                77.2
+              ],
+              "feedback": "봉투가 우체통으로 부드럽게 미끄러져 들어가고 작은 빛 한 번, 문장 조각 '오늘도' 수집"
+            }
+          },
+          {
+            "page": 2,
+            "ambient": {
+              "type": "fireflies",
+              "x": 74.7,
+              "y": 61.8,
+              "count": 7,
+              "desc": "반딧불 일곱 마리가 느리게 깜빡이며 조금씩 떠다닌다."
+            },
+            "touch": {
+              "type": "tap",
+              "at": [
+                74.7,
+                63.3
+              ],
+              "feedback": "빛이 한곳으로 살짝 모였다 흩어지고 문장 조각 '많이' 수집"
+            }
+          },
+          {
+            "page": 3,
+            "ambient": {
+              "type": "moon_ripple",
+              "x": 76.5,
+              "y": 80.8,
+              "desc": "달 반영 둘레로 물결 한 겹이 느리게 퍼졌다 사라진다."
+            },
+            "touch": {
+              "type": "tap",
+              "at": [
+                76.5,
+                80.8
+              ],
+              "feedback": "물결이 한 번 더 넓게 퍼지고 문장 조각 '애썼어' 수집"
+            }
+          },
+          {
+            "page": 4,
+            "ambient": {
+              "type": "window_glow",
+              "x": 82.2,
+              "y": 19.6,
+              "desc": "창빛이 따뜻하게 천천히 호흡한다."
+            },
+            "touch": {
+              "type": "tap",
+              "at": [
+                46.8,
+                55.3
+              ],
+              "feedback": "봉투에서 빛이 번지고 이름 입력 뒤 편지 문장이 한 줄씩 떠오른다"
+            }
+          }
+        ]
+      },
       "pages": [
         {
           "id": "moonlight_postoffice_p1",
@@ -16623,6 +16702,27 @@
           "congratsAudio": {
             "f": "themes/moonlight_postoffice/audio/f/p1_congrats.mp3",
             "m": "themes/moonlight_postoffice/audio/m/p1_congrats.mp3"
+          },
+          "animation": {
+            "page": 1,
+            "ambient": {
+              "type": "letter_halo",
+              "x": 66.8,
+              "y": 78.0,
+              "desc": "봉투 둘레 옅은 빛이 천천히 호흡하듯 밝아졌다 어두워진다. 드래그를 재촉하지 않는 정도."
+            },
+            "touch": {
+              "type": "drag",
+              "from": [
+                66.8,
+                78.0
+              ],
+              "to": [
+                17.2,
+                77.2
+              ],
+              "feedback": "봉투가 우체통으로 부드럽게 미끄러져 들어가고 작은 빛 한 번, 문장 조각 '오늘도' 수집"
+            }
           }
         },
         {
@@ -16730,6 +16830,24 @@
           "congratsAudio": {
             "f": "themes/moonlight_postoffice/audio/f/p2_congrats.mp3",
             "m": "themes/moonlight_postoffice/audio/m/p2_congrats.mp3"
+          },
+          "animation": {
+            "page": 2,
+            "ambient": {
+              "type": "fireflies",
+              "x": 74.7,
+              "y": 61.8,
+              "count": 7,
+              "desc": "반딧불 일곱 마리가 느리게 깜빡이며 조금씩 떠다닌다."
+            },
+            "touch": {
+              "type": "tap",
+              "at": [
+                74.7,
+                63.3
+              ],
+              "feedback": "빛이 한곳으로 살짝 모였다 흩어지고 문장 조각 '많이' 수집"
+            }
           }
         },
         {
@@ -16837,6 +16955,23 @@
           "congratsAudio": {
             "f": "themes/moonlight_postoffice/audio/f/p3_congrats.mp3",
             "m": "themes/moonlight_postoffice/audio/m/p3_congrats.mp3"
+          },
+          "animation": {
+            "page": 3,
+            "ambient": {
+              "type": "moon_ripple",
+              "x": 76.5,
+              "y": 80.8,
+              "desc": "달 반영 둘레로 물결 한 겹이 느리게 퍼졌다 사라진다."
+            },
+            "touch": {
+              "type": "tap",
+              "at": [
+                76.5,
+                80.8
+              ],
+              "feedback": "물결이 한 번 더 넓게 퍼지고 문장 조각 '애썼어' 수집"
+            }
           }
         },
         {
@@ -16949,10 +17084,27 @@
           "congratsAudio": {
             "f": "themes/moonlight_postoffice/audio/f/p4_congrats.mp3",
             "m": "themes/moonlight_postoffice/audio/m/p4_congrats.mp3"
+          },
+          "animation": {
+            "page": 4,
+            "ambient": {
+              "type": "window_glow",
+              "x": 82.2,
+              "y": 19.6,
+              "desc": "창빛이 따뜻하게 천천히 호흡한다."
+            },
+            "touch": {
+              "type": "tap",
+              "at": [
+                46.8,
+                55.3
+              ],
+              "feedback": "봉투에서 빛이 번지고 이름 입력 뒤 편지 문장이 한 줄씩 떠오른다"
+            }
           }
         }
       ],
-      "version": "7.0",
+      "version": "9.0",
       "soul": {
         "theme": "편지는 '내일의 나'에게 가는 것이 아니라, 오늘 하루를 버텨 낸 '오늘의 나'에게 어제의 내가 미리 보낸 위로였다.",
         "twist": "토끼는 남의 편지를 배달한다고 믿고 산과 강을 건너지만, 집에 닿아 보니 받는 사람 이름은 자기 이름이었다.",
