@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""《창가에서 온 작은 온도》 v1.0 (미공개 preview:true) 내면화 동화 테마를 catalog.json 에 넣는다.
+"""《창가에서 온 작은 온도》 v1.0 (미공개 preview:true) 내면동화 테마를 catalog.json 에 넣는다.
 
   python3 add_inner_warmth_window.py          # catalog.json 끝에 추가(이미 있으면 건너뜀)
   python3 add_inner_warmth_window.py --force  # 있으면 내용을 이 파일 값으로 덮어씀

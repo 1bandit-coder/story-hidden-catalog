@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T13:57:25+09:00",
+  "updatedAt": "2026-12-28T14:10:28+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -16489,7 +16489,7 @@
       "id": "moonlight_postoffice",
       "title": "달빛 우체국",
       "subtitle": "어제의 내가 오늘의 나에게 보낸 위로",
-      "shelf": "🌙 내면화 동화",
+      "shelf": "🌙 내면동화",
       "preview": false,
       "accent": "#2b3a67",
       "cover": "themes/moonlight_postoffice/cover.jpg",
@@ -18099,7 +18099,7 @@
       "id": "inner_warmth_window",
       "title": "창가에서 온 작은 온도",
       "subtitle": "웅크렸던 어린 날의 나에게 건네는 작은 온기",
-      "shelf": "🌙 내면화 동화",
+      "shelf": "🌙 내면동화",
       "preview": true,
       "accent": "#c08a4f",
       "cover": "themes/inner_warmth_window/cover.jpg",
@@ -18714,7 +18714,7 @@
       "id": "heart_words",
       "title": "마음에 남은 말",
       "subtitle": "어른이 되어 스스로 고쳐 쓰는 한마디",
-      "shelf": "🌙 내면화 동화",
+      "shelf": "🌙 내면동화",
       "preview": true,
       "accent": "#b07d4f",
       "cover": "themes/heart_words/cover.jpg",
@@ -19344,6 +19344,6 @@
     "🌟 꿈과 도전",
     "⚫ 바둑",
     "💕 연애",
-    "🌙 내면화 동화"
+    "🌙 내면동화"
   ]
 }

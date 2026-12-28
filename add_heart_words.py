@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""《마음에 남은 말》 v1.0 (미공개 preview:true) 내면화 동화 1호 테마를 catalog.json 에 넣는다.
+"""《마음에 남은 말》 v1.0 (미공개 preview:true) 내면동화 1호 테마를 catalog.json 에 넣는다.
 
   python3 add_heart_words.py          # catalog.json 끝에 추가(이미 있으면 건너뜀)
   python3 add_heart_words.py --force  # 있으면 내용을 이 파일 값으로 덮어씀
 
 · 4쪽 · 소품 20개 (쪽마다 쉬움 2 + 빼꼼 숨김 2 + 고난도 1)
 · "preview": true (스찾 관리자 검수 전까지 비공개)
-· shelf: "🌙 내면화 동화" (신설 — catalog shelves 에 문자열로, "🌙 창작 동화" 바로 뒤에 추가 · 객체 금지)
+· shelf: "🌙 내면동화" (신설 — catalog shelves 에 문자열로, "🌙 창작 동화" 바로 뒤에 추가 · 객체 금지)
          기존 뮤즈 작품 moonlight_postoffice · inner_warmth_window 의 shelf 도 이 책장으로 옮긴다.
          "🌙 창작 동화" 에 남는 작품이 0편이면 shelves 에서 빈 책장 문자열을 지운다.
 · 그림 : themes/heart_words/cover.jpg · p1~p4.jpg (1280×864) 수채화 동화
@@ -24,7 +24,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent
 CATALOG = ROOT / "catalog.json"
-SHELF = "🌙 내면화 동화"
+SHELF = "🌙 내면동화"
 AFTER_SHELF = "🌙 창작 동화"
 TID = "heart_words"
 MOVE_IDS = ("moonlight_postoffice", "inner_warmth_window")  # 2026-12-28 사용자 지시: 뮤즈꺼도 책장 옮김
@@ -34,7 +34,7 @@ THEME = json.loads(r"""
  "id": "heart_words",
  "title": "마음에 남은 말",
  "subtitle": "어른이 되어 스스로 고쳐 쓰는 한마디",
- "shelf": "🌙 내면화 동화",
+ "shelf": "🌙 내면동화",
  "preview": true,
  "accent": "#b07d4f",
  "cover": "themes/heart_words/cover.jpg",
