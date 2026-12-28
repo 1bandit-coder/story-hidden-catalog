@@ -1,25 +1,25 @@
-# 스찾 — BGM 음원 출처 대장 (53편 전수)
+# 스찾 — BGM 음원 출처 대장 (54편 전수)
 
 - 기준일: 2026-12-28
-- 카탈로그: `work/story-hidden-catalog/catalog.json` (updatedAt `2026-12-28T11:39:54+09:00`)
+- 카탈로그: `work/story-hidden-catalog/catalog.json` (updatedAt `2026-12-28T13:57:25+09:00`)
 - Google Sheets: **스찾 음원 출처** — https://docs.google.com/spreadsheets/d/1rLuHr_jaILLxQ8C0mPhpUFSHzy_ltBPC7_okpAor4Xc/edit
-- 이 파일은 시트 「전체 53편 음원 출처」·「요약 · 라이선스 기준」의 저장소 백업입니다. 2026-12-28 《창가에서 온 작은 온도》(미공개 preview:true, `inner_warmth_window`, 🌙 창작 동화) 내면화 동화 추가에 맞춰 53편으로 갱신했습니다. 직전 52편 갱신은 《Hello, 아기 새야》(미공개 preview:true, `hello_baby_bird`, 🗣️ 영포극복 1호) 추가분이며, 2026-12-28 스찾 관리자 앱 배포로 `moonlight_postoffice`(50행)가 공개(preview:false)로 전환된 상태를 이번 갱신에서 「공개」로 바로잡았습니다.
+- 이 파일은 시트 「전체 54편 음원 출처」·「요약 · 라이선스 기준」의 저장소 백업입니다. 2026-12-28 《마음에 남은 말》(미공개 preview:true, `heart_words`, 🌙 내면화 동화 1호) 추가에 맞춰 53편에서 54편으로 갱신했습니다(Google Sheets 「스찾 음원 출처」는 이번 갱신에서 건드리지 않았고, 이 파일과 요약 숫자만 맞췄습니다). 같은 날 사용자 지시로 뮤즈 작품 `moonlight_postoffice`(50행)·`inner_warmth_window`(53행)의 책장도 `🌙 창작 동화` → `🌙 내면화 동화`로 옮겼으며, 빈 책장이 된 `🌙 창작 동화`는 `shelves` 에서 제거했습니다(두 작품의 preview 상태는 그대로 — 50행 공개, 53행 검수대기). 직전 53편 갱신은 《창가에서 온 작은 온도》(미공개 preview:true, `inner_warmth_window`) 추가분이며, 2026-12-28 스찾 관리자 앱 배포로 `moonlight_postoffice`(50행)가 공개(preview:false)로 전환된 상태를 그 갱신에서 「공개」로 바로잡았습니다.
 
 ## 요약
 
 | 방식 | 편수 | 비고 |
 |---|---:|---|
-| 자체 창작 · AI 음악도구 | 42 | 2026-12-14~28 · music CLI 프롬프트 생성 (외부 원곡·기성 음원 미사용) |
+| 자체 창작 · AI 음악도구 | 43 | 2026-12-14~28 · music CLI 프롬프트 생성 (외부 원곡·기성 음원 미사용) |
 | 자체 창작 · 오하 합성 | 3 | mbti_four · heungnam_evacuation · riverbank_golden_sand (파이썬 수식 합성 100% 창작) |
 | 원곡 악보 · 오하 합성 | 7 | PD 원곡 멜로디를 파이썬 오하로 편곡 |
 | PD 실연 녹음 | 1 | bach_air_on_g_string · USAF Band Air Force Strings (2000) |
-| **합계** | **53** | 공개 50 · 검수대기(preview:true) 3 |
+| **합계** | **54** | 공개 50 · 검수대기(preview:true) 4 |
 
-- 상업 이용: O 53편 / 확인필요 0편
-- 편집·루프: 전 53편 O
-- 표기 의무: 전 53편 없음
+- 상업 이용: O 54편 / 확인필요 0편
+- 편집·루프: 전 54편 O
+- 표기 의무: 전 54편 없음
 
-## 53편 음원 출처
+## 54편 음원 출처
 
 | # | 테마 ID | 책장 | 책 제목 | 공개 | BGM 파일 | 길이(초) | 크기(KB) | 방식 | 원곡 · 작곡가 (작고연도) | 연주자 / 편곡 | 출처 · 증빙 URL | 라이선스 | 상업·편집·표기 | 검증 상태 · 비고 | 최종 커밋 |
 |---|---|---|---|---|---|---:|---:|---|---|---|---|---|---|---|---|
@@ -72,13 +72,14 @@
 | 47 | supoja_01_division_fraction | 📐 수포극복 | 똑같이 나눈다는 건 어려운 일 | 공개 | bgm_supoja_01_division_fraction.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-27 신규(ba14ecc → 문구 정리 3d626bb) · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -3.3 dBFS · LRA 2.5 LU · 마림바·피치카토 스트링·펠트 피아노 수포극복 1호 연주곡 · 2026-12-28 관리자 앱 배포(공개) | `c2a45c4` |
 | 48 | supoja_02_mixed_calculation | 📐 수포극복 | 묶음 먼저, 주문 대소동 | 공개 | bgm_supoja_02_mixed_calculation.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-27 신규(5ba82d0 · 뮤즈 v2) · 60.00초 모노 44.1kHz 96kbps · -20.5 LUFS · TP -6.7 dBFS · LRA 1.1 LU · 4성부 화음 반주(수포극복 2호, 초5 자연수의 혼합 계산) · 2026-12-28 관리자 앱 배포(공개) | `5ba82d0` |
 | 49 | harin_dawn_song | 🎬 뮤직비디오 | 하린, 비 그친 뒤의 첫 노래 | 공개 | bgm_harin_dawn_song.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-27 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -1.15 dBFS · LRA 8.0 LU · 어쿠스틱 핑거스타일 기타·펠트 피아노 하린 새벽 연주곡(뮤즈 파이썬 합성 BGM 교체) · 2026-12-28 관리자 앱 배포(공개) | `본 커밋` |
-| 50 | moonlight_postoffice | 🌙 창작 동화 | 달빛 우체국 | 공개 | bgm_moonlight_postoffice.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-28 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -1.19 dBFS · LRA 10.9 LU · 펠트 피아노·하프·오르골·스트링 패드 달빛 우체국 밤길 연주곡(AI 음악도구(music CLI) 생성 · 뮤즈 v7 편입) · p4 bed 핀 보정(73.0, 60.0) · 이름 예시 가명 처리 · 성우 84개 · 검수대기 | `본 커밋` |
+| 50 | moonlight_postoffice | 🌙 내면화 동화 | 달빛 우체국 | 공개 | bgm_moonlight_postoffice.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-28 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -1.19 dBFS · LRA 10.9 LU · 펠트 피아노·하프·오르골·스트링 패드 달빛 우체국 밤길 연주곡(AI 음악도구(music CLI) 생성 · 뮤즈 v7 편입) · p4 bed 핀 보정(73.0, 60.0) · 이름 예시 가명 처리 · 성우 84개 · 검수대기 | `본 커밋` |
 | 51 | supoja_03_common_denominator | 📐 수포극복 | 반쪽과 셋 조각, 통분 대소동 | 검수대기 (preview:true) | bgm_supoja_03_common_denominator.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-28 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -1.32 dBFS · LRA 8.4 LU · 마림바·글로켄슈필·피치카토·펠트 피아노·클라리넷 케이크 통분 왈츠(AI 음악도구(music CLI) 생성 · 수포극복 3호 초5 통분) · 도입부 여린 볼륨 자동화 · 성우 100개 · 검수대기 | `본 커밋` |
 | 52 | hello_baby_bird | 🗣️ 영포극복 | Hello, 아기 새야 | 검수대기 (preview:true) | bgm_hello_baby_bird.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-28 신규 · 60.00초 모노 44.1kHz 96kbps · -19.5 LUFS · TP -1.98 dBFS · LRA 9.4 LU · 핑거스타일 어쿠스틱 기타·펠트 피아노·플루트·글로켄슈필·부드러운 앰비언스 맑은 아침 숲 아기 새 연주곡(AI 음악도구(music CLI) 생성 · 영포극복 1호) · 도입부 무음 0 · 끝 2초 페이드 아웃 · 성우 100개 · 검수대기 | `본 커밋` |
-| 53 | inner_warmth_window | 🌙 창작 동화 | 창가에서 온 작은 온도 | 검수대기 (preview:true) | bgm_inner_warmth_window.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-28 신규 · 60.00초 모노 44.1kHz 96kbps · -19.50 LUFS · TP -3.88 dBFS · LRA 8.4 LU · 펠트 피아노·스트링 패드·어쿠스틱 기타 치유 수채화 동화 연주곡(AI 음악도구(music CLI) 생성 · 내면화 동화) · 도입 무음 0 · 끝 2초 페이드 아웃 · 수채화 삽화 5장(글자 0) · 빼꼼 숨김 8소품 포함 소품 20개 · 성우 100개 · 검수대기 | `본 커밋` |
+| 53 | inner_warmth_window | 🌙 내면화 동화 | 창가에서 온 작은 온도 | 검수대기 (preview:true) | bgm_inner_warmth_window.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-28 신규 · 60.00초 모노 44.1kHz 96kbps · -19.50 LUFS · TP -3.88 dBFS · LRA 8.4 LU · 펠트 피아노·스트링 패드·어쿠스틱 기타 치유 수채화 동화 연주곡(AI 음악도구(music CLI) 생성 · 내면화 동화) · 도입 무음 0 · 끝 2초 페이드 아웃 · 수채화 삽화 5장(글자 0) · 빼꼼 숨김 8소품 포함 소품 20개 · 성우 100개 · 검수대기 | `본 커밋` |
+| 54 | heart_words | 🌙 내면화 동화 | 마음에 남은 말 | 검수대기 (preview:true) | bgm_heart_words.mp3 | 60.00 | 704 | 자체 창작 · AI 음악도구 | 원곡 없음 (자체 창작) | — (AI 생성 트랙 · music CLI) | — (외부 음원·악보 미사용) | 자체 창작 (AI 음악도구 생성 · 원곡 미사용) | O / O / 없음 | 2026-12-28 신규 · 60.00초 모노 44.1kHz 96kbps · -19.50 LUFS · TP -1.40 dBFS · LRA 12.4 LU · 펠트 피아노·스트링 패드·첼로·하프 따뜻하고 잔잔한 연주곡(보컬 없음, AI 음악도구(music CLI) 생성 · 내면화 동화 1호) · 도입 무음 0 · 끝 2초 페이드 아웃 · 수채화 삽화 5장(글자 0) · 소품 20개(p2 주황 고양이 핀 보정 (67, 64)→(70.7, 61.9)) · 성우 100개(엔딩은 endingFallback 대본) · 검수대기 | `본 커밋` |
 
 
-> ※ 2026-12-28 스찾 관리자 앱 배포로 46~49행(`dawn_bakery_first_croissant`·`supoja_01_division_fraction`·`supoja_02_mixed_calculation`·`harin_dawn_song`)이 `catalog.json` 에서 모두 `preview: false`(공개)로 바뀌어, 이번 갱신에서 공개 상태를 「공개」로 바로잡았습니다(이전 46행 불일치 해소). 49행 `harin_dawn_song` 책장은 커밋 `e657e6d` 에서 🎬 뮤직비디오로 옮겨졌습니다. 현재 검수대기(preview:true)는 50행 `moonlight_postoffice` 하나입니다. 2026-12-28 51행 `supoja_03_common_denominator`(📐 수포극복 3호) 추가로 현재 검수대기(preview:true)는 50행 `moonlight_postoffice`·51행 `supoja_03_common_denominator` 둘입니다. 2026-12-28 52행 `hello_baby_bird`(🗣️ 영포극복 1호 · 새 책장 🗣️ 영포극복 신설) 추가로 현재 검수대기(preview:true)는 50행 `moonlight_postoffice`·51행 `supoja_03_common_denominator`·52행 `hello_baby_bird` 셋입니다. 2026-12-28 53행 `inner_warmth_window`(🌙 창작 동화 · 내면화 동화) 추가로 현재 검수대기(preview:true)는 51행 `supoja_03_common_denominator`·52행 `hello_baby_bird`·53행 `inner_warmth_window` 셋이며, 50행 `moonlight_postoffice` 는 관리자 앱 배포로 공개(preview:false) 전환되어 「공개」로 표시했습니다.
+> ※ 2026-12-28 스찾 관리자 앱 배포로 46~49행(`dawn_bakery_first_croissant`·`supoja_01_division_fraction`·`supoja_02_mixed_calculation`·`harin_dawn_song`)이 `catalog.json` 에서 모두 `preview: false`(공개)로 바뀌어, 이번 갱신에서 공개 상태를 「공개」로 바로잡았습니다(이전 46행 불일치 해소). 49행 `harin_dawn_song` 책장은 커밋 `e657e6d` 에서 🎬 뮤직비디오로 옮겨졌습니다. 현재 검수대기(preview:true)는 50행 `moonlight_postoffice` 하나입니다. 2026-12-28 51행 `supoja_03_common_denominator`(📐 수포극복 3호) 추가로 현재 검수대기(preview:true)는 50행 `moonlight_postoffice`·51행 `supoja_03_common_denominator` 둘입니다. 2026-12-28 52행 `hello_baby_bird`(🗣️ 영포극복 1호 · 새 책장 🗣️ 영포극복 신설) 추가로 현재 검수대기(preview:true)는 50행 `moonlight_postoffice`·51행 `supoja_03_common_denominator`·52행 `hello_baby_bird` 셋입니다. 2026-12-28 53행 `inner_warmth_window`(🌙 창작 동화 · 내면화 동화) 추가로 2026-12-28 54행 `heart_words`(🌙 내면화 동화 1호 신설) 추가와 함께 사용자 지시로 50행 `moonlight_postoffice`·53행 `inner_warmth_window` 책장을 `🌙 창작 동화` → `🌙 내면화 동화`로 옮겼습니다(두 작품의 preview 상태는 그대로 — 50행 공개, 53행 검수대기). `🌙 창작 동화` 책장은 남은 작품이 없어 `shelves` 에서 제거되어 현재 책장은 23개입니다. 현재 검수대기(preview:true)는 51행 `supoja_03_common_denominator`·52행 `hello_baby_bird`·53행 `inner_warmth_window`·54행 `heart_words` 넷이며, 50행 `moonlight_postoffice` 는 관리자 앱 배포로 공개(preview:false) 전환되어 「공개」로 표시했습니다.
 
 ## 라이선스 기준 (판정 규칙)
 
@@ -94,7 +95,7 @@
 
 ## Google Play · 유튜브 Content ID 대응 체크리스트
 
-1. **올리기 전** — 시트 「전체 53편 음원 출처」 I열 `방식`과 N열 `상업 이용`이 O인지 확인. 새 테마 BGM도 올릴 때 이 대장에 한 줄 추가.
+1. **올리기 전** — 시트 「전체 54편 음원 출처」 I열 `방식`과 N열 `상업 이용`이 O인지 확인. 새 테마 BGM도 올릴 때 이 대장에 한 줄 추가.
 2. **문제(Content ID 청구·신고) 발생 → 즉시 1분 비공개** — `work/story-hidden-catalog/catalog.json`의 해당 테마에 `"preview": true` 추가 → `git commit` → `git push origin main`. 앱 재심사 없이 다음 실행부터 잠금 (스찾은 원격 카탈로그 구조).
 3. **또는 1분 BGM 교체** — `bgm/bgm_<id>.mp3` 파일 교체 → `git commit` → `git push origin main` (jsDelivr CDN 캐시 퍼지 필요 시 purge). 예: 바흐 실연 교체 `ef36eef`.
 4. **소명 근거 보관 위치** — `tmp/bach_pd/SOURCE_LICENSE.md` (바흐 실연 원문·라이선스) · `tmp/offenbach_pd/SEARCH_REPORT.md` (오펜바흐 권리·탐색) · `work/story-hidden-catalog/BGM_CREDITS.md` (이 파일) · Google Sheets **스찾 음원 출처**.
