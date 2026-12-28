@@ -26,7 +26,7 @@ catalog.json 의 각 테마에 대해 아래 음원을 edge-tts 로 만든다.
   실제 문장 경계여도 0.2~0.4초만 쉬고 넘어간다. 그래서 문장을 직접 나눠
   (split_sentences) 문장마다 합성한 뒤 문장 사이에 0.85초 무음을 넣어 잇는다.
   소수점(3.14)·말줄임표(... …)·인라인 감탄("아하!" 하고)은 나누지 않는다.
-  특수 대본 3곳(hello_baby_bird AnaNeural 혼합 · supoja_03 한글 발음 엔딩 ·
+  특수 대본 3곳(hello_baby_bird AnaNeural 혼합 · supoja_03 한글 발음 엔딩·3·4쪽 ·
   heart_words endingFallback 엔딩)은 아래 상수/함수가 그대로 보존한다.
 """
 import argparse
@@ -112,6 +112,34 @@ ENDING_SCRIPT_OVERRIDES = {
     "supoja_03_common_denominator": SUPOJA_03_ENDING_SCRIPT,
 }
 
+# 🍰 수포극복 3호 3·4쪽 — 화면 수식(catalog story)은 그대로 두고, 성우는 수식 기호(/, +, =)를
+#    한글 발음으로 풀어 읽는다(2026-12-28: '=' 를 안 읽던 문제 → '육분의 삼 더하기 육분의 이는 육분의 오').
+SUPOJA_03_P3_SCRIPT = (
+    "삼촌이 지호의 세 조각과 소미의 두 조각을 커다란 접시 하나에 나란히 모았어요. "
+    "그러자 접시 위에 똑같은 조각이 다섯 개! 한 자리만 딱 비어 있었지요. "
+    "'분모가 같은 분수는 분자끼리 더하면 된단다.' 삼촌이 손가락으로 조각을 하나씩 짚었어요. "
+    "'육분의 삼 더하기 육분의 이는 육분의 오. 여섯 조각 중 다섯 조각이 모였구나!' "
+    "지호와 소미는 '아하!' 하고 동시에 손뼉을 쳤어요. "
+    "크기가 달라서 더할 수 없던 두 분수가, 똑같이 여섯으로 나누고 나니 어느새 사이좋게 한 접시에 담겼어요. "
+    "식탁 위에 숨은 소품 다섯 가지를 찾아 주세요."
+)
+SUPOJA_03_P4_SCRIPT = (
+    "해가 지고 저녁 등불이 켜진 식탁에서 셋이 둘러앉았어요. "
+    "지호 앞에는 육분의 삼, 소미 앞에는 육분의 이, 삼촌 앞에는 남은 육분의 일이 놓였지요. "
+    "여섯 조각이 오손도손 제자리를 찾았답니다. "
+    "'분모를 같게 맞췄더니, 크기도 비교하고 더하기도 술술!' 소미가 웃으며 포크를 번쩍 들었어요. "
+    "지호도 덩달아 포크를 높이 들고 환하게 웃었지요. "
+    "삼촌은 마지막 한 조각을 든 채 흐뭇하게 웃었어요. "
+    "'이분의 일 더하기 삼분의 일은 육분의 오, 그리고 남은 육분의 일까지. 오늘 통분을 제대로 익혔구나!' "
+    "식탁 위에 숨은 소품 다섯 가지를 찾아 주세요."
+)
+PAGE_SCRIPT_OVERRIDES = {
+    "supoja_03_common_denominator": {
+        3: SUPOJA_03_P3_SCRIPT,
+        4: SUPOJA_03_P4_SCRIPT,
+    },
+}
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CATALOG = os.path.join(ROOT, "catalog.json")
 
@@ -193,6 +221,12 @@ def ending_text(theme):
     return ending
 
 
+def page_story_text(theme, page_no, story):
+    """쪽 내레이션 성우 대본 — 화면 수식(catalog story)은 그대로 두고, 특수 대본이 있으면 그것으로 읽는다."""
+    override = (PAGE_SCRIPT_OVERRIDES.get(theme.get("id")) or {}).get(page_no)
+    return override if override else story
+
+
 def special_segments(theme, key):
     """특수 혼합 음원(한국어 해설 + 원어민 영어) 조각 목록. 없으면 None."""
     if theme.get("id") == "hello_baby_bird":
@@ -242,7 +276,7 @@ def jobs(catalog, theme_filter=None, voice_filter=None):
                         continue
                     out.append((v, os.path.join(ROOT, rel("themes", tid, "audio", v), "case_wrong_%s.mp3" % sid), wrong, None))
         for pi, page in enumerate(theme["pages"], 1):
-            story = " ".join(page.get("story") or []).strip()
+            story = page_story_text(theme, pi, " ".join(page.get("story") or []).strip())
             congrats = (page.get("congrats") or "").strip()
             for v in VOICES:
                 if voice_filter and v != voice_filter:
