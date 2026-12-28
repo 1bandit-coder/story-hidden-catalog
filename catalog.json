@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T12:12:27+09:00",
+  "updatedAt": "2026-12-28T12:13:40+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -16490,7 +16490,7 @@
       "title": "달빛 우체국",
       "subtitle": "어제의 내가 오늘의 나에게 보낸 위로",
       "shelf": "🌙 창작 동화",
-      "preview": true,
+      "preview": false,
       "accent": "#2b3a67",
       "cover": "themes/moonlight_postoffice/cover.jpg",
       "coverFocus": [
