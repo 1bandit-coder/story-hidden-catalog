@@ -1,9 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-29T10:19:48+09:00",
+  "updatedAt": "2026-12-29T10:55:15+09:00",
   "themes": [
     {
       "id": "cinderella",
+      "creator": "비서",
       "bgm": "bgm/bgm_cinderella.mp3",
       "title": "신데렐라와 유리 구두",
       "subtitle": "자정의 종소리와 잃어버린 구두 한 짝",
@@ -522,6 +523,7 @@
     },
     {
       "id": "alice",
+      "creator": "비서",
       "bgm": "bgm/bgm_fantasy.mp3",
       "title": "이상한 나라의 앨리스",
       "subtitle": "토끼굴로 떨어진 오후의 모험",
@@ -745,6 +747,7 @@
     },
     {
       "id": "littleprince",
+      "creator": "비서",
       "bgm": "bgm/bgm_littleprince.mp3",
       "title": "어린 왕자",
       "subtitle": "사막에서 만난 별과 장미",
@@ -968,6 +971,7 @@
     },
     {
       "id": "sherlock",
+      "creator": "비서",
       "bgm": "bgm/bgm_sherlock.mp3",
       "title": "셜록 홈즈 — 베이커가의 비밀 서재",
       "subtitle": "안개 낀 런던의 단서를 찾아라",
@@ -1189,6 +1193,7 @@
     },
     {
       "id": "peterpan",
+      "creator": "비서",
       "bgm": "bgm/bgm_fantasy.mp3",
       "title": "피터 팬 — 네버랜드로의 비행",
       "subtitle": "별빛 창가에서 해적선이 뜬 산호만까지",
@@ -1410,6 +1415,7 @@
     },
     {
       "id": "oz_special",
+      "creator": "비서",
       "bgm": "bgm/bgm_fantasy.mp3",
       "title": "오즈의 마법사: 에메랄드 성 대모험",
       "subtitle": "회오리바람을 타고 노란 벽돌길 끝까지 — 6쪽 장편",
@@ -2027,6 +2033,7 @@
     },
     {
       "id": "alice_special",
+      "creator": "비서",
       "bgm": "bgm/bgm_fantasy.mp3",
       "title": "이상한 나라의 앨리스: 여왕의 정원까지",
       "subtitle": "장미 문을 지나 하트 여왕의 다과회로 — 4쪽 장편",
@@ -2448,6 +2455,7 @@
     },
     {
       "id": "kpop",
+      "creator": "비서",
       "bgm": "bgm/bgm_kpop.mp3",
       "title": "K-POP 스타 탄생",
       "subtitle": "7번 번호표, 그리고 낡은 카세트테이프",
@@ -2961,6 +2969,7 @@
     },
     {
       "id": "first_song",
+      "creator": "비서",
       "bgm": "bgm/bgm_first_song.mp3",
       "title": "방구석을 나온 소녀의 첫 노래",
       "subtitle": "작은 방을 나와 세상에 건넨 용기",
@@ -3185,6 +3194,7 @@
     },
     {
       "id": "museum_crown",
+      "creator": "비서",
       "title": "심야 미술관의 사라진 왕관",
       "subtitle": "🔍 과학수사 추리 · 단서 9개 · 용의자 3명",
       "accent": "#2b3a5e",
@@ -3524,6 +3534,7 @@
     },
     {
       "id": "first_snow_namsan",
+      "creator": "비서",
       "bgm": "bgm/bgm_first_snow_namsan.mp3",
       "title": "첫눈 내리는 남산의 약속",
       "subtitle": "십 년을 건너 다시 만난 첫눈의 약속",
@@ -3751,6 +3762,7 @@
     },
     {
       "id": "mbti_four",
+      "creator": "비서",
       "bgm": "bgm/bgm_mbti_four.mp3",
       "title": "그림으로 보는 나의 성향 테스트",
       "subtitle": "🧠 그림 심리 · 장면 4개 · 16가지 성향",
@@ -4213,6 +4225,7 @@
     },
     {
       "id": "gwanghwamun_santa",
+      "creator": "비서",
       "bgm": "bgm/bgm_gwanghwamun_santa.mp3",
       "title": "시간이 멈춘 산타마을",
       "subtitle": "광화문 마켓과 청계천 빛초롱, 눈 내리는 서울의 겨울밤",
@@ -4440,6 +4453,7 @@
     },
     {
       "id": "kpop_pilgrimage",
+      "creator": "비서",
       "bgm": "bgm/bgm_kpop_pilgrimage.mp3",
       "title": "별빛 서울, 케이팝 성지순례",
       "subtitle": "남산타워와 잠실주경기장, 화면 너머 꿈꾸던 그 무대",
@@ -4657,6 +4671,7 @@
     },
     {
       "id": "chili_shrimp",
+      "creator": "비서",
       "bgm": "bgm/bgm_chili_shrimp.mp3",
       "title": "원팬 칠리새우 황금 레시피",
       "subtitle": "프라이팬 하나로 15분, 튀김부터 소스 코팅까지",
@@ -4899,6 +4914,7 @@
     },
     {
       "id": "curtain_call",
+      "creator": "비서",
       "bgm": "bgm/bgm_curtain_call.mp3",
       "title": "커튼콜의 기적: 달빛 무대의 주연",
       "subtitle": "개막 20분 전, 스탠바이 소녀가 무대의 주인이 되는 밤",
@@ -5124,6 +5140,7 @@
     },
     {
       "id": "opera_mask",
+      "creator": "비서",
       "bgm": "bgm/bgm_opera_mask.mp3",
       "title": "오페라 하우스의 가면: 샹들리에의 비밀",
       "subtitle": "1910년 파리, 5번 박스석의 붉은 봉투와 두 개의 목소리",
@@ -5354,6 +5371,7 @@
     },
     {
       "id": "mv_rainy_stage",
+      "creator": "비서",
       "bgm": "bgm/bgm_mv_rainy_stage.mp3",
       "title": "비 오는 밤의 앙코르: 무대 위 마지막 노래",
       "subtitle": "네온 거리 가로등 아래 한 자루 기타, 5년 만에 다시 켜진 무대",
@@ -5623,6 +5641,7 @@
     },
     {
       "id": "harin_dawn_song",
+      "creator": "뮤즈",
       "bgm": "bgm/bgm_harin_dawn_song.mp3",
       "title": "하린, 비 그친 뒤의 첫 노래",
       "subtitle": "새벽 골목에서 강변 해돋이까지 · 숨은 소품 스무 가지",
@@ -6117,6 +6136,7 @@
     },
     {
       "id": "apollo_13",
+      "creator": "비서",
       "bgm": "bgm/bgm_apollo_13.mp3",
       "title": "아폴로 13호: 기적의 귀환 다큐",
       "subtitle": "달을 향해 떠난 배가, 87시간 만에 지구로 돌아온 실화",
@@ -6340,6 +6360,7 @@
     },
     {
       "id": "hansando_battle",
+      "creator": "비서",
       "bgm": "bgm/bgm_hansando_battle.mp3",
       "endingVideo": "themes/hansando_battle/ending.mp4",
       "title": "한산도 대첩: 학익진의 결전",
@@ -6576,6 +6597,7 @@
     },
     {
       "id": "gyeongbok_moon_seal",
+      "creator": "비서",
       "bgm": "bgm/bgm_gyeongbok_moon_seal.mp3",
       "title": "경복궁 달빛 야행: 사라진 옥새",
       "subtitle": "달빛 궁궐의 비밀 · 텅 빈 옥새함의 수수께끼",
@@ -6793,6 +6815,7 @@
     },
     {
       "id": "byeoljubujeon_secret",
+      "creator": "비서",
       "bgm": "bgm/bgm_byeoljubujeon_secret.mp3",
       "title": "별주부전: 용궁 비밀 작전",
       "subtitle": "연못가의 수상한 초대 · 용궁에 숨은 여덟 가지 단서",
@@ -7022,6 +7045,7 @@
     },
     {
       "id": "solo_house",
+      "creator": "비서",
       "bgm": "bgm/bgm_solo_house.mp3",
       "title": "솔로 하우스: 첫눈에 들킨 속마음",
       "subtitle": "명랑·순정만화로 다시 읽는 한밤중 테라스 오해 풀이 · 소품 연애극 2쪽",
@@ -7261,6 +7285,7 @@
     },
     {
       "id": "solo_keepsake",
+      "creator": "비서",
       "bgm": "bgm/bgm_solo_keepsake.mp3",
       "title": "비밀의 애장품: 그림자 뒤의 짝",
       "subtitle": "쿨한 척 숨긴 마음과 한결같은 진심 직진 · 연애 숨은그림 2쪽",
@@ -7500,6 +7525,7 @@
     },
     {
       "id": "nutcracker",
+      "creator": "비서",
       "bgm": "bgm/bgm_nutcracker.mp3",
       "title": "호두까기 인형: 자정의 장난감 왕국",
       "subtitle": "자정의 종소리 · 시계 공방에서 열린 여덟 가지 소품",
@@ -7731,6 +7757,7 @@
     },
     {
       "id": "snow_night_train",
+      "creator": "비서",
       "title": "눈보라 야간열차 심야 객실의 비밀",
       "subtitle": "🔍 과학수사 추리 · 단서 8개 · 용의자 3명",
       "accent": "#1f3a5f",
@@ -8026,6 +8053,7 @@
     },
     {
       "id": "scarborough_fair",
+      "creator": "비서",
       "bgm": "bgm/bgm_scarborough_fair.mp3",
       "title": "스카보로 페어: 네 가지 허브의 약속",
       "subtitle": "안개 낀 언덕길의 말 못 한 첫사랑 · 절벽 위 등대 촛불 아래 뒤늦게 피어난 약속",
@@ -8250,6 +8278,7 @@
     },
     {
       "id": "mbti_hideout",
+      "creator": "비서",
       "title": "비 오는 주말 아지트로 보는 나의 성향 테스트",
       "subtitle": "🧠 그림 심리 · 장면 4개 · 16가지 성향",
       "accent": "#3f6f8f",
@@ -8715,6 +8744,7 @@
     },
     {
       "id": "hong_gildong",
+      "creator": "비서",
       "bgm": "bgm/bgm_hong_gildong.mp3",
       "title": "홍길동전: 활빈당의 비밀 작전",
       "subtitle": "달빛 아래 곳간 지붕 · 율도국 새벽 포구에 숨은 여덟 가지 소품",
@@ -8944,6 +8974,7 @@
     },
     {
       "id": "twinkle_star",
+      "creator": "비서",
       "bgm": "bgm/bgm_twinkle_star.mp3",
       "title": "반짝반짝 작은 별: 밤하늘 별자리 여행",
       "subtitle": "별빛 다락 창가 · 은하수 구름 배 위에 숨은 여덟 가지 소품",
@@ -9173,6 +9204,7 @@
     },
     {
       "id": "spring_hometown",
+      "creator": "비서",
       "bgm": "bgm/bgm_spring_hometown.mp3",
       "title": "고향의 봄: 복숭아꽃 핀 시골 동네",
       "subtitle": "복숭아꽃·살구꽃 돌담길 · 버들잎 피리 냇가에 숨은 여덟 가지 소품",
@@ -9402,6 +9434,7 @@
     },
     {
       "id": "lullaby_moon",
+      "creator": "비서",
       "bgm": "bgm/bgm_lullaby_moon.mp3",
       "title": "달빛 자장가: 은구슬 꿈길",
       "subtitle": "은구슬 창가 잠자리 · 구름 언덕 꿈길에 숨은 여덟 가지 소품",
@@ -9633,6 +9666,7 @@
     },
     {
       "id": "heungnam_evacuation",
+      "creator": "비서",
       "bgm": "bgm/bgm_heungnam_evacuation.mp3",
       "endingVideo": "themes/heungnam_evacuation/ending.mp4",
       "title": "흥남부두 철수 작전: 크리스마스의 기적",
@@ -9852,6 +9886,7 @@
     },
     {
       "id": "webtoon_neon_escape",
+      "creator": "비서",
       "bgm": "bgm/bgm_webtoon_neon_escape.mp3",
       "endingVideo": "themes/webtoon_neon_escape/ending.mp4",
       "title": "네온 루프탑: 10초의 탈출",
@@ -10085,6 +10120,7 @@
     },
     {
       "id": "kimchi_fried_rice",
+      "creator": "비서",
       "bgm": "bgm/bgm_kimchi_fried_rice.mp3",
       "title": "묵은지 김치볶음밥: 지글지글 한 그릇",
       "subtitle": "냉장고 털이 1등 요리 · 묵은지·찬밥·달걀로 지글지글 한 그릇",
@@ -10312,6 +10348,7 @@
     },
     {
       "id": "samcheong_bookshop_reunion",
+      "creator": "비서",
       "bgm": "bgm/bgm_samcheong_bookshop_reunion.mp3",
       "title": "눈 내리는 밤, 삼청동 책방의 재회",
       "subtitle": "칠 년 만에 다시 마주 앉은 두 사람 · 첫눈 내린 삼청동 독립 책방",
@@ -10528,6 +10565,7 @@
     },
     {
       "id": "riverbank_golden_sand",
+      "creator": "비서",
       "bgm": "bgm/bgm_riverbank_golden_sand.mp3",
       "title": "엄마야 누나야 강변 살자",
       "subtitle": "금모래빛 강가에서 별빛 강물까지 · 숨은 소품 스무 가지",
@@ -11027,6 +11065,7 @@
     },
     {
       "id": "silver_moon_cradle",
+      "creator": "비서",
       "bgm": "bgm/bgm_silver_moon_cradle.mp3",
       "title": "은빛 요람",
       "subtitle": "달이 아이를 품는 밤 · 숨은 소품 스무 가지",
@@ -11526,6 +11565,7 @@
     },
     {
       "id": "chopin_nocturne_op9_no2",
+      "creator": "비서",
       "bgm": "bgm/bgm_chopin_nocturne_op9_no2.mp3",
       "title": "녹턴: 촛불 켜진 파리의 밤",
       "subtitle": "쇼팽 녹턴 2번 · 숨은 소품 스무 가지",
@@ -12025,6 +12065,7 @@
     },
     {
       "id": "bach_air_on_g_string",
+      "creator": "비서",
       "bgm": "bgm/bgm_bach_air_on_g_string.mp3",
       "title": "G선상의 아리아: 새벽의 황금빛 정원",
       "subtitle": "바흐 관현악 모음곡 3번 · 숨은 소품 스무 가지",
@@ -12524,6 +12565,7 @@
     },
     {
       "id": "offenbach_jacquelines_tears",
+      "creator": "비서",
       "bgm": "bgm/bgm_offenbach_jacquelines_tears.mp3",
       "title": "비 개인 밤의 첼로",
       "subtitle": "빗소리와 첼로의 선율 · 숨은 소품 스무 가지",
@@ -13019,6 +13061,7 @@
     },
     {
       "id": "satie_gymnopedie_no1",
+      "creator": "비서",
       "bgm": "bgm/bgm_satie_gymnopedie_no1.mp3",
       "title": "짐노페디: 비 오는 새벽의 작은 책방",
       "subtitle": "에릭 사티 짐노페디 1번 · 숨은 소품 스무 가지",
@@ -13514,6 +13557,7 @@
     },
     {
       "id": "christmas_eve_clocktower_mystery",
+      "creator": "비서",
       "bgm": "bgm/bgm_christmas_eve_clocktower_mystery.mp3",
       "title": "크리스마스 이브, 시계탑의 사라진 열쇠",
       "subtitle": "추리·미스터리 3호 · 자정의 시계탑 · 숨은 소품 스무 가지",
@@ -14009,6 +14053,7 @@
     },
     {
       "id": "red_mailbox_winter_morning",
+      "creator": "비서",
       "bgm": "bgm/bgm_red_mailbox_winter_morning.mp3",
       "title": "눈 오는 아침, 언덕 위 빨간 우체통",
       "subtitle": "마음 동화 1호 · 언덕 위 빨간 우체통 · 숨은 소품 스무 가지",
@@ -14504,6 +14549,7 @@
     },
     {
       "id": "bungeoppang_winter_lantern",
+      "creator": "비서",
       "bgm": "bgm/bgm_bungeoppang_winter_lantern.mp3",
       "title": "할머니의 붕어빵 수레와 작은 등불",
       "subtitle": "마음 동화 2호 · 붕어빵 수레와 작은 등불 · 숨은 소품 스무 가지",
@@ -14999,6 +15045,7 @@
     },
     {
       "id": "dawn_bakery_first_croissant",
+      "creator": "비서",
       "bgm": "bgm/bgm_dawn_bakery_first_croissant.mp3",
       "title": "새벽 네 시의 작은 제과점",
       "subtitle": "수백 번의 실패 끝에 부풀어 오른 첫 번째 크루아상 · 숨은 소품 스무 가지",
@@ -15494,6 +15541,7 @@
     },
     {
       "id": "supoja_01_division_fraction",
+      "creator": "비서",
       "bgm": "bgm/bgm_supoja_01_division_fraction.mp3",
       "title": "똑같이 나눈다는 건 어려운 일",
       "subtitle": "초3 나눗셈과 분수 첫 만남 · 숨은 소품 스무 가지",
@@ -15993,6 +16041,7 @@
     },
     {
       "id": "supoja_02_mixed_calculation",
+      "creator": "뮤즈",
       "bgm": "bgm/bgm_supoja_02_mixed_calculation.mp3",
       "title": "묶음 먼저, 주문 대소동",
       "subtitle": "초5 자연수의 혼합 계산 · 숨은 소품 스무 가지",
@@ -16487,6 +16536,7 @@
     },
     {
       "id": "moonlight_postoffice",
+      "creator": "뮤즈",
       "title": "달빛 우체국",
       "subtitle": "어제의 내가 오늘의 나에게 보낸 위로",
       "shelf": "🌙 내면동화",
@@ -17186,6 +17236,7 @@
     },
     {
       "id": "supoja_03_common_denominator",
+      "creator": "비서",
       "bgm": "bgm/bgm_supoja_03_common_denominator.mp3",
       "title": "반쪽과 셋 조각, 통분 대소동",
       "subtitle": "초5 통분 · 분모가 다른 분수 덧셈 — 숨은 소품 스무 가지",
@@ -17682,6 +17733,7 @@
     },
     {
       "id": "hello_baby_bird",
+      "creator": "뮤즈",
       "title": "Hello, 아기 새야",
       "subtitle": "영어 네 마디로 마음을 건네는 길",
       "shelf": "🗣️ 영포극복",
@@ -18250,6 +18302,7 @@
     },
     {
       "id": "inner_warmth_window",
+      "creator": "비서",
       "title": "창가에서 온 작은 온도",
       "subtitle": "웅크렸던 어린 날의 나에게 건네는 작은 온기",
       "shelf": "🌙 내면동화",
@@ -18816,8 +18869,8 @@
         "fullSentence": "지금까지 잘 버텨 왔어. 네 탓이 아니야.",
         "blankLetter": {
           "inEnding": true,
-          "template": "지금까지 잘 버텨 왔어, ___. 네 탓이 아니야.",
-          "howToRead": "이름 입력을 건너뛴 독자를 위한 빈칸 문장. 마음속으로 자기 이름을 넣어 읽는다.",
+          "template": "지금까지 잘 버텨 왔어, 너. 네 탓이 아니야.",
+          "howToRead": "이름 입력을 건너뛴 독자를 위한 기본 문장. 호칭은 ‘너’로 채워 읽고, 문장 카드의 [이름 바꾸기]로 내 이름을 넣을 수 있다.",
           "requiresAppChange": false,
           "role": "건너뛰기 폴백"
         },
@@ -18833,27 +18886,28 @@
           "trim": true,
           "storageKey": "inner_warmth_window_name",
           "storage": "기기 로컬 저장소에만 저장. 서버 업로드·전송 없음.",
-          "template": "지금까지 잘 버텨 왔어, {name}{이가}. 네 탓이 아니야.",
-          "fallbackTemplate": "지금까지 잘 버텨 왔어, ___. 네 탓이 아니야.",
+          "template": "지금까지 잘 버텨 왔어, {name}{아야}. 네 탓이 아니야.",
+          "fallbackTemplate": "지금까지 잘 버텨 왔어, 너. 네 탓이 아니야.",
           "allowSkip": true,
-          "skipBehavior": "빈칸 문장으로 진행한다. 건너뛴 사실은 저장하지 않으므로 다음 완성 때 다시 한 번만 물어본다. 빠르게 넘기는 독자를 막지 않는다.",
+          "skipBehavior": "‘너’가 들어간 기본 문장으로 진행한다. 건너뛴 사실은 저장하지 않으므로 다음 완성 때 다시 한 번만 물어본다. 빠르게 넘기는 독자를 막지 않는다.",
           "rememberRule": "한 번 입력하면 저장해 다음 방문·재실행 때 자동 채움하고 다시 묻지 않는다.",
           "changeAndDelete": "문장 카드에 '이름 바꾸기'와 '이름 지우기'를 둔다. 바꾸면 저장값을 교체하고, 지우면 저장값을 삭제해 다음 완성 때 다시 입력받는다.",
           "emptyInput": "공백만 입력하면 건너뛰기와 같게 처리한다.",
-          "notice": "마지막 문장을 열기 전에 내 이름을 한 번 넣어 보세요. 한 번 넣은 이름은 기기가 기억해서 다음에는 다시 묻지 않아요. 넣지 않고 건너뛰면 빈칸으로 그대로 읽을 수 있어요.",
-          "particleRule": "이름 마지막 글자의 받침 유무로 {이가}를 자동 선택한다. 받침이 있으면 \"이가\", 없으면 \"가\"를 붙인다. 한글 음절이 아닌 글자로 끝나면 \"가\"를 기본값으로 쓴다.",
+          "notice": "마지막 문장을 열기 전에 내 이름을 한 번 넣어 보세요. 한 번 넣은 이름은 기기가 기억해서 다음에는 다시 묻지 않아요. 넣지 않고 건너뛰면 ‘너’가 들어간 기본 문장으로 그대로 읽을 수 있어요.",
+          "particleRule": "{아야}는 이름 마지막 글자의 받침 유무로 자동 선택한다. 받침이 있으면 \"아\", 없으면 \"야\"를 붙인다. 한글 음절이 아닌 글자로 끝나면 \"야\"를 기본값으로 쓴다.",
           "particleExamples": [
-            "지민 → 지민이가",
-            "소미 → 소미가",
-            "민준 → 민준이가",
-            "지수 → 지수가",
-            "(빈 이름/건너뛰기) → ___가"
+            "영식 → 영식아",
+            "지민 → 지민아",
+            "주은 → 주은아",
+            "민재 → 민재야",
+            "소미 → 소미야",
+            "(빈 이름/건너뛰기) → 너"
           ],
-          "alternativeTemplate": "지금까지 잘 버텨 왔어, {name}{이가}. 참 잘했어. 네 탓이 아니야.",
-          "alternativeNote": "문장을 조금 더 길게 읽고 싶을 때 선택할 수 있는 대안 템플릿. 조사 자동 처리는 같다."
+          "alternativeTemplate": "지금까지 잘 버텨 왔어, {name}{아야}. 참 잘했어. 네 탓이 아니야.",
+          "alternativeNote": "문장을 조금 더 길게 읽고 싶을 때 선택할 수 있는 대안 템플릿. 호격 조사({아야}) 자동 처리는 같다."
         }
       },
-      "endingNotice": "마지막 문장을 열기 전에 내 이름을 한 번 넣어 보세요. 한 번 넣은 이름은 기기가 기억해서 다음에는 다시 묻지 않아요. 넣지 않고 건너뛰면 빈칸으로 그대로 읽을 수 있어요.",
+      "endingNotice": "마지막 문장을 열기 전에 내 이름을 한 번 넣어 보세요. 한 번 넣은 이름은 기기가 기억해서 다음에는 다시 묻지 않아요. 넣지 않고 건너뛰면 ‘너’가 들어간 기본 문장으로 그대로 읽을 수 있어요.",
       "introAudio": {
         "f": "themes/inner_warmth_window/audio/f/intro.mp3",
         "m": "themes/inner_warmth_window/audio/m/intro.mp3"
@@ -18865,6 +18919,7 @@
     },
     {
       "id": "heart_words",
+      "creator": "뮤즈",
       "title": "마음에 남은 말",
       "subtitle": "어른이 되어 스스로 고쳐 쓰는 한마디",
       "shelf": "🌙 내면동화",
@@ -18880,15 +18935,35 @@
         "어떤 말은 오래 마음에 남아요. 그 말이 나 전부는 아닌데도요.",
         "봄이는 그 말을 돌처럼 안고 자랐어요. 그리고 어른이 되어, 스스로 고쳐 쓰기 시작했어요."
       ],
-      "ending": "봄이는 돌을 버리지 않았어요. 그 위에 작은 해를 그려 새싹 곁에 놓았지요. {name}의 마음에 남은 말도, 오늘부터 다시 쓸 수 있어요. 그 말은 내 전부가 아니야. 나는 다시 쓸 수 있어.",
-      "endingFallback": "봄이는 돌을 버리지 않았어요. 그 위에 작은 해를 그려 새싹 곁에 놓았지요. 마음에 남은 말도, 오늘부터 다시 쓸 수 있어요. 그 말은 내 전부가 아니야. 나는 다시 쓸 수 있어.",
-      "endingNotice": "이름을 입력하면 마지막 문장에 이름이 들어가요. 이름은 기기 안에만 기억하고, 건너뛰어도 이야기는 그대로예요.",
+      "ending": "봄이는 돌을 버리지 않았어요. 그 위에 작은 해를 그려 새싹 곁에 놓았지요. 당신의 마음에 남은 말도, 오늘부터 다시 쓸 수 있어요. 그 말은 내 전부가 아니야. 나는 다시 쓸 수 있어.",
+      "endingFallback": "봄이는 돌을 버리지 않았어요. 그 위에 작은 해를 그려 새싹 곁에 놓았지요. 당신의 마음에 남은 말도, 오늘부터 다시 쓸 수 있어요. 그 말은 내 전부가 아니야. 나는 다시 쓸 수 있어.",
+      "endingNotice": "이름을 입력하면 마지막 문장에 이름이 들어가요. 이름은 기기 안에만 기억하고, 건너뛰어도 ‘당신’이 들어간 기본 문장으로 이야기는 그대로예요.",
       "nameInput": {
         "prompt": "마지막 문장에 넣을 이름을 알려 주세요.",
         "remember": true,
         "skip": true,
         "storage": "local-only",
-        "particle": "의(받침 무관)"
+        "particle": "의(받침 무관)",
+        "label": "내 이름",
+        "placeholder": "예: 지민, 소미, 민준",
+        "confirmLabel": "이 이름으로 문장 열기",
+        "skipLabel": "건너뛰기",
+        "maxLength": 20,
+        "trim": true,
+        "storageKey": "heart_words_name",
+        "template": "봄이는 돌을 버리지 않았어요. 그 위에 작은 해를 그려 새싹 곁에 놓았지요. {name}의 마음에 남은 말도, 오늘부터 다시 쓸 수 있어요. 그 말은 내 전부가 아니야. 나는 다시 쓸 수 있어.",
+        "fallbackTemplate": "봄이는 돌을 버리지 않았어요. 그 위에 작은 해를 그려 새싹 곁에 놓았지요. 당신의 마음에 남은 말도, 오늘부터 다시 쓸 수 있어요. 그 말은 내 전부가 아니야. 나는 다시 쓸 수 있어.",
+        "allowSkip": true,
+        "skipBehavior": "‘당신’이 들어간 기본 문장으로 진행한다. 건너뛴 사실은 저장하지 않으므로 다음 완성 때 다시 한 번만 물어본다. 빠르게 넘기는 독자를 막지 않는다.",
+        "emptyInput": "공백만 입력하면 건너뛰기와 같게 처리한다.",
+        "notice": "마지막 문장을 열기 전에 내 이름을 한 번 넣어 보세요. 한 번 넣은 이름은 기기가 기억해서 다음에는 다시 묻지 않아요. 넣지 않고 건너뛰면 ‘당신’이 들어간 기본 문장으로 그대로 읽을 수 있어요.",
+        "particleRule": "{name} 뒤에는 받침과 상관없이 '의'를 붙인다. '의'는 받침 유무로 달라지지 않는다.",
+        "particleExamples": [
+          "지민 → 지민의",
+          "소미 → 소미의",
+          "민준 → 민준의",
+          "(빈 이름/건너뛰기) → 당신의"
+        ]
       },
       "game": {
         "name": "문장 조각 모으기",
@@ -19461,9 +19536,21 @@
             "fragment": "나는 다시 쓸 수 있어"
           }
         ],
-        "fullSentence": "그 말은 내 전부가 아니야. 나는 다시 쓸 수 있어."
+        "fullSentence": "그 말은 내 전부가 아니야. 나는 다시 쓸 수 있어.",
+        "nameInput": {
+          "template": "봄이는 돌을 버리지 않았어요. 그 위에 작은 해를 그려 새싹 곁에 놓았지요. {name}의 마음에 남은 말도, 오늘부터 다시 쓸 수 있어요. 그 말은 내 전부가 아니야. 나는 다시 쓸 수 있어.",
+          "fallbackTemplate": "봄이는 돌을 버리지 않았어요. 그 위에 작은 해를 그려 새싹 곁에 놓았지요. 당신의 마음에 남은 말도, 오늘부터 다시 쓸 수 있어요. 그 말은 내 전부가 아니야. 나는 다시 쓸 수 있어.",
+          "label": "내 이름",
+          "placeholder": "예: 지민, 소미, 민준",
+          "confirmLabel": "이 이름으로 문장 열기",
+          "skipLabel": "건너뛰기",
+          "maxLength": 20,
+          "storageKey": "heart_words_name",
+          "notice": "마지막 문장을 열기 전에 내 이름을 한 번 넣어 보세요. 한 번 넣은 이름은 기기가 기억해서 다음에는 다시 묻지 않아요. 넣지 않고 건너뛰면 ‘당신’이 들어간 기본 문장으로 그대로 읽을 수 있어요.",
+          "endingNotice": "이름을 입력하면 마지막 문장에 이름이 들어가요. 이름은 기기 안에만 기억하고, 건너뛰어도 ‘당신’이 들어간 기본 문장으로 이야기는 그대로예요."
+        }
       },
-      "audioNote": "BGM: AI 음악도구(music CLI)로 새로 생성한 연주곡(보컬 없음, 60.000초, 모노 44.1kHz 96kbps, -19.5 LUFS, LRA 12.4 LU, TP -1.40 dBFS, 도입 무음 0, 끝 2초 페이드 아웃). 성우: f SunHiNeural · m InJoonNeural(-4%). 엔딩 성우 음원은 이름 자리가 비어 있는 endingFallback 대본을 읽는다.",
+      "audioNote": "BGM: AI 음악도구(music CLI)로 새로 생성한 연주곡(보컬 없음, 60.000초, 모노 44.1kHz 96kbps, -19.5 LUFS, LRA 12.4 LU, TP -1.40 dBFS, 도입 무음 0, 끝 2초 페이드 아웃). 성우: f SunHiNeural · m InJoonNeural(-4%). 엔딩 성우 음원은 이름 자리가 비어 있는 endingFallback 대본에서 ‘당신의’를 뺀 ‘마음에 남은 말도…’ 구본을 읽는다(추후 재생성 시 대본과 맞춘다).",
       "introAudio": {
         "f": "themes/heart_words/audio/f/intro.mp3",
         "m": "themes/heart_words/audio/m/intro.mp3"
@@ -19475,6 +19562,7 @@
     },
     {
       "id": "baduk_first_house",
+      "creator": "뮤즈",
       "title": "흑돌이와 백돌이의 첫 집",
       "subtitle": "번갈아 놓이며 이어지는 길",
       "shelf": "⚫ 바둑",
