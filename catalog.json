@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-30T10:51:50+09:00",
+  "updatedAt": "2026-12-31T06:00:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -20166,8 +20166,8 @@
       "id": "potter_last_kiln",
       "creator": "비서",
       "bgm": "bgm/bgm_potter_last_kiln.mp3",
-      "title": "0.1mm의 그릇: 도공의 마지막 가마",
-      "subtitle": "0.1밀리미터가 남긴 빛 · 달빛 도요지와 새벽 가마의 두 장면",
+      "title": "1치의 그릇: 도공의 마지막 가마",
+      "subtitle": "1치가 남긴 빛 · 달빛 도요지와 새벽 가마의 두 장면",
       "accent": "#9a6a3e",
       "shelf": "🌙 내면동화",
       "preview": true,
@@ -20178,15 +20178,15 @@
       ],
       "intro": [
         "깊은 산자락 도요지, 밤이 오면 도공 한결의 물레가 조용히 돌기 시작했어요.",
-        "한결은 반듯한 그릇을 빚었지만, 0.1밀리미터만 어긋나도 스스로 그릇을 깨뜨렸지요.",
+        "한결은 반듯한 그릇을 빚었지만, 한 치만 어긋나도 스스로 그릇을 깨뜨렸지요.",
         "마지막 가마에 남은 것은 금이 간 흰 대접 하나. 작은 제자 솔이가 그 조각을 들고 말했어요. “선생님, 여기 빛이 새어 나와요.”",
         "달빛 도요지의 밤과 새벽 첫 불의 가마, 두 장면에 숨은 여덟 가지 소품을 찾아 한결의 마지막 가마를 함께 열어 보세요."
       ],
-      "ending": "새벽 햇살이 가마의 입을 비추자, 금이 간 흰 대접은 실금마다 금빛으로 반짝였습니다. 한결은 그릇의 굽을 다시 재 보았지요. “0.1밀리미터가 비뚤어졌네.” 그런데 이번에는 깨뜨리지 않았습니다. 솔이가 빛나는 금을 손가락으로 짚으며 말했어요. “선생님, 이 자리에서 빛이 나요. 갈라졌기 때문에 더 빛나는 거예요.” 한결은 오랜만에 소리 내어 웃었습니다. 완벽하지 않아도, 금이 간 자리까지 안고 태어난 그릇은 그날 가마에서 가장 환하게 빛났답니다. 오늘도 마음에 0.1밀리미터의 흠이 보인다면, 그 자리에도 빛이 새어 들고 있다는 걸 기억해 주세요.",
+      "ending": "새벽 햇살이 가마의 입을 비추자, 금이 간 흰 대접은 실금마다 금빛으로 반짝였습니다. 한결은 그릇의 굽을 다시 재 보았지요. “한 치가 비뚤어졌네.” 그런데 이번에는 깨뜨리지 않았습니다. 솔이가 빛나는 금을 손가락으로 짚으며 말했어요. “선생님, 이 자리에서 빛이 나요. 갈라졌기 때문에 더 빛나는 거예요.” 한결은 오랜만에 소리 내어 웃었습니다. 완벽하지 않아도, 금이 간 자리까지 안고 태어난 그릇은 그날 가마에서 가장 환하게 빛났답니다. 오늘도 마음에 한 치의 흠이 보인다면, 그 자리에도 빛이 새어 들고 있다는 걸 기억해 주세요.",
       "pages": [
         {
           "id": "potter_last_kiln_p1",
-          "title": "제1쪽 · 0.1밀리미터의 밤",
+          "title": "제1쪽 · 1치의 밤",
           "image": "themes/potter_last_kiln/p1.jpg",
           "aspect": [
             1280,
@@ -20199,7 +20199,7 @@
           },
           "story": [
             "밤바람이 기와를 스칠 때마다 도요지의 등잔이 흔들렸어요. 한결은 식은 흙을 다시 물에 풀어 오늘 열한 번째 대접을 물레 위에 올렸지요.",
-            "손끝에 감각이 살아나자 그릇은 숨을 쉬듯 둥글어졌어요. 그런데 자를 대 보니 굽이 딱 0.1밀리미터 비뚤어져 있었습니다. 한결은 한숨을 쉬고 대접을 조용히 내려놓았지요.",
+            "손끝에 감각이 살아나자 그릇은 숨을 쉬듯 둥글어졌어요. 그런데 자를 대 보니 굽이 딱 한 치 비뚤어져 있었습니다. 한결은 한숨을 쉬고 대접을 조용히 내려놓았지요.",
             "문간의 옹기 항아리 뒤로 고양이 한 마리가 빼꼼 얼굴을 내밀었어요. 마당 끝, 작은 가마에는 아직 불씨가 숨 쉬고 있었습니다."
           ],
           "congrats": "네 가지를 다 찾았어요! 달빛 도요지의 밤을 다 밝혔으니, 이제 마지막 가마의 새벽으로 넘어가 볼까요?",
@@ -20302,7 +20302,7 @@
           "story": [
             "새벽이 오자 한결은 마지막 가마에 넣을 흰 대접을 꺼냈어요. 어제 끝내 깨뜨리지 못한, 금이 간 대접이었지요. 솔이가 산에서 캐 온 금빛 흙을 개어 갈라진 금 사이로 한 땀 한 땀 발라 주었습니다.",
             "가마에 불이 붙고 해가 산등성이를 넘을 무렵, 마침내 가마의 입이 열렸어요. 아침 햇살이 스치자 금이 간 자리가 오히려 가장 환하게 빛났습니다.",
-            "“0.1밀리미터도 못 맞춘 그릇인데.” 한결이 중얼거리자 솔이가 꽃처럼 웃었어요. “그래도 선생님, 이건 제일 빛나는 그릇이에요!”"
+            "“한 치도 못 맞춘 그릇인데.” 한결이 중얼거리자 솔이가 꽃처럼 웃었어요. “그래도 선생님, 이건 제일 빛나는 그릇이에요!”"
           ],
           "congrats": "네 가지를 다 찾았어요! 마지막 가마가 활짝 열렸습니다 — 완독 화면에서 한결의 마지막 한마디를 들어 보세요.",
           "items": [
@@ -20939,6 +20939,593 @@
       "endingAudio": {
         "f": "themes/waiting_kite/audio/f/ending.mp3",
         "m": "themes/waiting_kite/audio/m/ending.mp3"
+      }
+    },
+    {
+      "id": "crayon_box",
+      "creator": "뮤즈",
+      "title": "크레파스 상자",
+      "subtitle": "못 보는 게 아니라, 다르게 보는 눈",
+      "shelf": "🌙 내면동화",
+      "preview": true,
+      "accent": "#c98a2d",
+      "cover": "themes/crayon_box/cover.jpg",
+      "coverFocus": [
+        50,
+        50
+      ],
+      "bgm": "bgm/bgm_crayon_box.mp3",
+      "intro": [
+        "색 이름이 자꾸 비켜 가던 아이가 있었어요. 대신 그 아이는 조그마한 변화를 누구보다 먼저 보았지요.",
+        "다름은 놀림의 대상이 아니에요. 다르게 보는 눈을 먼저 인정하는 이야기예요.",
+        "크레파스 상자 앞에서 머뭇거리던 그 눈에게, 이 이야기가 조용히 말을 건네요."
+      ],
+      "synopsis": "색 이름이 비켜 가던 아이는 크레파스를 어떻게 고를까요? 다름은 놀림의 대상이 아니에요. 다르게 보는 눈을 먼저 인정하는 이야기예요.",
+      "ending": "준이는 낡은 크레파스 상자를 닫으며 웃었어요. {name}의 눈도 틀린 게 아니에요. 다르게 보았을 뿐이에요. 다름은 놀림의 대상이 아니에요. 그 다름은 고쳐야 할 것이 아니라, 오래 아껴 온 눈이에요.",
+      "endingFallback": "준이는 낡은 크레파스 상자를 닫으며 웃었어요. 당신의 눈도 틀린 게 아니에요. 다르게 보았을 뿐이에요. 다름은 놀림의 대상이 아니에요. 그 다름은 고쳐야 할 것이 아니라, 오래 아껴 온 눈이에요.",
+      "endingNotice": "이름을 입력하면 마지막 문장에 이름이 들어가요. 이름은 기기 안에만 기억하고, 건너뛰어도 이야기는 그대로예요.",
+      "nameInput": {
+        "prompt": "마지막 문장에 넣을 이름을 알려 주세요.",
+        "remember": true,
+        "skip": true,
+        "storage": "local-only",
+        "particle": "의(받침 무관)"
+      },
+      "game": {
+        "name": "문장 조각 모으기",
+        "stamps": 4,
+        "rule": "쪽마다 한 번 터치하면 문장 조각을 모은다. 누르지 않고 넘겨도 이야기는 그대로이며, 조작한 독자만 주인공이 된다.",
+        "reward": "내 눈은 틀린 게 아니었어. 다르게 보았을 뿐.",
+        "fragments": [
+          "내 눈은",
+          "틀린 게",
+          "아니었어",
+          "다르게 보았을 뿐"
+        ]
+      },
+      "pages": [
+        {
+          "id": "crayon_box_p1",
+          "title": "모두 앞에서",
+          "image": "themes/crayon_box/p1.jpg",
+          "story": [
+            "옛날 교실에서는 색깔 검사를 모두 앞에서 했어요. 선생님이 동그란 그림을 들어 올리면, 친구들이 한꺼번에 쳐다보았지요.",
+            "“이거 무슨 색이야?” 준이는 대답하지 못했어요. 점들은 보이는데, 색의 이름만 자꾸 비켜 갔거든요. 준이는 고개를 숙였어요.",
+            "쉬는 시간, 옆자리 친구는 웃지 않았어요. 자기 크레파스 상자를 준이 쪽으로 밀며 말했어요. “나는 색으로 알아. 너는 줄무늬로 알면 되잖아. 다르게 아는 거네.” 준이는 처음으로 고개를 조금 들었어요."
+          ],
+          "congrats": "다섯 가지를 다 찾았어요! 고개 숙인 마음까지 보았네요.",
+          "items": [
+            {
+              "key": "dot_plate",
+              "name": "동그란 점 그림판",
+              "x": 71,
+              "y": 31,
+              "r": 6.0,
+              "difficulty": "easy",
+              "hint": "선생님 손에 들린, 점이 가득한 동그라미를 찾아보세요.",
+              "line": "점 그림판이에요. 점은 보이는데 색 이름이 비켜 갔어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p1_dot_plate.mp3",
+                "m": "themes/crayon_box/audio/m/p1_dot_plate.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p1_dot_plate_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p1_dot_plate_hint.mp3"
+              }
+            },
+            {
+              "key": "red_case",
+              "name": "빨간 필통",
+              "x": 14,
+              "y": 88,
+              "r": 6.0,
+              "difficulty": "easy",
+              "hint": "왼쪽 앞 책상 위, 길쭉하고 빨간 가방을 찾아보세요.",
+              "line": "빨간 필통이에요. 책상 위에 얌전히 놓여 있어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p1_red_case.mp3",
+                "m": "themes/crayon_box/audio/m/p1_red_case.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p1_red_case_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p1_red_case_hint.mp3"
+              }
+            },
+            {
+              "key": "plant",
+              "name": "창가 화분",
+              "x": 6,
+              "y": 38,
+              "r": 4.5,
+              "difficulty": "hidden",
+              "hint": "왼쪽 창턱, 잎이 무성한 초록 친구를 찾아보세요.",
+              "line": "창가 화분이에요. 햇빛을 받으며 자라고 있어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p1_plant.mp3",
+                "m": "themes/crayon_box/audio/m/p1_plant.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p1_plant_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p1_plant_hint.mp3"
+              }
+            },
+            {
+              "key": "clock",
+              "name": "벽시계",
+              "x": 65,
+              "y": 8,
+              "r": 4.5,
+              "difficulty": "hidden",
+              "hint": "칠판 위 가운데, 동그란 시계를 찾아보세요.",
+              "line": "벽시계예요. 교실의 시간을 조용히 세고 있어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p1_clock.mp3",
+                "m": "themes/crayon_box/audio/m/p1_clock.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p1_clock_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p1_clock_hint.mp3"
+              }
+            },
+            {
+              "key": "blue_eraser",
+              "name": "작은 파란 지우개",
+              "x": 55,
+              "y": 95,
+              "r": 3.5,
+              "difficulty": "hard",
+              "hint": "아래쪽 바닥, 작고 파란 네모를 찾아보세요. 하나뿐이에요.",
+              "line": "작은 파란 지우개예요. 바닥에서 조용히 기다리고 있어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p1_blue_eraser.mp3",
+                "m": "themes/crayon_box/audio/m/p1_blue_eraser.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p1_blue_eraser_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p1_blue_eraser_hint.mp3"
+              }
+            }
+          ],
+          "game": {
+            "type": "touch",
+            "stamp": "👀",
+            "x": 71,
+            "y": 31,
+            "r": 9.0,
+            "prompt": "동그란 점 그림을 살짝 눌러 보세요.",
+            "success": "문장 조각을 모았어요 — ‘내 눈은’",
+            "fragment": "내 눈은"
+          },
+          "animation": {
+            "ambient": "창가 빛이 아주 천천히 흔들린다",
+            "touch": "점 그림 둘레에 옅은 빛 고리가 한 번 번진다"
+          },
+          "aspect": [
+            1280,
+            864
+          ],
+          "hero": {
+            "name": "준이",
+            "cx": 47,
+            "cy": 55
+          },
+          "audio": {
+            "f": "themes/crayon_box/audio/f/p1.mp3",
+            "m": "themes/crayon_box/audio/m/p1.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/crayon_box/audio/f/p1_congrats.mp3",
+            "m": "themes/crayon_box/audio/m/p1_congrats.mp3"
+          }
+        },
+        {
+          "id": "crayon_box_p2",
+          "title": "크레파스 고르는 법",
+          "image": "themes/crayon_box/p2.jpg",
+          "story": [
+            "미술 시간, 준이는 크레파스를 색 이름으로 고르지 못했어요. 대신 껍질의 줄무늬와 길이, 닳은 모양을 외웠지요. 이건 잎을 칠하던 것, 저건 하늘을 칠하던 것이었어요.",
+            "그렇게 하나하나 살피다 보니 남들이 지나치는 조그마한 차이도 눈에 들어오기 시작했어요. 잎 그림자가 조금 옮겨 간 자리, 나무결의 방향까지요. 준이의 나무는 누구보다 잎이 많았어요."
+          ],
+          "congrats": "다섯 가지를 다 찾았어요! 크레파스를 고르는 눈을 보았네요.",
+          "items": [
+            {
+              "key": "crayon_box",
+              "name": "열린 크레파스 상자",
+              "x": 46,
+              "y": 78,
+              "r": 6.0,
+              "difficulty": "easy",
+              "hint": "책상 가운데, 크레파스가 줄지어 든 상자를 찾아보세요.",
+              "line": "크레파스 상자예요. 줄무늬와 길이로 외웠어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p2_crayon_box.mp3",
+                "m": "themes/crayon_box/audio/m/p2_crayon_box.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p2_crayon_box_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p2_crayon_box_hint.mp3"
+              }
+            },
+            {
+              "key": "tree_drawing",
+              "name": "나무 그림",
+              "x": 78,
+              "y": 55,
+              "r": 6.0,
+              "difficulty": "easy",
+              "hint": "오른쪽 큰 종이, 잎이 무성한 나무를 찾아보세요.",
+              "line": "나무 그림이에요. 잎 하나하나를 살폈어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p2_tree_drawing.mp3",
+                "m": "themes/crayon_box/audio/m/p2_tree_drawing.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p2_tree_drawing_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p2_tree_drawing_hint.mp3"
+              }
+            },
+            {
+              "key": "plant",
+              "name": "창가 화분",
+              "x": 6,
+              "y": 40,
+              "r": 4.5,
+              "difficulty": "hidden",
+              "hint": "왼쪽 창턱, 잎이 무성한 초록 친구를 찾아보세요.",
+              "line": "창가 화분이에요. 햇빛을 받으며 자라고 있어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p2_plant.mp3",
+                "m": "themes/crayon_box/audio/m/p2_plant.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p2_plant_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p2_plant_hint.mp3"
+              }
+            },
+            {
+              "key": "clock",
+              "name": "벽시계",
+              "x": 93,
+              "y": 10,
+              "r": 4.5,
+              "difficulty": "hidden",
+              "hint": "오른쪽 위, 동그란 시계를 찾아보세요.",
+              "line": "벽시계예요. 미술 시간의 시간을 세고 있어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p2_clock.mp3",
+                "m": "themes/crayon_box/audio/m/p2_clock.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p2_clock_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p2_clock_hint.mp3"
+              }
+            },
+            {
+              "key": "scissors",
+              "name": "작은 가위",
+              "x": 94,
+              "y": 86,
+              "r": 3.5,
+              "difficulty": "hard",
+              "hint": "오른쪽 아래 책상 끝, 빨간 손잡이 가위를 찾아보세요. 하나뿐이에요.",
+              "line": "작은 가위예요. 책상 끝에서 조용히 놓여 있어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p2_scissors.mp3",
+                "m": "themes/crayon_box/audio/m/p2_scissors.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p2_scissors_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p2_scissors_hint.mp3"
+              }
+            }
+          ],
+          "game": {
+            "type": "touch",
+            "stamp": "🖍️",
+            "x": 46,
+            "y": 78,
+            "r": 9.0,
+            "prompt": "크레파스 상자를 살짝 눌러 보세요.",
+            "success": "문장 조각을 모았어요 — ‘틀린 게’",
+            "fragment": "틀린 게"
+          },
+          "animation": {
+            "ambient": "잎 그림자가 아주 천천히 흔들린다",
+            "touch": "크레파스 상자 둘레에 옅은 빛 고리가 한 번 번진다"
+          },
+          "aspect": [
+            1280,
+            864
+          ],
+          "hero": {
+            "name": "준이",
+            "cx": 35,
+            "cy": 45
+          },
+          "audio": {
+            "f": "themes/crayon_box/audio/f/p2.mp3",
+            "m": "themes/crayon_box/audio/m/p2.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/crayon_box/audio/f/p2_congrats.mp3",
+            "m": "themes/crayon_box/audio/m/p2_congrats.mp3"
+          }
+        },
+        {
+          "id": "crayon_box_p3",
+          "title": "똑같이 생긴 두 벌",
+          "image": "themes/crayon_box/p3.jpg",
+          "story": [
+            "집에서는 내일 입을 옷을 색 맞춰 골라 놓으라고 했어요. 줄무늬 양말은 무늬로 가릴 수 있었지만, 무늬 없는 두 벌의 옷은 모양도 크기도 똑같았어요.",
+            "준이는 손을 멈추고 머뭇거렸어요. 부모님은 그 사정을 몰랐어요. “왜 기억을 못 하니, 이걸 왜 못 하니.” 벽에 큰 그림자가 흔들렸고, 준이는 어깨를 움츠렸어요. 못 외운 게 아니라, 두 벌이 정말로 닮아 있었던 거예요."
+          ],
+          "congrats": "다섯 가지를 다 찾았어요! 머뭇거린 이유를 보았네요.",
+          "items": [
+            {
+              "key": "shirt_left",
+              "name": "왼쪽 옷 한 벌",
+              "x": 37,
+              "y": 81,
+              "r": 6.0,
+              "difficulty": "easy",
+              "hint": "상 위 왼쪽, 곱게 접힌 옷 한 벌을 찾아보세요.",
+              "line": "왼쪽 옷이에요. 옆 옷과 거의 똑같이 생겼어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p3_shirt_left.mp3",
+                "m": "themes/crayon_box/audio/m/p3_shirt_left.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p3_shirt_left_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p3_shirt_left_hint.mp3"
+              }
+            },
+            {
+              "key": "shirt_right",
+              "name": "오른쪽 옷 한 벌",
+              "x": 51,
+              "y": 82,
+              "r": 6.0,
+              "difficulty": "easy",
+              "hint": "상 위 오른쪽, 곱게 접힌 옷 한 벌을 찾아보세요.",
+              "line": "오른쪽 옷이에요. 무늬가 없어 가르기 어려워요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p3_shirt_right.mp3",
+                "m": "themes/crayon_box/audio/m/p3_shirt_right.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p3_shirt_right_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p3_shirt_right_hint.mp3"
+              }
+            },
+            {
+              "key": "lamp",
+              "name": "작은 전등",
+              "x": 14,
+              "y": 68,
+              "r": 4.5,
+              "difficulty": "hidden",
+              "hint": "왼쪽, 갓을 쓴 작은 전등을 찾아보세요.",
+              "line": "작은 전등이에요. 밤의 상을 비추고 있어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p3_lamp.mp3",
+                "m": "themes/crayon_box/audio/m/p3_lamp.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p3_lamp_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p3_lamp_hint.mp3"
+              }
+            },
+            {
+              "key": "blanket",
+              "name": "접힌 이불",
+              "x": 83,
+              "y": 64,
+              "r": 4.5,
+              "difficulty": "hidden",
+              "hint": "오른쪽 뒤, 겹겹이 접힌 이불을 찾아보세요.",
+              "line": "접힌 이불이에요. 방 한쪽에 가지런히 쌓여 있어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p3_blanket.mp3",
+                "m": "themes/crayon_box/audio/m/p3_blanket.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p3_blanket_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p3_blanket_hint.mp3"
+              }
+            },
+            {
+              "key": "button",
+              "name": "작은 단추",
+              "x": 71,
+              "y": 90,
+              "r": 3.5,
+              "difficulty": "hard",
+              "hint": "상 오른쪽 끝, 작은 동그란 단추를 찾아보세요. 하나뿐이에요.",
+              "line": "작은 단추예요. 상 끝에서 조용히 놓여 있어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p3_button.mp3",
+                "m": "themes/crayon_box/audio/m/p3_button.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p3_button_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p3_button_hint.mp3"
+              }
+            }
+          ],
+          "game": {
+            "type": "touch",
+            "stamp": "👕",
+            "x": 51,
+            "y": 82,
+            "r": 9.0,
+            "prompt": "오른쪽 옷 한 벌을 살짝 눌러 보세요.",
+            "success": "문장 조각을 모았어요 — ‘아니었어’",
+            "fragment": "아니었어"
+          },
+          "animation": {
+            "ambient": "벽 그림자가 아주 천천히 흔들린다",
+            "touch": "옷 둘레에 옅은 빛 고리가 한 번 번진다"
+          },
+          "aspect": [
+            1280,
+            864
+          ],
+          "hero": {
+            "name": "준이",
+            "cx": 38,
+            "cy": 50
+          },
+          "audio": {
+            "f": "themes/crayon_box/audio/f/p3.mp3",
+            "m": "themes/crayon_box/audio/m/p3.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/crayon_box/audio/f/p3_congrats.mp3",
+            "m": "themes/crayon_box/audio/m/p3_congrats.mp3"
+          }
+        },
+        {
+          "id": "crayon_box_p4",
+          "title": "다르게 보았을 뿐",
+          "image": "themes/crayon_box/p4.jpg",
+          "story": [
+            "어른이 된 준이는 이제 이야기를 만드는 사람이 되었어요. 독자가 눌러야 열리는 작은 칸들을 그리는 일이지요. 하지만 이 이야기의 주인공은 그 일이 아니에요.",
+            "색 이름은 여전히 가끔 비켜 가요. 그래도 준이는 알아요. 잎 그림자가 옮겨 간 자리, 고양이 귀가 살짝 움직인 순간을 먼저 보는 눈은 틀린 눈이 아니라는 것을요. 못 본 게 아니라, 다르게 보았을 뿐이에요. 다름은 놀림의 대상이 아니에요."
+          ],
+          "congrats": "다섯 가지를 다 찾았어요! 다르게 보는 눈을 보았네요.",
+          "items": [
+            {
+              "key": "old_crayon_box",
+              "name": "낡은 크레파스 상자",
+              "x": 27,
+              "y": 78,
+              "r": 6.0,
+              "difficulty": "easy",
+              "hint": "책상 왼쪽, 낡은 상자에 든 크레파스를 찾아보세요.",
+              "line": "낡은 크레파스 상자예요. 어릴 때의 눈이 남아 있어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p4_old_crayon_box.mp3",
+                "m": "themes/crayon_box/audio/m/p4_old_crayon_box.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p4_old_crayon_box_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p4_old_crayon_box_hint.mp3"
+              }
+            },
+            {
+              "key": "cat",
+              "name": "주황 고양이",
+              "x": 9,
+              "y": 87,
+              "r": 6.0,
+              "difficulty": "easy",
+              "hint": "왼쪽 아래, 앉아 있는 주황 친구를 찾아보세요.",
+              "line": "주황 고양이예요. 아침 햇빛을 받고 있어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p4_cat.mp3",
+                "m": "themes/crayon_box/audio/m/p4_cat.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p4_cat_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p4_cat_hint.mp3"
+              }
+            },
+            {
+              "key": "bicycle",
+              "name": "자전거",
+              "x": 71,
+              "y": 62,
+              "r": 4.5,
+              "difficulty": "hidden",
+              "hint": "오른쪽 창가, 바퀴 두 개를 찾아보세요.",
+              "line": "자전거예요. 창가에서 쉬고 있어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p4_bicycle.mp3",
+                "m": "themes/crayon_box/audio/m/p4_bicycle.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p4_bicycle_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p4_bicycle_hint.mp3"
+              }
+            },
+            {
+              "key": "kite",
+              "name": "빨간 연",
+              "x": 92,
+              "y": 74,
+              "r": 4.5,
+              "difficulty": "hidden",
+              "hint": "오른쪽 아래, 빨간 마름모를 찾아보세요.",
+              "line": "빨간 연이에요. 벽에 기대어 쉬고 있어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p4_kite.mp3",
+                "m": "themes/crayon_box/audio/m/p4_kite.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p4_kite_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p4_kite_hint.mp3"
+              }
+            },
+            {
+              "key": "glasses",
+              "name": "안경",
+              "x": 64,
+              "y": 72,
+              "r": 3.5,
+              "difficulty": "hard",
+              "hint": "책상 오른쪽, 작은 안경을 찾아보세요. 하나뿐이에요.",
+              "line": "안경이에요. 책상 위에서 조용히 쉬고 있어요.",
+              "audio": {
+                "f": "themes/crayon_box/audio/f/p4_glasses.mp3",
+                "m": "themes/crayon_box/audio/m/p4_glasses.mp3"
+              },
+              "hintAudio": {
+                "f": "themes/crayon_box/audio/f/p4_glasses_hint.mp3",
+                "m": "themes/crayon_box/audio/m/p4_glasses_hint.mp3"
+              }
+            }
+          ],
+          "game": {
+            "type": "touch",
+            "stamp": "🎬",
+            "x": 27,
+            "y": 78,
+            "r": 9.0,
+            "prompt": "낡은 크레파스 상자를 살짝 눌러 보세요.",
+            "success": "문장 조각을 모았어요 — ‘다르게 보았을 뿐’",
+            "fragment": "다르게 보았을 뿐"
+          },
+          "animation": {
+            "ambient": "잎 그림자가 아주 천천히 흔들린다",
+            "touch": "크레파스 상자 둘레에 옅은 빛 고리가 한 번 번진다"
+          },
+          "aspect": [
+            1280,
+            864
+          ],
+          "hero": {
+            "name": "준이",
+            "cx": 32,
+            "cy": 45
+          },
+          "audio": {
+            "f": "themes/crayon_box/audio/f/p4.mp3",
+            "m": "themes/crayon_box/audio/m/p4.mp3"
+          },
+          "congratsAudio": {
+            "f": "themes/crayon_box/audio/f/p4_congrats.mp3",
+            "m": "themes/crayon_box/audio/m/p4_congrats.mp3"
+          }
+        }
+      ],
+      "audioNote": "BGM: AI 음악도구(music CLI)로 새로 생성한 연주곡(보컬 없음, 60.000초, 모노 44.1kHz 96kbps, -19.5 LUFS, 도입 무음 0, 2초 페이드 아웃). 성우: f SunHiNeural · m InJoonNeural(-4%).",
+      "introAudio": {
+        "f": "themes/crayon_box/audio/f/intro.mp3",
+        "m": "themes/crayon_box/audio/m/intro.mp3"
+      },
+      "endingAudio": {
+        "f": "themes/crayon_box/audio/f/ending.mp3",
+        "m": "themes/crayon_box/audio/m/ending.mp3"
       }
     }
   ],
