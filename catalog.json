@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-30T10:07:17+09:00",
+  "updatedAt": "2026-12-30T10:08:03+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -19566,7 +19566,7 @@
       "title": "흑돌이와 백돌이의 첫 집",
       "subtitle": "번갈아 놓이며 이어지는 길",
       "shelf": "⚫ 바둑",
-      "preview": true,
+      "preview": false,
       "accent": "#3a3a3a",
       "cover": "themes/baduk_first_house/cover.jpg",
       "coverFocus": [
