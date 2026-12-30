@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-30T10:08:03+09:00",
+  "updatedAt": "2026-12-30T10:10:24+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -17242,7 +17242,7 @@
       "subtitle": "초5 통분 · 분모가 다른 분수 덧셈 — 숨은 소품 스무 가지",
       "accent": "#c85f7a",
       "shelf": "📐 수포극복",
-      "preview": true,
+      "preview": false,
       "cover": "themes/supoja_03_common_denominator/p1.jpg",
       "coverFocus": [
         45,
