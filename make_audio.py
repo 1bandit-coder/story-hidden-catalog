@@ -28,6 +28,12 @@ catalog.json 의 각 테마에 대해 아래 음원을 edge-tts 로 만든다.
   소수점(3.14)·말줄임표(... …)·인라인 감탄("아하!" 하고)은 나누지 않는다.
   특수 대본 3곳(hello_baby_bird AnaNeural 혼합 · supoja_03 한글 발음 엔딩·3·4쪽 ·
   heart_words endingFallback 엔딩)은 아래 상수/함수가 그대로 보존한다.
+
+문장 안 절 경계 쉼(v2.0.30):
+  문장 안에서 쉼표 없이 접속어미로 이어지는 절 경계(예: '한숨을 쉬고 / 대접을')
+  에서 성우가 쉬지 않고 붙여 읽는 곳을 clause_breaks.json 의 청크 목록대로 나눠
+  합성하고, 청크 사이에 CLAUSE_GAP(0.52초) 무음을 넣는다. 청크를 이어 붙인 글자가
+  원래 문장과 다르면(오래된 목록) 그 문장은 나누지 않고 통째로 읽는다.
 """
 import argparse
 import asyncio
@@ -48,6 +54,9 @@ VOICES = {
 
 # 문장 경계 뒤 무음(초).
 SENTENCE_GAP = 0.85
+
+# 문장 안 절 경계 뒤 무음(초). 문장 경계(SENTENCE_GAP 0.85)보다 짧다.
+CLAUSE_GAP = 0.52
 
 # 문장 끝으로 볼 수 있는 닫힘 문자들(따옴표·괄호).
 _CLOSE_CHARS = "'\"”’」』)]"
@@ -142,6 +151,21 @@ PAGE_SCRIPT_OVERRIDES = {
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CATALOG = os.path.join(ROOT, "catalog.json")
+CLAUSE_BREAKS_PATH = os.path.join(ROOT, "clause_breaks.json")
+
+
+def _load_clause_breaks():
+    """clause_breaks.json — 문장 -> [청크, ...] (전수 조사로 확인한 절 경계 목록)."""
+    try:
+        with open(CLAUSE_BREAKS_PATH, encoding="utf-8") as f:
+            data = json.load(f)
+        b = data.get("breaks") if isinstance(data, dict) else None
+        return b if isinstance(b, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+CLAUSE_BREAKS = _load_clause_breaks()
 
 
 def load():
@@ -369,13 +393,19 @@ def _trim_wav(src, dst, sr, lead=0.02, tail=0.02):
     )
 
 
-def _concat_mp3(parts, gap_wav, out_path, sr, bitrate, loudnorm=False):
-    lst = os.path.join(os.path.dirname(gap_wav), "concat.txt")
+def _concat_mp3(parts, gaps, out_path, sr, bitrate, loudnorm=False):
+    """parts 를 이어 붙인다. gaps[i] 는 parts[i] 뒤에 끼울 무음 파일(없으면 None).
+    gaps 가 문자열 하나면 모든 사이에 같은 무음을 넣는다(예전 호출과 호환)."""
+    if isinstance(gaps, str):
+        gaps = [gaps] * (len(parts) - 1) + [None]
+    base_dir = os.path.dirname(next((g for g in gaps if g), parts[0]))
+    lst = os.path.join(base_dir, "concat.txt")
     with open(lst, "w", encoding="utf-8") as f:
         for i, wp in enumerate(parts):
             f.write("file '%s'\n" % wp.replace("'", "'\\''"))
-            if i < len(parts) - 1:
-                f.write("file '%s'\n" % gap_wav.replace("'", "'\\''"))
+            g = gaps[i] if i < len(gaps) else None
+            if g and i < len(parts) - 1:
+                f.write("file '%s'\n" % g.replace("'", "'\\''"))
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst]
     if loudnorm:
         cmd += ["-af", "loudnorm=I=-19.0:TP=-1.5:LRA=11"]
@@ -383,27 +413,52 @@ def _concat_mp3(parts, gap_wav, out_path, sr, bitrate, loudnorm=False):
     subprocess.run(cmd, check=True)
 
 
-async def _speak_sentences(voice, path, sentences):
-    """문장마다 합성 → 문장 사이 SENTENCE_GAP(0.85초) 무음 삽입 → MP3(24kHz 모노 48kbps)."""
+def _norm_sentence(s):
+    return re.sub(r"[\s,]+", "", s or "")
+
+
+def sentence_chunks(sent):
+    """clause_breaks.json 에 있으면 청크 목록, 없으면 [문장] 그대로."""
+    chunks = CLAUSE_BREAKS.get(sent)
+    if isinstance(chunks, list) and len(chunks) >= 2:
+        if _norm_sentence("".join(str(c) for c in chunks)) == _norm_sentence(sent):
+            return [str(c) for c in chunks if str(c).strip()]
+    return [sent]
+
+
+async def _speak_sentences(voice, path, plan):
+    """문장(또는 절)마다 합성 → 문장 사이 SENTENCE_GAP(0.85초), 절 사이 CLAUSE_GAP(0.52초)
+    무음 삽입 → MP3(24kHz 모노 48kbps). plan = [[청크, ...], ...] (문장별)."""
     td = tempfile.mkdtemp(prefix="stt_sent_")
     try:
         sr = 24000
-        gap = os.path.join(td, "gap.wav")
-        subprocess.run(
-            ["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi",
-             "-i", "anullsrc=r=24000:cl=mono", "-t", str(SENTENCE_GAP), gap],
-            check=True,
-        )
+        gap_sent = os.path.join(td, "gap_sent.wav")
+        gap_clause = os.path.join(td, "gap_clause.wav")
+        for path_gap, sec in ((gap_sent, SENTENCE_GAP), (gap_clause, CLAUSE_GAP)):
+            subprocess.run(
+                ["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi",
+                 "-i", "anullsrc=r=24000:cl=mono", "-t", str(sec), path_gap],
+                check=True,
+            )
         vname, rate = VOICES[voice]
         parts = []
-        for i, sent in enumerate(sentences):
-            mp3p = os.path.join(td, "%02d.mp3" % i)
-            wavp = os.path.join(td, "%02d.wav" % i)
-            await _synth(sent, vname, rate, mp3p)
-            _trim_wav(mp3p, wavp, sr)
-            parts.append(wavp)
+        gaps = []  # gaps[i] = parts[i] 뒤에 넣을 무음 파일(마지막은 None)
+        for si, chunks in enumerate(plan):
+            for ci, ch in enumerate(chunks):
+                i = len(parts)
+                mp3p = os.path.join(td, "%03d.mp3" % i)
+                wavp = os.path.join(td, "%03d.wav" % i)
+                await _synth(ch, vname, rate, mp3p)
+                _trim_wav(mp3p, wavp, sr)
+                parts.append(wavp)
+                if ci < len(chunks) - 1:
+                    gaps.append(gap_clause)
+                elif si < len(plan) - 1:
+                    gaps.append(gap_sent)
+                else:
+                    gaps.append(None)
         tmp = path + ".part"
-        _concat_mp3(parts, gap, tmp, sr, "48k")
+        _concat_mp3(parts, gaps, tmp, sr, "48k")
         if not os.path.isfile(tmp) or os.path.getsize(tmp) < 1000:
             raise RuntimeError("빈 음원")
         os.replace(tmp, path)
@@ -431,7 +486,7 @@ async def _speak_segments(voice, path, segments):
             _trim_wav(mp3p, wavp, sr, 0.04, 0.06)
             parts.append(wavp)
         tmp = path + ".part"
-        _concat_mp3(parts, gap, tmp, sr, "96k", loudnorm=True)
+        _concat_mp3(parts, gap, tmp, sr, "96k", loudnorm=True)  # gap 문자열 → 모든 조각 사이 동일
         if not os.path.isfile(tmp) or os.path.getsize(tmp) < 1000:
             raise RuntimeError("빈 음원")
         os.replace(tmp, path)
@@ -445,14 +500,16 @@ async def speak(voice, path, text, segments=None):
         await _speak_segments(voice, path, segments)
         return
     sentences = split_sentences(text)
-    if len(sentences) <= 1:
-        # 문장 경계가 없는 짧은 음원은 기존과 똑같이 edge-tts 출력 그대로.
+    plan = [sentence_chunks(s) for s in sentences]
+    flat = [c for chunks in plan for c in chunks]
+    if len(flat) <= 1:
+        # 문장·절 경계가 없는 짧은 음원은 기존과 똑같이 edge-tts 출력 그대로.
         tmp = path + ".part"
         vname, rate = VOICES[voice]
         await _synth(text, vname, rate, tmp)
         os.replace(tmp, path)
         return
-    await _speak_sentences(voice, path, sentences)
+    await _speak_sentences(voice, path, plan)
 
 
 async def run_one(sem, voice, path, text, segments=None, tries=3):
