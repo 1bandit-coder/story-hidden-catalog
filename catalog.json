@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-30T10:10:24+09:00",
+  "updatedAt": "2026-12-30T10:11:02+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -17737,7 +17737,7 @@
       "title": "Hello, 아기 새야",
       "subtitle": "영어 네 마디로 마음을 건네는 길",
       "shelf": "🗣️ 영포극복",
-      "preview": true,
+      "preview": false,
       "accent": "#2e7d6b",
       "cover": "themes/hello_baby_bird/cover.jpg",
       "coverFocus": [
