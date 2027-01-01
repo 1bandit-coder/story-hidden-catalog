@@ -52,6 +52,13 @@ VOICES = {
     "m": ("ko-KR-InJoonNeural", "-4%"),
 }
 
+# 🌿 《보이지 않는 뿌리》 — '성우는 성우, 캐릭터는 성향'.
+#    해설은 성우(f SunHi / m InJoon, -4%), 아이 대사(“…”)는 화자의 나이·성향에 맞춘
+#    밝고 또랑또랑한 아이 목소리(edge-tts 에 한국어 아이 전용 음성이 없어 SunHiNeural 를
+#    pitch +35Hz · rate +2% 로 올려 쓴다)로 나눠 합성한다. f·m 두 모드 모두 같은 아이 목소리.
+QUOTE_SPLIT_THEMES = ("invisible_root",)
+CHILD_VOICE = ("ko-KR-SunHiNeural", "+2%", "+35Hz")
+
 # 문장 경계 뒤 무음(초).
 SENTENCE_GAP = 0.85
 
@@ -258,6 +265,33 @@ def special_segments(theme, key):
     return None
 
 
+def quote_segments(theme, text):
+    """따옴표 대사(“…”)를 성우 해설과 아이 대사로 나눈 (화자, 글) 조각 목록. 없으면 None.
+
+    화자: 'narr'(성우) / 'child'(아이 목소리). QUOTE_SPLIT_THEMES 테마에만 적용한다.
+    """
+    if theme.get("id") not in QUOTE_SPLIT_THEMES or not text:
+        return None
+    segs = []
+    pos = 0
+    found = False
+    for m in re.finditer(r"“([^”]+)”", text):
+        found = True
+        pre = text[pos:m.start()].strip()
+        if pre:
+            segs.append(("narr", pre))
+        q = m.group(1).strip()
+        if q:
+            segs.append(("child", q))
+        pos = m.end()
+    if not found:
+        return None
+    tail = text[pos:].strip()
+    if tail:
+        segs.append(("narr", tail))
+    return segs or None
+
+
 def jobs(catalog, theme_filter=None, voice_filter=None):
     """(voice, out_path, text, segments) 목록. segments 가 있으면 혼합 음원."""
     out = []
@@ -308,6 +342,8 @@ def jobs(catalog, theme_filter=None, voice_filter=None):
                 base = rel("themes", tid, "audio", v)
                 if story:
                     segs = special_segments(theme, "p%d" % pi)
+                    if segs is None:
+                        segs = quote_segments(theme, story)
                     out.append((v, os.path.join(ROOT, base, "p%d.mp3" % pi), None if segs else story, segs))
                 if congrats:
                     out.append((v, os.path.join(ROOT, base, "p%d_congrats.mp3" % pi), congrats, None))
@@ -374,8 +410,8 @@ def _snake(s):
     return "".join(out)
 
 
-async def _synth(text, voice_name, rate, path):
-    await edge_tts.Communicate(text, voice_name, rate=rate).save(path)
+async def _synth(text, voice_name, rate, path, pitch="+0Hz"):
+    await edge_tts.Communicate(text, voice_name, rate=rate, pitch=pitch).save(path)
     if not os.path.isfile(path) or os.path.getsize(path) < 1000:
         raise RuntimeError("빈 음원")
 
@@ -494,10 +530,62 @@ async def _speak_segments(voice, path, segments):
         shutil.rmtree(td, ignore_errors=True)
 
 
+async def _speak_speaker_segments(voice, path, segments):
+    """화자 조각(성우 해설 + 아이 대사) 합성 — 문장·조각 사이 SENTENCE_GAP(0.85초),
+    절 사이 CLAUSE_GAP(0.52초) 무음 → MP3(24kHz 모노 48kbps). segments=[(화자, 글), ...]."""
+    td = tempfile.mkdtemp(prefix="stt_spk_")
+    try:
+        sr = 24000
+        gap_sent = os.path.join(td, "gap_sent.wav")
+        gap_clause = os.path.join(td, "gap_clause.wav")
+        for path_gap, sec in ((gap_sent, SENTENCE_GAP), (gap_clause, CLAUSE_GAP)):
+            subprocess.run(
+                ["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi",
+                 "-i", "anullsrc=r=24000:cl=mono", "-t", str(sec), path_gap],
+                check=True,
+            )
+        entries = []  # (speaker, chunk, gap_after)
+        for si, (speaker, text) in enumerate(segments):
+            sents = split_sentences(text)
+            for s_i, sent in enumerate(sents):
+                chunks = sentence_chunks(sent)
+                for c_i, ch in enumerate(chunks):
+                    if c_i < len(chunks) - 1:
+                        kind = "clause"
+                    elif s_i < len(sents) - 1 or si < len(segments) - 1:
+                        kind = "sent"
+                    else:
+                        kind = None
+                    entries.append((speaker, ch, kind))
+        parts, gaps = [], []
+        for i, (speaker, ch, kind) in enumerate(entries):
+            mp3p = os.path.join(td, "%03d.mp3" % i)
+            wavp = os.path.join(td, "%03d.wav" % i)
+            if speaker == "child":
+                vname, rate, pitch = CHILD_VOICE
+            else:
+                vname, rate = VOICES[voice]
+                pitch = "+0Hz"
+            await _synth(ch, vname, rate, mp3p, pitch)
+            _trim_wav(mp3p, wavp, sr)
+            parts.append(wavp)
+            gaps.append(gap_clause if kind == "clause" else gap_sent if kind == "sent" else None)
+        tmp = path + ".part"
+        _concat_mp3(parts, gaps, tmp, sr, "48k")
+        if not os.path.isfile(tmp) or os.path.getsize(tmp) < 1000:
+            raise RuntimeError("빈 음원")
+        os.replace(tmp, path)
+    finally:
+        shutil.rmtree(td, ignore_errors=True)
+
+
 async def speak(voice, path, text, segments=None):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     if segments:
-        await _speak_segments(voice, path, segments)
+        if segments[0][0] in ("ko", "en"):
+            await _speak_segments(voice, path, segments)
+        else:
+            await _speak_speaker_segments(voice, path, segments)
         return
     sentences = split_sentences(text)
     plan = [sentence_chunks(s) for s in sentences]
