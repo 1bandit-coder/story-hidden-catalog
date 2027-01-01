@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T18:41:02+09:00",
+  "updatedAt": "2027-01-02T00:20:00+09:00",
   "themes": [
     {
       "id": "cinderella",
@@ -21832,6 +21832,7 @@
               "x": 38.5,
               "y": 87.5,
               "r": 8.2,
+              "dragImage": "themes/tteokguk_newyear_morning/drag/anchovy_kelp.png",
               "hint": "가운데 나무 쟁반 위, 은빛 멸치와 까만 다시마가 나란히 담긴 곳을 찾아보세요.",
               "line": "멸치와 다시마예요. 찬물에 넣고 끓어오르면 약불로 줄여 15분, 맑고 시원한 육수가 된답니다.",
               "audio": {
@@ -21940,6 +21941,7 @@
               "x": 27.2,
               "y": 74.6,
               "r": 8.4,
+              "dragImage": "themes/tteokguk_newyear_morning/drag/egg_jidan.png",
               "hint": "왼쪽 흰 접시 위, 얇고 노란 달걀 지단이 곱게 채 썰려 있는 곳을 찾아보세요.",
               "line": "노란 지단이에요. 떡국에 올리면 색도 예쁘고, 부드러운 달걀 향이 살아난답니다.",
               "audio": {
@@ -21963,6 +21965,7 @@
               "x": 36.8,
               "y": 84.2,
               "r": 11.2,
+              "dragImage": "themes/tteokguk_newyear_morning/drag/mandu_plate.png",
               "hint": "가운데 흰 접시 위, 주름이 곱게 잡힌 동그란 만두들이 올라 있는 곳을 찾아보세요.",
               "line": "만두예요. 떡국에 만두를 넣으면 더 든든한 만두국이 돼요. 마지막에 넣고 한소끔 끓여 주세요.",
               "audio": {
@@ -21986,6 +21989,7 @@
               "x": 51.4,
               "y": 85.8,
               "r": 7.5,
+              "dragImage": "themes/tteokguk_newyear_morning/drag/scallion_bowl.png",
               "hint": "가운데 작은 흰 그릇, 초록 쪽파와 자른 김가루가 반반 담긴 곳을 찾아보세요.",
               "line": "쪽파와 김가루예요. 불을 끈 뒤 솔솔 뿌리면 향긋함과 고소함이 동시에 살아나요.",
               "audio": {

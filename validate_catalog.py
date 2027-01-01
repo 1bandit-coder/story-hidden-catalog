@@ -131,6 +131,27 @@ def check_drag_target(v, where, problems):
         problems.append(f"{where}: dragTarget 에 모르는 항목이 있습니다 ({', '.join(extra)})")
 
 
+def check_drag_image(v, where, tid, problems, notes):
+    """드래그 전용 누끼(dragImage) — 선택 항목. 소품을 끌 때 원본 쪽에서 (x, y, r) 원형으로 자르는 대신
+    이 투명 PNG(RGBA)를 그대로 끈다. 받침·접시·그릇을 뺀 알맹이만 담는다.
+
+    카탈로그 기준 상대 경로(`themes/<id>/drag/<key>.png`). 없으면 앱이 예전처럼 원형 크롭으로 끈다.
+    """
+    if v is None or v == "":
+        return
+    rel = str(v)
+    if not IMAGE.match(rel) or rel.startswith("/") or ".." in rel:
+        problems.append(f"{where}: dragImage 경로가 잘못되었습니다 ({rel!r})")
+        return
+    if not rel.startswith(f"themes/{tid}/"):
+        notes.append(f"{where}: dragImage 가 themes/{tid}/ 밖에 있습니다 ({rel})")
+    f = ROOT / rel
+    if not f.is_file():
+        problems.append(f"{where}: dragImage 파일이 없습니다 — {rel}")
+    elif f.stat().st_size == 0:
+        problems.append(f"{where}: dragImage 파일이 비어 있습니다 — {rel}")
+
+
 def check_drag_order(v, where, problems):
     """드래그 차례(v2.0.1) — 선택 항목. 같은 쪽에서 1부터 차례대로 시작한다.
 
@@ -650,6 +671,9 @@ def check(path: pathlib.Path) -> int:
                 check_audio(it.get("audio"), iw, problems, notes, required=True)
                 check_audio(it.get("hintAudio"), iw + " 힌트", problems, notes, required=True)
                 check_drag_target(it.get("dragTarget"), iw, problems)
+                check_drag_image(it.get("dragImage"), iw, tid, problems, notes)
+                if it.get("dragImage") and it.get("dragTarget") is None:
+                    notes.append(f"{iw}: dragImage 는 있는데 dragTarget 이 없습니다 — 끌 곳이 없어 쓰이지 않는다")
                 check_drag_order(it.get("dragOrder"), iw, problems)
                 if it.get("dragOrder") is not None:
                     orders.setdefault(it.get("dragOrder"), []).append(key)

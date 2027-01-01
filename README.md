@@ -229,6 +229,19 @@ python3 make_audio.py --write-catalog # catalog.json 의 audio 필드를 규칙�
 - `python3 validate_catalog.py` 가 경로·파일 존재를 보고, 드래그 소품이 있는데 `cleanBg` 가 없으면 '참고'로 알린다.
 - 지금 6쪽: 원팬 칠리새우 1·2쪽, 한산도 대첩 2쪽, 커튼콜 2쪽, 오페라의 유령 2쪽, 비 오는 밤의 앙코르 2쪽.
 
+### 드래그 전용 누끼 · dragImage (제안 — 앱 지원 대기)
+```json
+{ "key": "anchovy_kelp", "name": "멸치와 다시마", "x": 38.5, "y": 87.5, "r": 8.2,
+  "dragImage": "themes/tteokguk_newyear_morning/drag/anchovy_kelp.png",
+  "dragTarget": { "x": 85.5, "y": 66.0, "r": 9.5, "label": "냄비에 멸치·다시마 넣고 육수 내기" } }
+```
+- `dragImage`(선택) — 소품을 끌 때 원본 쪽에서 `(x, y, r)` 원형으로 잘라 쓰지 않고 이 **투명 PNG(RGBA)** 를 그대로 끈다.
+  받침(나무 쟁반)·접시·그릇을 뺀 **알맹이 음식만** 누끼 딴 그림. 없으면 앱이 예전처럼 원형 크롭으로 끈다.
+- `r` 원형 크롭보다 넉넉하게 크롭해 알맹이가 잘리지 않게 한다. 원래 자리는 `cleanBg` 로 지우거나 그릇만 남긴다.
+- 지금 `tteokguk_newyear_morning` 4종(anchovy_kelp·egg_jidan·mandu_plate·scallion_bowl)에만 있다.
+- `python3 validate_catalog.py` 가 경로·파일 존재를 보고, `dragTarget` 없이 `dragImage` 만 있으면 '참고'로 알린다.
+- **앱(뮤즈) 은 아직 `dragImage` 를 읽지 않는다** — 앱이 이 필드를 읽어 드래그 그림으로 쓰도록 지원을 더해야 실제 게임에 반영된다.
+
 ## 새 이야기 올리기 (하루 1편)
 
 1. 그림을 1280×853(3:2) JPEG 로 만들어 `themes/<새 테마 id>/p1.jpg`, `p2.jpg` … 에 넣습니다.
